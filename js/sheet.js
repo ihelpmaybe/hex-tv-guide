@@ -90,14 +90,16 @@ function headerColumns(rows) {
     if (!cells) continue;
     let link = -1;
     let time = -1;
+    let name = -1;
     cells.forEach((cell, index) => {
       const text = String(cellValue(cell)).trim().toLowerCase();
       if (text === "youtube channel link") link = index;
       if (text === "start time") time = index;
+      if (text === "channel name" || text === "name" || text === "title") name = index;
     });
-    if (link >= 0) return { headerRow: i, link, time };
+    if (link >= 0) return { headerRow: i, link, time, name };
   }
-  return { headerRow: -1, link: 0, time: 1 };
+  return { headerRow: -1, link: 0, time: 1, name: -1 };
 }
 
 function classifyRows(rows, now) {
@@ -112,8 +114,9 @@ function classifyRows(rows, now) {
     const channel = youtubeChannel(link);
     if (!channel) return;
     const start = columns.time >= 0 ? parseWhen(cellValue(cells[columns.time])) : null;
+    const typedName = columns.name >= 0 ? String(cellValue(cells[columns.name])).trim() : "";
     byKey.set(channel.key, {
-      name: channel.name,
+      name: typedName || channel.name,
       href: channel.href,
       platform: "youtube",
       start: start ? start.toISOString() : "",

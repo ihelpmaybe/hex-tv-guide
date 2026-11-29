@@ -1,0 +1,153 @@
+const FIRST_OFFLINE = 8;
+const HEX_PAIR = "0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65";
+
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text != null) node.textContent = text;
+  return node;
+}
+
+function ago(iso) {
+  if (!iso) return "offline";
+  const ms = Date.now() - new Date(iso).getTime();
+  if (!Number.isFinite(ms) || ms < 0) return "offline";
+  const min = Math.round(ms / 60000);
+  if (min < 60) return min + " min ago";
+  const hrs = Math.round(min / 60);
+  if (hrs < 48) return hrs + " hrs ago";
+  const days = Math.round(hrs / 24);
+  if (days < 60) return days + "d ago";
+  const months = Math.round(days / 30);
+  if (months < 24) return months + "mo ago";
+  return Math.round(days / 365) + "y ago";
+}
+
+function ahead(iso) {
+  const min = Math.round((new Date(iso).getTime() - Date.now()) / 60000);
+  if (!Number.isFinite(min)) return "";
+  if (min < 90) return Math.max(min, 0) + " min";
+  return Math.round(min / 60) + " hrs";
+}
+
+function count(n) {
+  const x = Number(n);
+  if (!Number.isFinite(x)) return "";
+  return x.toLocaleString();
+}
+
+function money(n) {
+  const x = Number(n);
+  if (!Number.isFinite(x)) return "";
+  if (x >= 1) return x.toLocaleString(undefined, { maximumFractionDigits: 2 });
+  if (x >= 0.01) return x.toFixed(4);
+  return x.toFixed(6);
+}
+
+function card(item, kind) {
+  const a = el("a", "row " + (item.platform || "youtube") + (kind === "upcoming" ? " upcoming" : "") + (kind === "live" ? " live" : ""));
+  a.href = item.href;
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+  const info = el("span", "info");
+  info.append(el("span", "name", item.name));
+  if (item.title && kind !== "offline") info.append(el("span", "title", item.title));
+  if (item.thumb) {
+    const img = el("img", "icon");
+    img.width = 70;
+    img.height = 70;
+    img.alt = "";
+    img.loading = "lazy";
+    img.src = item.thumb;
+    a.append(img, info);
+  } else {
+    a.append(el("span", "icon ph", (item.name || "?").slice(0, 1).toUpperCase()), info);
+  }
+  let meta = "";
+  if (kind === "live") meta = count(item.viewers);
+  else if (kind === "offline") meta = ago(item.latest);
+  else if (kind === "upcoming") meta = ahead(item.start);
+  if (meta) a.append(el("span", "meta", meta));
+  return a;
+}
+
+function fill(id, rows, kind) {
+  const box = document.getElementById(id);
+  box.replaceChildren(...rows.map((row) => card(row, kind)));
+  const note = box.previousElementSibling;
+  if (note && note.classList.contains("note")) note.hidden = rows.length > 0;
+}
+
+function render(feed) {
+  const live = feed.live || [];
+  const upcoming = feed.upcoming || [];
+  const videos = feed.videos || [];
+  const offline = feed.offline || [];
+
+  fill("live", live, "live");
+  fill("upcoming", upcoming, "upcoming");
+  fill("videos", videos, "video");
+
+  const box = document.getElementById("offline");
+  const more = document.getElementById("show-more");
+  const less = document.getElementById("show-less");
+  let open = false;
+  function paint() {
+    const slice = open ? offline : offline.slice(0, FIRST_OFFLINE);
+    box.replaceChildren(...slice.map((row) => card(row, "offline")));
+    const note = box.previousElementSibling;
+    if (note && note.classList.contains("note")) note.hidden = offline.length > 0;
+    more.hidden = open || offline.length <= FIRST_OFFLINE;
+    less.hidden = !open;
+  }
+  more.onclick = () => {
+    open = true;
+    paint();
+  };
+  less.onclick = () => {
+    open = false;
+    paint();
+    document.getElementById("offline-section").scrollIntoView();
+  };
+  paint();
+
+  const when = feed.updated ? new Date(feed.updated).toLocaleString() : "unknown";
+  const channels = (feed.youtube || 0) + (feed.twitch || 0);
+  document.getElementById("updated").textContent = channels
+    ? [
+        "Updated " + when,
+        (feed.youtube || 0) + " YouTube",
+        (feed.twitch || 0) + " Twitch",
+        videos.length ? "videos from the last " + (feed.videoDays || 14) + " days" : "no uploads in that window",
+        feed.missed ? feed.missed + " feeds missed" : "",
+      ].filter(Boolean).join(" · ")
+    : "Updated " + when + ".";
+  if (live.length) document.title = "HEX TV Guide · " + live.length + " live";
+}
+
+function renderPrice(usd, url) {
+  const text = "HEX $" + money(usd);
+  document.getElementById("price-num").textContent = text;
+  if (url) document.getElementById("price").href = url;
+  if (!document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide $" + money(usd);
+}
+
+async function loadPrice() {
+  try {
+    const res = await fetch("https://api.dexscreener.com/latest/dex/pairs/pulsechain/" + HEX_PAIR);
+    if (!res.ok) return;
+    const json = await res.json();
+    const pair = json?.pair ?? json?.pairs?.[0];
+    if (pair?.priceUsd) renderPrice(pair.priceUsd, pair.url);
+  } catch {
+    /* price is extra; the guide still stands */
+  }
+}
+
+const feed = window.HEX_TV;
+if (!feed) {
+  document.getElementById("updated").textContent = "Guide data is missing. Run refresh.mjs.";
+} else {
+  render(feed);
+  loadPrice();
+}

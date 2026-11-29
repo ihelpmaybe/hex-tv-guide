@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HEX TV Guide</title>
+  <meta name="description" content="HEX community livestreams, recent videos, and who is offline. Relaunch of HEXstreamers. No tracking.">
+  <meta name="theme-color" content="#292929">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="mast">
+    <div>
+      <h1>HEX TV Guide</h1>
+      <p class="sub">Community livestreams. Relaunch of HEXstreamers.</p>
+    </div>
+    <a class="price" id="price" href="https://dexscreener.com/pulsechain/0x2b591e99afe9f32eaa6214f7b7629768c40eeb39" target="_blank" rel="noopener noreferrer">
+      <span id="price-num">HEX —</span>
+      <span class="dex">DexScreener</span>
+    </a>
+  </header>
+  <p class="updated" id="updated">Loading the guide…</p>
+
+  <section id="live-section">
+    <h2>LIVE</h2>
+    <p class="note">Nobody live.</p>
+    <div class="grid" id="live"></div>
+  </section>
+
+  <section id="offline-section">
+    <h2>OFFLINE</h2>
+    <p class="note">No channels yet.</p>
+    <div class="grid" id="offline"></div>
+    <div class="more-wrap">
+      <button type="button" id="show-more" hidden>View more</button>
+      <button type="button" id="show-less" hidden>Show less</button>
+    </div>
+  </section>
+
+  <section id="upcoming-section">
+    <h2>UPCOMING</h2>
+    <p class="note">Nothing scheduled.</p>
+    <div class="grid" id="upcoming"></div>
+  </section>
+
+  <section id="video-section">
+    <h2>VIDEOS</h2>
+    <p class="note">No recent videos.</p>
+    <div class="grid" id="videos"></div>
+  </section>
+
+  <section id="misc-section">
+    <h2>MISC</h2>
+    <p class="note">No posts.</p>
+    <div class="grid" id="misc"></div>
+  </section>
+
+  <section id="tiktok-section">
+    <h2>TIKTOK</h2>
+    <p class="note">No clips.</p>
+    <div class="grid" id="tiktok"></div>
+  </section>
+
+  <section id="community">
+    <h2>COMMUNITY</h2>
+    <div class="grid">
+      <a class="row community" href="https://t.me/HEXcrypto" target="_blank" rel="noopener noreferrer">
+        <img class="icon" width="70" height="70" alt="" src="assets/hextelegramlogo.webp">
+        <span class="info"><span class="name">HEX Chat</span></span>
+      </a>
+      <a class="row community" href="https://t.me/PulsechainCom" target="_blank" rel="noopener noreferrer">
+        <img class="icon" width="70" height="70" alt="" src="assets/pulsechainlogo.webp">
+        <span class="info"><span class="name">PulseChain Chat</span></span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    HEX price opens the PulseChain market on DexScreener. No tracking.
+  </footer>
+
+  <script src="data/feed.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

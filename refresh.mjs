@@ -1,47 +1,87 @@
-// Rebuild data/feed.js from data/channels.json.
-// youtube: [{ "id": "UC...", "name": "Name" }]
-// twitch: [{ "login": "name" }]
+// Rebuild data/feed.js from the public Google Sheet.
+// YouTube tab: YouTube links, plus a Twitch link if that column is filled in.
+// Twitch, Telegram, TikTok, X, and Featured tabs only count their own links.
 import fs from "fs";
 import path from "path";
+import { createRequire } from "module";
 import { fileURLToPath } from "url";
+
+const require = createRequire(import.meta.url);
+const { feedFromTabs } = require("./js/sheet.js");
+const SHEET_ID = "1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const outDir = path.join(root, "data");
 const VIDEO_DAYS = 14;
 const VIDEO_CAP = 24;
 const LIVE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
-const UPCOMING_MS = 36 * 60 * 60 * 1000;
+const UPCOMING_MS = 14 * 24 * 60 * 60 * 1000;
 const POOL = 6;
 
-function loadChannels() {
-  const data = JSON.parse(fs.readFileSync(path.join(outDir, "channels.json"), "utf8"));
-  const youtube = [];
-  const seenY = new Set();
-  for (const c of data.youtube || []) {
-    const id = String(c.id || c.channelId || "").trim();
-    if (!id.startsWith("UC") || seenY.has(id)) continue;
-    seenY.add(id);
-    youtube.push({
-      id,
-      name: fixText(c.name || id),
-      limit: Number(c.limit) > 0 ? Number(c.limit) : 1,
-    });
-  }
-  const twitch = [];
-  const seenT = new Set();
-  for (const t of data.twitch || []) {
-    const login = String(t.login || "").trim().toLowerCase();
-    if (!login || seenT.has(login)) continue;
-    seenT.add(login);
-    twitch.push({ login, name: fixText(t.name || login) });
-  }
-  return { youtube, twitch };
+const TABS = [
+  ["YouTube", ["youtube", "twitch"]],
+  ["Twitch", ["twitch"]],
+  ["Telegram", ["telegram"]],
+  ["TikTok", ["tiktok"]],
+  ["X", ["x"]],
+  ["Featured", ["featured"]],
+  ["Spaces", ["space"]],
+];
+
+function parseGviz(text, name) {
+  const start = text.indexOf("{");
+  const end = text.lastIndexOf("}");
+  if (start < 0 || end < start) throw new Error(name + " sheet");
+  const parsed = JSON.parse(text.slice(start, end + 1));
+  if (!parsed || parsed.status !== "ok") throw new Error(name + " sheet");
+  return parsed;
 }
 
-function fixText(s) {
-  return String(s || "").replace(/\\u([0-9a-fA-F]{4})/g, (_, h) =>
-    String.fromCharCode(parseInt(h, 16))
-  );
+async function loadSheetChannels() {
+  const responses = [];
+  for (const [name] of TABS) {
+    const url =
+      "https://docs.google.com/spreadsheets/d/" +
+      SHEET_ID +
+      "/gviz/tq?tqx=out:json&sheet=" +
+      encodeURIComponent(name);
+    const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
+    if (!res.ok) throw new Error(name + " " + res.status);
+    responses.push(parseGviz(await res.text(), name));
+  }
+  const feed = feedFromTabs(responses, Date.now(), TABS.map((tab) => tab[1]));
+  const youtube = [];
+  const twitch = [];
+  const telegram = [];
+  const tiktok = [];
+  const x = [];
+  const featured = [];
+  const spaces = [];
+  const seen = new Set();
+  for (const item of [...(feed.spaces || []), ...(feed.featured || []), ...(feed.telegram || []), ...(feed.tiktok || []), ...(feed.x || []), ...feed.offline, ...feed.live, ...feed.upcoming]) {
+    const key = item.platform + ":" + item.href;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    if (item.platform === "youtube") {
+      const match = String(item.href).match(/\/channel\/(UC[\w-]{20,})/);
+      youtube.push({ id: match ? match[1] : "", name: item.name, href: item.href, limit: 1 });
+    } else if (item.platform === "twitch") {
+      const match = String(item.href).match(/twitch\.tv\/([A-Za-z0-9_]+)/i);
+      if (!match) continue;
+      twitch.push({ login: match[1].toLowerCase(), name: item.name, href: item.href });
+    } else if (item.platform === "telegram") {
+      telegram.push({ name: item.name, href: item.href });
+    } else if (item.platform === "tiktok") {
+      tiktok.push({ name: item.name, href: item.href });
+    } else if (item.platform === "x") {
+      x.push({ name: item.name, href: item.href });
+    } else if (item.platform === "featured") {
+      featured.push({ name: item.name, href: item.href });
+    } else if (item.platform === "space") {
+      spaces.push({ name: item.name, href: item.href });
+    }
+  }
+  return { youtube, twitch, telegram, tiktok, x, featured, spaces };
 }
 
 function decode(s) {
@@ -137,37 +177,39 @@ async function youtubePlayer(videoId) {
 }
 
 async function pullYoutube(ch) {
+  if (!ch.id) return { ...ch, videos: [], live: null, upcoming: null, error: null };
   const feed = await youtubeRss(ch.id);
   const videos = feed.videos;
   const name = /^UC[\w-]{10,}$/.test(ch.name) && feed.title ? feed.title : ch.name;
-  const newest = videos[0] || null;
   let live = null;
   let upcoming = null;
-  if (newest) {
-    const age = Date.now() - new Date(newest.published).getTime();
-    if (Number.isFinite(age) && age >= 0 && age < LIVE_WINDOW_MS) {
-      const state = await youtubePlayer(newest.videoId);
-      if (state?.isLiveNow) {
-        live = {
+  const recent = videos.filter((video) => {
+    const age = Date.now() - new Date(video.published).getTime();
+    return Number.isFinite(age) && age >= 0 && age < LIVE_WINDOW_MS;
+  }).slice(0, 4);
+  for (const video of recent) {
+    const state = await youtubePlayer(video.videoId);
+    if (!state) continue;
+    if (state.isLiveNow && !live) {
+      live = {
+        name,
+        title: video.title,
+        href: video.href,
+        thumb: video.thumb,
+        viewers: state.views,
+        platform: "youtube",
+      };
+    } else if (!upcoming && state.start && !state.end && !state.isLiveNow) {
+      const startMs = new Date(state.start).getTime();
+      if (startMs > Date.now() && startMs - Date.now() < UPCOMING_MS) {
+        upcoming = {
           name,
-          title: newest.title,
-          href: newest.href,
-          thumb: newest.thumb,
-          viewers: state.views,
+          title: video.title,
+          href: video.href,
+          thumb: video.thumb,
+          start: state.start,
           platform: "youtube",
         };
-      } else if (state?.start && !state.end && !state.isLiveNow) {
-        const startMs = new Date(state.start).getTime();
-        if (startMs > Date.now() && startMs - Date.now() < UPCOMING_MS) {
-          upcoming = {
-            name,
-            title: newest.title,
-            href: newest.href,
-            thumb: newest.thumb,
-            start: state.start,
-            platform: "youtube",
-          };
-        }
       }
     }
   }
@@ -199,12 +241,12 @@ async function pullTwitch(list) {
     const stream = user?.stream || null;
     return {
       ...t,
-      name: user?.displayName || t.name,
+      name: t.name || user?.displayName || t.login,
       thumb: user?.profileImageURL || "",
       gone: !user,
       live: stream
         ? {
-            name: user.displayName || t.name,
+            name: t.name || user.displayName || t.login,
             title: stream.title || "",
             href: `https://twitch.tv/${t.login}`,
             thumb: user.profileImageURL || "",
@@ -223,8 +265,8 @@ function byTimeDesc(a, b) {
 }
 
 async function main() {
-  const { youtube, twitch } = loadChannels();
-  console.log(`channels youtube=${youtube.length} twitch=${twitch.length}`);
+  const { youtube, twitch, telegram, tiktok, x, featured, spaces } = await loadSheetChannels();
+  console.log(`channels youtube=${youtube.length} twitch=${twitch.length} featured=${featured.length} spaces=${spaces.length} x=${x.length}`);
 
   const [ytRows, twRows] = await Promise.all([
     mapPool(youtube, POOL, pullYoutube),
@@ -250,10 +292,9 @@ async function main() {
   for (const row of ytRows) {
     if (!row || row.error || !row.videos) {
       missed += 1;
-      if (row?.error === "rss 404") continue;
       offline.push({
         name: row?.name || "YouTube",
-        href: row?.id ? `https://www.youtube.com/channel/${row.id}` : "https://www.youtube.com",
+        href: row?.href || (row?.id ? `https://www.youtube.com/channel/${row.id}/live` : "https://www.youtube.com"),
         thumb: "",
         ago: "",
         latest: null,
@@ -264,10 +305,10 @@ async function main() {
     if (row.live) live.push(row.live);
     if (row.upcoming) upcoming.push(row.upcoming);
     const newest = row.videos[0];
-    if (!row.live) {
+    if (!row.live && !row.upcoming) {
       offline.push({
         name: row.name,
-        href: newest?.href || `https://www.youtube.com/channel/${row.id}`,
+        href: row.href || `https://www.youtube.com/channel/${row.id}/live`,
         thumb: newest?.thumb || "",
         latest: newest?.published || null,
         platform: "youtube",
@@ -314,6 +355,41 @@ async function main() {
     missed,
     youtube: youtube.length,
     twitch: twitch.length,
+    telegram: (telegram || []).map((item) => ({
+      name: item.name,
+      href: item.href,
+      platform: "community",
+      thumb:
+        item.href.toLowerCase() === "https://t.me/hexcrypto"
+          ? "assets/hextelegramlogo.webp"
+          : item.href.toLowerCase() === "https://t.me/pulsechaincom"
+            ? "assets/pulsechainlogo.webp"
+            : "",
+    })),
+    tiktok: (tiktok || []).map((item) => ({
+      name: item.name,
+      href: item.href,
+      platform: "tiktok",
+      thumb: "",
+    })),
+    x: (x || []).map((item) => ({
+      name: item.name,
+      href: item.href,
+      platform: "x",
+      thumb: "",
+    })),
+    featured: (featured || []).map((item) => ({
+      name: item.name,
+      href: item.href,
+      platform: "featured",
+      thumb: "",
+    })),
+    spaces: (spaces || []).map((item) => ({
+      name: item.name,
+      href: item.href,
+      platform: "space",
+      thumb: "",
+    })),
     live,
     upcoming,
     videos: videos.slice(0, VIDEO_CAP),
@@ -325,7 +401,7 @@ async function main() {
   fs.writeFileSync(path.join(outDir, "feed.json"), JSON.stringify(feed, null, 2));
   fs.writeFileSync(path.join(outDir, "feed.js"), `window.HEX_TV = ${json};\n`);
   console.log(
-    `live=${feed.live.length} upcoming=${feed.upcoming.length} videos=${feed.videos.length} offline=${feed.offline.length} missed=${missed}`
+    `live=${feed.live.length} upcoming=${feed.upcoming.length} videos=${feed.videos.length} offline=${feed.offline.length} featured=${feed.featured.length} spaces=${feed.spaces.length} missed=${missed}`
   );
 }
 

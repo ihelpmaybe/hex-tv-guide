@@ -65,7 +65,7 @@ function card(item, kind) {
   }
   let meta = "";
   if (kind === "live") meta = count(item.viewers);
-  else if (kind === "offline") meta = ago(item.latest);
+  else if (kind === "offline" && item.latest) meta = ago(item.latest);
   else if (kind === "upcoming") meta = ahead(item.start);
   if (meta) a.append(el("span", "meta", meta));
   return a;
@@ -82,11 +82,28 @@ function render(feed) {
   const live = feed.live || [];
   const upcoming = feed.upcoming || [];
   const videos = feed.videos || [];
-  const offline = feed.offline || [];
+  const offlineAll = feed.offline || [];
+  const twitchOff = offlineAll.filter((row) => row.platform === "twitch");
+  const offline = offlineAll.filter((row) => row.platform !== "twitch");
 
+  fill("featured", feed.featured || [], "featured");
+  fill("spaces", feed.spaces || [], "space");
   fill("live", live, "live");
+  const twitchLive = live.filter((row) => row.platform === "twitch");
+  const twitchBox = document.getElementById("twitch");
+  twitchBox.replaceChildren(
+    ...twitchLive.map((row) => card(row, "live")),
+    ...twitchOff.map((row) => card(row, "offline")),
+  );
+  const twitchNote = twitchBox.previousElementSibling;
+  if (twitchNote && twitchNote.classList.contains("note")) twitchNote.hidden = twitchLive.length + twitchOff.length > 0;
   fill("upcoming", upcoming, "upcoming");
   fill("videos", videos, "video");
+
+  const chats = document.getElementById("community-grid");
+  if (chats) chats.replaceChildren(...(feed.telegram || []).map((row) => card(row, "offline")));
+  fill("tiktok", feed.tiktok || [], "offline");
+  fill("x", feed.x || [], "offline");
 
   const box = document.getElementById("offline");
   const more = document.getElementById("show-more");
@@ -112,18 +129,17 @@ function render(feed) {
   paint();
 
   const when = feed.updated ? new Date(feed.updated).toLocaleString() : "unknown";
-  const channels = (feed.youtube || 0) + (feed.twitch || 0);
-  document.getElementById("updated").textContent = feed.sheet
-    ? "Updated " + when + (channels ? " · " + channels + (channels === 1 ? " channel" : " channels") : ".")
-    : channels
-      ? [
-          "Updated " + when,
-          (feed.youtube || 0) + " YouTube",
-          feed.twitch ? feed.twitch + " Twitch" : "",
-          videos.length ? "videos from the last " + (feed.videoDays || 14) + " days" : "no uploads in that window",
-          feed.missed ? feed.missed + " feeds missed" : "",
-        ].filter(Boolean).join(" · ")
-      : "Updated " + when + ".";
+  const updated = document.getElementById("updated");
+  const head = [
+    "Updated " + when,
+    (feed.youtube || 0) + " YouTube",
+    feed.twitch ? feed.twitch + " Twitch" : "",
+  ].filter(Boolean).join(" · ");
+  const tail = [
+    videos.length ? "videos from the last " + (feed.videoDays || 14) + " days" : "no uploads in that window",
+    feed.missed ? feed.missed + " feeds missed" : "",
+  ].filter(Boolean).join(" · ");
+  updated.replaceChildren(document.createTextNode(head + " ·"), document.createElement("br"), document.createTextNode(tail));
   if (live.length) document.title = "HEX TV Guide · " + live.length + " live";
 }
 
@@ -147,9 +163,9 @@ async function loadPrice() {
 }
 
 loadPrice();
-loadSheet(
-  (feed) => render(feed),
-  () => {
-    document.getElementById("updated").textContent = "Couldn't read the list.";
-  },
-);
+try {
+  if (window.HEX_TV) render(window.HEX_TV);
+  else document.getElementById("updated").textContent = "Couldn't read the list.";
+} catch {
+  document.getElementById("updated").textContent = "Couldn't read the list.";
+}

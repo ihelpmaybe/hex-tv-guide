@@ -6,8 +6,8 @@ Live: https://ihelpmaybe.github.io/hex-tv-guide/
 
 ## Add someone
 
-The list is a Google Sheet. A channel link in column A and a start time in column B. The page reads that sheet. It keeps YouTube channel links and ignores video, short, and playlist links.
+The list is a Google Sheet. Each platform has its own tab at the bottom: YouTube, Twitch, Telegram, TikTok, X. Channel name and a channel link go on that tab. YouTube links count on the YouTube tab. Twitch links count on the Twitch tab, or in a Twitch column on the YouTube tab. A clip, video, or directory link does not count as a channel. Those go on the Featured tab: Featured link and a name. The first row shows first. An X profile or post goes on the X tab: X link and a name. A Twitter Space goes on the Spaces tab: Space link and a name. A profile or a post does not count as a Space.
 
-Times are Mountain time. A start in the future is Upcoming. A start within the last 3 hours is Live. Older, or blank, stays on the board as Offline. The page does not check whether YouTube actually shows them live.
+Channel name plus a YouTube or Twitch channel link is enough. Nobody types a start time. Live means the channel is actually live. Upcoming means they posted a show that has not started. The sheet alone cannot see that.
 
 HEX price opens the PulseChain HEX market on DexScreener. No tracking.

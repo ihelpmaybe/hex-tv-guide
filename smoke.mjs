@@ -1,0 +1,142 @@
+// Parser and page checks. No network. Run: node smoke.mjs
+import fs from "fs";
+import path from "path";
+import { createRequire } from "module";
+import { fileURLToPath } from "url";
+
+const require = createRequire(import.meta.url);
+const root = path.dirname(fileURLToPath(import.meta.url));
+const { youtubeChannel, twitchChannel, telegramLink, tiktokLink, xLink, featuredLink, spaceLink, classifyRows, feedFromTabs } = require("./js/sheet.js");
+
+let failed = 0;
+function check(name, cond) {
+  if (cond) {
+    console.log("ok " + name);
+    return;
+  }
+  failed += 1;
+  console.error("FAIL " + name);
+}
+
+function row(values) {
+  return { c: values.map((value) => (value == null ? null : { v: value })) };
+}
+
+const channel = "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w";
+check("youtube channel", youtubeChannel(channel)?.href.endsWith("/live"));
+check("youtube bare", youtubeChannel("youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w")?.key === "UCFO_al51LpPRg5kxVfFYB1w");
+check("youtube @", youtubeChannel("https://www.youtube.com/@RHMax")?.href === "https://www.youtube.com/@RHMax/live");
+check("reject watch", !youtubeChannel("https://www.youtube.com/watch?v=abc"));
+check("reject shorts", !youtubeChannel("https://www.youtube.com/shorts/abc"));
+check("reject playlist", !youtubeChannel("https://www.youtube.com/playlist?list=abc"));
+check("reject youtu.be", !youtubeChannel("https://youtu.be/abc"));
+
+check("twitch channel", twitchChannel("https://twitch.tv/dj_cryptomatic")?.key === "dj_cryptomatic");
+check("twitch bare", twitchChannel("twitch.tv/dj_cryptomatic")?.href === "https://www.twitch.tv/dj_cryptomatic");
+check("reject twitch clip", !twitchChannel("https://www.twitch.tv/dj_cryptomatic/clip/abc"));
+check("reject twitch video", !twitchChannel("https://www.twitch.tv/dj_cryptomatic/videos"));
+check("reject twitch directory", !twitchChannel("https://www.twitch.tv/directory"));
+
+check("telegram bare", telegramLink("t.me/HEXcrypto")?.href === "https://t.me/HEXcrypto");
+check("reject telegram share", !telegramLink("https://t.me/share/url"));
+check("tiktok @", tiktokLink("@pulse")?.href === "https://www.tiktok.com/@pulse");
+check("tiktok video", tiktokLink("https://www.tiktok.com/@pulse/video/1234567")?.key === "video/1234567");
+check("reject tiktok explore", !tiktokLink("https://www.tiktok.com/explore"));
+check("reject vm.tiktok", !tiktokLink("https://vm.tiktok.com/abc"));
+check("x profile", xLink("https://twitter.com/RichardHeart")?.href === "https://x.com/RichardHeart");
+check("x bare", xLink("x.com/RichardHeart")?.key === "richardheart");
+check("x @", xLink("@RichardHeart")?.href === "https://x.com/RichardHeart");
+check("x post", xLink("https://x.com/RichardHeart/status/1234567890123456789")?.key === "status/1234567890123456789");
+check("reject x space", !xLink("https://x.com/i/spaces/1YqKDqWqYwWKV1"));
+check("reject x explore", !xLink("https://x.com/explore"));
+const xRows = [
+  row([null, "X link", "Channel name"]),
+  row([null, "https://x.com/RichardHeart", "Richard Heart"]),
+  row([null, "https://x.com/i/spaces/1YqKDqWqYwWKV1", "Not a profile"]),
+];
+const xPicks = classifyRows(xRows, ["x"]);
+check("x row", xPicks.x.length === 1 && xPicks.x[0].name === "Richard Heart" && xPicks.spaces.length === 0);
+check("featured watch", featuredLink("https://www.youtube.com/watch?v=abc")?.platform === "featured");
+check("featured bare clip", featuredLink("twitch.tv/dj_cryptomatic/clip/abc")?.href.startsWith("https://twitch.tv/"));
+check("reject featured script", !featuredLink("javascript:alert(1)"));
+const featuredRows = [
+  row([null, "Featured link", "Title"]),
+  row([null, "https://www.youtube.com/watch?v=second", "Second"]),
+  row([null, "https://www.youtube.com/watch?v=first", "First"]),
+  row([null, "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w", "Still a channel link"]),
+];
+const picks = classifyRows(featuredRows, ["featured"]);
+check("featured keeps sheet order", picks.featured.map((item) => item.name).join(",") === "Second,First,Still a channel link");
+check("featured is not a channel", picks.youtube === 0 && picks.offline.length === 0);
+const spaceId = "1YqKDqWqYwWKV1";
+check("space link", spaceLink("https://twitter.com/i/spaces/" + spaceId)?.href === "https://x.com/i/spaces/" + spaceId);
+check("space bare", spaceLink("x.com/i/spaces/" + spaceId)?.key === spaceId);
+check("reject profile", !spaceLink("https://x.com/RichardHeart"));
+check("reject post", !spaceLink("https://x.com/RichardHeart/status/1234567890123456789"));
+const spaceRows = [
+  row([null, "Space link", "Channel name"]),
+  row([null, "https://x.com/i/spaces/" + spaceId, "HEX Space"]),
+  row([null, "https://x.com/RichardHeart", "Not a space"]),
+];
+const spaces = classifyRows(spaceRows, ["space"]);
+check("space row", spaces.spaces.length === 1 && spaces.spaces[0].name === "HEX Space");
+
+const youtubeRows = [
+  row([null, "YouTube channel link", "Channel name", null, null, "Twitch channel link"]),
+  row([null, channel, "Coexistence Steven", null, null, "https://twitch.tv/dj_cryptomatic"]),
+  row([null, "https://www.youtube.com/watch?v=abc", "Not a channel", null, null, "https://www.twitch.tv/someone/clip/xyz"]),
+];
+const mixed = classifyRows(youtubeRows);
+check("row keeps channel and twitch", mixed.youtube === 1 && mixed.twitch === 1 && mixed.offline.length === 2);
+check("clip on the same row is ignored", mixed.offline.every((item) => !String(item.href).includes("/clip/")));
+
+const twitchDump = classifyRows(youtubeRows, ["twitch"]);
+check("twitch tab ignores youtube links", twitchDump.youtube === 0 && twitchDump.twitch === 1);
+
+const named = feedFromTabs(
+  [
+    { status: "ok", table: { rows: youtubeRows } },
+    { status: "ok", table: { rows: [row([null, "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA", "Richard Heart"])] } },
+  ],
+  Date.now(),
+  [["youtube", "twitch"], ["twitch"]]
+);
+check("second tab cannot add a youtube channel", named.youtube === 1 && named.twitch === 1);
+
+const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const forms = [...html.matchAll(/docs\.google\.com\/forms\/d\/e\/([^/"']+)/g)].map((match) => match[1]);
+check("24 forms", forms.length === 24);
+check("no twitter unblock form", !html.includes("Request Twitter unblock"));
+check("forms are unique", new Set(forms).size === forms.length);
+check("price starts on the pair", html.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
+check("page reads the feed", html.includes('src="data/feed.js"') && html.includes('src="js/app.js"'));
+check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(fs.readFileSync(path.join(root, "css/app.css"), "utf8")));
+check("logos exist", fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) && fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")));
+
+const feed = JSON.parse(fs.readFileSync(path.join(root, "data/feed.json"), "utf8"));
+const buckets = ["live", "upcoming", "videos", "offline", "telegram", "tiktok", "x", "featured", "spaces"];
+check("feed buckets", buckets.every((key) => Array.isArray(feed[key])));
+const cards = buckets.flatMap((key) => feed[key]);
+check("feed links are https or a local logo", cards.every((item) => {
+  const hrefOk = typeof item.href === "string" && item.href.startsWith("https://");
+  const thumbOk = !item.thumb || item.thumb.startsWith("https://") || item.thumb.startsWith("assets/");
+  return hrefOk && thumbOk && !/javascript:|data:/i.test(item.href);
+}));
+const placed = new Set();
+let dup = false;
+for (const item of [...feed.live, ...feed.upcoming, ...feed.offline]) {
+  const key = item.platform + ":" + item.href;
+  if (placed.has(key)) dup = true;
+  placed.add(key);
+}
+check("no duplicate channel cards", !dup);
+const shown = feed.offline.filter((item) => item.platform === "youtube").length
+  + feed.live.filter((item) => item.platform === "youtube").length
+  + feed.upcoming.filter((item) => item.platform === "youtube").length;
+check("every youtube channel is on the board", shown === feed.youtube);
+
+if (failed) {
+  console.error(failed + " failed");
+  process.exit(1);
+}
+console.log("smoke passed");

@@ -27,6 +27,7 @@ body {
 
 h1 {
   margin: 0;
+  color: #ff0000;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 28px;
   font-weight: 700;
@@ -109,9 +110,13 @@ h2 {
   overflow: hidden;
 }
 
+.row.featured { border-right-color: #f5d90a; }
+.row.space { border-right-color: #1d9bf0; }
 .row.twitch { border-right-color: var(--tw); }
 .row.upcoming { border-right-color: var(--soon); }
 .row.community { border-right-color: #ff8ad4; }
+.row.tiktok { border-right-color: #25f4ee; }
+.row.x { border-right-color: #1d9bf0; }
 
 .row:hover { opacity: 0.72; }
 
@@ -188,6 +193,27 @@ button {
 }
 
 button:hover { opacity: 0.75; }
+
+.forms {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 8px 12px;
+}
+
+.forms a {
+  display: block;
+  padding: 8px 12px;
+  background: var(--card);
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #000;
+  border-radius: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.forms a:hover { opacity: 0.72; }
 
 footer {
   margin-top: 18px;

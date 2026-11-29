@@ -83,23 +83,42 @@ function cellValue(cell) {
   return cell.v;
 }
 
-function classifyRows(rows, now) {
-  const byKey = new Map();
-  for (const row of rows || []) {
-    const cells = row && row.c;
+function headerColumns(rows) {
+  const list = rows || [];
+  for (let i = 0; i < Math.min(list.length, 5); i++) {
+    const cells = list[i] && list[i].c;
     if (!cells) continue;
-    const link = String(cellValue(cells[0])).trim();
-    if (!link || /^youtube channel link$/i.test(link)) continue;
+    let link = -1;
+    let time = -1;
+    cells.forEach((cell, index) => {
+      const text = String(cellValue(cell)).trim().toLowerCase();
+      if (text === "youtube channel link") link = index;
+      if (text === "start time") time = index;
+    });
+    if (link >= 0) return { headerRow: i, link, time };
+  }
+  return { headerRow: -1, link: 0, time: 1 };
+}
+
+function classifyRows(rows, now) {
+  const columns = headerColumns(rows);
+  const byKey = new Map();
+  (rows || []).forEach((row, index) => {
+    if (index === columns.headerRow) return;
+    const cells = row && row.c;
+    if (!cells) return;
+    const link = String(cellValue(cells[columns.link])).trim();
+    if (!link) return;
     const channel = youtubeChannel(link);
-    if (!channel) continue;
-    const start = parseWhen(cellValue(cells[1]));
+    if (!channel) return;
+    const start = columns.time >= 0 ? parseWhen(cellValue(cells[columns.time])) : null;
     byKey.set(channel.key, {
       name: channel.name,
       href: channel.href,
       platform: "youtube",
       start: start ? start.toISOString() : "",
     });
-  }
+  });
 
   const live = [];
   const upcoming = [];

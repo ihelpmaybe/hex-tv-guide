@@ -113,15 +113,17 @@ function render(feed) {
 
   const when = feed.updated ? new Date(feed.updated).toLocaleString() : "unknown";
   const channels = (feed.youtube || 0) + (feed.twitch || 0);
-  document.getElementById("updated").textContent = channels
-    ? [
-        "Updated " + when,
-        (feed.youtube || 0) + " YouTube",
-        (feed.twitch || 0) + " Twitch",
-        videos.length ? "videos from the last " + (feed.videoDays || 14) + " days" : "no uploads in that window",
-        feed.missed ? feed.missed + " feeds missed" : "",
-      ].filter(Boolean).join(" · ")
-    : "Updated " + when + ".";
+  document.getElementById("updated").textContent = feed.sheet
+    ? "Updated " + when + (channels ? " · " + channels + (channels === 1 ? " channel" : " channels") : ".")
+    : channels
+      ? [
+          "Updated " + when,
+          (feed.youtube || 0) + " YouTube",
+          feed.twitch ? feed.twitch + " Twitch" : "",
+          videos.length ? "videos from the last " + (feed.videoDays || 14) + " days" : "no uploads in that window",
+          feed.missed ? feed.missed + " feeds missed" : "",
+        ].filter(Boolean).join(" · ")
+      : "Updated " + when + ".";
   if (live.length) document.title = "HEX TV Guide · " + live.length + " live";
 }
 
@@ -144,10 +146,10 @@ async function loadPrice() {
   }
 }
 
-const feed = window.HEX_TV;
-if (!feed) {
-  document.getElementById("updated").textContent = "Guide data is missing. Run refresh.mjs.";
-} else {
-  render(feed);
-  loadPrice();
-}
+loadPrice();
+loadSheet(
+  (feed) => render(feed),
+  () => {
+    document.getElementById("updated").textContent = "Couldn't read the list.";
+  },
+);

@@ -67,6 +67,10 @@ h1 {
   font-size: 13px;
 }
 
+.updated a {
+  color: #b7f0c2;
+}
+
 h2 {
   margin: 12px 0 2px;
   text-align: center;

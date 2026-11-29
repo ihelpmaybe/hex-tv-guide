@@ -109,7 +109,7 @@ check("24 forms", forms.length === 24);
 check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", html.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
-check("page reads the feed", html.includes('src="data/feed.js"') && html.includes('src="js/app.js"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=2"') && html.includes('src="js/app.js?v=2"'));
 check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(fs.readFileSync(path.join(root, "css/app.css"), "utf8")));
 check("logos exist", fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) && fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")));
 

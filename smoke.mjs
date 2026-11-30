@@ -132,7 +132,10 @@ check("ended broadcast is not live", !stillLive({ isLiveNow: true, end: "2026-11
 check("broadcast without an end is live", stillLive({ isLiveNow: true, end: null }, moonEnd));
 check("clock change is not a board change", sameBoard({ updated: "a", live: [] }, { updated: "b", live: [] }));
 check("a show ending changes the board", !sameBoard({ updated: "a", live: [{ href: "https://www.youtube.com/watch?v=s1" }] }, { updated: "a", live: [] }));
-check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(fs.readFileSync(path.join(root, "css/app.css"), "utf8")));
+const css = fs.readFileSync(path.join(root, "css/app.css"), "utf8");
+check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(css));
+check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=3"'));
 check("logos exist", fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) && fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")));
 
 const feed = JSON.parse(fs.readFileSync(path.join(root, "data/feed.json"), "utf8"));

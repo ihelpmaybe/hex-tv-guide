@@ -112,7 +112,9 @@ check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=8"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=9"'));
+const tickerFn = app.slice(app.indexOf("function paintTicker"), app.indexOf("function render"));
+check("show ticker uses offline only", tickerFn.includes("feed.offline") && !tickerFn.includes("feed.videos") && !tickerFn.includes("feed.live"));
 check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') && html.indexOf("<h1") < html.indexOf('id="price-track"'));
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 check(

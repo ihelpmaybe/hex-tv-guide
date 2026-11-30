@@ -98,10 +98,9 @@ function paintTicker(feed) {
   const bar = document.getElementById("ticker");
   const track = document.getElementById("ticker-track");
   if (!bar || !track) return;
-  const items = [];
-  for (const row of feed.live || []) items.push({ mark: "LIVE", row });
-  for (const row of feed.upcoming || []) items.push({ mark: "SOON", row });
-  for (const row of (feed.videos || []).slice(0, 8)) items.push({ mark: "", row });
+  const items = (feed.offline || [])
+    .filter((row) => row.platform !== "twitch")
+    .map((row) => ({ mark: "", row }));
   if (!items.length) {
     bar.hidden = true;
     track.replaceChildren();

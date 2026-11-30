@@ -105,12 +105,15 @@ const named = feedFromTabs(
 check("second tab cannot add a youtube channel", named.youtube === 1 && named.twitch === 1);
 
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const app = fs.readFileSync(path.join(root, "js/app.js"), "utf8");
 const forms = [...html.matchAll(/docs\.google\.com\/forms\/d\/e\/([^/"']+)/g)].map((match) => match[1]);
 check("24 forms", forms.length === 24);
 check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
-check("price starts on the pair", html.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=4"'));
+check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
+check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=8"'));
+check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') && html.indexOf("<h1") < html.indexOf('id="price-track"'));
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 check(
   "section order",
@@ -135,7 +138,9 @@ check("a show ending changes the board", !sameBoard({ updated: "a", live: [{ hre
 const css = fs.readFileSync(path.join(root, "css/app.css"), "utf8");
 check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(css));
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=3"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=8"'));
+check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));
+check("ticker symbol colors", ["#ffdb01", "#fe01fa", "#00eaff", "#00f878", "#fd8917", "#148bf6"].every((color) => css.includes(color)));
 check("logos exist", fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) && fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")));
 
 const feed = JSON.parse(fs.readFileSync(path.join(root, "data/feed.json"), "utf8"));

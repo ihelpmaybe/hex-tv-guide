@@ -8,19 +8,19 @@
   <meta name="theme-color" content="#292929">
   <meta name="robots" content="index,follow">
   <link rel="icon" href="assets/favicon.ico">
-  <link rel="stylesheet" href="css/app.css?v=3">
+  <link rel="stylesheet" href="css/app.css?v=8">
 </head>
 <body>
-  <header class="mast">
-    <div>
-      <h1>HEX TV Guide</h1>
-      <p class="sub">Community livestreams. Relaunch of HEXstreamers.</p>
+  <div class="ticker" id="ticker" hidden>
+    <div class="ticker-track" id="ticker-track"></div>
+  </div>
+  <div class="price-ticker">
+    <h1>HEX TV Guide</h1>
+    <div class="price-crawl">
+      <div class="ticker-track" id="price-track"></div>
     </div>
-    <a class="price" id="price" href="https://dexscreener.com/pulsechain/0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65" target="_blank" rel="noopener noreferrer">
-      <span id="price-num">HEX —</span>
-      <span class="dex">DexScreener</span>
-    </a>
-  </header>
+  </div>
+  <p class="sub">Community livestreams. Relaunch of HEXstreamers.</p>
   <p class="updated"><span id="updated">Loading the guide…</span> · <a href="https://docs.google.com/spreadsheets/d/1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY/edit" target="_blank" rel="noopener noreferrer">Add a channel</a></p>
 
   <section id="live-section">
@@ -121,6 +121,6 @@
   </footer>
 
   <script src="data/feed.js?v=4"></script>
-  <script src="js/app.js?v=4"></script>
+  <script src="js/app.js?v=8"></script>
 </body>
 </html>

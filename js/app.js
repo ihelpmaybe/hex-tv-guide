@@ -1,7 +1,12 @@
 const FIRST_OFFLINE = 8;
 const FEED_MS = 60 * 1000;
 let offlineOpen = false;
-const HEX_PAIR = "0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65";
+const QUOTES = [
+  { label: "$PLS", tone: "pls", pair: "0xE56043671df55dE5CDf8459710433C10324DE0aE" },
+  { label: "$HEX", tone: "hex", pair: "0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65" },
+  { label: "$PLSX", tone: "plsx", pair: "0x1b45b9148791d3a104184Cd5DFE5CE57193a3ee9" },
+  { label: "$PRVX", tone: "prvx", pair: "0x7f681a5aD615238357bA148C281E2EAEfd2dE55A" },
+];
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -36,6 +41,15 @@ function count(n) {
   const x = Number(n);
   if (!Number.isFinite(x)) return "";
   return x.toLocaleString();
+}
+
+function quoteMoney(n) {
+  const x = Number(n);
+  if (!Number.isFinite(x)) return "";
+  if (x >= 1) return x.toLocaleString(undefined, { maximumFractionDigits: 2 });
+  if (x >= 0.01) return x.toFixed(4);
+  if (x >= 0.0001) return x.toFixed(6);
+  return x.toFixed(8);
 }
 
 function money(n) {
@@ -78,6 +92,36 @@ function fill(id, rows, kind) {
   box.replaceChildren(...rows.map((row) => card(row, kind)));
   const note = box.previousElementSibling;
   if (note && note.classList.contains("note")) note.hidden = rows.length > 0;
+}
+
+function paintTicker(feed) {
+  const bar = document.getElementById("ticker");
+  const track = document.getElementById("ticker-track");
+  if (!bar || !track) return;
+  const items = [];
+  for (const row of feed.live || []) items.push({ mark: "LIVE", row });
+  for (const row of feed.upcoming || []) items.push({ mark: "SOON", row });
+  for (const row of (feed.videos || []).slice(0, 8)) items.push({ mark: "", row });
+  if (!items.length) {
+    bar.hidden = true;
+    track.replaceChildren();
+    return;
+  }
+  bar.hidden = false;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const shown = reduce ? items : items.concat(items);
+  track.replaceChildren(...shown.map((item, index) => {
+    const link = el("a", "tick");
+    link.href = item.row.href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    if (item.mark) link.append(el("b", "", item.mark));
+    const text = item.row.title ? item.row.name + " — " + item.row.title : item.row.name;
+    link.append(document.createTextNode((item.mark ? " " : "") + text));
+    if (index >= items.length) link.setAttribute("aria-hidden", "true");
+    return link;
+  }));
+  track.style.animationDuration = Math.max(28, items.length * 6) + "s";
 }
 
 function render(feed) {
@@ -141,26 +185,54 @@ function render(feed) {
     feed.missed ? feed.missed + " feeds missed" : "",
   ].filter(Boolean).join(" · ");
   updated.replaceChildren(document.createTextNode(head + " ·"), document.createElement("br"), document.createTextNode(tail));
+  paintTicker(feed);
   if (live.length) document.title = "HEX TV Guide · " + live.length + " live";
   else if (document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide";
 }
 
-function renderPrice(usd, url) {
-  const text = "HEX $" + money(usd);
-  document.getElementById("price-num").textContent = text;
-  if (url) document.getElementById("price").href = url;
-  if (!document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide $" + money(usd);
+function quoteLink(row, hidden) {
+  const link = el("a", "tick");
+  link.href = row.url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.append(el("b", "sym " + row.tone, row.label));
+  link.append(document.createTextNode(" $" + quoteMoney(row.usd)));
+  if (hidden) link.setAttribute("aria-hidden", "true");
+  return link;
 }
 
-async function loadPrice() {
+function paintPrices(rows) {
+  const track = document.getElementById("price-track");
+  if (!track || !rows.length) return;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const half = [];
+  const copies = reduce ? 1 : 4;
+  for (let i = 0; i < copies; i++) {
+    for (const row of rows) half.push(quoteLink(row, i > 0));
+  }
+  const rest = reduce ? [] : half.map((node) => {
+    const copy = node.cloneNode(true);
+    copy.setAttribute("aria-hidden", "true");
+    return copy;
+  });
+  track.replaceChildren(...half, ...rest);
+}
+
+async function loadPrices() {
   try {
-    const res = await fetch("https://api.dexscreener.com/latest/dex/pairs/pulsechain/" + HEX_PAIR);
-    if (!res.ok) return;
-    const json = await res.json();
-    const pair = json?.pair ?? json?.pairs?.[0];
-    if (pair?.priceUsd) renderPrice(pair.priceUsd, pair.url);
+    const rows = (await Promise.all(QUOTES.map(async (quote) => {
+      const res = await fetch("https://api.dexscreener.com/latest/dex/pairs/pulsechain/" + quote.pair);
+      if (!res.ok) return null;
+      const json = await res.json();
+      const pair = json?.pair ?? json?.pairs?.[0];
+      if (!pair?.priceUsd) return null;
+      return { label: quote.label, tone: quote.tone, usd: pair.priceUsd, url: pair.url || "https://dexscreener.com/pulsechain/" + quote.pair };
+    }))).filter(Boolean);
+    paintPrices(rows);
+    const hex = rows.find((row) => row.label === "$HEX");
+    if (hex && !document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide $" + quoteMoney(hex.usd);
   } catch {
-    /* price is extra; the guide still stands */
+    /* prices are extra; the guide still stands */
   }
 }
 
@@ -170,7 +242,7 @@ async function loadFeed() {
   render(await res.json());
 }
 
-loadPrice();
+loadPrices();
 try {
   if (window.HEX_TV) render(window.HEX_TV);
   else document.getElementById("updated").textContent = "Couldn't read the list.";

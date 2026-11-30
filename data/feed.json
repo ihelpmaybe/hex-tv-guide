@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:27:00.554Z",
+  "updated": "2026-11-30T20:47:36.284Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,14 +43,6 @@
   "spaces": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "SaintWolfVision",
-      "title": "Richard Heart's Extradition | Bitcoin Fading? #CryptoCrisis",
-      "href": "https://www.youtube.com/watch?v=8u8jVJhyJz8",
-      "thumb": "https://i1.ytimg.com/vi/8u8jVJhyJz8/hqdefault.jpg",
-      "start": "2026-11-30T20:39:00+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "Vibra Finance",
       "title": "$QUBIC CRASHES below $300 per Billion tokens. When will the pain end???",
@@ -119,6 +111,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "SaintWolfVision",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i1.ytimg.com/vi/8u8jVJhyJz8/hqdefault.jpg",
+      "latest": "2026-11-30T20:24:13+00:00",
+      "title": "Richard Heart's Extradition | Bitcoin Fading? #CryptoCrisis",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -221,14 +221,6 @@
       "thumb": "https://i2.ytimg.com/vi/ETkOS-6Uda4/hqdefault.jpg",
       "latest": "2026-11-26T17:19:26+00:00",
       "title": "did we waste the last 5 years being in crypto? w/ DCC Bitcoin PulseChain HEX Ethereum",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/MDkwW_j9UO4/hqdefault.jpg",
-      "latest": "2026-11-26T04:38:43+00:00",
-      "title": "Richard Heart | Nvidia | Market truth",
       "platform": "youtube"
     },
     {

@@ -3,6 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
+import { pastStream, videoPicks } from "./refresh.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.dirname(fileURLToPath(import.meta.url));
@@ -109,7 +110,18 @@ check("24 forms", forms.length === 24);
 check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", html.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
-check("page reads the feed", html.includes('src="data/feed.js?v=2"') && html.includes('src="js/app.js?v=2"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=3"') && html.includes('src="js/app.js?v=3"'));
+const now = Date.parse("2026-11-29T12:00:00Z");
+const stream = { videoId: "s1", href: "https://www.youtube.com/watch?v=s1", published: "2026-11-29T10:00:00Z", title: "Past stream" };
+const upload = { videoId: "v1", href: "https://www.youtube.com/watch?v=v1", published: "2026-11-28T10:00:00Z", title: "Real video" };
+const soon = { href: "https://www.youtube.com/watch?v=u1" };
+const scheduled = { videoId: "u1", href: soon.href, published: "2026-11-29T09:00:00Z", title: "Soon" };
+const picked = videoPicks([stream, scheduled, upload], new Set(["s1", "u1"]), null, soon, now - 14 * 86400000, 1);
+check("videos skip livestreams", picked.length === 1 && picked[0].videoId === "v1");
+const kept = videoPicks([stream, upload], new Set(), { href: stream.href }, null, now - 14 * 86400000, 2);
+check("current live stays out of videos", kept.length === 1 && kept[0].videoId === "v1");
+check("past stream keeps its title", pastStream([scheduled, stream], null, soon, now)?.title === "Past stream");
+check("upcoming is not a past stream", pastStream([scheduled], null, soon, now) === null);
 check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(fs.readFileSync(path.join(root, "css/app.css"), "utf8")));
 check("logos exist", fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) && fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")));
 
@@ -130,10 +142,12 @@ for (const item of [...feed.live, ...feed.upcoming, ...feed.offline]) {
   placed.add(key);
 }
 check("no duplicate channel cards", !dup);
-const shown = feed.offline.filter((item) => item.platform === "youtube").length
-  + feed.live.filter((item) => item.platform === "youtube").length
-  + feed.upcoming.filter((item) => item.platform === "youtube").length;
-check("every youtube channel is on the board", shown === feed.youtube);
+const ytNames = new Set(
+  [...feed.live, ...feed.upcoming, ...feed.offline]
+    .filter((item) => item.platform === "youtube")
+    .map((item) => item.name)
+);
+check("every youtube channel is on the board", ytNames.size === feed.youtube);
 
 if (failed) {
   console.error(failed + " failed");

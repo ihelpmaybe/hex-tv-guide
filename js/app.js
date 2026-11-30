@@ -51,7 +51,7 @@ function card(item, kind) {
   a.rel = "noopener noreferrer";
   const info = el("span", "info");
   info.append(el("span", "name", item.name));
-  if (item.title && kind !== "offline") info.append(el("span", "title", item.title));
+  if (item.title) info.append(el("span", "title", item.title));
   if (item.thumb) {
     const img = el("img", "icon");
     img.width = 70;

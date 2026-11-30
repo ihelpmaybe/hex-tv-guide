@@ -146,12 +146,37 @@ async function mapPool(items, n, fn) {
   return ret;
 }
 
-async function youtubeRss(channelId) {
-  const url = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
+async function youtubeRss(url) {
   const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
+  if (res.status === 404) return { title: "", videos: [] };
   if (!res.ok) throw new Error(`rss ${res.status}`);
   const xml = await res.text();
   return { title: channelTitle(xml), videos: entries(xml) };
+}
+
+function videoPicks(videos, streamIds, live, upcoming, cutoff, limit) {
+  const blocked = streamIds instanceof Set ? streamIds : new Set(streamIds || []);
+  const out = [];
+  for (const video of videos || []) {
+    if (blocked.has(video.videoId)) continue;
+    if (live && live.href === video.href) continue;
+    if (upcoming && upcoming.href === video.href) continue;
+    const t = new Date(video.published).getTime();
+    if (!Number.isFinite(t) || t < cutoff || t > Date.now()) continue;
+    out.push(video);
+    if (out.length >= limit) break;
+  }
+  return out;
+}
+
+function pastStream(streams, live, upcoming, now) {
+  for (const stream of streams || []) {
+    if (live && live.href === stream.href) continue;
+    if (upcoming && upcoming.href === stream.href) continue;
+    const t = new Date(stream.published).getTime();
+    if (Number.isFinite(t) && t <= now) return stream;
+  }
+  return null;
 }
 
 async function youtubePlayer(videoId) {
@@ -177,9 +202,13 @@ async function youtubePlayer(videoId) {
 }
 
 async function pullYoutube(ch) {
-  if (!ch.id) return { ...ch, videos: [], live: null, upcoming: null, error: null };
-  const feed = await youtubeRss(ch.id);
+  if (!ch.id) return { ...ch, videos: [], streams: [], live: null, upcoming: null, error: null };
+  const [feed, liveFeed] = await Promise.all([
+    youtubeRss(`https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(ch.id)}`),
+    youtubeRss(`https://www.youtube.com/feeds/videos.xml?playlist_id=${encodeURIComponent("UULV" + ch.id.slice(2))}`),
+  ]);
   const videos = feed.videos;
+  const streams = liveFeed.videos;
   const name = /^UC[\w-]{10,}$/.test(ch.name) && feed.title ? feed.title : ch.name;
   let live = null;
   let upcoming = null;
@@ -187,9 +216,16 @@ async function pullYoutube(ch) {
     const age = Date.now() - new Date(video.published).getTime();
     return Number.isFinite(age) && age >= 0 && age < LIVE_WINDOW_MS;
   }).slice(0, 4);
+  const newestStream = streams[0];
+  if (newestStream && !recent.some((video) => video.videoId === newestStream.videoId)) {
+    const age = Date.now() - new Date(newestStream.published).getTime();
+    if (Number.isFinite(age) && age < LIVE_WINDOW_MS && age > -UPCOMING_MS) recent.push(newestStream);
+  }
+  const caught = [];
   for (const video of recent) {
     const state = await youtubePlayer(video.videoId);
     if (!state) continue;
+    if (state.isLiveContent) caught.push(video);
     if (state.isLiveNow && !live) {
       live = {
         name,
@@ -213,7 +249,11 @@ async function pullYoutube(ch) {
       }
     }
   }
-  return { ...ch, name, videos, live, upcoming, error: null };
+  const merged = streams.slice();
+  for (const video of caught) {
+    if (!merged.some((item) => item.videoId === video.videoId)) merged.push(video);
+  }
+  return { ...ch, name, videos, streams: merged, live, upcoming, error: null };
 }
 
 async function pullTwitch(list) {
@@ -305,20 +345,28 @@ async function main() {
     if (row.live) live.push(row.live);
     if (row.upcoming) upcoming.push(row.upcoming);
     const newest = row.videos[0];
+    const ended = pastStream(row.streams, row.live, row.upcoming, Date.now());
     if (!row.live && !row.upcoming) {
       offline.push({
         name: row.name,
         href: row.href || `https://www.youtube.com/channel/${row.id}/live`,
-        thumb: newest?.thumb || "",
-        latest: newest?.published || null,
+        thumb: ended?.thumb || newest?.thumb || "",
+        latest: (ended || newest)?.published || null,
+        title: ended?.title || "",
+        platform: "youtube",
+      });
+    } else if (!row.live && ended) {
+      offline.push({
+        name: row.name,
+        href: row.href || `https://www.youtube.com/channel/${row.id}/live`,
+        thumb: ended.thumb || "",
+        latest: ended.published || null,
+        title: ended.title || "",
         platform: "youtube",
       });
     }
-    const take = row.videos.slice(0, row.limit);
-    for (const v of take) {
-      const t = new Date(v.published).getTime();
-      if (!Number.isFinite(t) || t < cutoff) continue;
-      if (row.live && row.live.href === v.href) continue;
+    const streamIds = new Set((row.streams || []).map((stream) => stream.videoId));
+    for (const v of videoPicks(row.videos, streamIds, row.live, row.upcoming, cutoff, row.limit || 1)) {
       videos.push({
         name: row.name,
         title: v.title,
@@ -339,6 +387,7 @@ async function main() {
         href: `https://twitch.tv/${row.login}`,
         thumb: row.thumb || "",
         latest: row.latest || null,
+        title: row.latestTitle || "",
         platform: "twitch",
       });
     }
@@ -405,7 +454,12 @@ async function main() {
   );
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+const invokedDirectly = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (invokedDirectly) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
+
+export { videoPicks, pastStream };

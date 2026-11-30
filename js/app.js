@@ -1,4 +1,6 @@
 const FIRST_OFFLINE = 8;
+const FEED_MS = 60 * 1000;
+let offlineOpen = false;
 const HEX_PAIR = "0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65";
 
 function el(tag, className, text) {
@@ -108,21 +110,20 @@ function render(feed) {
   const box = document.getElementById("offline");
   const more = document.getElementById("show-more");
   const less = document.getElementById("show-less");
-  let open = false;
   function paint() {
-    const slice = open ? offline : offline.slice(0, FIRST_OFFLINE);
+    const slice = offlineOpen ? offline : offline.slice(0, FIRST_OFFLINE);
     box.replaceChildren(...slice.map((row) => card(row, "offline")));
     const note = box.previousElementSibling;
     if (note && note.classList.contains("note")) note.hidden = offline.length > 0;
-    more.hidden = open || offline.length <= FIRST_OFFLINE;
-    less.hidden = !open;
+    more.hidden = offlineOpen || offline.length <= FIRST_OFFLINE;
+    less.hidden = !offlineOpen;
   }
   more.onclick = () => {
-    open = true;
+    offlineOpen = true;
     paint();
   };
   less.onclick = () => {
-    open = false;
+    offlineOpen = false;
     paint();
     document.getElementById("offline-section").scrollIntoView();
   };
@@ -141,6 +142,7 @@ function render(feed) {
   ].filter(Boolean).join(" · ");
   updated.replaceChildren(document.createTextNode(head + " ·"), document.createElement("br"), document.createTextNode(tail));
   if (live.length) document.title = "HEX TV Guide · " + live.length + " live";
+  else if (document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide";
 }
 
 function renderPrice(usd, url) {
@@ -162,6 +164,12 @@ async function loadPrice() {
   }
 }
 
+async function loadFeed() {
+  const res = await fetch("data/feed.json?ts=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) return;
+  render(await res.json());
+}
+
 loadPrice();
 try {
   if (window.HEX_TV) render(window.HEX_TV);
@@ -169,3 +177,7 @@ try {
 } catch {
   document.getElementById("updated").textContent = "Couldn't read the list.";
 }
+loadFeed().catch(() => {});
+setInterval(() => {
+  loadFeed().catch(() => {});
+}, FEED_MS);

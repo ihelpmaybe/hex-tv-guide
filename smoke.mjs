@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, sameBoard } from "./refresh.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.dirname(fileURLToPath(import.meta.url));
@@ -110,7 +110,7 @@ check("24 forms", forms.length === 24);
 check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", html.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
-check("page reads the feed", html.includes('src="data/feed.js?v=3"') && html.includes('src="js/app.js?v=3"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=4"'));
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 check(
   "section order",
@@ -127,6 +127,11 @@ const kept = videoPicks([stream, upload], new Set(), { href: stream.href }, null
 check("current live stays out of videos", kept.length === 1 && kept[0].videoId === "v1");
 check("past stream keeps its title", pastStream([scheduled, stream], null, soon, now)?.title === "Past stream");
 check("upcoming is not a past stream", pastStream([scheduled], null, soon, now) === null);
+const moonEnd = Date.parse("2026-11-30T06:42:05Z");
+check("ended broadcast is not live", !stillLive({ isLiveNow: true, end: "2026-11-30T06:42:05Z" }, moonEnd + 60000));
+check("broadcast without an end is live", stillLive({ isLiveNow: true, end: null }, moonEnd));
+check("clock change is not a board change", sameBoard({ updated: "a", live: [] }, { updated: "b", live: [] }));
+check("a show ending changes the board", !sameBoard({ updated: "a", live: [{ href: "https://www.youtube.com/watch?v=s1" }] }, { updated: "a", live: [] }));
 check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(fs.readFileSync(path.join(root, "css/app.css"), "utf8")));
 check("logos exist", fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) && fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")));
 

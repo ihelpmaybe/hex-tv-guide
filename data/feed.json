@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:30:20.248Z",
+  "updated": "2026-11-30T10:33:15.078Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -41,16 +41,7 @@
   ],
   "featured": [],
   "spaces": [],
-  "live": [
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "MOONGANG #237 FED PUMP OR DUMP",
-      "href": "https://www.youtube.com/watch?v=pzGsM9PmU5Q",
-      "thumb": "https://i1.ytimg.com/vi/pzGsM9PmU5Q/hqdefault.jpg",
-      "viewers": "251",
-      "platform": "youtube"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "RHMax",
@@ -63,11 +54,19 @@
   ],
   "videos": [
     {
+      "name": "Coexistence Steven",
+      "title": "Think You Have Automatic Privacy? Think Again! PulseChain Cash and Tornado Cash",
+      "href": "https://www.youtube.com/watch?v=qNUAnuJ_Xa4",
+      "thumb": "https://i2.ytimg.com/vi/qNUAnuJ_Xa4/hqdefault.jpg",
+      "published": "2026-11-30T10:00:23+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
-      "title": "Why Bitcoin Is Slowing Down Badly",
-      "href": "https://www.youtube.com/watch?v=HwOTHZJ38nI",
-      "thumb": "https://i1.ytimg.com/vi/HwOTHZJ38nI/hqdefault.jpg",
-      "published": "2026-11-30T05:00:10+00:00",
+      "title": "☠️ Did You Figure It Out Yet?",
+      "href": "https://www.youtube.com/watch?v=oaju41p58U4",
+      "thumb": "https://i4.ytimg.com/vi/oaju41p58U4/hqdefault.jpg",
+      "published": "2026-11-30T08:00:16+00:00",
       "platform": "youtube"
     },
     {
@@ -76,14 +75,6 @@
       "href": "https://www.youtube.com/watch?v=CWJ4R_-hA3A",
       "thumb": "https://i4.ytimg.com/vi/CWJ4R_-hA3A/hqdefault.jpg",
       "published": "2026-11-30T02:11:58+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "AI vs Consciousness: Is the Mind Part of Universal Harmony? #shorts",
-      "href": "https://www.youtube.com/watch?v=BcJ8nDrG2uM",
-      "thumb": "https://i3.ytimg.com/vi/BcJ8nDrG2uM/hqdefault.jpg",
-      "published": "2026-11-29T10:06:10+00:00",
       "platform": "youtube"
     },
     {
@@ -120,6 +111,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i1.ytimg.com/vi/pzGsM9PmU5Q/hqdefault.jpg",
+      "latest": "2026-11-30T06:46:50+00:00",
+      "title": "MOONGANG #237 FED PUMP OR DUMP",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",

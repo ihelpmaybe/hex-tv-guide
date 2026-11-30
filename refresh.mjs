@@ -169,6 +169,22 @@ function videoPicks(videos, streamIds, live, upcoming, cutoff, limit) {
   return out;
 }
 
+function stillLive(state, now) {
+  if (!state?.isLiveNow) return false;
+  const endedAt = state.end ? new Date(state.end).getTime() : NaN;
+  return !Number.isFinite(endedAt) || endedAt > now;
+}
+
+function sameBoard(a, b) {
+  const body = (feed) => {
+    if (!feed) return "";
+    const copy = { ...feed };
+    delete copy.updated;
+    return JSON.stringify(copy);
+  };
+  return body(a) === body(b);
+}
+
 function pastStream(streams, live, upcoming, now) {
   for (const stream of streams || []) {
     if (live && live.href === stream.href) continue;
@@ -226,7 +242,7 @@ async function pullYoutube(ch) {
     const state = await youtubePlayer(video.videoId);
     if (!state) continue;
     if (state.isLiveContent) caught.push(video);
-    if (state.isLiveNow && !live) {
+    if (stillLive(state, Date.now()) && !live) {
       live = {
         name,
         title: video.title,
@@ -445,10 +461,20 @@ async function main() {
     offline,
   };
 
-  fs.mkdirSync(outDir, { recursive: true });
-  const json = JSON.stringify(feed).replace(/</g, "\\u003c");
-  fs.writeFileSync(path.join(outDir, "feed.json"), JSON.stringify(feed, null, 2));
-  fs.writeFileSync(path.join(outDir, "feed.js"), `window.HEX_TV = ${json};\n`);
+  let previous = null;
+  try {
+    previous = JSON.parse(fs.readFileSync(path.join(outDir, "feed.json"), "utf8"));
+  } catch {
+    /* first build */
+  }
+  if (previous && sameBoard(previous, feed)) {
+    console.log("unchanged");
+  } else {
+    fs.mkdirSync(outDir, { recursive: true });
+    const json = JSON.stringify(feed).replace(/</g, "\\u003c");
+    fs.writeFileSync(path.join(outDir, "feed.json"), JSON.stringify(feed, null, 2));
+    fs.writeFileSync(path.join(outDir, "feed.js"), `window.HEX_TV = ${json};\n`);
+  }
   console.log(
     `live=${feed.live.length} upcoming=${feed.upcoming.length} videos=${feed.videos.length} offline=${feed.offline.length} featured=${feed.featured.length} spaces=${feed.spaces.length} missed=${missed}`
   );
@@ -462,4 +488,4 @@ if (invokedDirectly) {
   });
 }
 
-export { videoPicks, pastStream };
+export { videoPicks, pastStream, stillLive, sameBoard };

@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: refresh-guide
@@ -29,3 +30,16 @@ jobs:
           git add data/feed.js data/feed.json
           git commit -m "Update who is live."
           git push
+      - name: Wait ten minutes
+        if: always() && !cancelled()
+        run: sleep 600
+      - name: Queue the next check
+        if: always() && !cancelled()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          queued=$(gh run list --repo "${{ github.repository }}" --workflow refresh.yml --status queued --json databaseId --jq length)
+          active=$(gh run list --repo "${{ github.repository }}" --workflow refresh.yml --status in_progress --json databaseId --jq length)
+          if [ "$queued" = "0" ] && [ "$active" -le 1 ]; then
+            gh workflow run refresh.yml --repo "${{ github.repository }}" --ref main
+          fi

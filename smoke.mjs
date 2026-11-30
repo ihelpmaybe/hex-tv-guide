@@ -111,6 +111,11 @@ check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", html.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("page reads the feed", html.includes('src="data/feed.js?v=3"') && html.includes('src="js/app.js?v=3"'));
+const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
+check(
+  "section order",
+  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,X,SPACES,TIKTOK,COMMUNITY,FORMS"
+);
 const now = Date.parse("2026-11-29T12:00:00Z");
 const stream = { videoId: "s1", href: "https://www.youtube.com/watch?v=s1", published: "2026-11-29T10:00:00Z", title: "Past stream" };
 const upload = { videoId: "v1", href: "https://www.youtube.com/watch?v=v1", published: "2026-11-28T10:00:00Z", title: "Real video" };

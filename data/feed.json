@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:34:09.585Z",
+  "updated": "2026-12-01T17:44:40.169Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -51,6 +51,15 @@
       "start": "2026-12-01T21:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
+    },
+    {
+      "name": "RHMax",
+      "title": "HEX 7th Birthday LIVE Stream 🎉",
+      "href": "https://www.youtube.com/watch?v=ot8Hn5Y_h7w",
+      "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
+      "start": "2026-12-02T21:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
     },
     {
       "name": "WhatTheHEX",
@@ -458,6 +467,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
+      "latest": "2021-01-05T20:47:42Z",
+      "title": "Price predictions everywhere!! Don't get rekt!!",
+      "platform": "twitch"
+    },
+    {
       "name": "Hexologist",
       "href": "https://twitch.tv/thehexologist",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
@@ -493,14 +510,6 @@
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

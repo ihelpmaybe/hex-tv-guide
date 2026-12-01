@@ -17,6 +17,7 @@ const VIDEO_CAP = 24;
 const LIVE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const UPCOMING_MS = 14 * 24 * 60 * 60 * 1000;
 const ON_AIR_MS = 12 * 60 * 60 * 1000;
+const RECALL_MS = 30 * 60 * 1000;
 const POOL = 6;
 
 const TABS = [
@@ -311,6 +312,50 @@ function offlineCard(row, now) {
   return { missed: false, card: null };
 }
 
+function recall(row, previous, now) {
+  if (!row?.error || !previous) return row;
+  const age = now - new Date(previous.updated).getTime();
+  if (!Number.isFinite(age) || age < 0 || age > RECALL_MS) return row;
+  const platform = row.platform || (row.login ? "twitch" : "youtube");
+  const named = (item) => item && item.platform === platform && item.name === row.name;
+  const live = (previous.live || []).find(named) || null;
+  const upcoming = platform === "youtube" ? (previous.upcoming || []).find(named) || null : null;
+  const offline = (previous.offline || []).find((item) => {
+    if (!item || item.platform !== platform) return false;
+    if (row.href && item.href === row.href) return true;
+    if (row.login && item.href === "https://twitch.tv/" + row.login) return true;
+    return item.name === row.name;
+  }) || null;
+  if (!live && !upcoming && !offline) return row;
+  if (platform === "twitch") {
+    return {
+      ...row,
+      error: null,
+      live,
+      latest: offline?.latest || null,
+      latestTitle: offline?.title || "",
+      thumb: offline?.thumb || live?.thumb || row.thumb || "",
+    };
+  }
+  const title = offline?.title || live?.title || upcoming?.title || "";
+  const thumb = offline?.thumb || live?.thumb || upcoming?.thumb || "";
+  const published = offline?.latest || null;
+  return {
+    ...row,
+    error: null,
+    videos: [{
+      videoId: "",
+      title,
+      thumb,
+      href: live?.href || upcoming?.href || row.href,
+      published: published || new Date(now).toISOString(),
+    }],
+    streams: published ? [{ videoId: "kept", title, thumb, href: row.href, published }] : [],
+    live,
+    upcoming,
+  };
+}
+
 function pastStream(streams, live, upcoming, now) {
   for (const stream of streams || []) {
     if (live && live.href === stream.href) continue;
@@ -437,10 +482,18 @@ async function main() {
   if (Object.keys(reasons).length) console.log("youtube errors", reasons);
 
   let missed = 0;
-  const cutoff = Date.now() - VIDEO_DAYS * 24 * 60 * 60 * 1000;
+  const now = Date.now();
+  const cutoff = now - VIDEO_DAYS * 24 * 60 * 60 * 1000;
+  let previous = null;
+  try {
+    previous = JSON.parse(fs.readFileSync(path.join(outDir, "feed.json"), "utf8"));
+  } catch {
+    /* first build */
+  }
 
-  for (const row of ytRows) {
-    const placed = offlineCard(row, Date.now());
+  for (const raw of ytRows) {
+    const row = recall(raw, previous, now);
+    const placed = offlineCard(row, now);
     if (placed.missed) missed += 1;
     if (row?.live) live.push(row.live);
     if (row?.upcoming) upcoming.push(row.upcoming);
@@ -459,7 +512,8 @@ async function main() {
     }
   }
 
-  for (const row of twRows) {
+  for (const raw of twRows) {
+    const row = recall(raw, previous, now);
     if (row.error) missed += 1;
     if (row.live) live.push(row.live);
     else {
@@ -526,12 +580,6 @@ async function main() {
     offline,
   };
 
-  let previous = null;
-  try {
-    previous = JSON.parse(fs.readFileSync(path.join(outDir, "feed.json"), "utf8"));
-  } catch {
-    /* first build */
-  }
   if (previous && sameBoard(previous, feed)) {
     console.log("unchanged");
   } else {
@@ -553,4 +601,4 @@ if (invokedDirectly) {
   });
 }
 
-export { videoPicks, pastStream, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, sameBoard };
+export { videoPicks, pastStream, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, sameBoard };

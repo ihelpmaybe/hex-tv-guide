@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, sameBoard } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, sameBoard } from "./refresh.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.dirname(fileURLToPath(import.meta.url));
@@ -112,7 +112,7 @@ check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=11"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=12"'));
 const tickerFn = app.slice(app.indexOf("function paintTicker"), app.indexOf("function splitBoard"));
 check("show ticker uses offline only", tickerFn.includes("feed.offline") && !tickerFn.includes("feed.videos") && !tickerFn.includes("feed.live"));
 check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') && html.indexOf("<h1") < html.indexOf('id="price-track"'));
@@ -248,6 +248,54 @@ const quiet = offlineCard({
 check("a quiet channel stays offline with its last upload", quiet.card?.title === "" && quiet.card.latest === "2026-10-18T02:59:16Z");
 const missedRow = offlineCard({ name: "Broken", error: "rss 500", videos: null }, clock);
 check("a failed channel is counted and kept", missedRow.missed === true && missedRow.card?.name === "Broken");
+function grab(source, name, next) {
+  const body = source.slice(source.indexOf("function " + name), source.indexOf("function " + next));
+  return new Function(body + "\nreturn " + name + ";")();
+}
+const ago = grab(app, "ago", "ahead");
+const aheadFn = grab(app, "ahead", "count");
+const quoteMoney = grab(app, "quoteMoney", "money");
+const t0 = Date.parse("2026-11-30T21:00:00Z");
+check("a few seconds still reads as a minute", ago("2026-11-30T20:59:40Z", t0) === "1 min ago");
+check("one hour is singular", ago("2026-11-30T20:00:00Z", t0) === "1 hr ago");
+check("forty seven hours does not become two days", ago(new Date(t0 - 47 * hour).toISOString(), t0) === "47 hrs ago");
+check("two days stays in days", ago(new Date(t0 - 48 * hour).toISOString(), t0) === "2d ago");
+check("a future upload does not get an ago time", ago("2026-11-30T22:00:00Z", t0) === "offline");
+check("a show starting now says now", aheadFn("2026-11-30T21:00:00Z", t0) === "now");
+check("forty five minutes stays in minutes", aheadFn("2026-11-30T21:45:00Z", t0) === "45 min");
+check("ninety minutes keeps the half hour", aheadFn("2026-11-30T22:30:00Z", t0) === "1 hr 30 min");
+check("two hours is exact", aheadFn("2026-11-30T23:00:00Z", t0) === "2 hrs");
+const thursday = aheadFn("2026-12-03T20:00:00Z", t0);
+check("a show days away names the day", thursday.length > 0 && !thursday.includes("hrs") && !thursday.endsWith("min"));
+check("a tiny price keeps eight places", quoteMoney("0.00000447") === "0.00000447");
+check("a sub-cent price keeps six places", quoteMoney("0.000918") === "0.000918");
+check("a missing price is blank", quoteMoney("nope") === "");
+check("the crawl follows the board", app.includes("paintTicker({ offline: board.offline })"));
+const previous = {
+  updated: "2026-11-30T20:40:00Z",
+  live: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM", title: "PulseChain is unstoppable" }],
+  upcoming: [],
+  offline: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", latest: "2026-11-29T02:36:39Z", title: "Old" }],
+};
+const recalled = recall(
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", error: "rss 500", videos: null },
+  previous,
+  t0
+);
+check("a blip does not take a live channel off the air", recalled.live?.href.endsWith("jgcQcV3DbFM") && recalled.error == null);
+check("the recalled live channel is not filed offline", offlineCard(recalled, t0).card === null);
+const forgotten = recall(
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", error: "rss 500" },
+  { ...previous, updated: "2026-11-30T18:00:00Z" },
+  t0
+);
+check("an old snapshot is not kept after half an hour", forgotten.error === "rss 500");
+const twitchKept = recall(
+  { name: "DJcRYPTOMATic", login: "dj_cryptomatic", error: "twitch 500" },
+  { updated: "2026-11-30T20:50:00Z", live: [{ name: "DJcRYPTOMATic", platform: "twitch", href: "https://twitch.tv/dj_cryptomatic", title: "On" }], offline: [] },
+  t0
+);
+check("a twitch blip keeps the live card", twitchKept.live?.platform === "twitch" && twitchKept.error == null);
 const fresh = videoPicks(
   [{ videoId: "new", href: "https://www.youtube.com/watch?v=new", published: "2026-11-30T21:00:01Z", title: "Just posted" }],
   new Set(),

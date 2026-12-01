@@ -15,26 +15,42 @@ function el(tag, className, text) {
   return node;
 }
 
-function ago(iso) {
+function ago(iso, now = Date.now()) {
   if (!iso) return "offline";
-  const ms = Date.now() - new Date(iso).getTime();
+  const ms = now - new Date(iso).getTime();
   if (!Number.isFinite(ms) || ms < 0) return "offline";
-  const min = Math.round(ms / 60000);
+  const min = Math.floor(ms / 60000);
+  if (min < 1) return "1 min ago";
   if (min < 60) return min + " min ago";
-  const hrs = Math.round(min / 60);
-  if (hrs < 48) return hrs + " hrs ago";
-  const days = Math.round(hrs / 24);
-  if (days < 60) return days + "d ago";
-  const months = Math.round(days / 30);
-  if (months < 24) return months + "mo ago";
-  return Math.round(days / 365) + "y ago";
+  const hrs = Math.floor(min / 60);
+  if (hrs < 48) return hrs === 1 ? "1 hr ago" : hrs + " hrs ago";
+  const days = Math.floor(hrs / 24);
+  if (days < 60) return days === 1 ? "1d ago" : days + "d ago";
+  const months = Math.floor(days / 30);
+  if (months < 24) return months === 1 ? "1mo ago" : months + "mo ago";
+  const years = Math.floor(days / 365);
+  return years === 1 ? "1y ago" : years + "y ago";
 }
 
-function ahead(iso) {
-  const min = Math.round((new Date(iso).getTime() - Date.now()) / 60000);
-  if (!Number.isFinite(min)) return "";
-  if (min < 90) return Math.max(min, 0) + " min";
-  return Math.round(min / 60) + " hrs";
+function ahead(iso, now = Date.now()) {
+  const start = new Date(iso).getTime();
+  if (!Number.isFinite(start)) return "";
+  const min = Math.round((start - now) / 60000);
+  if (min <= 0) return "now";
+  if (min < 60) return min + " min";
+  if (min < 24 * 60) {
+    const hrs = Math.floor(min / 60);
+    const rem = min % 60;
+    const hourLabel = hrs === 1 ? "1 hr" : hrs + " hrs";
+    return rem === 0 ? hourLabel : hourLabel + " " + rem + " min";
+  }
+  return new Date(start).toLocaleString(undefined, {
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+  });
 }
 
 function count(n) {
@@ -203,7 +219,7 @@ function render(feed) {
     feed.missed ? feed.missed + " feeds missed" : "",
   ].filter(Boolean).join(" · ");
   updated.replaceChildren(document.createTextNode(head + " ·"), document.createElement("br"), document.createTextNode(tail));
-  paintTicker(feed);
+  paintTicker({ offline: board.offline });
   if (live.length) document.title = "HEX TV Guide · " + live.length + " live";
   else if (document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide";
 }

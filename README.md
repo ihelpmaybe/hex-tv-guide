@@ -10,4 +10,4 @@ The list is a Google Sheet. Each platform has its own tab at the bottom: YouTube
 
 Channel name plus a YouTube or Twitch channel link is enough. Nobody types a start time. Live means the channel is actually live. Upcoming means they posted a show that has not started. The sheet alone cannot see that.
 
-HEX price opens the PulseChain HEX market on DexScreener. No tracking.
+HEX price opens the PulseChain HEX market on DexScreener. The guide counts one visit per browser session and writes the day's total on the Sheet2 tab. The Analytics page reads that tab. No names, and no third-party tracker.

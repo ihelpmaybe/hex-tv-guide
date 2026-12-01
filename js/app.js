@@ -1,5 +1,6 @@
 const FIRST_OFFLINE = 8;
 const FEED_MS = 60 * 1000;
+const COUNT_URL = "https://script.google.com/macros/s/AKfycbwSS6alY-CPq0jURZY6ktjB2PLqn9rfG3qwEbwdtU8GX1Ld5nk1FXBhZ2-JltZvA0KKJQ/exec";
 let offlineOpen = false;
 const QUOTES = [
   { label: "$PLS", tone: "pls", pair: "0xE56043671df55dE5CDf8459710433C10324DE0aE" },
@@ -281,6 +282,19 @@ async function loadFeed() {
   render(await res.json());
 }
 
+function countVisit() {
+  try {
+    if (sessionStorage.getItem("hex-tv-visit")) return;
+    sessionStorage.setItem("hex-tv-visit", "1");
+  } catch {
+    return;
+  }
+  const hit = new Image();
+  hit.referrerPolicy = "no-referrer";
+  hit.src = COUNT_URL + "?ts=" + Date.now();
+}
+
+countVisit();
 loadPrices();
 try {
   if (window.HEX_TV) render(window.HEX_TV);

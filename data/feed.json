@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:17:43.055Z",
+  "updated": "2026-12-01T01:48:38.640Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -114,6 +114,14 @@
   ],
   "offline": [
     {
+      "name": "YourFriendSommi",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i1.ytimg.com/vi/XYZXbvBIdQo/hqdefault.jpg",
+      "latest": "2026-12-01T01:44:24+00:00",
+      "title": "Will 2027 Be Another Horrible Year?",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/yZUb_4E037c/hqdefault.jpg",
@@ -127,14 +135,6 @@
       "thumb": "https://i1.ytimg.com/vi/LyNq2Hqrv4w/hqdefault.jpg",
       "latest": "2026-12-01T00:06:24+00:00",
       "title": "Bitcoin 8 Weeks Red! DAT Updates! Inflation & Fed Pivot?",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i1.ytimg.com/vi/XYZXbvBIdQo/hqdefault.jpg",
-      "latest": "2026-11-30T23:46:09+00:00",
-      "title": "Will 2027 Be Another Horrible Year?",
       "platform": "youtube"
     },
     {

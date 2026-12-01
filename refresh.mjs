@@ -215,10 +215,10 @@ function watchList(videos, streams, now) {
   return recent;
 }
 
-function chooseBroadcasts(name, items, now) {
+function chooseBroadcasts(name, items, now, channel) {
   let live = null;
   let liveRank = -1;
-  let liveStart = -1;
+  let liveOrder = -Infinity;
   let upcoming = null;
   let upcomingStart = Infinity;
   const caught = [];
@@ -229,10 +229,11 @@ function chooseBroadcasts(name, items, now) {
     if (state.isLiveContent) caught.push(video);
     const kind = broadcastState(state, now);
     if (kind === "live") {
-      const rank = state.isLiveNow ? 2 : 1;
       const startMs = new Date(state.start).getTime();
-      const started = Number.isFinite(startMs) ? startMs : 0;
-      if (rank > liveRank || (rank === liveRank && started >= liveStart)) {
+      const startedAlready = Number.isFinite(startMs) && startMs <= now;
+      const rank = (startedAlready ? 2 : 0) + (state.isLiveNow ? 1 : 0);
+      const order = startedAlready ? (Number.isFinite(startMs) ? startMs : 0) : (Number.isFinite(startMs) ? -startMs : 0);
+      if (rank > liveRank || (rank === liveRank && order >= liveOrder)) {
         live = {
           name,
           title: video.title,
@@ -241,8 +242,9 @@ function chooseBroadcasts(name, items, now) {
           viewers: state.views,
           platform: "youtube",
         };
+        if (channel) live.channel = channel;
         liveRank = rank;
-        liveStart = started;
+        liveOrder = order;
       }
     } else if (kind === "upcoming") {
       const startMs = new Date(state.start).getTime();
@@ -255,6 +257,7 @@ function chooseBroadcasts(name, items, now) {
           start: state.start,
           platform: "youtube",
         };
+        if (channel) upcoming.channel = channel;
         upcomingStart = startMs;
       }
     }
@@ -317,14 +320,18 @@ function recall(row, previous, now) {
   const age = now - new Date(previous.updated).getTime();
   if (!Number.isFinite(age) || age < 0 || age > RECALL_MS) return row;
   const platform = row.platform || (row.login ? "twitch" : "youtube");
-  const named = (item) => item && item.platform === platform && item.name === row.name;
+  const named = (item) => {
+    if (!item || item.platform !== platform) return false;
+    if (item.channel && row.href) return item.channel === row.href;
+    return item.name === row.name;
+  };
   const live = (previous.live || []).find(named) || null;
   const upcoming = platform === "youtube" ? (previous.upcoming || []).find(named) || null : null;
   const offline = (previous.offline || []).find((item) => {
     if (!item || item.platform !== platform) return false;
-    if (row.href && item.href === row.href) return true;
     if (row.login && item.href === "https://twitch.tv/" + row.login) return true;
-    return item.name === row.name;
+    if (row.href && item.href) return item.href === row.href;
+    return !row.href && item.name === row.name;
   }) || null;
   if (!live && !upcoming && !offline) return row;
   if (platform === "twitch") {
@@ -403,7 +410,7 @@ async function pullYoutube(ch) {
     const state = await youtubePlayer(video.videoId);
     if (state) items.push({ video, state });
   }
-  const chosen = chooseBroadcasts(name, items, now);
+  const chosen = chooseBroadcasts(name, items, now, ch.href || "");
   const merged = streams.slice();
   for (const video of chosen.caught) {
     if (!merged.some((item) => item.videoId === video.videoId)) merged.push(video);

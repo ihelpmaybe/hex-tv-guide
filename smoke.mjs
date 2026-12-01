@@ -4,6 +4,7 @@ import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
 import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, sameBoard } from "./refresh.mjs";
+import { simulationFailed } from "./sim.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.dirname(fileURLToPath(import.meta.url));
@@ -112,7 +113,7 @@ check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=12"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=13"'));
 const tickerFn = app.slice(app.indexOf("function paintTicker"), app.indexOf("function splitBoard"));
 check("show ticker uses offline only", tickerFn.includes("feed.offline") && !tickerFn.includes("feed.videos") && !tickerFn.includes("feed.live"));
 check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') && html.indexOf("<h1") < html.indexOf('id="price-track"'));
@@ -351,6 +352,8 @@ const ytNames = new Set(
     .map((item) => item.name)
 );
 check("every youtube channel is on the board", ytNames.size === feed.youtube);
+
+failed += simulationFailed();
 
 if (failed) {
   console.error(failed + " failed");

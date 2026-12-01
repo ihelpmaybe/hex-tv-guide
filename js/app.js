@@ -152,8 +152,13 @@ function splitBoard(feed, now) {
       seen.add(item.href);
     } else if (!Number.isFinite(start) || start > now) upcoming.push(item);
   }
-  const onAir = new Set(live.filter((row) => row.platform !== "twitch").map((row) => row.name));
-  const offline = (feed.offline || []).filter((row) => row.platform === "twitch" || !onAir.has(row.name));
+  const onAirChannels = new Set(live.map((row) => row.channel).filter(Boolean));
+  const onAirNames = new Set(live.filter((row) => row.platform !== "twitch" && !row.channel).map((row) => row.name));
+  const offline = (feed.offline || []).filter((row) => {
+    if (row.platform === "twitch") return true;
+    if (row.href && onAirChannels.has(row.href)) return false;
+    return !onAirNames.has(row.name);
+  });
   return { live, upcoming, offline };
 }
 

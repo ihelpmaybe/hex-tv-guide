@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:38:29.016Z",
+  "updated": "2026-12-01T21:48:47.591Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -47,7 +47,7 @@
       "title": "[HEX-N-SOUL] :: [Rollerskating Jam] :: [80s Soul,Funk,Disco Classics] :: [RnB, HipHop & NewJack Swing] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 77,
+      "viewers": 85,
       "platform": "twitch"
     }
   ],
@@ -82,19 +82,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "🧃 Jensen Took His Jacket Off",
+      "href": "https://www.youtube.com/watch?v=3rt9yTPrO0A",
+      "thumb": "https://i4.ytimg.com/vi/3rt9yTPrO0A/hqdefault.jpg",
+      "published": "2026-12-01T21:27:34+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "title": "Cairns Cooperatives: How Locals Are Building a Middleman-Free Economy #shorts",
       "href": "https://www.youtube.com/watch?v=XNTGrKdIrUs",
       "thumb": "https://i1.ytimg.com/vi/XNTGrKdIrUs/hqdefault.jpg",
       "published": "2026-12-01T20:51:28+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "What Happened At The Crypto Convention Center",
-      "href": "https://www.youtube.com/watch?v=BxA8QZHSSK8",
-      "thumb": "https://i3.ytimg.com/vi/BxA8QZHSSK8/hqdefault.jpg",
-      "published": "2026-12-01T14:00:19+00:00",
       "platform": "youtube"
     },
     {

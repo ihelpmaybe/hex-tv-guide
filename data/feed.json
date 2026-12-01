@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T14:53:32.914Z",
+  "updated": "2026-12-01T15:03:52.120Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -114,6 +114,14 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i1.ytimg.com/vi/LyNq2Hqrv4w/hqdefault.jpg",
+      "latest": "2026-12-01T14:57:48+00:00",
+      "title": "Bitcoin 8 Weeks Red! DAT Updates! Inflation & Fed Pivot?",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i1.ytimg.com/vi/XYLxWY3RwM8/hqdefault.jpg",
@@ -151,14 +159,6 @@
       "thumb": "https://i1.ytimg.com/vi/XYZXbvBIdQo/hqdefault.jpg",
       "latest": "2026-12-01T01:44:24+00:00",
       "title": "Will 2027 Be Another Horrible Year?",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i1.ytimg.com/vi/LyNq2Hqrv4w/hqdefault.jpg",
-      "latest": "2026-12-01T00:06:24+00:00",
-      "title": "Bitcoin 8 Weeks Red! DAT Updates! Inflation & Fed Pivot?",
       "platform": "youtube"
     },
     {

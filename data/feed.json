@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:50:43.270Z",
+  "updated": "2026-12-01T23:01:08.134Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -44,15 +44,6 @@
   "live": [],
   "upcoming": [
     {
-      "name": "Vibra Finance",
-      "title": "$QUBIC CRASHES below $300 per Billion tokens. When will the pain end???",
-      "href": "https://www.youtube.com/watch?v=AXFN3fXkVeU",
-      "thumb": "https://i2.ytimg.com/vi/AXFN3fXkVeU/hqdefault.jpg",
-      "start": "2026-12-01T23:00:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
-    },
-    {
       "name": "RHMax",
       "title": "HEX 7th Birthday LIVE Stream 🎉",
       "href": "https://www.youtube.com/watch?v=ot8Hn5Y_h7w",
@@ -89,38 +80,6 @@
       "platform": "youtube"
     },
     {
-      "name": "LightWonder",
-      "title": "Respect the Jooks Smh",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "https://i1.ytimg.com/vi/0rayt7XieoY/hqdefault.jpg",
-      "published": "2026-12-01T19:07:16+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "title": "ETHEREUM PRICE PREDICTIONS!!!!!! PLUS RICHARD HEART STATUS GATE KEEPING!!!!!",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i4.ytimg.com/vi/cDUYhef20wc/hqdefault.jpg",
-      "published": "2026-12-01T15:53:20+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "title": "Bitcoin 8 Weeks Red! DAT Updates! Inflation & Fed Pivot?",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i1.ytimg.com/vi/LyNq2Hqrv4w/hqdefault.jpg",
-      "published": "2026-12-01T14:57:48+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "quantum is going to break crypto again 🙄 Live AMA Bitcoin PulseChain HEX Ethereum",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i1.ytimg.com/vi/XYLxWY3RwM8/hqdefault.jpg",
-      "published": "2026-12-01T11:31:04+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "title": "Diddy KILLED New York HipHop",
       "href": "https://www.youtube.com/watch?v=ntFunbyY404",
@@ -129,19 +88,27 @@
       "platform": "youtube"
     },
     {
-      "name": "Hans Crypto",
-      "title": "BTC $60K Bounce in Extreme Fear | Is This the Bottom?",
-      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
-      "thumb": "https://i3.ytimg.com/vi/JCqWAYA6hAw/hqdefault.jpg",
-      "published": "2026-11-26T21:07:12+00:00",
+      "name": "CryptoCoffee",
+      "title": "The Real Reason They Fear Crypto. (PulseChain Bitcoin Ethereum HEX)",
+      "href": "https://www.youtube.com/watch?v=DDgQ4sAKt8Q",
+      "thumb": "https://i1.ytimg.com/vi/DDgQ4sAKt8Q/hqdefault.jpg",
+      "published": "2026-12-01T01:00:07+00:00",
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "DRT.457 — Happy Bearsgiving!",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/UHaqLDcVqIQ/hqdefault.jpg",
-      "published": "2026-11-26T01:14:29+00:00",
+      "name": "Crypto Seven",
+      "title": "JOHNNY CHAOS SAYS WAKE UP!! - HEX AND PULSECHAIN CAN DO WELL WITH OR WITHOUT RICHARD HEART!!!!!",
+      "href": "https://www.youtube.com/watch?v=IcNa4dX_-Ew",
+      "thumb": "https://i2.ytimg.com/vi/IcNa4dX_-Ew/hqdefault.jpg",
+      "published": "2026-11-27T17:31:02+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "title": "Wondr Hero",
+      "href": "https://www.youtube.com/watch?v=bgP6mVtaW00",
+      "thumb": "https://i3.ytimg.com/vi/bgP6mVtaW00/hqdefault.jpg",
+      "published": "2026-11-25T03:48:18+00:00",
       "platform": "youtube"
     }
   ],
@@ -211,6 +178,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i2.ytimg.com/vi/AXFN3fXkVeU/hqdefault.jpg",
+      "latest": "2026-11-30T18:13:16+00:00",
+      "title": "$QUBIC CRASHES below $300 per Billion tokens. When will the pain end???",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/5YQEmKbawT4/hqdefault.jpg",
@@ -264,14 +239,6 @@
       "thumb": "https://i2.ytimg.com/vi/UHaqLDcVqIQ/hqdefault.jpg",
       "latest": "2026-11-26T01:14:29+00:00",
       "title": "DRT.457 — Happy Bearsgiving!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i1.ytimg.com/vi/pF_Fz6GHjVU/hqdefault.jpg",
-      "latest": "2026-11-25T13:39:27+00:00",
-      "title": "The Market COLLAPSED right after I went all in. Now what???",
       "platform": "youtube"
     },
     {

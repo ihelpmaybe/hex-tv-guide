@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T08:21:42.813Z",
+  "updated": "2026-12-01T08:32:01.926Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -114,6 +114,14 @@
   ],
   "offline": [
     {
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jgcQcV3DbFM/hqdefault.jpg",
+      "latest": "2026-12-01T08:24:51+00:00",
+      "title": "PulseChain is unstoppable 🚆",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i1.ytimg.com/vi/pdkAkjqbVBw/hqdefault.jpg",
@@ -167,14 +175,6 @@
       "thumb": "https://i2.ytimg.com/vi/-F9MPenyTsU/hqdefault.jpg",
       "latest": "2026-11-29T06:47:04+00:00",
       "title": "Has the bear finished eating?  Crypto Update with Fat Sammy",
-      "platform": "youtube"
-    },
-    {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jgcQcV3DbFM/hqdefault.jpg",
-      "latest": "2026-11-29T02:36:39+00:00",
-      "title": "PulseChain is unstoppable 🚆",
       "platform": "youtube"
     },
     {

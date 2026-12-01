@@ -123,11 +123,25 @@ function paintTicker(feed) {
   track.style.animationDuration = Math.max(28, items.length * 6) + "s";
 }
 
+function splitBoard(feed, now) {
+  const live = [...(feed.live || [])];
+  const upcoming = [];
+  for (const item of feed.upcoming || []) {
+    const start = new Date(item.start).getTime();
+    if (Number.isFinite(start) && start <= now) live.push(item);
+    else upcoming.push(item);
+  }
+  const onAir = new Set(live.filter((row) => row.platform !== "twitch").map((row) => row.name));
+  const offline = (feed.offline || []).filter((row) => row.platform === "twitch" || !onAir.has(row.name));
+  return { live, upcoming, offline };
+}
+
 function render(feed) {
-  const live = feed.live || [];
-  const upcoming = feed.upcoming || [];
+  const board = splitBoard(feed, Date.now());
+  const live = board.live;
+  const upcoming = board.upcoming;
   const videos = feed.videos || [];
-  const offlineAll = feed.offline || [];
+  const offlineAll = board.offline;
   const twitchOff = offlineAll.filter((row) => row.platform === "twitch");
   const offline = offlineAll.filter((row) => row.platform !== "twitch");
 

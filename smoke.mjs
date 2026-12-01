@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks, stillLive, sameBoard } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, broadcastState, sameBoard } from "./refresh.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.dirname(fileURLToPath(import.meta.url));
@@ -112,8 +112,8 @@ check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=9"'));
-const tickerFn = app.slice(app.indexOf("function paintTicker"), app.indexOf("function render"));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=10"'));
+const tickerFn = app.slice(app.indexOf("function paintTicker"), app.indexOf("function splitBoard"));
 check("show ticker uses offline only", tickerFn.includes("feed.offline") && !tickerFn.includes("feed.videos") && !tickerFn.includes("feed.live"));
 check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') && html.indexOf("<h1") < html.indexOf('id="price-track"'));
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
@@ -135,6 +135,81 @@ check("upcoming is not a past stream", pastStream([scheduled], null, soon, now) 
 const moonEnd = Date.parse("2026-11-30T06:42:05Z");
 check("ended broadcast is not live", !stillLive({ isLiveNow: true, end: "2026-11-30T06:42:05Z" }, moonEnd + 60000));
 check("broadcast without an end is live", stillLive({ isLiveNow: true, end: null }, moonEnd));
+const hour = 60 * 60 * 1000;
+const clock = Date.parse("2026-11-30T21:00:00Z");
+const rhmax = {
+  isLiveContent: true,
+  isLiveNow: false,
+  start: "2026-11-30T19:32:17Z",
+  end: null,
+};
+const cases = [
+  ["null state is offline", broadcastState(null, clock) === "offline"],
+  ["upload is offline", broadcastState({ isLiveContent: false, isLiveNow: false, start: "2026-11-30T19:00:00Z" }, clock) === "offline"],
+  ["flag without an end is live", broadcastState({ isLiveNow: true }, clock) === "live"],
+  ["flag with a future end is live", broadcastState({ isLiveNow: true, end: "2026-11-30T22:00:00Z" }, clock) === "live"],
+  ["flag with a past end is offline", broadcastState({ isLiveNow: true, isLiveContent: true, start: "2026-11-30T19:00:00Z", end: "2026-11-30T20:00:00Z" }, clock) === "offline"],
+  ["end exactly now is offline", broadcastState({ isLiveNow: true, end: "2026-11-30T21:00:00Z" }, clock) === "offline"],
+  ["started show with no end is live", broadcastState(rhmax, clock) === "live"],
+  ["start exactly now is live", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T21:00:00Z" }, clock) === "live"],
+  ["one second before start is upcoming", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T21:00:01Z" }, clock) === "upcoming"],
+  ["thirteen days out is upcoming", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock + 13 * 24 * hour).toISOString() }, clock) === "upcoming"],
+  ["fifteen days out is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock + 15 * 24 * hour).toISOString() }, clock) === "offline"],
+  ["planned end does not hide an upcoming show", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T22:00:00Z", end: "2026-11-30T23:00:00Z" }, clock) === "upcoming"],
+  ["end before start is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T22:00:00Z", end: "2026-11-30T21:30:00Z" }, clock) === "offline"],
+  ["finished show stays offline without the live flag", broadcastState({ ...rhmax, end: "2026-11-30T20:16:42Z" }, clock) === "offline"],
+  ["twelve hours on air is still live", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock - 12 * hour).toISOString() }, clock) === "live"],
+  ["twelve hours and one second is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock - 12 * hour - 1000).toISOString() }, clock) === "offline"],
+  ["bad start is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: "not-a-date" }, clock) === "offline"],
+  ["early live flag wins", broadcastState({ isLiveContent: true, isLiveNow: true, start: "2026-11-30T22:00:00Z" }, clock) === "live"],
+];
+for (const [name, cond] of cases) check(name, cond);
+const splitSrc = app.slice(app.indexOf("function splitBoard"), app.indexOf("function render"));
+const splitBoard = new Function(splitSrc + "\nreturn splitBoard;")();
+const open = splitBoard({
+  live: [],
+  upcoming: [
+    { name: "RHMax", platform: "youtube", start: "2026-11-30T19:15:00Z", title: "PulseChain is unstoppable" },
+    { name: "WhatTheHEX", platform: "youtube", start: "2026-12-03T20:00:00Z", title: "Episode 195" },
+  ],
+  offline: [
+    { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live" },
+    { name: "SaintWolfVision", platform: "youtube", href: "https://www.youtube.com/channel/UCwolf/live" },
+    { name: "WhatTheHEX", platform: "twitch", href: "https://twitch.tv/whatthehexofficial" },
+  ],
+}, clock);
+check("a due show moves to live on the open page", open.live.length === 1 && open.live[0].name === "RHMax");
+check("a future show stays upcoming", open.upcoming.length === 1 && open.upcoming[0].name === "WhatTheHEX");
+check("the live channel leaves the offline list", open.offline.length === 2 && open.offline.every((row) => row.name !== "RHMax"));
+check("twitch offline row stays", open.offline.some((row) => row.platform === "twitch"));
+const waiting = splitBoard({
+  live: [{ name: "Dollar Cost Crypto", platform: "youtube" }],
+  upcoming: [{ name: "RHMax", platform: "youtube", start: "2026-11-30T22:00:00Z" }],
+  offline: [],
+}, clock);
+check("already live stays put", waiting.live.length === 1 && waiting.live[0].name === "Dollar Cost Crypto" && waiting.upcoming.length === 1);
+const fresh = videoPicks(
+  [{ videoId: "new", href: "https://www.youtube.com/watch?v=new", published: "2026-11-30T21:00:01Z", title: "Just posted" }],
+  new Set(),
+  null,
+  null,
+  clock - 14 * 86400000,
+  1,
+  clock
+);
+check("a video from the future stays out", fresh.length === 0);
+const posted = videoPicks(
+  [{ videoId: "new", href: "https://www.youtube.com/watch?v=new", published: "2026-11-30T21:00:00Z", title: "Posted" }],
+  new Set(),
+  null,
+  null,
+  clock - 14 * 86400000,
+  1,
+  clock
+);
+check("a video posted this second counts", posted.length === 1);
+check("past stream at this second counts", pastStream([{ href: "https://www.youtube.com/watch?v=s", published: "2026-11-30T21:00:00Z", title: "Done" }], null, null, clock)?.title === "Done");
+check("a stream one second ahead is not past", pastStream([{ href: "https://www.youtube.com/watch?v=s", published: "2026-11-30T21:00:01Z", title: "Soon" }], null, null, clock) === null);
 check("clock change is not a board change", sameBoard({ updated: "a", live: [] }, { updated: "b", live: [] }));
 check("a show ending changes the board", !sameBoard({ updated: "a", live: [{ href: "https://www.youtube.com/watch?v=s1" }] }, { updated: "a", live: [] }));
 const css = fs.readFileSync(path.join(root, "css/app.css"), "utf8");

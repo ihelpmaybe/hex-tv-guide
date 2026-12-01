@@ -16,6 +16,7 @@ const VIDEO_DAYS = 14;
 const VIDEO_CAP = 24;
 const LIVE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const UPCOMING_MS = 14 * 24 * 60 * 60 * 1000;
+const ON_AIR_MS = 12 * 60 * 60 * 1000;
 const POOL = 6;
 
 const TABS = [
@@ -154,7 +155,7 @@ async function youtubeRss(url) {
   return { title: channelTitle(xml), videos: entries(xml) };
 }
 
-function videoPicks(videos, streamIds, live, upcoming, cutoff, limit) {
+function videoPicks(videos, streamIds, live, upcoming, cutoff, limit, now = Date.now()) {
   const blocked = streamIds instanceof Set ? streamIds : new Set(streamIds || []);
   const out = [];
   for (const video of videos || []) {
@@ -162,17 +163,28 @@ function videoPicks(videos, streamIds, live, upcoming, cutoff, limit) {
     if (live && live.href === video.href) continue;
     if (upcoming && upcoming.href === video.href) continue;
     const t = new Date(video.published).getTime();
-    if (!Number.isFinite(t) || t < cutoff || t > Date.now()) continue;
+    if (!Number.isFinite(t) || t < cutoff || t > now) continue;
     out.push(video);
     if (out.length >= limit) break;
   }
   return out;
 }
 
+function broadcastState(state, now) {
+  if (!state) return "offline";
+  const startMs = state.start ? new Date(state.start).getTime() : NaN;
+  const endMs = state.end ? new Date(state.end).getTime() : NaN;
+  if (Number.isFinite(endMs) && endMs <= now) return "offline";
+  if (state.isLiveNow) return "live";
+  const onAir = state.isLiveContent && Number.isFinite(startMs) && startMs <= now && !Number.isFinite(endMs) && now - startMs <= ON_AIR_MS;
+  if (onAir) return "live";
+  const endOk = !Number.isFinite(endMs) || endMs > startMs;
+  if (state.isLiveContent && Number.isFinite(startMs) && startMs > now && startMs - now < UPCOMING_MS && endOk) return "upcoming";
+  return "offline";
+}
+
 function stillLive(state, now) {
-  if (!state?.isLiveNow) return false;
-  const endedAt = state.end ? new Date(state.end).getTime() : NaN;
-  return !Number.isFinite(endedAt) || endedAt > now;
+  return broadcastState(state, now) === "live";
 }
 
 function sameBoard(a, b) {
@@ -238,11 +250,13 @@ async function pullYoutube(ch) {
     if (Number.isFinite(age) && age < LIVE_WINDOW_MS && age > -UPCOMING_MS) recent.push(newestStream);
   }
   const caught = [];
+  const now = Date.now();
   for (const video of recent) {
     const state = await youtubePlayer(video.videoId);
     if (!state) continue;
     if (state.isLiveContent) caught.push(video);
-    if (stillLive(state, Date.now()) && !live) {
+    const kind = broadcastState(state, now);
+    if (kind === "live" && !live) {
       live = {
         name,
         title: video.title,
@@ -251,18 +265,15 @@ async function pullYoutube(ch) {
         viewers: state.views,
         platform: "youtube",
       };
-    } else if (!upcoming && state.start && !state.end && !state.isLiveNow) {
-      const startMs = new Date(state.start).getTime();
-      if (startMs > Date.now() && startMs - Date.now() < UPCOMING_MS) {
-        upcoming = {
-          name,
-          title: video.title,
-          href: video.href,
-          thumb: video.thumb,
-          start: state.start,
-          platform: "youtube",
-        };
-      }
+    } else if (kind === "upcoming" && !upcoming) {
+      upcoming = {
+        name,
+        title: video.title,
+        href: video.href,
+        thumb: video.thumb,
+        start: state.start,
+        platform: "youtube",
+      };
     }
   }
   const merged = streams.slice();
@@ -488,4 +499,4 @@ if (invokedDirectly) {
   });
 }
 
-export { videoPicks, pastStream, stillLive, sameBoard };
+export { videoPicks, pastStream, stillLive, broadcastState, sameBoard };

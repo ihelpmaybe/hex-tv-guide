@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T03:21:34.854Z",
+  "updated": "2026-12-01T04:34:11.101Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,6 +43,15 @@
   "spaces": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "FRESH AND FIT AFTERMATH",
+      "href": "https://www.youtube.com/watch?v=pdkAkjqbVBw",
+      "thumb": "https://i1.ytimg.com/vi/pdkAkjqbVBw/hqdefault.jpg",
+      "start": "2026-12-01T04:35:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
+    },
     {
       "name": "Vibra Finance",
       "title": "$QUBIC CRASHES below $300 per Billion tokens. When will the pain end???",

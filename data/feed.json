@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:01:08.134Z",
+  "updated": "2026-12-01T23:21:52.804Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,6 +43,15 @@
   "spaces": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Chrispyman",
+      "title": "HEX T-Share Report | 7 Years of HEX - The Next Chapter | HEX Day 2557",
+      "href": "https://www.youtube.com/watch?v=Vp6wRcrPEpY",
+      "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
+      "start": "2026-12-02T00:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
+    },
     {
       "name": "RHMax",
       "title": "HEX 7th Birthday LIVE Stream 🎉",

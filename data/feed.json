@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:46:14.592Z",
+  "updated": "2026-12-01T11:06:59.030Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -64,19 +64,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "Why I'm Not Quitting Crypto",
+      "href": "https://www.youtube.com/watch?v=i57gVfni4Y0",
+      "thumb": "https://i2.ytimg.com/vi/i57gVfni4Y0/hqdefault.jpg",
+      "published": "2026-12-01T11:00:22+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "title": "002 Biomimetic Architecture (Atropa Dev's Videos Translated)",
       "href": "https://www.youtube.com/watch?v=u-efsq5Yok4",
       "thumb": "https://i2.ytimg.com/vi/u-efsq5Yok4/hqdefault.jpg",
       "published": "2026-12-01T10:00:18+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "☠️ Why I've Got A Bad Feeling",
-      "href": "https://www.youtube.com/watch?v=0rRjP8GTjO8",
-      "thumb": "https://i1.ytimg.com/vi/0rRjP8GTjO8/hqdefault.jpg",
-      "published": "2026-12-01T08:00:08+00:00",
       "platform": "youtube"
     },
     {

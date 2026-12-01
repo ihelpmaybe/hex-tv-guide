@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:27:54.380Z",
+  "updated": "2026-12-01T06:38:16.572Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -41,17 +41,7 @@
   ],
   "featured": [],
   "spaces": [],
-  "live": [
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "FRESH AND FIT AFTERMATH",
-      "href": "https://www.youtube.com/watch?v=pdkAkjqbVBw",
-      "thumb": "https://i1.ytimg.com/vi/pdkAkjqbVBw/hqdefault.jpg",
-      "viewers": "272",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Vibra Finance",
@@ -123,6 +113,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i1.ytimg.com/vi/pdkAkjqbVBw/hqdefault.jpg",
+      "latest": "2026-12-01T04:24:48+00:00",
+      "title": "FRESH AND FIT AFTERMATH",
+      "platform": "youtube"
+    },
     {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:17:25.351Z",
+  "updated": "2026-12-01T11:27:47.970Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -133,16 +133,8 @@
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i1.ytimg.com/vi/pdkAkjqbVBw/hqdefault.jpg",
-      "latest": "2026-12-01T06:37:51+00:00",
+      "latest": "2026-12-01T04:24:48+00:00",
       "title": "FRESH AND FIT AFTERMATH",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i1.ytimg.com/vi/LyNq2Hqrv4w/hqdefault.jpg",
-      "latest": "2026-12-01T02:31:11+00:00",
-      "title": "Bitcoin 8 Weeks Red! DAT Updates! Inflation & Fed Pivot?",
       "platform": "youtube"
     },
     {
@@ -159,6 +151,14 @@
       "thumb": "https://i2.ytimg.com/vi/yZUb_4E037c/hqdefault.jpg",
       "latest": "2026-12-01T01:02:19+00:00",
       "title": "ETHEREUM AND BITCOIN PRICE PREDICTIONS BY JULY 2027 !!!!!!!",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i1.ytimg.com/vi/LyNq2Hqrv4w/hqdefault.jpg",
+      "latest": "2026-12-01T00:06:24+00:00",
+      "title": "Bitcoin 8 Weeks Red! DAT Updates! Inflation & Fed Pivot?",
       "platform": "youtube"
     },
     {

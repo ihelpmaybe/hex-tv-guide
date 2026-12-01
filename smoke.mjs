@@ -249,6 +249,22 @@ const rhmaxLive = offlineCard({
   upcoming: null,
 }, Date.parse("2026-11-30T19:40:00Z"));
 check("a live channel is not also filed offline", rhmaxLive.card === null && rhmaxLive.missed === false);
+const rhmaxAfter = offlineCard({
+  name: "RHMax",
+  href: "https://www.youtube.com/channel/UCrhmax/live",
+  videos: [{ videoId: "jgcQcV3DbFM", published: "2026-11-29T02:36:39Z", thumb: "new" }],
+  streams: [{
+    videoId: "jgcQcV3DbFM",
+    href: "https://www.youtube.com/watch?v=jgcQcV3DbFM",
+    published: "2026-11-29T02:36:39Z",
+    aired: "2026-11-30T20:16:42Z",
+    title: "PulseChain is unstoppable",
+    thumb: "new",
+  }],
+  live: null,
+  upcoming: null,
+}, Date.parse("2026-12-01T06:47:00Z"));
+check("a finished stream is dated from when it ended", rhmaxAfter.card?.latest === "2026-11-30T20:16:42Z");
 const quiet = offlineCard({
   name: "Hexologist",
   id: "UChex",
@@ -272,6 +288,7 @@ check("a few seconds still reads as a minute", ago("2026-11-30T20:59:40Z", t0) =
 check("one hour is singular", ago("2026-11-30T20:00:00Z", t0) === "1 hr ago");
 check("forty seven hours does not become two days", ago(new Date(t0 - 47 * hour).toISOString(), t0) === "47 hrs ago");
 check("two days stays in days", ago(new Date(t0 - 48 * hour).toISOString(), t0) === "2d ago");
+check("ten hours after a stream ends stays in hours", ago("2026-11-30T20:16:42Z", Date.parse("2026-12-01T06:47:00Z")) === "10 hrs ago");
 check("a future upload does not get an ago time", ago("2026-11-30T22:00:00Z", t0) === "offline");
 check("a show starting now says now", aheadFn("2026-11-30T21:00:00Z", t0) === "now");
 check("forty five minutes stays in minutes", aheadFn("2026-11-30T21:45:00Z", t0) === "45 min");

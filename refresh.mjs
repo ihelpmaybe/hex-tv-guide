@@ -293,7 +293,7 @@ function offlineCard(row, now) {
         name: row.name,
         href: channelHref(row),
         thumb: ended?.thumb || newest?.thumb || "",
-        latest: source?.published || null,
+        latest: shownTime(source),
         title: ended?.title || "",
         platform: "youtube",
       },
@@ -306,7 +306,7 @@ function offlineCard(row, now) {
         name: row.name,
         href: channelHref(row),
         thumb: ended.thumb || "",
-        latest: ended.published || null,
+        latest: shownTime(ended),
         title: ended.title || "",
         platform: "youtube",
       },
@@ -361,6 +361,14 @@ function recall(row, previous, now) {
     live,
     upcoming,
   };
+}
+
+function shownTime(video) {
+  if (!video) return null;
+  const aired = video.aired ? new Date(video.aired).getTime() : NaN;
+  const published = video.published ? new Date(video.published).getTime() : NaN;
+  if (Number.isFinite(aired) && (!Number.isFinite(published) || aired >= published)) return video.aired;
+  return video.published || null;
 }
 
 function pastStream(streams, live, upcoming, now) {
@@ -433,11 +441,19 @@ async function pullYoutube(ch) {
     if (state) items.push({ video, state });
   }
   const chosen = chooseBroadcasts(name, items, now, ch.href || "");
-  const merged = streams.slice();
-  for (const video of chosen.caught) {
-    if (!merged.some((item) => item.videoId === video.videoId)) merged.push(video);
+  const aired = new Map();
+  for (const item of items) {
+    const endMs = item.state?.end ? new Date(item.state.end).getTime() : NaN;
+    const startMs = item.state?.start ? new Date(item.state.start).getTime() : NaN;
+    if (Number.isFinite(endMs) && endMs <= now) aired.set(item.video.videoId, item.state.end);
+    else if (item.state?.isLiveContent && Number.isFinite(startMs) && startMs <= now) aired.set(item.video.videoId, item.state.start);
   }
-  return { ...ch, name, videos, streams: merged, live: chosen.live, upcoming: chosen.upcoming, error: null };
+  const stamp = (video) => (video && aired.has(video.videoId) ? { ...video, aired: aired.get(video.videoId) } : video);
+  const merged = streams.map(stamp);
+  for (const video of chosen.caught) {
+    if (!merged.some((item) => item.videoId === video.videoId)) merged.push(stamp(video));
+  }
+  return { ...ch, name, videos: videos.map(stamp), streams: merged, live: chosen.live, upcoming: chosen.upcoming, error: null };
 }
 
 async function pullTwitch(list) {

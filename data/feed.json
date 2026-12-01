@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:48:38.640Z",
+  "updated": "2026-12-01T03:21:34.854Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -64,6 +64,14 @@
   ],
   "videos": [
     {
+      "name": "Dollar Cost Crypto",
+      "title": "Diddy KILLED New York HipHop",
+      "href": "https://www.youtube.com/watch?v=ntFunbyY404",
+      "thumb": "https://i3.ytimg.com/vi/ntFunbyY404/hqdefault.jpg",
+      "published": "2026-12-01T03:03:31+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "The Real Reason They Fear Crypto. (PulseChain Bitcoin Ethereum HEX)",
       "href": "https://www.youtube.com/watch?v=DDgQ4sAKt8Q",
@@ -85,14 +93,6 @@
       "href": "https://www.youtube.com/watch?v=KdjAUNTGhOs",
       "thumb": "https://i4.ytimg.com/vi/KdjAUNTGhOs/hqdefault.jpg",
       "published": "2026-11-30T21:02:14+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Why Every AI Founder Hates VVV",
-      "href": "https://www.youtube.com/watch?v=CWJ4R_-hA3A",
-      "thumb": "https://i4.ytimg.com/vi/CWJ4R_-hA3A/hqdefault.jpg",
-      "published": "2026-11-30T02:11:58+00:00",
       "platform": "youtube"
     },
     {

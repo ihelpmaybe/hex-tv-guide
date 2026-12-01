@@ -58,6 +58,17 @@ body {
   border-bottom: 1px solid #000;
 }
 
+.price-ticker:has(+ .status-ticker) {
+  margin-bottom: 0;
+}
+
+.status-ticker {
+  overflow: hidden;
+  margin: 0 -16px 12px;
+  background: #111;
+  border-bottom: 1px solid #000;
+}
+
 .price-ticker h1 {
   display: flex;
   align-items: center;
@@ -81,7 +92,9 @@ body {
 }
 
 .ticker:hover .ticker-track,
-.ticker:focus-within .ticker-track {
+.ticker:focus-within .ticker-track,
+.status-ticker:hover .ticker-track,
+.status-ticker:focus-within .ticker-track {
   animation-play-state: paused;
 }
 
@@ -97,6 +110,11 @@ body {
 }
 
 .tick:hover { color: #b7f0c2; }
+
+.status-ticker .tick {
+  color: var(--muted);
+  font-size: 13px;
+}
 
 .tick b {
   color: #ff0000;

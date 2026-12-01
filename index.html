@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#292929">
   <meta name="robots" content="index,follow">
   <link rel="icon" href="assets/favicon.ico">
-  <link rel="stylesheet" href="css/app.css?v=8">
+  <link rel="stylesheet" href="css/app.css?v=10">
 </head>
 <body>
   <div class="ticker" id="ticker" hidden>
@@ -20,8 +20,11 @@
       <div class="ticker-track" id="price-track"></div>
     </div>
   </div>
-  <p class="sub">Community livestreams.</p>
-  <p class="updated"><span id="updated">Loading the guide…</span></p>
+  <div class="status-ticker" id="status-ticker">
+    <div class="ticker-track" id="status-track">
+      <span class="tick">Community livestreams. · Loading the guide…</span>
+    </div>
+  </div>
 
   <section id="live-section">
     <h2>LIVE</h2>
@@ -122,6 +125,6 @@
   </footer>
 
   <script src="data/feed.js?v=4"></script>
-  <script src="js/app.js?v=14"></script>
+  <script src="js/app.js?v=15"></script>
 </body>
 </html>

@@ -214,20 +214,37 @@ function render(feed) {
   paint();
 
   const when = feed.updated ? new Date(feed.updated).toLocaleString() : "unknown";
-  const updated = document.getElementById("updated");
-  const head = [
+  const status = [
+    "Community livestreams.",
     "Updated " + when,
     (feed.youtube || 0) + " YouTube",
     feed.twitch ? feed.twitch + " Twitch" : "",
-  ].filter(Boolean).join(" · ");
-  const tail = [
     videos.length ? "videos from the last " + (feed.videoDays || 14) + " days" : "no uploads in that window",
     feed.missed ? feed.missed + " feeds missed" : "",
   ].filter(Boolean).join(" · ");
-  updated.replaceChildren(document.createTextNode(head + " ·"), document.createElement("br"), document.createTextNode(tail));
+  paintStatus(status);
   paintTicker({ offline: board.offline });
   if (live.length) document.title = "HEX TV Guide · " + live.length + " live";
   else if (document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide";
+}
+
+function paintStatus(text) {
+  const track = document.getElementById("status-track");
+  if (!track) return;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const copies = reduce ? 1 : 4;
+  const half = [];
+  for (let i = 0; i < copies; i++) {
+    const node = el("span", "tick", text);
+    if (i > 0) node.setAttribute("aria-hidden", "true");
+    half.push(node);
+  }
+  const rest = reduce ? [] : half.map((node) => {
+    const copy = node.cloneNode(true);
+    copy.setAttribute("aria-hidden", "true");
+    return copy;
+  });
+  track.replaceChildren(...half, ...rest);
 }
 
 function quoteLink(row, hidden) {
@@ -298,9 +315,9 @@ countVisit();
 loadPrices();
 try {
   if (window.HEX_TV) render(window.HEX_TV);
-  else document.getElementById("updated").textContent = "Couldn't read the list.";
+  else paintStatus("Community livestreams. · Couldn't read the list.");
 } catch {
-  document.getElementById("updated").textContent = "Couldn't read the list.";
+  paintStatus("Community livestreams. · Couldn't read the list.");
 }
 loadFeed().catch(() => {});
 setInterval(() => {

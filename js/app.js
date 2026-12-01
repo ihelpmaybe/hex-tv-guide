@@ -124,12 +124,17 @@ function paintTicker(feed) {
 }
 
 function splitBoard(feed, now) {
+  const onAirMs = 12 * 60 * 60 * 1000;
   const live = [...(feed.live || [])];
+  const seen = new Set(live.map((row) => row.href));
   const upcoming = [];
   for (const item of feed.upcoming || []) {
     const start = new Date(item.start).getTime();
-    if (Number.isFinite(start) && start <= now) live.push(item);
-    else upcoming.push(item);
+    const due = Number.isFinite(start) && start <= now && now - start <= onAirMs;
+    if (due && !seen.has(item.href)) {
+      live.push(item);
+      seen.add(item.href);
+    } else if (!Number.isFinite(start) || start > now) upcoming.push(item);
   }
   const onAir = new Set(live.filter((row) => row.platform !== "twitch").map((row) => row.name));
   const offline = (feed.offline || []).filter((row) => row.platform === "twitch" || !onAir.has(row.name));

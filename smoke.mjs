@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks, stillLive, broadcastState, sameBoard } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, sameBoard } from "./refresh.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.dirname(fileURLToPath(import.meta.url));
@@ -112,7 +112,7 @@ check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=10"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=11"'));
 const tickerFn = app.slice(app.indexOf("function paintTicker"), app.indexOf("function splitBoard"));
 check("show ticker uses offline only", tickerFn.includes("feed.offline") && !tickerFn.includes("feed.videos") && !tickerFn.includes("feed.live"));
 check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') && html.indexOf("<h1") < html.indexOf('id="price-track"'));
@@ -162,6 +162,8 @@ const cases = [
   ["twelve hours and one second is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock - 12 * hour - 1000).toISOString() }, clock) === "offline"],
   ["bad start is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: "not-a-date" }, clock) === "offline"],
   ["early live flag wins", broadcastState({ isLiveContent: true, isLiveNow: true, start: "2026-11-30T22:00:00Z" }, clock) === "live"],
+  ["a planned end still ahead is live", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z" }, Date.parse("2026-11-30T21:41:00Z")) === "live"],
+  ["the same show is offline once that end passes", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z" }, Date.parse("2026-11-30T22:10:00Z")) === "offline"],
 ];
 for (const [name, cond] of cases) check(name, cond);
 const splitSrc = app.slice(app.indexOf("function splitBoard"), app.indexOf("function render"));
@@ -188,6 +190,64 @@ const waiting = splitBoard({
   offline: [],
 }, clock);
 check("already live stays put", waiting.live.length === 1 && waiting.live[0].name === "Dollar Cost Crypto" && waiting.upcoming.length === 1);
+const stale = splitBoard({
+  live: [],
+  upcoming: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=old", start: "2026-11-30T08:00:00Z" }],
+  offline: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live" }],
+}, clock);
+check("a show that started over twelve hours ago stays offline", stale.live.length === 0 && stale.upcoming.length === 0 && stale.offline.length === 1);
+const already = splitBoard({
+  live: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM" }],
+  upcoming: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM", start: "2026-11-30T19:15:00Z" }],
+  offline: [],
+}, clock);
+check("a due show already on live is not added twice", already.live.length === 1 && already.upcoming.length === 0);
+const day = 24 * hour;
+const uploads = [0, 1, 2, 3, 4].map((n) => ({ videoId: "u" + n, published: new Date(clock - n * hour).toISOString() }));
+const announced = { videoId: "stream8", published: new Date(clock - 8 * day).toISOString() };
+const ancient = { videoId: "stream20", published: new Date(clock - 20 * day).toISOString() };
+const watched = watchList(uploads, [announced, ancient, uploads[0]], clock);
+check("an eight day old stream is still checked", watched.some((video) => video.videoId === "stream8"));
+check("a twenty day old stream is not checked", !watched.some((video) => video.videoId === "stream20"));
+check("the fifth recent upload is not checked on its own", !watched.some((video) => video.videoId === "u4"));
+check("a stream already in the upload list is not duplicated", watched.filter((video) => video.videoId === "u0").length === 1);
+const wolfDuring = chooseBroadcasts("SaintWolfVision", [
+  { video: { videoId: "old", title: "Older", href: "https://www.youtube.com/watch?v=old", thumb: "" }, state: { isLiveContent: true, isLiveNow: false, start: "2026-11-26T04:38:43Z", end: "2026-11-26T06:00:00Z" } },
+  { video: { videoId: "8u8jVJhyJz8", title: "Richard Heart's Extradition", href: "https://www.youtube.com/watch?v=8u8jVJhyJz8", thumb: "" }, state: { isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z", views: "12" } },
+  { video: { videoId: "later", title: "Next week", href: "https://www.youtube.com/watch?v=later", thumb: "" }, state: { isLiveContent: true, isLiveNow: false, start: "2026-12-08T20:00:00Z" } },
+], Date.parse("2026-11-30T21:41:00Z"));
+check("SaintWolf stays live at 2:41pm", wolfDuring.live?.href.endsWith("8u8jVJhyJz8") && wolfDuring.live.viewers === "12");
+check("the next show stays upcoming beside the live one", wolfDuring.upcoming?.href.endsWith("later"));
+const twoAhead = chooseBroadcasts("RHMax", [
+  { video: { videoId: "far", title: "Far", href: "https://www.youtube.com/watch?v=far", thumb: "" }, state: { isLiveContent: true, isLiveNow: false, start: "2026-12-10T20:00:00Z" } },
+  { video: { videoId: "soon", title: "Soon", href: "https://www.youtube.com/watch?v=soon", thumb: "" }, state: { isLiveContent: true, isLiveNow: false, start: "2026-12-03T20:00:00Z" } },
+], clock);
+check("the sooner show wins over a newer announcement", twoAhead.upcoming?.href.endsWith("soon") && twoAhead.live === null);
+const flagged = chooseBroadcasts("RHMax", [
+  { video: { videoId: "guess", title: "Guess", href: "https://www.youtube.com/watch?v=guess", thumb: "" }, state: { isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:30:00Z" } },
+  { video: { videoId: "real", title: "Real", href: "https://www.youtube.com/watch?v=real", thumb: "" }, state: { isLiveContent: true, isLiveNow: true, start: "2026-11-30T18:00:00Z" } },
+], clock);
+check("a live flag beats a later guess", flagged.live?.href.endsWith("real"));
+const rhmaxLive = offlineCard({
+  name: "RHMax",
+  href: "https://www.youtube.com/channel/UCrhmax/live",
+  videos: [{ published: "2026-11-29T02:36:39Z", thumb: "new" }],
+  streams: [{ href: "https://www.youtube.com/watch?v=jgcQcV3DbFM", published: "2026-11-29T02:36:39Z", title: "PulseChain is unstoppable", thumb: "new" }],
+  live: { href: "https://www.youtube.com/watch?v=jgcQcV3DbFM", name: "RHMax" },
+  upcoming: null,
+}, Date.parse("2026-11-30T19:40:00Z"));
+check("a live channel is not also filed offline", rhmaxLive.card === null && rhmaxLive.missed === false);
+const quiet = offlineCard({
+  name: "Hexologist",
+  id: "UChex",
+  videos: [{ published: "2026-10-18T02:59:16Z", title: "We're F*cked", thumb: "old" }],
+  streams: [],
+  live: null,
+  upcoming: null,
+}, clock);
+check("a quiet channel stays offline with its last upload", quiet.card?.title === "" && quiet.card.latest === "2026-10-18T02:59:16Z");
+const missedRow = offlineCard({ name: "Broken", error: "rss 500", videos: null }, clock);
+check("a failed channel is counted and kept", missedRow.missed === true && missedRow.card?.name === "Broken");
 const fresh = videoPicks(
   [{ videoId: "new", href: "https://www.youtube.com/watch?v=new", published: "2026-11-30T21:00:01Z", title: "Just posted" }],
   new Set(),

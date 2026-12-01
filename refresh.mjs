@@ -176,8 +176,8 @@ function broadcastState(state, now) {
   const endMs = state.end ? new Date(state.end).getTime() : NaN;
   if (Number.isFinite(endMs) && endMs <= now) return "offline";
   if (state.isLiveNow) return "live";
-  const onAir = state.isLiveContent && Number.isFinite(startMs) && startMs <= now && !Number.isFinite(endMs) && now - startMs <= ON_AIR_MS;
-  if (onAir) return "live";
+  const started = state.isLiveContent && Number.isFinite(startMs) && startMs <= now && now - startMs <= ON_AIR_MS;
+  if (started) return "live";
   const endOk = !Number.isFinite(endMs) || endMs > startMs;
   if (state.isLiveContent && Number.isFinite(startMs) && startMs > now && startMs - now < UPCOMING_MS && endOk) return "upcoming";
   return "offline";
@@ -195,6 +195,120 @@ function sameBoard(a, b) {
     return JSON.stringify(copy);
   };
   return body(a) === body(b);
+}
+
+function watchList(videos, streams, now) {
+  const recent = (videos || []).filter((video) => {
+    const age = now - new Date(video.published).getTime();
+    return Number.isFinite(age) && age >= 0 && age < LIVE_WINDOW_MS;
+  }).slice(0, 4);
+  const seen = new Set(recent.map((video) => video.videoId));
+  for (const stream of streams || []) {
+    if (!stream || seen.has(stream.videoId)) continue;
+    const age = now - new Date(stream.published).getTime();
+    if (Number.isFinite(age) && age < UPCOMING_MS && age > -UPCOMING_MS) {
+      recent.push(stream);
+      seen.add(stream.videoId);
+    }
+  }
+  return recent;
+}
+
+function chooseBroadcasts(name, items, now) {
+  let live = null;
+  let liveRank = -1;
+  let liveStart = -1;
+  let upcoming = null;
+  let upcomingStart = Infinity;
+  const caught = [];
+  for (const item of items || []) {
+    const state = item?.state;
+    const video = item?.video;
+    if (!state || !video) continue;
+    if (state.isLiveContent) caught.push(video);
+    const kind = broadcastState(state, now);
+    if (kind === "live") {
+      const rank = state.isLiveNow ? 2 : 1;
+      const startMs = new Date(state.start).getTime();
+      const started = Number.isFinite(startMs) ? startMs : 0;
+      if (rank > liveRank || (rank === liveRank && started >= liveStart)) {
+        live = {
+          name,
+          title: video.title,
+          href: video.href,
+          thumb: video.thumb,
+          viewers: state.views,
+          platform: "youtube",
+        };
+        liveRank = rank;
+        liveStart = started;
+      }
+    } else if (kind === "upcoming") {
+      const startMs = new Date(state.start).getTime();
+      if (Number.isFinite(startMs) && startMs < upcomingStart) {
+        upcoming = {
+          name,
+          title: video.title,
+          href: video.href,
+          thumb: video.thumb,
+          start: state.start,
+          platform: "youtube",
+        };
+        upcomingStart = startMs;
+      }
+    }
+  }
+  return { live, upcoming, caught };
+}
+
+function channelHref(row) {
+  return row?.href || (row?.id ? `https://www.youtube.com/channel/${row.id}/live` : "https://www.youtube.com");
+}
+
+function offlineCard(row, now) {
+  if (!row || row.error || !row.videos) {
+    return {
+      missed: true,
+      card: {
+        name: row?.name || "YouTube",
+        href: channelHref(row),
+        thumb: "",
+        latest: null,
+        platform: "youtube",
+      },
+    };
+  }
+  if (row.live) return { missed: false, card: null };
+  const newest = row.videos[0];
+  const ended = pastStream(row.streams, row.live, row.upcoming, now);
+  if (!row.upcoming) {
+    const source = ended || newest;
+    return {
+      missed: false,
+      card: {
+        name: row.name,
+        href: channelHref(row),
+        thumb: ended?.thumb || newest?.thumb || "",
+        latest: source?.published || null,
+        title: ended?.title || "",
+        platform: "youtube",
+      },
+    };
+  }
+  if (ended) {
+    return {
+      missed: false,
+      card: {
+        name: row.name,
+        href: channelHref(row),
+        thumb: ended.thumb || "",
+        latest: ended.published || null,
+        title: ended.title || "",
+        platform: "youtube",
+      },
+    };
+  }
+  return { missed: false, card: null };
 }
 
 function pastStream(streams, live, upcoming, now) {
@@ -238,49 +352,18 @@ async function pullYoutube(ch) {
   const videos = feed.videos;
   const streams = liveFeed.videos;
   const name = /^UC[\w-]{10,}$/.test(ch.name) && feed.title ? feed.title : ch.name;
-  let live = null;
-  let upcoming = null;
-  const recent = videos.filter((video) => {
-    const age = Date.now() - new Date(video.published).getTime();
-    return Number.isFinite(age) && age >= 0 && age < LIVE_WINDOW_MS;
-  }).slice(0, 4);
-  const newestStream = streams[0];
-  if (newestStream && !recent.some((video) => video.videoId === newestStream.videoId)) {
-    const age = Date.now() - new Date(newestStream.published).getTime();
-    if (Number.isFinite(age) && age < LIVE_WINDOW_MS && age > -UPCOMING_MS) recent.push(newestStream);
-  }
-  const caught = [];
   const now = Date.now();
-  for (const video of recent) {
+  const items = [];
+  for (const video of watchList(videos, streams, now)) {
     const state = await youtubePlayer(video.videoId);
-    if (!state) continue;
-    if (state.isLiveContent) caught.push(video);
-    const kind = broadcastState(state, now);
-    if (kind === "live" && !live) {
-      live = {
-        name,
-        title: video.title,
-        href: video.href,
-        thumb: video.thumb,
-        viewers: state.views,
-        platform: "youtube",
-      };
-    } else if (kind === "upcoming" && !upcoming) {
-      upcoming = {
-        name,
-        title: video.title,
-        href: video.href,
-        thumb: video.thumb,
-        start: state.start,
-        platform: "youtube",
-      };
-    }
+    if (state) items.push({ video, state });
   }
+  const chosen = chooseBroadcasts(name, items, now);
   const merged = streams.slice();
-  for (const video of caught) {
+  for (const video of chosen.caught) {
     if (!merged.some((item) => item.videoId === video.videoId)) merged.push(video);
   }
-  return { ...ch, name, videos, streams: merged, live, upcoming, error: null };
+  return { ...ch, name, videos, streams: merged, live: chosen.live, upcoming: chosen.upcoming, error: null };
 }
 
 async function pullTwitch(list) {
@@ -357,41 +440,12 @@ async function main() {
   const cutoff = Date.now() - VIDEO_DAYS * 24 * 60 * 60 * 1000;
 
   for (const row of ytRows) {
-    if (!row || row.error || !row.videos) {
-      missed += 1;
-      offline.push({
-        name: row?.name || "YouTube",
-        href: row?.href || (row?.id ? `https://www.youtube.com/channel/${row.id}/live` : "https://www.youtube.com"),
-        thumb: "",
-        ago: "",
-        latest: null,
-        platform: "youtube",
-      });
-      continue;
-    }
-    if (row.live) live.push(row.live);
-    if (row.upcoming) upcoming.push(row.upcoming);
-    const newest = row.videos[0];
-    const ended = pastStream(row.streams, row.live, row.upcoming, Date.now());
-    if (!row.live && !row.upcoming) {
-      offline.push({
-        name: row.name,
-        href: row.href || `https://www.youtube.com/channel/${row.id}/live`,
-        thumb: ended?.thumb || newest?.thumb || "",
-        latest: (ended || newest)?.published || null,
-        title: ended?.title || "",
-        platform: "youtube",
-      });
-    } else if (!row.live && ended) {
-      offline.push({
-        name: row.name,
-        href: row.href || `https://www.youtube.com/channel/${row.id}/live`,
-        thumb: ended.thumb || "",
-        latest: ended.published || null,
-        title: ended.title || "",
-        platform: "youtube",
-      });
-    }
+    const placed = offlineCard(row, Date.now());
+    if (placed.missed) missed += 1;
+    if (row?.live) live.push(row.live);
+    if (row?.upcoming) upcoming.push(row.upcoming);
+    if (placed.card) offline.push(placed.card);
+    if (placed.missed) continue;
     const streamIds = new Set((row.streams || []).map((stream) => stream.videoId));
     for (const v of videoPicks(row.videos, streamIds, row.live, row.upcoming, cutoff, row.limit || 1)) {
       videos.push({
@@ -499,4 +553,4 @@ if (invokedDirectly) {
   });
 }
 
-export { videoPicks, pastStream, stillLive, broadcastState, sameBoard };
+export { videoPicks, pastStream, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, sameBoard };

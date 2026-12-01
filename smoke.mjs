@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, sameBoard } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, sameBoard } from "./refresh.mjs";
 import { simulationFailed } from "./sim.mjs";
 
 const require = createRequire(import.meta.url);
@@ -134,8 +134,18 @@ check("current live stays out of videos", kept.length === 1 && kept[0].videoId =
 check("past stream keeps its title", pastStream([scheduled, stream], null, soon, now)?.title === "Past stream");
 check("upcoming is not a past stream", pastStream([scheduled], null, soon, now) === null);
 const moonEnd = Date.parse("2026-11-30T06:42:05Z");
-check("ended broadcast is not live", !stillLive({ isLiveNow: true, end: "2026-11-30T06:42:05Z" }, moonEnd + 60000));
+check("an ended broadcast is not live", !stillLive({ isLiveNow: true, end: "2026-11-30T06:42:05Z" }, moonEnd + 60000));
 check("broadcast without an end is live", stillLive({ isLiveNow: true, end: null }, moonEnd));
+const androidLive = readPlayer({
+  videoDetails: { videoId: "XYZXbvBIdQo", isLive: true, isLiveContent: true, viewCount: "20" },
+  playabilityStatus: { status: "OK" },
+});
+check("a bare live flag counts as on air", androidLive.isLiveNow === true && stillLive(androidLive, Date.parse("2026-12-01T01:00:00Z")));
+const endedVod = readPlayer({
+  videoDetails: { videoId: "jgcQcV3DbFM", isLive: false, isLiveContent: true },
+  microformat: { playerMicroformatRenderer: { liveBroadcastDetails: { isLiveNow: false, startTimestamp: "2026-11-30T19:32:17Z", endTimestamp: "2026-11-30T20:16:42Z" } } },
+});
+check("a finished stream is not read as live", endedVod.isLiveNow === false && !stillLive(endedVod, Date.parse("2026-12-01T01:00:00Z")));
 const hour = 60 * 60 * 1000;
 const clock = Date.parse("2026-11-30T21:00:00Z");
 const rhmax = {

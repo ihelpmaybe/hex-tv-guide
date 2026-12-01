@@ -373,26 +373,48 @@ function pastStream(streams, live, upcoming, now) {
   return null;
 }
 
-async function youtubePlayer(videoId) {
-  const res = await fetch("https://www.youtube.com/youtubei/v1/player?prettyPrint=false", {
+function readPlayer(json) {
+  if (!json || typeof json !== "object") return null;
+  const details = json.microformat?.playerMicroformatRenderer?.liveBroadcastDetails || null;
+  const video = json.videoDetails || {};
+  if (!video.videoId && !details) return null;
+  return {
+    isLiveNow: details?.isLiveNow === true || video.isLive === true,
+    start: details?.startTimestamp || null,
+    end: details?.endTimestamp || null,
+    views: video.viewCount || "",
+    isLiveContent: video.isLiveContent === true || video.isLive === true,
+  };
+}
+
+async function postPlayer(videoId, clientName, clientVersion, key) {
+  const url = "https://www.youtube.com/youtubei/v1/player?prettyPrint=false" + (key ? "&key=" + key : "");
+  const res = await fetch(url, {
     method: "POST",
-    headers: { "Content-Type": "application/json", "User-Agent": "Mozilla/5.0" },
+    headers: {
+      "Content-Type": "application/json",
+      "User-Agent": clientName === "ANDROID" ? "com.google.android.youtube/" + clientVersion : "Mozilla/5.0",
+    },
     body: JSON.stringify({
-      context: { client: { clientName: "WEB", clientVersion: "2.20241120.01.00", hl: "en" } },
+      context: { client: { clientName, clientVersion, hl: "en", gl: "US" } },
       videoId,
     }),
   });
   if (!res.ok) return null;
-  const json = await res.json();
-  const micro = json?.microformat?.playerMicroformatRenderer;
-  const details = micro?.liveBroadcastDetails || null;
-  return {
-    isLiveNow: details?.isLiveNow === true,
-    start: details?.startTimestamp || null,
-    end: details?.endTimestamp || null,
-    views: json?.videoDetails?.viewCount || "",
-    isLiveContent: json?.videoDetails?.isLiveContent === true,
-  };
+  return res.json();
+}
+
+async function youtubePlayer(videoId) {
+  const web = readPlayer(await postPlayer(videoId, "WEB", "2.20251130.01.00", ""));
+  if (web && (web.isLiveNow || web.start || web.end)) return web;
+  const android = readPlayer(await postPlayer(
+    videoId,
+    "ANDROID",
+    "20.10.38",
+    "AIzaSyA8eiZmM1FaDVjRy-df2KTyQ_vz_yYM39w"
+  ));
+  if (android?.isLiveNow) return { ...web, ...android, isLiveNow: true, isLiveContent: true };
+  return web || android;
 }
 
 async function pullYoutube(ch) {
@@ -608,4 +630,4 @@ if (invokedDirectly) {
   });
 }
 
-export { videoPicks, pastStream, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, sameBoard };
+export { videoPicks, pastStream, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, sameBoard };

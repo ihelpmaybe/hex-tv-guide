@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T08:32:01.926Z",
+  "updated": "2026-12-01T10:15:12.703Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -64,6 +64,14 @@
   ],
   "videos": [
     {
+      "name": "Coexistence Steven",
+      "title": "002 Biomimetic Architecture (Atropa Dev's Videos Translated)",
+      "href": "https://www.youtube.com/watch?v=u-efsq5Yok4",
+      "thumb": "https://i2.ytimg.com/vi/u-efsq5Yok4/hqdefault.jpg",
+      "published": "2026-12-01T10:00:18+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "☠️ Why I've Got A Bad Feeling",
       "href": "https://www.youtube.com/watch?v=0rRjP8GTjO8",
@@ -85,14 +93,6 @@
       "href": "https://www.youtube.com/watch?v=DDgQ4sAKt8Q",
       "thumb": "https://i1.ytimg.com/vi/DDgQ4sAKt8Q/hqdefault.jpg",
       "published": "2026-12-01T01:00:07+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "AI, Consciousness, and the Infinite Feedback Loop #shorts",
-      "href": "https://www.youtube.com/watch?v=84O9jR0ngBI",
-      "thumb": "https://i1.ytimg.com/vi/84O9jR0ngBI/hqdefault.jpg",
-      "published": "2026-11-30T21:12:41+00:00",
       "platform": "youtube"
     },
     {

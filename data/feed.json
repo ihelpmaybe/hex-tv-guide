@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:56:45.044Z",
+  "updated": "2026-12-02T14:07:05.686Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -72,19 +72,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "🔻 How He Lost -$40 MILLION",
+      "href": "https://www.youtube.com/watch?v=ZldB-xn52pY",
+      "thumb": "https://i3.ytimg.com/vi/ZldB-xn52pY/hqdefault.jpg",
+      "published": "2026-12-02T14:00:09+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "will quantum computers destroy crypto?",
       "href": "https://www.youtube.com/watch?v=VKQ6dWe2hOA",
       "thumb": "https://i3.ytimg.com/vi/VKQ6dWe2hOA/hqdefault.jpg",
       "published": "2026-12-02T12:17:29+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "I Finally Found Out What's Wrong",
-      "href": "https://www.youtube.com/watch?v=654Z65eJY9Y",
-      "thumb": "https://i3.ytimg.com/vi/654Z65eJY9Y/hqdefault.jpg",
-      "published": "2026-12-02T11:00:25+00:00",
       "platform": "youtube"
     },
     {
@@ -122,6 +122,14 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/NFoFgR6W9r4/hqdefault.jpg",
+      "latest": "2026-12-02T14:06:23+00:00",
+      "title": "Legendary investor Warren Buffett has passed away at 96",
+      "platform": "youtube"
+    },
+    {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
@@ -151,14 +159,6 @@
       "thumb": "https://i1.ytimg.com/vi/XYLxWY3RwM8/hqdefault.jpg",
       "latest": "2026-12-02T01:06:28+00:00",
       "title": "quantum is going to break crypto again 🙄 Live AMA Bitcoin PulseChain HEX Ethereum",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/NFoFgR6W9r4/hqdefault.jpg",
-      "latest": "2026-12-02T00:15:09+00:00",
-      "title": "Legendary investor Warren Buffett has passed away at 96",
       "platform": "youtube"
     },
     {

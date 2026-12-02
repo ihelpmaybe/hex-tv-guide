@@ -1,0 +1,325 @@
+const FIRST_OFFLINE = 8;
+const FEED_MS = 60 * 1000;
+const COUNT_URL = "https://script.google.com/macros/s/AKfycbwSS6alY-CPq0jURZY6ktjB2PLqn9rfG3qwEbwdtU8GX1Ld5nk1FXBhZ2-JltZvA0KKJQ/exec";
+let offlineOpen = false;
+const QUOTES = [
+  { label: "$PLS", tone: "pls", pair: "0xE56043671df55dE5CDf8459710433C10324DE0aE" },
+  { label: "$HEX", tone: "hex", pair: "0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65" },
+  { label: "$PLSX", tone: "plsx", pair: "0x1b45b9148791d3a104184Cd5DFE5CE57193a3ee9" },
+  { label: "$PRVX", tone: "prvx", pair: "0x7f681a5aD615238357bA148C281E2EAEfd2dE55A" },
+];
+
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text != null) node.textContent = text;
+  return node;
+}
+
+function ago(iso, now = Date.now()) {
+  if (!iso) return "offline";
+  const ms = now - new Date(iso).getTime();
+  if (!Number.isFinite(ms) || ms < 0) return "offline";
+  const min = Math.floor(ms / 60000);
+  if (min < 1) return "1 min ago";
+  if (min < 60) return min + " min ago";
+  const hrs = Math.floor(min / 60);
+  if (hrs < 48) return hrs === 1 ? "1 hr ago" : hrs + " hrs ago";
+  const days = Math.floor(hrs / 24);
+  if (days < 60) return days === 1 ? "1d ago" : days + "d ago";
+  const months = Math.floor(days / 30);
+  if (months < 24) return months === 1 ? "1mo ago" : months + "mo ago";
+  const years = Math.floor(days / 365);
+  return years === 1 ? "1y ago" : years + "y ago";
+}
+
+function ahead(iso, now = Date.now()) {
+  const start = new Date(iso).getTime();
+  if (!Number.isFinite(start)) return "";
+  const min = Math.round((start - now) / 60000);
+  if (min <= 0) return "now";
+  if (min < 60) return min + " min";
+  if (min < 24 * 60) {
+    const hrs = Math.floor(min / 60);
+    const rem = min % 60;
+    const hourLabel = hrs === 1 ? "1 hr" : hrs + " hrs";
+    return rem === 0 ? hourLabel : hourLabel + " " + rem + " min";
+  }
+  return new Date(start).toLocaleString(undefined, {
+    weekday: "short",
+    month: "short",
+    day: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+  });
+}
+
+function count(n) {
+  const x = Number(n);
+  if (!Number.isFinite(x)) return "";
+  return x.toLocaleString();
+}
+
+function quoteMoney(n) {
+  const x = Number(n);
+  if (!Number.isFinite(x)) return "";
+  if (x >= 1) return x.toLocaleString(undefined, { maximumFractionDigits: 2 });
+  if (x >= 0.01) return x.toFixed(4);
+  if (x >= 0.0001) return x.toFixed(6);
+  return x.toFixed(8);
+}
+
+function money(n) {
+  const x = Number(n);
+  if (!Number.isFinite(x)) return "";
+  if (x >= 1) return x.toLocaleString(undefined, { maximumFractionDigits: 2 });
+  if (x >= 0.01) return x.toFixed(4);
+  return x.toFixed(6);
+}
+
+function card(item, kind) {
+  const a = el("a", "row " + (item.platform || "youtube") + (kind === "upcoming" ? " upcoming" : "") + (kind === "live" ? " live" : ""));
+  a.href = item.href;
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+  const info = el("span", "info");
+  info.append(el("span", "name", item.name));
+  if (item.title) info.append(el("span", "title", item.title));
+  if (item.thumb) {
+    const img = el("img", "icon");
+    img.width = 70;
+    img.height = 70;
+    img.alt = "";
+    img.loading = "lazy";
+    img.src = item.thumb;
+    a.append(img, info);
+  } else {
+    a.append(el("span", "icon ph", (item.name || "?").slice(0, 1).toUpperCase()), info);
+  }
+  let meta = "";
+  if (kind === "live") meta = count(item.viewers);
+  else if (kind === "offline" && item.latest) meta = ago(item.latest);
+  else if (kind === "upcoming") meta = ahead(item.start);
+  if (meta) a.append(el("span", "meta", meta));
+  return a;
+}
+
+function fill(id, rows, kind) {
+  const box = document.getElementById(id);
+  box.replaceChildren(...rows.map((row) => card(row, kind)));
+  const note = box.previousElementSibling;
+  if (note && note.classList.contains("note")) note.hidden = rows.length > 0;
+}
+
+function paintTicker(feed) {
+  const bar = document.getElementById("ticker");
+  const track = document.getElementById("ticker-track");
+  if (!bar || !track) return;
+  const items = (feed.offline || [])
+    .filter((row) => row.platform !== "twitch")
+    .map((row) => ({ mark: "", row }));
+  if (!items.length) {
+    bar.hidden = true;
+    track.replaceChildren();
+    return;
+  }
+  bar.hidden = false;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const shown = reduce ? items : items.concat(items);
+  track.replaceChildren(...shown.map((item, index) => {
+    const link = el("a", "tick");
+    link.href = item.row.href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    if (item.mark) link.append(el("b", "", item.mark));
+    const text = item.row.title ? item.row.name + " — " + item.row.title : item.row.name;
+    link.append(document.createTextNode((item.mark ? " " : "") + text));
+    if (index >= items.length) link.setAttribute("aria-hidden", "true");
+    return link;
+  }));
+  track.style.animationDuration = Math.max(28, items.length * 6) + "s";
+}
+
+function splitBoard(feed, now) {
+  const onAirMs = 12 * 60 * 60 * 1000;
+  const live = [...(feed.live || [])];
+  const seen = new Set(live.map((row) => row.href));
+  const upcoming = [];
+  for (const item of feed.upcoming || []) {
+    const start = new Date(item.start).getTime();
+    const due = Number.isFinite(start) && start <= now && now - start <= onAirMs;
+    if (due && !seen.has(item.href)) {
+      live.push(item);
+      seen.add(item.href);
+    } else if (!Number.isFinite(start) || start > now) upcoming.push(item);
+  }
+  const onAirChannels = new Set(live.map((row) => row.channel).filter(Boolean));
+  const onAirNames = new Set(live.filter((row) => row.platform !== "twitch" && !row.channel).map((row) => row.name));
+  const offline = (feed.offline || []).filter((row) => {
+    if (row.platform === "twitch") return true;
+    if (row.href && onAirChannels.has(row.href)) return false;
+    return !onAirNames.has(row.name);
+  });
+  return { live, upcoming, offline };
+}
+
+function render(feed) {
+  const board = splitBoard(feed, Date.now());
+  const live = board.live;
+  const upcoming = board.upcoming;
+  const videos = feed.videos || [];
+  const offlineAll = board.offline;
+  const twitchOff = offlineAll.filter((row) => row.platform === "twitch");
+  const offline = offlineAll.filter((row) => row.platform !== "twitch");
+
+  fill("featured", feed.featured || [], "featured");
+  fill("spaces", feed.spaces || [], "space");
+  fill("live", live, "live");
+  const twitchLive = live.filter((row) => row.platform === "twitch");
+  const twitchBox = document.getElementById("twitch");
+  twitchBox.replaceChildren(
+    ...twitchLive.map((row) => card(row, "live")),
+    ...twitchOff.map((row) => card(row, "offline")),
+  );
+  const twitchNote = twitchBox.previousElementSibling;
+  if (twitchNote && twitchNote.classList.contains("note")) twitchNote.hidden = twitchLive.length + twitchOff.length > 0;
+  fill("upcoming", upcoming, "upcoming");
+  fill("videos", videos, "video");
+
+  const chats = document.getElementById("community-grid");
+  if (chats) chats.replaceChildren(...(feed.telegram || []).map((row) => card(row, "offline")));
+  fill("tiktok", feed.tiktok || [], "offline");
+  fill("x", feed.x || [], "offline");
+
+  const box = document.getElementById("offline");
+  const more = document.getElementById("show-more");
+  const less = document.getElementById("show-less");
+  function paint() {
+    const slice = offlineOpen ? offline : offline.slice(0, FIRST_OFFLINE);
+    box.replaceChildren(...slice.map((row) => card(row, "offline")));
+    const note = box.previousElementSibling;
+    if (note && note.classList.contains("note")) note.hidden = offline.length > 0;
+    more.hidden = offlineOpen || offline.length <= FIRST_OFFLINE;
+    less.hidden = !offlineOpen;
+  }
+  more.onclick = () => {
+    offlineOpen = true;
+    paint();
+  };
+  less.onclick = () => {
+    offlineOpen = false;
+    paint();
+    document.getElementById("offline-section").scrollIntoView();
+  };
+  paint();
+
+  const when = feed.updated ? new Date(feed.updated).toLocaleString() : "unknown";
+  const status = [
+    "Community livestreams.",
+    "Updated " + when,
+    (feed.youtube || 0) + " YouTube",
+    feed.twitch ? feed.twitch + " Twitch" : "",
+    videos.length ? "videos from the last " + (feed.videoDays || 14) + " days" : "no uploads in that window",
+    feed.missed ? feed.missed + " feeds missed" : "",
+  ].filter(Boolean).join(" · ");
+  paintStatus(status);
+  paintTicker({ offline: board.offline });
+  if (live.length) document.title = "HEX TV Guide · " + live.length + " live";
+  else if (document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide";
+}
+
+function paintStatus(text) {
+  const track = document.getElementById("status-track");
+  if (!track) return;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const copies = reduce ? 1 : 4;
+  const half = [];
+  for (let i = 0; i < copies; i++) {
+    const node = el("span", "tick", text);
+    if (i > 0) node.setAttribute("aria-hidden", "true");
+    half.push(node);
+  }
+  const rest = reduce ? [] : half.map((node) => {
+    const copy = node.cloneNode(true);
+    copy.setAttribute("aria-hidden", "true");
+    return copy;
+  });
+  track.replaceChildren(...half, ...rest);
+}
+
+function quoteLink(row, hidden) {
+  const link = el("a", "tick");
+  link.href = row.url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.append(el("b", "sym " + row.tone, row.label));
+  link.append(document.createTextNode(" $" + quoteMoney(row.usd)));
+  if (hidden) link.setAttribute("aria-hidden", "true");
+  return link;
+}
+
+function paintPrices(rows) {
+  const track = document.getElementById("price-track");
+  if (!track || !rows.length) return;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const half = [];
+  const copies = reduce ? 1 : 4;
+  for (let i = 0; i < copies; i++) {
+    for (const row of rows) half.push(quoteLink(row, i > 0));
+  }
+  const rest = reduce ? [] : half.map((node) => {
+    const copy = node.cloneNode(true);
+    copy.setAttribute("aria-hidden", "true");
+    return copy;
+  });
+  track.replaceChildren(...half, ...rest);
+}
+
+async function loadPrices() {
+  try {
+    const rows = (await Promise.all(QUOTES.map(async (quote) => {
+      const res = await fetch("https://api.dexscreener.com/latest/dex/pairs/pulsechain/" + quote.pair);
+      if (!res.ok) return null;
+      const json = await res.json();
+      const pair = json?.pair ?? json?.pairs?.[0];
+      if (!pair?.priceUsd) return null;
+      return { label: quote.label, tone: quote.tone, usd: pair.priceUsd, url: pair.url || "https://dexscreener.com/pulsechain/" + quote.pair };
+    }))).filter(Boolean);
+    paintPrices(rows);
+    const hex = rows.find((row) => row.label === "$HEX");
+    if (hex && !document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide $" + quoteMoney(hex.usd);
+  } catch {
+    /* prices are extra; the guide still stands */
+  }
+}
+
+async function loadFeed() {
+  const res = await fetch("data/feed.json?ts=" + Date.now(), { cache: "no-store" });
+  if (!res.ok) return;
+  render(await res.json());
+}
+
+function countVisit() {
+  try {
+    if (sessionStorage.getItem("hex-tv-visit")) return;
+    sessionStorage.setItem("hex-tv-visit", "1");
+  } catch {
+    return;
+  }
+  const hit = new Image();
+  hit.referrerPolicy = "no-referrer";
+  hit.src = COUNT_URL + "?ts=" + Date.now();
+}
+
+countVisit();
+loadPrices();
+try {
+  if (window.HEX_TV) render(window.HEX_TV);
+  else paintStatus("Community livestreams. · Couldn't read the list.");
+} catch {
+  paintStatus("Community livestreams. · Couldn't read the list.");
+}
+loadFeed().catch(() => {});
+setInterval(() => {
+  loadFeed().catch(() => {});
+}, FEED_MS);

@@ -1,0 +1,649 @@
+// Rebuild data/feed.js from the public Google Sheet.
+// YouTube tab: YouTube links, plus a Twitch link if that column is filled in.
+// Twitch, Telegram, TikTok, X, and Featured tabs only count their own links.
+import fs from "fs";
+import path from "path";
+import { createRequire } from "module";
+import { fileURLToPath } from "url";
+
+const require = createRequire(import.meta.url);
+const { feedFromTabs } = require("./js/sheet.js");
+const SHEET_ID = "1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY";
+
+const root = path.dirname(fileURLToPath(import.meta.url));
+const outDir = path.join(root, "data");
+const VIDEO_DAYS = 14;
+const VIDEO_CAP = 24;
+const LIVE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
+const UPCOMING_MS = 14 * 24 * 60 * 60 * 1000;
+const ON_AIR_MS = 12 * 60 * 60 * 1000;
+const RECALL_MS = 30 * 60 * 1000;
+const POOL = 6;
+
+const TABS = [
+  ["YouTube", ["youtube", "twitch"]],
+  ["Twitch", ["twitch"]],
+  ["Telegram", ["telegram"]],
+  ["TikTok", ["tiktok"]],
+  ["X", ["x"]],
+  ["Featured", ["featured"]],
+  ["Spaces", ["space"]],
+];
+
+function parseGviz(text, name) {
+  const start = text.indexOf("{");
+  const end = text.lastIndexOf("}");
+  if (start < 0 || end < start) throw new Error(name + " sheet");
+  const parsed = JSON.parse(text.slice(start, end + 1));
+  if (!parsed || parsed.status !== "ok") throw new Error(name + " sheet");
+  return parsed;
+}
+
+async function loadSheetChannels() {
+  const responses = [];
+  for (const [name] of TABS) {
+    const url =
+      "https://docs.google.com/spreadsheets/d/" +
+      SHEET_ID +
+      "/gviz/tq?tqx=out:json&sheet=" +
+      encodeURIComponent(name);
+    const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
+    if (!res.ok) throw new Error(name + " " + res.status);
+    responses.push(parseGviz(await res.text(), name));
+  }
+  const feed = feedFromTabs(responses, Date.now(), TABS.map((tab) => tab[1]));
+  const youtube = [];
+  const twitch = [];
+  const telegram = [];
+  const tiktok = [];
+  const x = [];
+  const featured = [];
+  const spaces = [];
+  const seen = new Set();
+  for (const item of [...(feed.spaces || []), ...(feed.featured || []), ...(feed.telegram || []), ...(feed.tiktok || []), ...(feed.x || []), ...feed.offline, ...feed.live, ...feed.upcoming]) {
+    const key = item.platform + ":" + item.href;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    if (item.platform === "youtube") {
+      const match = String(item.href).match(/\/channel\/(UC[\w-]{20,})/);
+      youtube.push({ id: match ? match[1] : "", name: item.name, href: item.href, limit: 1 });
+    } else if (item.platform === "twitch") {
+      const match = String(item.href).match(/twitch\.tv\/([A-Za-z0-9_]+)/i);
+      if (!match) continue;
+      twitch.push({ login: match[1].toLowerCase(), name: item.name, href: item.href });
+    } else if (item.platform === "telegram") {
+      telegram.push({ name: item.name, href: item.href });
+    } else if (item.platform === "tiktok") {
+      tiktok.push({ name: item.name, href: item.href });
+    } else if (item.platform === "x") {
+      x.push({ name: item.name, href: item.href });
+    } else if (item.platform === "featured") {
+      featured.push({ name: item.name, href: item.href });
+    } else if (item.platform === "space") {
+      spaces.push({ name: item.name, href: item.href });
+    }
+  }
+  return { youtube, twitch, telegram, tiktok, x, featured, spaces };
+}
+
+function decode(s) {
+  return String(s || "")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)));
+}
+
+function channelTitle(xml) {
+  const head = xml.split("<entry>")[0];
+  const m = head.match(/<title>([^<]+)<\/title>/);
+  return m ? decode(m[1].trim()) : "";
+}
+
+function entries(xml) {
+  const out = [];
+  const re = /<entry>([\s\S]*?)<\/entry>/g;
+  let m;
+  while ((m = re.exec(xml))) {
+    const b = m[1];
+    const grab = (tag) => {
+      const mm = b.match(new RegExp(`<${tag}[^>]*>([^<]*)`));
+      return mm ? decode(mm[1].trim()) : "";
+    };
+    const thumb = b.match(/<media:thumbnail url="([^"]+)"/);
+    const videoId = grab("yt:videoId");
+    if (!videoId) continue;
+    out.push({
+      videoId,
+      title: grab("title") || grab("media:title"),
+      published: grab("published"),
+      thumb: thumb ? thumb[1] : `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
+      href: `https://www.youtube.com/watch?v=${videoId}`,
+    });
+  }
+  return out;
+}
+
+async function mapPool(items, n, fn) {
+  const ret = new Array(items.length);
+  let i = 0;
+  async function worker() {
+    while (i < items.length) {
+      const idx = i++;
+      try {
+        ret[idx] = await fn(items[idx]);
+      } catch (err) {
+        const base = items[idx] && typeof items[idx] === "object" ? items[idx] : {};
+        ret[idx] = {
+          ...base,
+          videos: null,
+          error: String(err && err.message ? err.message : err),
+        };
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(n, items.length) }, worker));
+  return ret;
+}
+
+async function youtubeRss(url) {
+  const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
+  if (res.status === 404) return { title: "", videos: [] };
+  if (!res.ok) throw new Error(`rss ${res.status}`);
+  const xml = await res.text();
+  return { title: channelTitle(xml), videos: entries(xml) };
+}
+
+function videoPicks(videos, streamIds, live, upcoming, cutoff, limit, now = Date.now()) {
+  const blocked = streamIds instanceof Set ? streamIds : new Set(streamIds || []);
+  const out = [];
+  for (const video of videos || []) {
+    if (blocked.has(video.videoId)) continue;
+    if (live && live.href === video.href) continue;
+    if (upcoming && upcoming.href === video.href) continue;
+    const t = new Date(video.published).getTime();
+    if (!Number.isFinite(t) || t < cutoff || t > now) continue;
+    out.push(video);
+    if (out.length >= limit) break;
+  }
+  return out;
+}
+
+function broadcastState(state, now) {
+  if (!state) return "offline";
+  const startMs = state.start ? new Date(state.start).getTime() : NaN;
+  const endMs = state.end ? new Date(state.end).getTime() : NaN;
+  if (Number.isFinite(endMs) && endMs <= now) return "offline";
+  if (state.isLiveNow) return "live";
+  const started = state.isLiveContent && Number.isFinite(startMs) && startMs <= now && now - startMs <= ON_AIR_MS;
+  if (started) return "live";
+  const endOk = !Number.isFinite(endMs) || endMs > startMs;
+  if (state.isLiveContent && Number.isFinite(startMs) && startMs > now && startMs - now < UPCOMING_MS && endOk) return "upcoming";
+  return "offline";
+}
+
+function stillLive(state, now) {
+  return broadcastState(state, now) === "live";
+}
+
+function sameBoard(a, b) {
+  const body = (feed) => {
+    if (!feed) return "";
+    const copy = { ...feed };
+    delete copy.updated;
+    return JSON.stringify(copy);
+  };
+  return body(a) === body(b);
+}
+
+function watchList(videos, streams, now) {
+  const recent = (videos || []).filter((video) => {
+    const age = now - new Date(video.published).getTime();
+    return Number.isFinite(age) && age >= 0 && age < LIVE_WINDOW_MS;
+  }).slice(0, 4);
+  const seen = new Set(recent.map((video) => video.videoId));
+  for (const stream of streams || []) {
+    if (!stream || seen.has(stream.videoId)) continue;
+    const age = now - new Date(stream.published).getTime();
+    if (Number.isFinite(age) && age < UPCOMING_MS && age > -UPCOMING_MS) {
+      recent.push(stream);
+      seen.add(stream.videoId);
+    }
+  }
+  return recent;
+}
+
+function chooseBroadcasts(name, items, now, channel) {
+  let live = null;
+  let liveRank = -1;
+  let liveOrder = -Infinity;
+  let upcoming = null;
+  let upcomingStart = Infinity;
+  const caught = [];
+  for (const item of items || []) {
+    const state = item?.state;
+    const video = item?.video;
+    if (!state || !video) continue;
+    if (state.isLiveContent) caught.push(video);
+    const kind = broadcastState(state, now);
+    if (kind === "live") {
+      const startMs = new Date(state.start).getTime();
+      const startedAlready = Number.isFinite(startMs) && startMs <= now;
+      const rank = (startedAlready ? 2 : 0) + (state.isLiveNow ? 1 : 0);
+      const order = startedAlready ? (Number.isFinite(startMs) ? startMs : 0) : (Number.isFinite(startMs) ? -startMs : 0);
+      if (rank > liveRank || (rank === liveRank && order >= liveOrder)) {
+        live = {
+          name,
+          title: video.title,
+          href: video.href,
+          thumb: video.thumb,
+          viewers: state.views,
+          platform: "youtube",
+        };
+        if (channel) live.channel = channel;
+        liveRank = rank;
+        liveOrder = order;
+      }
+    } else if (kind === "upcoming") {
+      const startMs = new Date(state.start).getTime();
+      if (Number.isFinite(startMs) && startMs < upcomingStart) {
+        upcoming = {
+          name,
+          title: video.title,
+          href: video.href,
+          thumb: video.thumb,
+          start: state.start,
+          platform: "youtube",
+        };
+        if (channel) upcoming.channel = channel;
+        upcomingStart = startMs;
+      }
+    }
+  }
+  return { live, upcoming, caught };
+}
+
+function channelHref(row) {
+  return row?.href || (row?.id ? `https://www.youtube.com/channel/${row.id}/live` : "https://www.youtube.com");
+}
+
+function offlineCard(row, now) {
+  if (!row || row.error || !row.videos) {
+    return {
+      missed: true,
+      card: {
+        name: row?.name || "YouTube",
+        href: channelHref(row),
+        thumb: "",
+        latest: null,
+        platform: "youtube",
+      },
+    };
+  }
+  if (row.live) return { missed: false, card: null };
+  const newest = row.videos[0];
+  const ended = pastStream(row.streams, row.live, row.upcoming, now);
+  if (!row.upcoming) {
+    const source = ended || newest;
+    return {
+      missed: false,
+      card: {
+        name: row.name,
+        href: channelHref(row),
+        thumb: ended?.thumb || newest?.thumb || "",
+        latest: shownTime(source),
+        title: ended?.title || "",
+        platform: "youtube",
+      },
+    };
+  }
+  if (ended) {
+    return {
+      missed: false,
+      card: {
+        name: row.name,
+        href: channelHref(row),
+        thumb: ended.thumb || "",
+        latest: shownTime(ended),
+        title: ended.title || "",
+        platform: "youtube",
+      },
+    };
+  }
+  return { missed: false, card: null };
+}
+
+function recall(row, previous, now) {
+  if (!row?.error || !previous) return row;
+  const age = now - new Date(previous.updated).getTime();
+  if (!Number.isFinite(age) || age < 0 || age > RECALL_MS) return row;
+  const platform = row.platform || (row.login ? "twitch" : "youtube");
+  const named = (item) => {
+    if (!item || item.platform !== platform) return false;
+    if (item.channel && row.href) return item.channel === row.href;
+    return item.name === row.name;
+  };
+  const live = (previous.live || []).find(named) || null;
+  const upcoming = platform === "youtube" ? (previous.upcoming || []).find(named) || null : null;
+  const offline = (previous.offline || []).find((item) => {
+    if (!item || item.platform !== platform) return false;
+    if (row.login && item.href === "https://twitch.tv/" + row.login) return true;
+    if (row.href && item.href) return item.href === row.href;
+    return !row.href && item.name === row.name;
+  }) || null;
+  if (!live && !upcoming && !offline) return row;
+  if (platform === "twitch") {
+    return {
+      ...row,
+      error: null,
+      live,
+      latest: offline?.latest || null,
+      latestTitle: offline?.title || "",
+      thumb: offline?.thumb || live?.thumb || row.thumb || "",
+    };
+  }
+  const title = offline?.title || live?.title || upcoming?.title || "";
+  const thumb = offline?.thumb || live?.thumb || upcoming?.thumb || "";
+  const published = offline?.latest || null;
+  return {
+    ...row,
+    error: null,
+    videos: [{
+      videoId: "",
+      title,
+      thumb,
+      href: live?.href || upcoming?.href || row.href,
+      published: published || new Date(now).toISOString(),
+    }],
+    streams: published ? [{ videoId: "kept", title, thumb, href: row.href, published }] : [],
+    live,
+    upcoming,
+  };
+}
+
+function shownTime(video) {
+  if (!video) return null;
+  const aired = video.aired ? new Date(video.aired).getTime() : NaN;
+  const published = video.published ? new Date(video.published).getTime() : NaN;
+  if (Number.isFinite(aired) && (!Number.isFinite(published) || aired >= published)) return video.aired;
+  return video.published || null;
+}
+
+function pastStream(streams, live, upcoming, now) {
+  for (const stream of streams || []) {
+    if (live && live.href === stream.href) continue;
+    if (upcoming && upcoming.href === stream.href) continue;
+    const t = new Date(stream.published).getTime();
+    if (Number.isFinite(t) && t <= now) return stream;
+  }
+  return null;
+}
+
+function readPlayer(json) {
+  if (!json || typeof json !== "object") return null;
+  const details = json.microformat?.playerMicroformatRenderer?.liveBroadcastDetails || null;
+  const video = json.videoDetails || {};
+  if (!video.videoId && !details) return null;
+  return {
+    isLiveNow: details?.isLiveNow === true || video.isLive === true,
+    start: details?.startTimestamp || null,
+    end: details?.endTimestamp || null,
+    views: video.viewCount || "",
+    isLiveContent: video.isLiveContent === true || video.isLive === true,
+  };
+}
+
+async function postPlayer(videoId, clientName, clientVersion, key) {
+  const url = "https://www.youtube.com/youtubei/v1/player?prettyPrint=false" + (key ? "&key=" + key : "");
+  const res = await fetch(url, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "User-Agent": clientName === "ANDROID" ? "com.google.android.youtube/" + clientVersion : "Mozilla/5.0",
+    },
+    body: JSON.stringify({
+      context: { client: { clientName, clientVersion, hl: "en", gl: "US" } },
+      videoId,
+    }),
+  });
+  if (!res.ok) return null;
+  return res.json();
+}
+
+async function youtubePlayer(videoId) {
+  const web = readPlayer(await postPlayer(videoId, "WEB", "2.20251130.01.00", ""));
+  if (web && (web.isLiveNow || web.start || web.end)) return web;
+  const android = readPlayer(await postPlayer(
+    videoId,
+    "ANDROID",
+    "20.10.38",
+    "AIzaSyA8eiZmM1FaDVjRy-df2KTyQ_vz_yYM39w"
+  ));
+  if (android?.isLiveNow) return { ...web, ...android, isLiveNow: true, isLiveContent: true };
+  return web || android;
+}
+
+async function pullYoutube(ch) {
+  if (!ch.id) return { ...ch, videos: [], streams: [], live: null, upcoming: null, error: null };
+  const [feed, liveFeed] = await Promise.all([
+    youtubeRss(`https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(ch.id)}`),
+    youtubeRss(`https://www.youtube.com/feeds/videos.xml?playlist_id=${encodeURIComponent("UULV" + ch.id.slice(2))}`),
+  ]);
+  const videos = feed.videos;
+  const streams = liveFeed.videos;
+  const name = /^UC[\w-]{10,}$/.test(ch.name) && feed.title ? feed.title : ch.name;
+  const now = Date.now();
+  const items = [];
+  for (const video of watchList(videos, streams, now)) {
+    const state = await youtubePlayer(video.videoId);
+    if (state) items.push({ video, state });
+  }
+  const chosen = chooseBroadcasts(name, items, now, ch.href || "");
+  const aired = new Map();
+  for (const item of items) {
+    const endMs = item.state?.end ? new Date(item.state.end).getTime() : NaN;
+    const startMs = item.state?.start ? new Date(item.state.start).getTime() : NaN;
+    if (Number.isFinite(endMs) && endMs <= now) aired.set(item.video.videoId, item.state.end);
+    else if (item.state?.isLiveContent && Number.isFinite(startMs) && startMs <= now) aired.set(item.video.videoId, item.state.start);
+  }
+  const stamp = (video) => (video && aired.has(video.videoId) ? { ...video, aired: aired.get(video.videoId) } : video);
+  const merged = streams.map(stamp);
+  for (const video of chosen.caught) {
+    if (!merged.some((item) => item.videoId === video.videoId)) merged.push(stamp(video));
+  }
+  return { ...ch, name, videos: videos.map(stamp), streams: merged, live: chosen.live, upcoming: chosen.upcoming, error: null };
+}
+
+async function pullTwitch(list) {
+  if (!list.length) return [];
+  const res = await fetch("https://gql.twitch.tv/gql", {
+    method: "POST",
+    headers: {
+      "Client-ID": "kimne78kx3ncx6brgo4mv6wki5h1ko",
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(
+      list.map((t) => ({
+        query:
+          "query($login:String!){ user(login:$login){ displayName profileImageURL(width:150) stream { viewersCount title } videos(first:1) { edges { node { title publishedAt } } } } }",
+        variables: { login: t.login },
+      }))
+    ),
+  });
+  if (!res.ok) throw new Error(`twitch ${res.status}`);
+  const body = await res.json();
+  const rows = Array.isArray(body) ? body : [body];
+  return list.map((t, i) => {
+    const user = rows[i]?.data?.user || null;
+    const vod = user?.videos?.edges?.[0]?.node || null;
+    const stream = user?.stream || null;
+    return {
+      ...t,
+      name: t.name || user?.displayName || t.login,
+      thumb: user?.profileImageURL || "",
+      gone: !user,
+      live: stream
+        ? {
+            name: t.name || user.displayName || t.login,
+            title: stream.title || "",
+            href: `https://twitch.tv/${t.login}`,
+            thumb: user.profileImageURL || "",
+            viewers: stream.viewersCount,
+            platform: "twitch",
+          }
+        : null,
+      latest: vod?.publishedAt || null,
+      latestTitle: vod?.title || "",
+    };
+  });
+}
+
+function byTimeDesc(a, b) {
+  return new Date(b || 0).getTime() - new Date(a || 0).getTime();
+}
+
+async function main() {
+  const { youtube, twitch, telegram, tiktok, x, featured, spaces } = await loadSheetChannels();
+  console.log(`channels youtube=${youtube.length} twitch=${twitch.length} featured=${featured.length} spaces=${spaces.length} x=${x.length}`);
+
+  const [ytRows, twRows] = await Promise.all([
+    mapPool(youtube, POOL, pullYoutube),
+    pullTwitch(twitch).catch((err) => {
+      console.error("twitch batch failed", err.message);
+      return twitch.map((t) => ({ ...t, live: null, latest: null, thumb: "", error: err.message }));
+    }),
+  ]);
+
+  const live = [];
+  const upcoming = [];
+  const videos = [];
+  const offline = [];
+  const reasons = {};
+  for (const row of ytRows) {
+    if (row?.error) reasons[row.error] = (reasons[row.error] || 0) + 1;
+  }
+  if (Object.keys(reasons).length) console.log("youtube errors", reasons);
+
+  let missed = 0;
+  const now = Date.now();
+  const cutoff = now - VIDEO_DAYS * 24 * 60 * 60 * 1000;
+  let previous = null;
+  try {
+    previous = JSON.parse(fs.readFileSync(path.join(outDir, "feed.json"), "utf8"));
+  } catch {
+    /* first build */
+  }
+
+  for (const raw of ytRows) {
+    const row = recall(raw, previous, now);
+    const placed = offlineCard(row, now);
+    if (placed.missed) missed += 1;
+    if (row?.live) live.push(row.live);
+    if (row?.upcoming) upcoming.push(row.upcoming);
+    if (placed.card) offline.push(placed.card);
+    if (placed.missed) continue;
+    const streamIds = new Set((row.streams || []).map((stream) => stream.videoId));
+    for (const v of videoPicks(row.videos, streamIds, row.live, row.upcoming, cutoff, row.limit || 1)) {
+      videos.push({
+        name: row.name,
+        title: v.title,
+        href: v.href,
+        thumb: v.thumb,
+        published: v.published,
+        platform: "youtube",
+      });
+    }
+  }
+
+  for (const raw of twRows) {
+    const row = recall(raw, previous, now);
+    if (row.error) missed += 1;
+    if (row.live) live.push(row.live);
+    else {
+      offline.push({
+        name: row.name,
+        href: `https://twitch.tv/${row.login}`,
+        thumb: row.thumb || "",
+        latest: row.latest || null,
+        title: row.latestTitle || "",
+        platform: "twitch",
+      });
+    }
+  }
+
+  live.sort((a, b) => Number(b.viewers || 0) - Number(a.viewers || 0));
+  upcoming.sort((a, b) => new Date(a.start).getTime() - new Date(b.start).getTime());
+  videos.sort((a, b) => byTimeDesc(a.published, b.published));
+  offline.sort((a, b) => byTimeDesc(a.latest, b.latest));
+
+  const feed = {
+    updated: new Date().toISOString(),
+    videoDays: VIDEO_DAYS,
+    missed,
+    youtube: youtube.length,
+    twitch: twitch.length,
+    telegram: (telegram || []).map((item) => ({
+      name: item.name,
+      href: item.href,
+      platform: "community",
+      thumb:
+        item.href.toLowerCase() === "https://t.me/hexcrypto"
+          ? "assets/hextelegramlogo.webp"
+          : item.href.toLowerCase() === "https://t.me/pulsechaincom"
+            ? "assets/pulsechainlogo.webp"
+            : "",
+    })),
+    tiktok: (tiktok || []).map((item) => ({
+      name: item.name,
+      href: item.href,
+      platform: "tiktok",
+      thumb: "",
+    })),
+    x: (x || []).map((item) => ({
+      name: item.name,
+      href: item.href,
+      platform: "x",
+      thumb: "",
+    })),
+    featured: (featured || []).map((item) => ({
+      name: item.name,
+      href: item.href,
+      platform: "featured",
+      thumb: "",
+    })),
+    spaces: (spaces || []).map((item) => ({
+      name: item.name,
+      href: item.href,
+      platform: "space",
+      thumb: "",
+    })),
+    live,
+    upcoming,
+    videos: videos.slice(0, VIDEO_CAP),
+    offline,
+  };
+
+  if (previous && sameBoard(previous, feed)) {
+    console.log("unchanged");
+  } else {
+    fs.mkdirSync(outDir, { recursive: true });
+    const json = JSON.stringify(feed).replace(/</g, "\\u003c");
+    fs.writeFileSync(path.join(outDir, "feed.json"), JSON.stringify(feed, null, 2));
+    fs.writeFileSync(path.join(outDir, "feed.js"), `window.HEX_TV = ${json};\n`);
+  }
+  console.log(
+    `live=${feed.live.length} upcoming=${feed.upcoming.length} videos=${feed.videos.length} offline=${feed.offline.length} featured=${feed.featured.length} spaces=${feed.spaces.length} missed=${missed}`
+  );
+}
+
+const invokedDirectly = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (invokedDirectly) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
+
+export { videoPicks, pastStream, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, sameBoard };

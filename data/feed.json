@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:30:50.262Z",
+  "updated": "2026-12-02T13:46:19.824Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -41,35 +41,7 @@
   ],
   "featured": [],
   "live": [],
-  "upcoming": [
-    {
-      "name": "Fat Sammy",
-      "title": "Crypto's Next Big Move – Are You Backing the Wrong Coins?",
-      "href": "https://www.youtube.com/watch?v=rPh8HWpi6U4",
-      "thumb": "https://i3.ytimg.com/vi/rPh8HWpi6U4/hqdefault.jpg",
-      "start": "2026-12-02T15:10:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
-    },
-    {
-      "name": "RHMax",
-      "title": "HEX 7th Birthday LIVE Stream 🎉",
-      "href": "https://www.youtube.com/watch?v=ot8Hn5Y_h7w",
-      "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
-      "start": "2026-12-02T21:00:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
-    },
-    {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
-      "href": "https://www.youtube.com/watch?v=rceytGXfV9g",
-      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "start": "2026-12-03T20:00:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
-    }
-  ],
+  "upcoming": [],
   "videos": [
     {
       "name": "CryptoCoffee",
@@ -104,14 +76,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Chrispyman",
-      "title": "HEX T-Share Report | 7 Years of HEX - The Next Chapter | HEX Day 2557",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
-      "published": "2026-12-01T23:17:22+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "title": "JOHNNY CHAOS SAYS WAKE UP!! - HEX AND PULSECHAIN CAN DO WELL WITH OR WITHOUT RICHARD HEART!!!!!",
       "href": "https://www.youtube.com/watch?v=IcNa4dX_-Ew",
@@ -129,6 +93,22 @@
     }
   ],
   "offline": [
+    {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
+      "latest": "2026-12-02T13:36:19+00:00",
+      "title": "HEX T-Share Report | 7 Years of HEX - The Next Chapter | HEX Day 2557",
+      "platform": "youtube"
+    },
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/rPh8HWpi6U4/hqdefault.jpg",
+      "latest": "2026-12-02T12:36:37+00:00",
+      "title": "Crypto's Next Big Move – Are You Backing the Wrong Coins?",
+      "platform": "youtube"
+    },
     {
       "name": "Vibra Finance",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
@@ -170,19 +150,19 @@
       "platform": "youtube"
     },
     {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
-      "latest": "2026-12-01T23:17:22+00:00",
-      "title": "HEX T-Share Report | 7 Years of HEX - The Next Chapter | HEX Day 2557",
-      "platform": "youtube"
-    },
-    {
       "name": "LightWonder",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i1.ytimg.com/vi/0rayt7XieoY/hqdefault.jpg",
       "latest": "2026-12-01T19:07:16+00:00",
       "title": "Respect the Jooks Smh",
+      "platform": "youtube"
+    },
+    {
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
+      "latest": "2026-12-01T17:42:06+00:00",
+      "title": "HEX 7th Birthday LIVE Stream 🎉",
       "platform": "youtube"
     },
     {
@@ -194,19 +174,19 @@
       "platform": "youtube"
     },
     {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jgcQcV3DbFM/hqdefault.jpg",
-      "latest": "2026-12-01T08:24:51+00:00",
-      "title": "PulseChain is unstoppable 🚆",
-      "platform": "youtube"
-    },
-    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/XYZXbvBIdQo/hqdefault.jpg",
       "latest": "2026-12-01T01:44:24+00:00",
       "title": "Will 2027 Be Another Horrible Year?",
+      "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
+      "latest": "2026-11-30T12:48:13+00:00",
+      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
       "platform": "youtube"
     },
     {
@@ -218,27 +198,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i2.ytimg.com/vi/-F9MPenyTsU/hqdefault.jpg",
-      "latest": "2026-11-29T06:47:04+00:00",
-      "title": "Has the bear finished eating?  Crypto Update with Fat Sammy",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i3.ytimg.com/vi/FBE1Jz6HRJU/hqdefault.jpg",
       "latest": "2026-11-29T00:43:16+00:00",
       "title": "AI Music & WLFI Crypto Crash | Dialogue with Duke",
-      "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i2.ytimg.com/vi/IaqLV4QCjpk/hqdefault.jpg",
-      "latest": "2026-11-27T09:21:38+00:00",
-      "title": "What the HEX ?!? - Episode 194 the Nvidia saga",
       "platform": "youtube"
     },
     {

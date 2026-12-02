@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:18:23.425Z",
+  "updated": "2026-12-02T12:39:04.755Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -42,6 +42,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Fat Sammy",
+      "title": "Crypto's Next Big Move – Are You Backing the Wrong Coins?",
+      "href": "https://www.youtube.com/watch?v=rPh8HWpi6U4",
+      "thumb": "https://i3.ytimg.com/vi/rPh8HWpi6U4/hqdefault.jpg",
+      "start": "2026-12-02T15:10:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
+    },
     {
       "name": "RHMax",
       "title": "HEX 7th Birthday LIVE Stream 🎉",

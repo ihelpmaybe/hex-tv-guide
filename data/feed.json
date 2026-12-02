@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T04:32:36.321Z",
+  "updated": "2026-12-02T05:03:43.314Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -114,6 +114,14 @@
   ],
   "offline": [
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i4.ytimg.com/vi/cDUYhef20wc/hqdefault.jpg",
+      "latest": "2026-12-02T04:47:57+00:00",
+      "title": "ETHEREUM PRICE PREDICTIONS!!!!!! PLUS RICHARD HEART STATUS GATE KEEPING!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i1.ytimg.com/vi/XYLxWY3RwM8/hqdefault.jpg",
@@ -151,14 +159,6 @@
       "thumb": "https://i1.ytimg.com/vi/0rayt7XieoY/hqdefault.jpg",
       "latest": "2026-12-01T19:07:16+00:00",
       "title": "Respect the Jooks Smh",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i4.ytimg.com/vi/cDUYhef20wc/hqdefault.jpg",
-      "latest": "2026-12-01T15:53:20+00:00",
-      "title": "ETHEREUM PRICE PREDICTIONS!!!!!! PLUS RICHARD HEART STATUS GATE KEEPING!!!!!",
       "platform": "youtube"
     },
     {

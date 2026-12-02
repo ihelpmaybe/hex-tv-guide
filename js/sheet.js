@@ -1,5 +1,5 @@
 const SHEET_ID = "1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY";
-const TAB_NAMES = ["YouTube", "Twitch", "Telegram", "TikTok", "X", "Featured", "Spaces"];
+const TAB_NAMES = ["YouTube", "Twitch", "Telegram", "TikTok", "X", "Featured"];
 const SHEET_TZ = "America/Denver";
 
 function wallToInstant(y, monthIndex, d, h, min, s, timeZone) {
@@ -239,32 +239,6 @@ function featuredLink(raw) {
   };
 }
 
-function spaceLink(raw) {
-  let text = String(raw == null ? "" : raw).trim();
-  if (!text) return null;
-  if (!/^[a-z][a-z0-9+.-]*:/i.test(text)) {
-    const host = text.split("/")[0].replace(/^www\./i, "").replace(/^mobile\./i, "").replace(/^m\./i, "").toLowerCase();
-    if (host === "x.com" || host === "twitter.com") text = "https://" + text;
-  }
-  let url;
-  try {
-    url = new URL(text);
-  } catch {
-    return null;
-  }
-  const host = url.hostname.replace(/^www\./, "").replace(/^mobile\./, "").replace(/^m\./, "");
-  if (host !== "x.com" && host !== "twitter.com") return null;
-  const parts = url.pathname.split("/").filter(Boolean);
-  const id = parts[2] || "";
-  if (parts[0] !== "i" || parts[1] !== "spaces" || !/^[A-Za-z0-9]{8,30}$/.test(id)) return null;
-  return {
-    name: "Space",
-    href: "https://x.com/i/spaces/" + id,
-    key: id,
-    platform: "space",
-  };
-}
-
 function cellValue(cell) {
   if (!cell || cell.v == null) return "";
   return cell.v;
@@ -281,7 +255,6 @@ function headerColumns(rows) {
     let tiktok = -1;
     let x = -1;
     let featured = -1;
-    let space = -1;
     let time = -1;
     let name = -1;
     cells.forEach((cell, index) => {
@@ -292,15 +265,14 @@ function headerColumns(rows) {
       if (text === "tiktok link" || text === "tiktok channel link") tiktok = index;
       if (text === "x link" || text === "twitter link" || text === "x channel link" || text === "twitter channel link") x = index;
       if (text === "featured link" || text === "content link") featured = index;
-      if (text === "space link" || text === "spaces link" || text === "twitter space link" || text === "x space link") space = index;
       if (text === "start time") time = index;
       if (text === "channel name" || text === "name" || text === "title") name = index;
     });
-    if (link >= 0 || twitch >= 0 || telegram >= 0 || tiktok >= 0 || x >= 0 || featured >= 0 || space >= 0) {
-      return { headerRow: i, link, twitch, telegram, tiktok, x, featured, space, time, name };
+    if (link >= 0 || twitch >= 0 || telegram >= 0 || tiktok >= 0 || x >= 0 || featured >= 0) {
+      return { headerRow: i, link, twitch, telegram, tiktok, x, featured, time, name };
     }
   }
-  return { headerRow: -1, link: 0, time: 1, name: -1, twitch: -1, telegram: -1, tiktok: -1, x: -1, featured: -1, space: -1 };
+  return { headerRow: -1, link: 0, time: 1, name: -1, twitch: -1, telegram: -1, tiktok: -1, x: -1, featured: -1 };
 }
 
 function classifyRows(rows, allow) {
@@ -338,10 +310,6 @@ function classifyRows(rows, allow) {
       const item = featuredLink(cellValue(cells[columns.featured]));
       if (item) found.push(item);
     }
-    if (columns.space >= 0 && permitted("space")) {
-      const item = spaceLink(cellValue(cells[columns.space]));
-      if (item) found.push(item);
-    }
     found.forEach((channel) => {
       byKey.set(channel.platform + ":" + channel.key, {
         name: typedName || channel.name,
@@ -359,13 +327,11 @@ function classifyRows(rows, allow) {
   const tiktok = [];
   const x = [];
   const featured = [];
-  const spaces = [];
   for (const item of byKey.values()) {
     if (item.platform === "telegram") telegram.push(item);
     else if (item.platform === "tiktok") tiktok.push(item);
     else if (item.platform === "x") x.push(item);
     else if (item.platform === "featured") featured.push(item);
-    else if (item.platform === "space") spaces.push(item);
     else offline.push(item);
   }
   live.sort((a, b) => new Date(b.start) - new Date(a.start));
@@ -383,7 +349,6 @@ function classifyRows(rows, allow) {
     tiktok,
     x,
     featured,
-    spaces,
   };
 }
 
@@ -397,7 +362,6 @@ function mergeBuckets(parts) {
   const tiktok = [];
   const x = [];
   const featured = [];
-  const spaces = [];
   parts.forEach((part) => {
     live.push(...part.live);
     upcoming.push(...part.upcoming);
@@ -406,7 +370,6 @@ function mergeBuckets(parts) {
     tiktok.push(...(part.tiktok || []));
     x.push(...(part.x || []));
     featured.push(...(part.featured || []));
-    spaces.push(...(part.spaces || []));
     youtube += part.youtube;
     twitch += part.twitch;
   });
@@ -416,7 +379,7 @@ function mergeBuckets(parts) {
   telegram.sort((a, b) => a.name.localeCompare(b.name));
   tiktok.sort((a, b) => a.name.localeCompare(b.name));
   x.sort((a, b) => a.name.localeCompare(b.name));
-  return { live, upcoming, offline, youtube, twitch, telegram, tiktok, x, featured, spaces };
+  return { live, upcoming, offline, youtube, twitch, telegram, tiktok, x, featured };
 }
 
 function feedFromTabs(responses, now, allows) {
@@ -440,7 +403,6 @@ function feedFromTabs(responses, now, allows) {
     tiktok: buckets.tiktok,
     x: buckets.x,
     featured: buckets.featured,
-    spaces: buckets.spaces,
   };
 }
 
@@ -481,5 +443,5 @@ function loadSheet(onOk, onErr) {
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { classifyRows, youtubeChannel, twitchChannel, telegramLink, tiktokLink, xLink, featuredLink, spaceLink, parseWhen, feedFromTabs, mergeBuckets, wallToInstant, SHEET_TZ };
+  module.exports = { classifyRows, youtubeChannel, twitchChannel, telegramLink, tiktokLink, xLink, featuredLink, parseWhen, feedFromTabs, mergeBuckets, wallToInstant, SHEET_TZ };
 }

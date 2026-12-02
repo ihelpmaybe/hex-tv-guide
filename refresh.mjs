@@ -27,7 +27,6 @@ const TABS = [
   ["TikTok", ["tiktok"]],
   ["X", ["x"]],
   ["Featured", ["featured"]],
-  ["Spaces", ["space"]],
 ];
 
 function parseGviz(text, name) {
@@ -58,9 +57,8 @@ async function loadSheetChannels() {
   const tiktok = [];
   const x = [];
   const featured = [];
-  const spaces = [];
   const seen = new Set();
-  for (const item of [...(feed.spaces || []), ...(feed.featured || []), ...(feed.telegram || []), ...(feed.tiktok || []), ...(feed.x || []), ...feed.offline, ...feed.live, ...feed.upcoming]) {
+  for (const item of [...(feed.featured || []), ...(feed.telegram || []), ...(feed.tiktok || []), ...(feed.x || []), ...feed.offline, ...feed.live, ...feed.upcoming]) {
     const key = item.platform + ":" + item.href;
     if (seen.has(key)) continue;
     seen.add(key);
@@ -79,11 +77,9 @@ async function loadSheetChannels() {
       x.push({ name: item.name, href: item.href });
     } else if (item.platform === "featured") {
       featured.push({ name: item.name, href: item.href });
-    } else if (item.platform === "space") {
-      spaces.push({ name: item.name, href: item.href });
     }
   }
-  return { youtube, twitch, telegram, tiktok, x, featured, spaces };
+  return { youtube, twitch, telegram, tiktok, x, featured };
 }
 
 function decode(s) {
@@ -505,8 +501,8 @@ function byTimeDesc(a, b) {
 }
 
 async function main() {
-  const { youtube, twitch, telegram, tiktok, x, featured, spaces } = await loadSheetChannels();
-  console.log(`channels youtube=${youtube.length} twitch=${twitch.length} featured=${featured.length} spaces=${spaces.length} x=${x.length}`);
+  const { youtube, twitch, telegram, tiktok, x, featured } = await loadSheetChannels();
+  console.log(`channels youtube=${youtube.length} twitch=${twitch.length} featured=${featured.length} x=${x.length}`);
 
   const [ytRows, twRows] = await Promise.all([
     mapPool(youtube, POOL, pullYoutube),
@@ -613,12 +609,6 @@ async function main() {
       platform: "featured",
       thumb: "",
     })),
-    spaces: (spaces || []).map((item) => ({
-      name: item.name,
-      href: item.href,
-      platform: "space",
-      thumb: "",
-    })),
     live,
     upcoming,
     videos: videos.slice(0, VIDEO_CAP),
@@ -634,7 +624,7 @@ async function main() {
     fs.writeFileSync(path.join(outDir, "feed.js"), `window.HEX_TV = ${json};\n`);
   }
   console.log(
-    `live=${feed.live.length} upcoming=${feed.upcoming.length} videos=${feed.videos.length} offline=${feed.offline.length} featured=${feed.featured.length} spaces=${feed.spaces.length} missed=${missed}`
+    `live=${feed.live.length} upcoming=${feed.upcoming.length} videos=${feed.videos.length} offline=${feed.offline.length} featured=${feed.featured.length} missed=${missed}`
   );
 }
 

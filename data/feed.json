@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:48:29.551Z",
+  "updated": "2026-12-02T15:19:35.272Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -42,15 +42,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Fat Sammy",
-      "title": "Crypto's Next Big Move – Are You Backing the Wrong Coins?",
-      "href": "https://www.youtube.com/watch?v=rPh8HWpi6U4",
-      "thumb": "https://i3.ytimg.com/vi/rPh8HWpi6U4/hqdefault.jpg",
-      "start": "2026-12-02T15:10:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
-    },
     {
       "name": "SaintWolfVision",
       "title": "The Bitcoin Cycle Everyone Is Missing w Tony Severino CMT",
@@ -155,6 +146,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/rPh8HWpi6U4/hqdefault.jpg",
+      "latest": "2026-12-02T12:36:37+00:00",
+      "title": "Crypto's Next Big Move – Are You Backing the Wrong Coins?",
+      "platform": "youtube"
+    },
+    {
       "name": "Vibra Finance",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/AXFN3fXkVeU/hqdefault.jpg",
@@ -216,14 +215,6 @@
       "thumb": "https://i2.ytimg.com/vi/5YQEmKbawT4/hqdefault.jpg",
       "latest": "2026-11-30T01:18:27+00:00",
       "title": "NFL Football Forecast and Crypto Complaints",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i2.ytimg.com/vi/-F9MPenyTsU/hqdefault.jpg",
-      "latest": "2026-11-29T06:47:04+00:00",
-      "title": "Has the bear finished eating?  Crypto Update with Fat Sammy",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:13:38.732Z",
+  "updated": "2026-12-02T21:24:03.800Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -42,24 +42,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Chrispyman",
-      "title": "HEX 7th Birthday LIVE Re-Stream 🎉",
-      "href": "https://www.youtube.com/watch?v=cjTZ4sxcP6k",
-      "thumb": "https://i4.ytimg.com/vi/cjTZ4sxcP6k/hqdefault.jpg",
-      "start": "2026-12-02T21:15:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
-    },
-    {
-      "name": "RHMax",
-      "title": "HEX 7th Birthday LIVE Stream 🎉",
-      "href": "https://www.youtube.com/watch?v=ot8Hn5Y_h7w",
-      "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
-      "start": "2026-12-02T21:15:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
-    },
     {
       "name": "Vibra Finance",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
@@ -131,6 +113,14 @@
   ],
   "offline": [
     {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i4.ytimg.com/vi/cjTZ4sxcP6k/hqdefault.jpg",
+      "latest": "2026-12-02T21:10:38+00:00",
+      "title": "HEX 7th Birthday LIVE Re-Stream 🎉",
+      "platform": "youtube"
+    },
+    {
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/8oeIeD_3Eec/hqdefault.jpg",
@@ -160,14 +150,6 @@
       "thumb": "https://i3.ytimg.com/vi/NFoFgR6W9r4/hqdefault.jpg",
       "latest": "2026-12-02T14:06:23+00:00",
       "title": "Legendary investor Warren Buffett has passed away at 96",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
-      "latest": "2026-12-02T13:36:19+00:00",
-      "title": "HEX T-Share Report | 7 Years of HEX - The Next Chapter | HEX Day 2557",
       "platform": "youtube"
     },
     {
@@ -213,9 +195,9 @@
     {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jgcQcV3DbFM/hqdefault.jpg",
-      "latest": "2026-12-01T08:24:51+00:00",
-      "title": "PulseChain is unstoppable 🚆",
+      "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
+      "latest": "2026-12-01T17:42:06+00:00",
+      "title": "HEX 7th Birthday LIVE Stream 🎉",
       "platform": "youtube"
     },
     {
@@ -257,6 +239,14 @@
       "latest": "2026-11-26T21:07:12+00:00",
       "title": "BTC $60K Bounce in Extreme Fear | Is This the Bottom?",
       "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
+      "latest": "2026-11-26T20:04:53Z",
+      "title": "What the HEX ?!? - Episode 194 the Nvidia saga",
+      "platform": "twitch"
     },
     {
       "name": "Degen Roundtable",
@@ -467,6 +457,22 @@
       "platform": "youtube"
     },
     {
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
+      "latest": "2021-01-05T20:47:42Z",
+      "title": "Price predictions everywhere!! Don't get rekt!!",
+      "platform": "twitch"
+    },
+    {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
+      "latest": "2018-02-20T21:10:04Z",
+      "title": "Playing Fortnite with KimDotCom",
+      "platform": "twitch"
+    },
+    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -499,33 +505,9 @@
       "platform": "twitch"
     },
     {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

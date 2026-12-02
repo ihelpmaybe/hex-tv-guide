@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:13:52.923Z",
+  "updated": "2026-12-02T00:24:22.796Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -44,13 +44,13 @@
   "live": [],
   "upcoming": [
     {
-      "name": "Dollar Cost Crypto",
-      "title": "Jensen, The FED & How Macro Is Affecting Crypto + $59,500 BTC & $1,650 ETH - Ep.#1029",
-      "href": "https://www.youtube.com/watch?v=jzT0r7SOEdU",
-      "thumb": "https://i3.ytimg.com/vi/jzT0r7SOEdU/hqdefault.jpg",
-      "start": "2026-12-02T00:15:00+00:00",
+      "name": "Kryptonite Show",
+      "title": "Legendary investor Warren Buffett has passed away at 96",
+      "href": "https://www.youtube.com/watch?v=NFoFgR6W9r4",
+      "thumb": "https://i3.ytimg.com/vi/NFoFgR6W9r4/hqdefault.jpg",
+      "start": "2026-12-02T00:45:00+00:00",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
     },
     {
       "name": "RHMax",
@@ -123,6 +123,14 @@
   ],
   "offline": [
     {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/jzT0r7SOEdU/hqdefault.jpg",
+      "latest": "2026-12-02T00:11:51+00:00",
+      "title": "Jensen, The FED & How Macro Is Affecting Crypto + $59,500 BTC & $1,650 ETH - Ep.#1029",
+      "platform": "youtube"
+    },
+    {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
@@ -136,14 +144,6 @@
       "thumb": "https://i1.ytimg.com/vi/0rayt7XieoY/hqdefault.jpg",
       "latest": "2026-12-01T19:07:16+00:00",
       "title": "Respect the Jooks Smh",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i1.ytimg.com/vi/pdkAkjqbVBw/hqdefault.jpg",
-      "latest": "2026-12-01T18:40:27+00:00",
-      "title": "FRESH AND FIT AFTERMATH",
       "platform": "youtube"
     },
     {

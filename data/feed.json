@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:26:54.670Z",
+  "updated": "2026-12-02T17:40:04.842Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -121,6 +121,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/8oeIeD_3Eec/hqdefault.jpg",
+      "latest": "2026-12-02T17:33:25+00:00",
+      "title": "PulseChain world wide marketing",
+      "platform": "youtube"
+    },
     {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
@@ -263,14 +271,6 @@
       "thumb": "https://i1.ytimg.com/vi/hngus7SUesM/hqdefault.jpg",
       "latest": "2026-11-19T04:01:59+00:00",
       "title": "The Last Hexasian Livestream before GTA VI",
-      "platform": "youtube"
-    },
-    {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/XjX6nW3Ua4w/hqdefault.jpg",
-      "latest": "2026-11-10T01:15:33+00:00",
-      "title": "Letters For Richard Heart",
       "platform": "youtube"
     },
     {

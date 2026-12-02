@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:08:04.007Z",
+  "updated": "2026-12-02T12:18:23.425Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -63,6 +63,14 @@
   ],
   "videos": [
     {
+      "name": "CryptoCoffee",
+      "title": "will quantum computers destroy crypto?",
+      "href": "https://www.youtube.com/watch?v=VKQ6dWe2hOA",
+      "thumb": "https://i3.ytimg.com/vi/VKQ6dWe2hOA/hqdefault.jpg",
+      "published": "2026-12-02T12:17:29+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "I Finally Found Out What's Wrong",
       "href": "https://www.youtube.com/watch?v=654Z65eJY9Y",
@@ -84,14 +92,6 @@
       "href": "https://www.youtube.com/watch?v=rBxZucFVA7Y",
       "thumb": "https://i3.ytimg.com/vi/rBxZucFVA7Y/hqdefault.jpg",
       "published": "2026-12-02T04:11:20+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "The Real Reason They Fear Crypto. (PulseChain Bitcoin Ethereum HEX)",
-      "href": "https://www.youtube.com/watch?v=DDgQ4sAKt8Q",
-      "thumb": "https://i1.ytimg.com/vi/DDgQ4sAKt8Q/hqdefault.jpg",
-      "published": "2026-12-01T01:00:07+00:00",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:00:41.090Z",
+  "updated": "2026-12-02T20:11:13.978Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -46,20 +46,11 @@
       "title": "Raiders of the Lost Art - All Vinyl Raid Train - Funky House :: [HEX 7 year anniversary show] ⭐️ @dj_markie_fresh ⭐️ next up @mrloonzen",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 86,
+      "viewers": 78,
       "platform": "twitch"
     }
   ],
   "upcoming": [
-    {
-      "name": "SaintWolfVision",
-      "title": "The Bitcoin Cycle Everyone Is Missing w Tony Severino CMT",
-      "href": "https://www.youtube.com/watch?v=rEDUt7kzW2w",
-      "thumb": "https://i3.ytimg.com/vi/rEDUt7kzW2w/hqdefault.jpg",
-      "start": "2026-12-02T20:03:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live"
-    },
     {
       "name": "RHMax",
       "title": "HEX 7th Birthday LIVE Stream 🎉",
@@ -68,6 +59,15 @@
       "start": "2026-12-02T21:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
+    },
+    {
+      "name": "Vibra Finance",
+      "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
+      "href": "https://www.youtube.com/watch?v=rXqI4WywddM",
+      "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
+      "start": "2026-12-03T20:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
     },
     {
       "name": "WhatTheHEX",
@@ -139,6 +139,14 @@
       "platform": "youtube"
     },
     {
+      "name": "SaintWolfVision",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i3.ytimg.com/vi/rEDUt7kzW2w/hqdefault.jpg",
+      "latest": "2026-12-02T14:41:31+00:00",
+      "title": "The Bitcoin Cycle Everyone Is Missing w Tony Severino CMT",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/jzT0r7SOEdU/hqdefault.jpg",
@@ -200,14 +208,6 @@
       "thumb": "https://i1.ytimg.com/vi/0rayt7XieoY/hqdefault.jpg",
       "latest": "2026-12-01T19:07:16+00:00",
       "title": "Respect the Jooks Smh",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i1.ytimg.com/vi/8u8jVJhyJz8/hqdefault.jpg",
-      "latest": "2026-12-01T10:21:06+00:00",
-      "title": "Richard Heart's Extradition | Bitcoin Fading? #CryptoCrisis",
       "platform": "youtube"
     },
     {

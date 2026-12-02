@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:07:05.686Z",
+  "updated": "2026-12-02T14:17:25.813Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -50,6 +50,15 @@
       "start": "2026-12-02T15:10:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "The Bitcoin Cycle Everyone Is Missing w Topny Severino CMT",
+      "href": "https://www.youtube.com/watch?v=ZCXVRRPGmlA",
+      "thumb": "https://i3.ytimg.com/vi/ZCXVRRPGmlA/hqdefault.jpg",
+      "start": "2026-12-02T20:09:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live"
     },
     {
       "name": "RHMax",
@@ -122,6 +131,14 @@
   ],
   "offline": [
     {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/jzT0r7SOEdU/hqdefault.jpg",
+      "latest": "2026-12-02T14:15:04+00:00",
+      "title": "Jensen, The FED & How Macro Is Affecting Crypto + $59,500 BTC & $1,650 ETH - Ep.#1029",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/NFoFgR6W9r4/hqdefault.jpg",
@@ -159,14 +176,6 @@
       "thumb": "https://i1.ytimg.com/vi/XYLxWY3RwM8/hqdefault.jpg",
       "latest": "2026-12-02T01:06:28+00:00",
       "title": "quantum is going to break crypto again 🙄 Live AMA Bitcoin PulseChain HEX Ethereum",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/jzT0r7SOEdU/hqdefault.jpg",
-      "latest": "2026-12-02T00:11:51+00:00",
-      "title": "Jensen, The FED & How Macro Is Affecting Crypto + $59,500 BTC & $1,650 ETH - Ep.#1029",
       "platform": "youtube"
     },
     {

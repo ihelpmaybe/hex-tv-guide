@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:41:58.116Z",
+  "updated": "2026-12-02T23:02:34.186Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -42,15 +42,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "DukeOfBooze",
-      "title": "Dialogue With Duke",
-      "href": "https://www.youtube.com/watch?v=6nrU2pAr6OE",
-      "thumb": "https://i3.ytimg.com/vi/6nrU2pAr6OE/hqdefault.jpg",
-      "start": "2026-12-02T23:00:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
-    },
     {
       "name": "Vibra Finance",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
@@ -121,6 +112,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i3.ytimg.com/vi/6nrU2pAr6OE/hqdefault.jpg",
+      "latest": "2026-12-02T22:38:33+00:00",
+      "title": "Dialogue With Duke",
+      "platform": "youtube"
+    },
     {
       "name": "LightWonder",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -223,14 +222,6 @@
       "thumb": "https://i2.ytimg.com/vi/5YQEmKbawT4/hqdefault.jpg",
       "latest": "2026-11-30T01:18:27+00:00",
       "title": "NFL Football Forecast and Crypto Complaints",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i3.ytimg.com/vi/FBE1Jz6HRJU/hqdefault.jpg",
-      "latest": "2026-11-29T00:43:16+00:00",
-      "title": "AI Music & WLFI Crypto Crash | Dialogue with Duke",
       "platform": "youtube"
     },
     {

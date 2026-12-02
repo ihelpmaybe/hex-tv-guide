@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-02T12:39:04.755Z",
+  "updated": "2026-12-02T13:10:01.829Z",
   "videoDays": 14,
-  "missed": 0,
+  "missed": 1,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -59,15 +59,6 @@
       "start": "2026-12-02T21:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
-    },
-    {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
-      "href": "https://www.youtube.com/watch?v=rceytGXfV9g",
-      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "start": "2026-12-03T20:00:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
     }
   ],
   "videos": [
@@ -223,14 +214,6 @@
       "thumb": "https://i3.ytimg.com/vi/FBE1Jz6HRJU/hqdefault.jpg",
       "latest": "2026-11-29T00:43:16+00:00",
       "title": "AI Music & WLFI Crypto Crash | Dialogue with Duke",
-      "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i2.ytimg.com/vi/IaqLV4QCjpk/hqdefault.jpg",
-      "latest": "2026-11-27T09:21:38+00:00",
-      "title": "What the HEX ?!? - Episode 194 the Nvidia saga",
       "platform": "youtube"
     },
     {
@@ -480,6 +463,13 @@
       "latest": "2018-02-20T21:10:04Z",
       "title": "Playing Fortnite with KimDotCom",
       "platform": "twitch"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "",
+      "latest": null,
+      "platform": "youtube"
     },
     {
       "name": "Cabana Crypto",

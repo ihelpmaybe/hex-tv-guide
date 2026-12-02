@@ -173,7 +173,6 @@ function render(feed) {
   const offline = offlineAll.filter((row) => row.platform !== "twitch");
 
   fill("featured", feed.featured || [], "featured");
-  fill("spaces", feed.spaces || [], "space");
   fill("live", live, "live");
   const twitchLive = live.filter((row) => row.platform === "twitch");
   const twitchBox = document.getElementById("twitch");

@@ -252,7 +252,6 @@ h2 {
 }
 
 .row.featured { border-right-color: #f5d90a; }
-.row.space { border-right-color: #1d9bf0; }
 .row.twitch { border-right-color: var(--tw); }
 .row.upcoming { border-right-color: var(--soon); }
 .row.community { border-right-color: #ff8ad4; }

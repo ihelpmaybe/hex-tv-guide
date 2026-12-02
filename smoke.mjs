@@ -8,7 +8,7 @@ import { simulationFailed } from "./sim.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.dirname(fileURLToPath(import.meta.url));
-const { youtubeChannel, twitchChannel, telegramLink, tiktokLink, xLink, featuredLink, spaceLink, classifyRows, feedFromTabs } = require("./js/sheet.js");
+const { youtubeChannel, twitchChannel, telegramLink, tiktokLink, xLink, featuredLink, classifyRows, feedFromTabs } = require("./js/sheet.js");
 
 let failed = 0;
 function check(name, cond) {
@@ -57,7 +57,7 @@ const xRows = [
   row([null, "https://x.com/i/spaces/1YqKDqWqYwWKV1", "Not a profile"]),
 ];
 const xPicks = classifyRows(xRows, ["x"]);
-check("x row", xPicks.x.length === 1 && xPicks.x[0].name === "Richard Heart" && xPicks.spaces.length === 0);
+check("x row", xPicks.x.length === 1 && xPicks.x[0].name === "Richard Heart");
 check("featured watch", featuredLink("https://www.youtube.com/watch?v=abc")?.platform === "featured");
 check("featured bare clip", featuredLink("twitch.tv/dj_cryptomatic/clip/abc")?.href.startsWith("https://twitch.tv/"));
 check("reject featured script", !featuredLink("javascript:alert(1)"));
@@ -70,18 +70,6 @@ const featuredRows = [
 const picks = classifyRows(featuredRows, ["featured"]);
 check("featured keeps sheet order", picks.featured.map((item) => item.name).join(",") === "Second,First,Still a channel link");
 check("featured is not a channel", picks.youtube === 0 && picks.offline.length === 0);
-const spaceId = "1YqKDqWqYwWKV1";
-check("space link", spaceLink("https://twitter.com/i/spaces/" + spaceId)?.href === "https://x.com/i/spaces/" + spaceId);
-check("space bare", spaceLink("x.com/i/spaces/" + spaceId)?.key === spaceId);
-check("reject profile", !spaceLink("https://x.com/RichardHeart"));
-check("reject post", !spaceLink("https://x.com/RichardHeart/status/1234567890123456789"));
-const spaceRows = [
-  row([null, "Space link", "Channel name"]),
-  row([null, "https://x.com/i/spaces/" + spaceId, "HEX Space"]),
-  row([null, "https://x.com/RichardHeart", "Not a space"]),
-];
-const spaces = classifyRows(spaceRows, ["space"]);
-check("space row", spaces.spaces.length === 1 && spaces.spaces[0].name === "HEX Space");
 
 const youtubeRows = [
   row([null, "YouTube channel link", "Channel name", null, null, "Twitch channel link"]),
@@ -121,7 +109,7 @@ check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf(
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 check(
   "section order",
-  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,X,SPACES,TIKTOK,COMMUNITY,FORMS"
+  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,X,TIKTOK,COMMUNITY,FORMS"
 );
 const now = Date.parse("2026-11-29T12:00:00Z");
 const stream = { videoId: "s1", href: "https://www.youtube.com/watch?v=s1", published: "2026-11-29T10:00:00Z", title: "Past stream" };
@@ -358,7 +346,7 @@ check("ticker symbol colors", ["#ffdb01", "#fe01fa", "#00eaff", "#00f878", "#fd8
 check("logos exist", fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) && fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")));
 
 const feed = JSON.parse(fs.readFileSync(path.join(root, "data/feed.json"), "utf8"));
-const buckets = ["live", "upcoming", "videos", "offline", "telegram", "tiktok", "x", "featured", "spaces"];
+const buckets = ["live", "upcoming", "videos", "offline", "telegram", "tiktok", "x", "featured"];
 check("feed buckets", buckets.every((key) => Array.isArray(feed[key])));
 const cards = buckets.flatMap((key) => feed[key]);
 check("feed links are https or a local logo", cards.every((item) => {

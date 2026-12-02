@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:49:00.672Z",
+  "updated": "2026-12-02T23:59:19.949Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -41,7 +41,35 @@
   ],
   "featured": [],
   "live": [],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "name": "Kryptonite Show",
+      "title": "PulseChain Has A Face: GasWithFriends",
+      "href": "https://www.youtube.com/watch?v=JvibhQ_uwbU",
+      "thumb": "https://i3.ytimg.com/vi/JvibhQ_uwbU/hqdefault.jpg",
+      "start": "2026-12-03T00:45:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
+    },
+    {
+      "name": "Vibra Finance",
+      "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
+      "href": "https://www.youtube.com/watch?v=rXqI4WywddM",
+      "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
+      "start": "2026-12-03T20:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
+    },
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
+      "href": "https://www.youtube.com/watch?v=rceytGXfV9g",
+      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
+      "start": "2026-12-03T20:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
+    }
+  ],
   "videos": [
     {
       "name": "YourFriendSommi",
@@ -118,14 +146,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
-      "latest": "2026-12-02T20:01:47+00:00",
-      "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
-      "platform": "youtube"
-    },
-    {
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/8oeIeD_3Eec/hqdefault.jpg",
@@ -166,6 +186,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i2.ytimg.com/vi/AXFN3fXkVeU/hqdefault.jpg",
+      "latest": "2026-12-02T11:43:02+00:00",
+      "title": "$QUBIC CRASHES below $300 per Billion tokens. When will the pain end???",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i4.ytimg.com/vi/WOhTNlQZ_rk/hqdefault.jpg",
@@ -198,19 +226,19 @@
       "platform": "youtube"
     },
     {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "latest": "2026-11-30T12:48:13+00:00",
-      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/5YQEmKbawT4/hqdefault.jpg",
       "latest": "2026-11-30T01:18:27+00:00",
       "title": "NFL Football Forecast and Crypto Complaints",
+      "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i2.ytimg.com/vi/IaqLV4QCjpk/hqdefault.jpg",
+      "latest": "2026-11-27T09:21:38+00:00",
+      "title": "What the HEX ?!? - Episode 194 the Nvidia saga",
       "platform": "youtube"
     },
     {

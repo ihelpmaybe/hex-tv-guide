@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T03:30:45.403Z",
+  "updated": "2026-12-02T04:22:16.579Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -64,6 +64,14 @@
   ],
   "videos": [
     {
+      "name": "Dollar Cost Crypto",
+      "title": "One Coin that has 10X potential right now",
+      "href": "https://www.youtube.com/watch?v=rBxZucFVA7Y",
+      "thumb": "https://i3.ytimg.com/vi/rBxZucFVA7Y/hqdefault.jpg",
+      "published": "2026-12-02T04:11:20+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "🕯️What Warren Buffett Taught Us (RIP)",
       "href": "https://www.youtube.com/watch?v=4Eyix954Lb4",
@@ -77,14 +85,6 @@
       "href": "https://www.youtube.com/watch?v=XNTGrKdIrUs",
       "thumb": "https://i1.ytimg.com/vi/XNTGrKdIrUs/hqdefault.jpg",
       "published": "2026-12-01T20:51:28+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Diddy KILLED New York HipHop",
-      "href": "https://www.youtube.com/watch?v=ntFunbyY404",
-      "thumb": "https://i3.ytimg.com/vi/ntFunbyY404/hqdefault.jpg",
-      "published": "2026-12-01T03:03:31+00:00",
       "platform": "youtube"
     },
     {
@@ -458,14 +458,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
-      "latest": "2021-01-05T20:47:42Z",
-      "title": "Price predictions everywhere!! Don't get rekt!!",
-      "platform": "twitch"
-    },
-    {
       "name": "Hexologist",
       "href": "https://twitch.tv/thehexologist",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
@@ -501,6 +493,14 @@
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

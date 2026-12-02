@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:36:57.114Z",
+  "updated": "2026-12-02T11:47:20.825Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -42,6 +42,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Crypto Seven",
+      "title": "BREAKING!!!!!!! FINLAND HAVE ASKED FOR RICHARD!!!!!!!!!! HEX PRICE - PULSECHAIN - PLSB PRICE",
+      "href": "https://www.youtube.com/watch?v=WOhTNlQZ_rk",
+      "thumb": "https://i4.ytimg.com/vi/WOhTNlQZ_rk/hqdefault.jpg",
+      "start": "2026-12-02T12:05:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
     {
       "name": "RHMax",
       "title": "HEX 7th Birthday LIVE Stream 🎉",
@@ -113,6 +122,14 @@
   ],
   "offline": [
     {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i2.ytimg.com/vi/AXFN3fXkVeU/hqdefault.jpg",
+      "latest": "2026-12-02T11:43:02+00:00",
+      "title": "$QUBIC CRASHES below $300 per Billion tokens. When will the pain end???",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i4.ytimg.com/vi/cDUYhef20wc/hqdefault.jpg",
@@ -182,14 +199,6 @@
       "thumb": "https://i1.ytimg.com/vi/XYZXbvBIdQo/hqdefault.jpg",
       "latest": "2026-12-01T01:44:24+00:00",
       "title": "Will 2027 Be Another Horrible Year?",
-      "platform": "youtube"
-    },
-    {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i2.ytimg.com/vi/AXFN3fXkVeU/hqdefault.jpg",
-      "latest": "2026-11-30T18:13:16+00:00",
-      "title": "$QUBIC CRASHES below $300 per Billion tokens. When will the pain end???",
       "platform": "youtube"
     },
     {

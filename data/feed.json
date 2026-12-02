@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:24:22.796Z",
+  "updated": "2026-12-02T00:45:00.383Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,15 +43,6 @@
   "spaces": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Kryptonite Show",
-      "title": "Legendary investor Warren Buffett has passed away at 96",
-      "href": "https://www.youtube.com/watch?v=NFoFgR6W9r4",
-      "thumb": "https://i3.ytimg.com/vi/NFoFgR6W9r4/hqdefault.jpg",
-      "start": "2026-12-02T00:45:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
-    },
     {
       "name": "RHMax",
       "title": "HEX 7th Birthday LIVE Stream 🎉",
@@ -123,6 +114,14 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/NFoFgR6W9r4/hqdefault.jpg",
+      "latest": "2026-12-02T00:15:09+00:00",
+      "title": "Legendary investor Warren Buffett has passed away at 96",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/jzT0r7SOEdU/hqdefault.jpg",
@@ -152,14 +151,6 @@
       "thumb": "https://i4.ytimg.com/vi/cDUYhef20wc/hqdefault.jpg",
       "latest": "2026-12-01T15:53:20+00:00",
       "title": "ETHEREUM PRICE PREDICTIONS!!!!!! PLUS RICHARD HEART STATUS GATE KEEPING!!!!!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i1.ytimg.com/vi/LyNq2Hqrv4w/hqdefault.jpg",
-      "latest": "2026-12-01T14:57:48+00:00",
-      "title": "Bitcoin 8 Weeks Red! DAT Updates! Inflation & Fed Pivot?",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:55:23.292Z",
+  "updated": "2026-12-02T01:16:15.031Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -114,6 +114,14 @@
   ],
   "offline": [
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i1.ytimg.com/vi/XYLxWY3RwM8/hqdefault.jpg",
+      "latest": "2026-12-02T01:06:28+00:00",
+      "title": "quantum is going to break crypto again 🙄 Live AMA Bitcoin PulseChain HEX Ethereum",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/NFoFgR6W9r4/hqdefault.jpg",
@@ -151,14 +159,6 @@
       "thumb": "https://i4.ytimg.com/vi/cDUYhef20wc/hqdefault.jpg",
       "latest": "2026-12-01T15:53:20+00:00",
       "title": "ETHEREUM PRICE PREDICTIONS!!!!!! PLUS RICHARD HEART STATUS GATE KEEPING!!!!!",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i1.ytimg.com/vi/XYLxWY3RwM8/hqdefault.jpg",
-      "latest": "2026-12-01T11:31:04+00:00",
-      "title": "quantum is going to break crypto again 🙄 Live AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "youtube"
     },
     {

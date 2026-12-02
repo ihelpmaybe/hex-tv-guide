@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:38:55.628Z",
+  "updated": "2026-12-02T02:49:23.471Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -64,6 +64,22 @@
   ],
   "videos": [
     {
+      "name": "Kryptonite Show",
+      "title": "Legendary investor Warren Buffett has passed away at 96",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/NFoFgR6W9r4/hqdefault.jpg",
+      "published": "2026-12-02T01:37:22+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX T-Share Report | 7 Years of HEX - The Next Chapter | HEX Day 2557",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
+      "published": "2026-12-02T01:17:20+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "🕯️What Warren Buffett Taught Us (RIP)",
       "href": "https://www.youtube.com/watch?v=4Eyix954Lb4",
@@ -72,11 +88,19 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "Cairns Cooperatives: How Locals Are Building a Middleman-Free Economy #shorts",
-      "href": "https://www.youtube.com/watch?v=XNTGrKdIrUs",
-      "thumb": "https://i1.ytimg.com/vi/XNTGrKdIrUs/hqdefault.jpg",
-      "published": "2026-12-01T20:51:28+00:00",
+      "name": "LightWonder",
+      "title": "Respect the Jooks Smh",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i1.ytimg.com/vi/0rayt7XieoY/hqdefault.jpg",
+      "published": "2026-12-01T19:07:16+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "title": "ETHEREUM PRICE PREDICTIONS!!!!!! PLUS RICHARD HEART STATUS GATE KEEPING!!!!!",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i4.ytimg.com/vi/cDUYhef20wc/hqdefault.jpg",
+      "published": "2026-12-01T16:44:10+00:00",
       "platform": "youtube"
     },
     {
@@ -94,33 +118,9 @@
       "thumb": "https://i1.ytimg.com/vi/DDgQ4sAKt8Q/hqdefault.jpg",
       "published": "2026-12-01T01:00:07+00:00",
       "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "title": "JOHNNY CHAOS SAYS WAKE UP!! - HEX AND PULSECHAIN CAN DO WELL WITH OR WITHOUT RICHARD HEART!!!!!",
-      "href": "https://www.youtube.com/watch?v=IcNa4dX_-Ew",
-      "thumb": "https://i2.ytimg.com/vi/IcNa4dX_-Ew/hqdefault.jpg",
-      "published": "2026-11-27T17:31:02+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "title": "Wondr Hero",
-      "href": "https://www.youtube.com/watch?v=bgP6mVtaW00",
-      "thumb": "https://i3.ytimg.com/vi/bgP6mVtaW00/hqdefault.jpg",
-      "published": "2026-11-25T03:48:18+00:00",
-      "platform": "youtube"
     }
   ],
   "offline": [
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/jzT0r7SOEdU/hqdefault.jpg",
-      "latest": "2026-12-02T02:12:12+00:00",
-      "title": "Jensen, The FED & How Macro Is Affecting Crypto + $59,500 BTC & $1,650 ETH - Ep.#1029",
-      "platform": "youtube"
-    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -146,11 +146,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i2.ytimg.com/vi/AXFN3fXkVeU/hqdefault.jpg",
-      "latest": "2026-12-01T23:37:17+00:00",
-      "title": "$QUBIC CRASHES below $300 per Billion tokens. When will the pain end???",
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/jzT0r7SOEdU/hqdefault.jpg",
+      "latest": "2026-12-02T00:11:51+00:00",
+      "title": "Jensen, The FED & How Macro Is Affecting Crypto + $59,500 BTC & $1,650 ETH - Ep.#1029",
       "platform": "youtube"
     },
     {
@@ -194,6 +194,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i2.ytimg.com/vi/AXFN3fXkVeU/hqdefault.jpg",
+      "latest": "2026-11-30T18:13:16+00:00",
+      "title": "$QUBIC CRASHES below $300 per Billion tokens. When will the pain end???",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/5YQEmKbawT4/hqdefault.jpg",
@@ -232,14 +240,6 @@
       "latest": "2026-11-26T21:07:12+00:00",
       "title": "BTC $60K Bounce in Extreme Fear | Is This the Bottom?",
       "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
-      "latest": "2026-11-26T20:04:53Z",
-      "title": "What the HEX ?!? - Episode 194 the Nvidia saga",
-      "platform": "twitch"
     },
     {
       "name": "Degen Roundtable",
@@ -458,22 +458,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
-      "latest": "2021-01-05T20:47:42Z",
-      "title": "Price predictions everywhere!! Don't get rekt!!",
-      "platform": "twitch"
-    },
-    {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": "2018-02-20T21:10:04Z",
-      "title": "Playing Fortnite with KimDotCom",
-      "platform": "twitch"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -506,9 +490,33 @@
       "platform": "twitch"
     },
     {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:03:43.314Z",
+  "updated": "2026-12-02T05:14:04.406Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -64,19 +64,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "🔴 Worst November In History",
+      "href": "https://www.youtube.com/watch?v=8-Dzn599Kng",
+      "thumb": "https://i1.ytimg.com/vi/8-Dzn599Kng/hqdefault.jpg",
+      "published": "2026-12-02T05:00:12+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "title": "One Coin that has 10X potential right now",
       "href": "https://www.youtube.com/watch?v=rBxZucFVA7Y",
       "thumb": "https://i3.ytimg.com/vi/rBxZucFVA7Y/hqdefault.jpg",
       "published": "2026-12-02T04:11:20+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "🕯️What Warren Buffett Taught Us (RIP)",
-      "href": "https://www.youtube.com/watch?v=4Eyix954Lb4",
-      "thumb": "https://i1.ytimg.com/vi/4Eyix954Lb4/hqdefault.jpg",
-      "published": "2026-12-02T00:52:36+00:00",
       "platform": "youtube"
     },
     {

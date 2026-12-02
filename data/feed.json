@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:20:28.158Z",
+  "updated": "2026-12-02T13:30:50.262Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -101,6 +101,14 @@
       "href": "https://www.youtube.com/watch?v=rBxZucFVA7Y",
       "thumb": "https://i3.ytimg.com/vi/rBxZucFVA7Y/hqdefault.jpg",
       "published": "2026-12-02T04:11:20+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX T-Share Report | 7 Years of HEX - The Next Chapter | HEX Day 2557",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
+      "published": "2026-12-01T23:17:22+00:00",
       "platform": "youtube"
     },
     {

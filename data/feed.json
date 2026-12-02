@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:21:52.804Z",
+  "updated": "2026-12-02T00:03:21.504Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,15 +43,6 @@
   "spaces": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Chrispyman",
-      "title": "HEX T-Share Report | 7 Years of HEX - The Next Chapter | HEX Day 2557",
-      "href": "https://www.youtube.com/watch?v=Vp6wRcrPEpY",
-      "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
-      "start": "2026-12-02T00:00:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
-    },
     {
       "name": "RHMax",
       "title": "HEX 7th Birthday LIVE Stream 🎉",
@@ -122,6 +113,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/Vp6wRcrPEpY/hqdefault.jpg",
+      "latest": "2026-12-01T23:17:22+00:00",
+      "title": "HEX T-Share Report | 7 Years of HEX - The Next Chapter | HEX Day 2557",
+      "platform": "youtube"
+    },
     {
       "name": "LightWonder",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -235,14 +234,6 @@
       "platform": "youtube"
     },
     {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
-      "latest": "2026-11-26T20:04:53Z",
-      "title": "What the HEX ?!? - Episode 194 the Nvidia saga",
-      "platform": "twitch"
-    },
-    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/UHaqLDcVqIQ/hqdefault.jpg",
@@ -256,14 +247,6 @@
       "thumb": "https://i1.ytimg.com/vi/hngus7SUesM/hqdefault.jpg",
       "latest": "2026-11-19T04:01:59+00:00",
       "title": "The Last Hexasian Livestream before GTA VI",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i2.ytimg.com/vi/eTFMl635D9Y/hqdefault.jpg",
-      "latest": "2026-11-17T14:31:04+00:00",
-      "title": "HEX T-Share Report | The OA Paradox | HEX Day 2542",
       "platform": "youtube"
     },
     {
@@ -518,6 +501,14 @@
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

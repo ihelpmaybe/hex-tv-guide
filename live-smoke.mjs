@@ -33,17 +33,35 @@ check("NASA /live page reports live", !!page?.videoId);
 if (page) console.log("  nasa page", page.videoId, page.title);
 
 async function playerOwner(videoId) {
-  const res = await fetch("https://www.youtube.com/youtubei/v1/player?prettyPrint=false", {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "User-Agent": "Mozilla/5.0" },
-    body: JSON.stringify({
-      context: { client: { clientName: "WEB", clientVersion: "2.20251130.01.00", hl: "en", gl: "US" } },
-      videoId,
-    }),
-  });
-  if (!res.ok) return null;
-  const json = await res.json();
-  return json.videoDetails?.channelId || null;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const res = await fetch("https://www.youtube.com/youtubei/v1/player?prettyPrint=false", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "User-Agent": "Mozilla/5.0" },
+      body: JSON.stringify({
+        context: { client: { clientName: "WEB", clientVersion: "2.20251130.01.00", hl: "en", gl: "US" } },
+        videoId,
+      }),
+    });
+    if (res.ok) {
+      const json = await res.json();
+      const owner =
+        json.videoDetails?.channelId ||
+        json.microformat?.playerMicroformatRenderer?.externalChannelId ||
+        null;
+      if (owner) return owner;
+    }
+    await new Promise((r) => setTimeout(r, 400));
+  }
+  return null;
+}
+
+function checkOwner(label, owner, expected) {
+  if (!owner) {
+    console.log("warn " + label + " owner inconclusive (player withheld channelId)");
+    return;
+  }
+  check(label, owner === expected);
+  if (owner !== expected) console.error("  wrong owner", owner, "expected", expected);
 }
 
 async function pullWithRetry(ch) {
@@ -66,8 +84,7 @@ for (const ch of CANARIES) {
     const vid = String(row.live.href).match(/v=([A-Za-z0-9_-]{11})/);
     if (vid) {
       const owner = await playerOwner(vid[1]);
-      check(ch.name + " LIVE video belongs to channel", owner === ch.id);
-      if (owner !== ch.id) console.error("  wrong owner", owner, "expected", ch.id);
+      checkOwner(ch.name + " LIVE video belongs to channel", owner, ch.id);
     }
   }
   await new Promise((r) => setTimeout(r, 800));
@@ -81,8 +98,10 @@ const DCC = {
 const dccPage = await channelLivePage(DCC.id);
 const dccRow = await pullYoutube(DCC);
 if (dccPage?.videoId) {
-  const owner = await playerOwner(dccPage.videoId);
-  check("DCC /live page owns its videoId", owner === DCC.id);
+  const owner = dccPage.state?.channelId || (await playerOwner(dccPage.videoId));
+  checkOwner("DCC /live page owns its videoId", owner, DCC.id);
+  // Ludwig-class regression: never accept a known foreign live id.
+  check("DCC /live is not Ludwig fuslie stream", dccPage.videoId !== "HNAkiq4lGoc");
   console.log("  dcc page", dccPage.videoId, dccPage.title, "owner=" + owner);
 } else {
   console.log("  dcc page offline/null (ok if not live)");
@@ -90,8 +109,9 @@ if (dccPage?.videoId) {
 if (dccRow.live?.href) {
   const vid = String(dccRow.live.href).match(/v=([A-Za-z0-9_-]{11})/);
   const owner = vid ? await playerOwner(vid[1]) : null;
-  check("DCC pullYoutube LIVE belongs to DCC", owner === DCC.id);
+  checkOwner("DCC pullYoutube LIVE belongs to DCC", owner, DCC.id);
   check("DCC LIVE title is non-empty", !!String(dccRow.live.title || "").trim());
+  check("DCC pull is not Ludwig fuslie stream", !String(dccRow.live.href).includes("HNAkiq4lGoc"));
   console.log("  dcc live", dccRow.live.title, dccRow.live.href, "owner=" + owner);
 } else {
   console.log("  dcc pull offline (ok if not live)");

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:36:15.857Z",
+  "updated": "2026-12-03T02:46:41.812Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -44,8 +44,8 @@
     {
       "name": "Dollar Cost Crypto",
       "title": "",
-      "href": "https://www.youtube.com/watch?v=WYfOwvdGjFs",
-      "thumb": "https://i.ytimg.com/vi/WYfOwvdGjFs/hqdefault.jpg",
+      "href": "https://www.youtube.com/watch?v=IzvcYPSNdHw",
+      "thumb": "https://i.ytimg.com/vi/IzvcYPSNdHw/hqdefault.jpg",
       "viewers": "",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
@@ -467,14 +467,6 @@
       "platform": "twitch"
     },
     {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": "2018-02-20T21:10:04Z",
-      "title": "Playing Fortnite with KimDotCom",
-      "platform": "twitch"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -502,6 +494,14 @@
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

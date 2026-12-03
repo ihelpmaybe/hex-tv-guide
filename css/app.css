@@ -417,6 +417,13 @@ button:hover { opacity: 0.75; }
 
 .site-foot a { color: #fff; }
 
+/* Hide tip jar until/while shared footer honors data-ihmb-no-donate */
+#ihmb-footer[data-ihmb-no-donate] .ihmb-footer-label,
+#ihmb-footer[data-ihmb-no-donate] .ihmb-footer-addr,
+#ihmb-footer[data-ihmb-no-donate] .ihmb-footer-copy {
+  display: none !important;
+}
+
 .days {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:57:06.870Z",
+  "updated": "2026-12-03T03:07:26.827Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -44,8 +44,8 @@
     {
       "name": "Dollar Cost Crypto",
       "title": "",
-      "href": "https://www.youtube.com/watch?v=yU8JpuK5NZs",
-      "thumb": "https://i.ytimg.com/vi/yU8JpuK5NZs/hqdefault.jpg",
+      "href": "https://www.youtube.com/watch?v=FX5TrxiziG8",
+      "thumb": "https://i.ytimg.com/vi/FX5TrxiziG8/hqdefault.jpg",
       "viewers": "",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
@@ -451,11 +451,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": "2018-02-20T21:10:04Z",
-      "title": "Playing Fortnite with KimDotCom",
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
+      "latest": "2021-01-05T20:47:42Z",
+      "title": "Price predictions everywhere!! Don't get rekt!!",
       "platform": "twitch"
     },
     {
@@ -491,9 +491,9 @@
       "platform": "twitch"
     },
     {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

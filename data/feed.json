@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:46:06.963Z",
+  "updated": "2026-12-03T20:56:38.464Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -27,7 +27,7 @@
       "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
       "href": "https://www.youtube.com/watch?v=rceytGXfV9g",
       "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "viewers": "20",
+      "viewers": "17",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
     },
@@ -36,7 +36,7 @@
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
       "href": "https://www.youtube.com/watch?v=rXqI4WywddM",
       "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
-      "viewers": "2",
+      "viewers": "8",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
     },
@@ -49,7 +49,17 @@
       "platform": "twitch"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "name": "YourFriendSommi",
+      "title": "🧃 Why Soyboys Believe Quantum Fud",
+      "href": "https://www.youtube.com/watch?v=6hlmw-Q-zw4",
+      "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
+      "start": "2026-12-03T21:00:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
+    }
+  ],
   "videos": [
     {
       "name": "YourFriendSommi",

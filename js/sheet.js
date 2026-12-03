@@ -1,5 +1,5 @@
 const SHEET_ID = "1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY";
-const TAB_NAMES = ["YouTube", "Twitch", "Telegram", "TikTok", "X", "Featured"];
+const TAB_NAMES = ["YouTube", "Twitch", "Telegram", "TikTok", "Featured"];
 const SHEET_TZ = "UTC";
 
 function wallToInstant(y, monthIndex, d, h, min, s, timeZone) {

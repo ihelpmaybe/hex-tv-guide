@@ -16,7 +16,6 @@ const TABS = [
   ["Twitch", ["twitch"]],
   ["Telegram", ["telegram"]],
   ["TikTok", ["tiktok"]],
-  ["X", ["x"]],
   ["Featured", ["featured"]],
 ];
 

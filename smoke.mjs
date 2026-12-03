@@ -101,7 +101,7 @@ check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=19"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=20"'));
 check("section count headings", app.includes("setHeadingCount") && app.includes('setHeadingCount("live-section"'));
 check("offline first page size", app.includes("const FIRST_OFFLINE = 12"));
 check("hub footer mount", html.includes('id="ihmb-footer"') && html.includes("footer.js"));
@@ -116,7 +116,7 @@ check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf(
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 check(
   "section order",
-  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,X,TIKTOK,COMMUNITY,FORMS"
+  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,TIKTOK,COMMUNITY,FORMS"
 );
 const now = Date.parse("2026-11-29T12:00:00Z");
 const stream = { videoId: "s1", href: "https://www.youtube.com/watch?v=s1", published: "2026-11-29T10:00:00Z", title: "Past stream" };

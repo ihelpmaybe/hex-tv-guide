@@ -190,7 +190,6 @@ function render(feed) {
 
   const featured = feed.featured || [];
   const tiktok = feed.tiktok || [];
-  const xLinks = feed.x || [];
   const telegram = feed.telegram || [];
 
   fill("featured", featured, "featured");
@@ -215,12 +214,10 @@ function render(feed) {
   const chats = document.getElementById("community-grid");
   if (chats) chats.replaceChildren(...telegram.map((row) => card(row, "offline")));
   fill("tiktok", tiktok, "offline");
-  fill("x", xLinks, "offline");
 
   setSectionVisible("featured-section", featured.length > 0);
   setSectionVisible("video-section", videos.length > 0);
   setSectionVisible("twitch-section", twitchLive.length + twitchOff.length > 0);
-  setSectionVisible("x-section", xLinks.length > 0);
   setSectionVisible("tiktok-section", tiktok.length > 0);
   setSectionVisible("community", telegram.length > 0);
 
@@ -230,7 +227,6 @@ function render(feed) {
   setHeadingCount("featured-section", "FEATURED", featured.length);
   setHeadingCount("video-section", "VIDEOS", videos.length);
   setHeadingCount("twitch-section", "TWITCH", twitchLive.length + twitchOff.length);
-  setHeadingCount("x-section", "X", xLinks.length);
   setHeadingCount("tiktok-section", "TIKTOK", tiktok.length);
   setHeadingCount("community", "COMMUNITY", telegram.length);
 

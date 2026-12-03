@@ -76,6 +76,7 @@ async function postPlayer(videoId) {
     start: d?.startTimestamp || null,
     end: d?.endTimestamp || null,
     title: v.title || "",
+    channelId: v.channelId || json.microformat?.playerMicroformatRenderer?.externalChannelId || null,
   };
 }
 
@@ -87,29 +88,77 @@ async function groundTruth(channelId) {
   });
   if (!res.ok) return { truth: "unknown", reason: "http_" + res.status };
   const html = await res.text();
-  const vid = html.match(/"videoId"\s*:\s*"([A-Za-z0-9_-]{11})"/);
   const htmlOffline = /LIVE_STREAM_OFFLINE/.test(html);
   const htmlStyleLive = /"style"\s*:\s*"LIVE"/.test(html);
   const htmlIsLive = /"isLive"\s*:\s*true/.test(html);
-  if (!vid) {
+  const ids = [];
+  const finalUrl = res.url || "";
+  const fromWatch = finalUrl.match(/[?&]v=([A-Za-z0-9_-]{11})/);
+  if (fromWatch) ids.push(fromWatch[1]);
+  for (const match of html.matchAll(/"videoId"\s*:\s*"([A-Za-z0-9_-]{11})"/g)) {
+    if (!ids.includes(match[1])) ids.push(match[1]);
+  }
+  if (!ids.length) {
     if (htmlOffline) return { truth: "offline", reason: "no_video_offline" };
     return { truth: "unknown", reason: "no_videoId" };
   }
-  const player = await postPlayer(vid[1]);
-  if (player.isLiveNow) {
-    return { truth: "live", reason: "player_isLiveNow", videoId: vid[1], player, htmlOffline, htmlStyleLive };
+
+  let ownedOffline = null;
+  for (const videoId of ids.slice(0, 12)) {
+    const player = await postPlayer(videoId);
+    const owner = player.channelId || null;
+    if (owner && owner !== channelId) continue;
+    if (!owner) continue;
+    if (player.isLiveNow) {
+      return { truth: "live", reason: "player_isLiveNow", videoId, player, htmlOffline, htmlStyleLive };
+    }
+    if (!ownedOffline) ownedOffline = { videoId, player };
   }
+
   if (htmlOffline) {
-    return { truth: "offline", reason: "LIVE_STREAM_OFFLINE", videoId: vid[1], player, htmlOffline, htmlStyleLive };
+    return {
+      truth: "offline",
+      reason: "LIVE_STREAM_OFFLINE",
+      videoId: ownedOffline?.videoId,
+      player: ownedOffline?.player,
+      htmlOffline,
+      htmlStyleLive,
+    };
   }
-  if (htmlStyleLive || (htmlIsLive && !htmlOffline)) {
-    return { truth: "live", reason: "html_live_signal", videoId: vid[1], player, htmlOffline, htmlStyleLive, htmlIsLive };
+  if (ownedOffline && (htmlStyleLive || (htmlIsLive && !htmlOffline))) {
+    return {
+      truth: "live",
+      reason: "html_live_signal",
+      videoId: ownedOffline.videoId,
+      player: ownedOffline.player,
+      htmlOffline,
+      htmlStyleLive,
+      htmlIsLive,
+    };
   }
-  // Dead VODs / ended streams often UNPLAYABLE with no live HTML — that is offline, not unknown.
-  if (player.status === "LOGIN_REQUIRED" || player.status === "UNPLAYABLE" || player.status === "ERROR") {
-    return { truth: "offline", reason: "vod_or_blocked_" + player.status, videoId: vid[1], player, htmlOffline, htmlStyleLive };
+  if (ownedOffline) {
+    const status = ownedOffline.player.status || "";
+    if (status === "LOGIN_REQUIRED" || status === "UNPLAYABLE" || status === "ERROR") {
+      return {
+        truth: "offline",
+        reason: "vod_or_blocked_" + status,
+        videoId: ownedOffline.videoId,
+        player: ownedOffline.player,
+        htmlOffline,
+        htmlStyleLive,
+      };
+    }
+    return {
+      truth: "offline",
+      reason: "no_live_signals",
+      videoId: ownedOffline.videoId,
+      player: ownedOffline.player,
+      htmlOffline,
+      htmlStyleLive,
+    };
   }
-  return { truth: "offline", reason: "no_live_signals", videoId: vid[1], player, htmlOffline, htmlStyleLive };
+  if (htmlOffline) return { truth: "offline", reason: "no_owned_video_offline" };
+  return { truth: "unknown", reason: "no_owned_videoId" };
 }
 
 const channels = await loadYoutubeChannels();

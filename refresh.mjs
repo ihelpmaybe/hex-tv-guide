@@ -383,6 +383,7 @@ function pastStream(streams, live, upcoming, now) {
 function readPlayer(json) {
   if (!json || typeof json !== "object") return null;
   const details = json.microformat?.playerMicroformatRenderer?.liveBroadcastDetails || null;
+  const micro = json.microformat?.playerMicroformatRenderer || {};
   const video = json.videoDetails || {};
   if (!video.videoId && !details) return null;
   return {
@@ -391,6 +392,8 @@ function readPlayer(json) {
     end: details?.endTimestamp || null,
     views: video.viewCount || "",
     isLiveContent: video.isLiveContent === true || video.isLive === true,
+    channelId: video.channelId || micro.externalChannelId || null,
+    title: video.title || "",
   };
 }
 
@@ -429,6 +432,8 @@ async function youtubePlayer(videoId) {
  * Waiting rooms dump LIVE_STREAM_OFFLINE. Real on-air pages often carry
  * "style":"LIVE". Player isLiveNow is the strongest confirm; style+LIVE
  * without OFFLINE covers premature end stamps mid-stream.
+ * First videoId in the HTML can be a recommended OTHER channel's live —
+ * only accept a player whose channelId matches this channel.
  */
 async function channelLivePage(channelId) {
   if (!channelId) return null;
@@ -439,36 +444,52 @@ async function channelLivePage(channelId) {
   });
   if (!res.ok) return null;
   const html = await res.text();
-  const vid = html.match(/"videoId"\s*:\s*"([A-Za-z0-9_-]{11})"/);
-  if (!vid) return null;
+  const finalUrl = res.url || "";
+  const ids = [];
+  const fromWatch = finalUrl.match(/[?&]v=([A-Za-z0-9_-]{11})/);
+  const fromLivePath = finalUrl.match(/\/live\/([A-Za-z0-9_-]{11})/);
+  if (fromWatch) ids.push(fromWatch[1]);
+  if (fromLivePath) ids.push(fromLivePath[1]);
+  for (const match of html.matchAll(/"videoId"\s*:\s*"([A-Za-z0-9_-]{11})"/g)) {
+    if (!ids.includes(match[1])) ids.push(match[1]);
+  }
+  if (!ids.length) return null;
   const htmlOffline = /LIVE_STREAM_OFFLINE/.test(html);
   const htmlStyleLive = /"style"\s*:\s*"LIVE"/.test(html);
   const htmlIsLive = /"isLive"\s*:\s*true/.test(html);
-  const state = await youtubePlayer(vid[1]);
-  const playerLive = state?.isLiveNow === true;
-  // Waiting rooms always carry LIVE_STREAM_OFFLINE — never promote those.
-  if (htmlOffline && !playerLive) return null;
-  // Player live, LIVE style badge, or isLive without an offline waiting-room mark.
   const htmlLive = htmlStyleLive || (htmlIsLive && !htmlOffline);
-  if (!playerLive && !htmlLive) return null;
-  if (!playerLive && state && state.isLiveContent === false) return null;
   const titleTag = html.match(/<title>([^<]+)<\/title>/i);
-  const title = titleTag
+  const pageTitle = titleTag
     ? decode(titleTag[1]).replace(/\s*-\s*YouTube\s*$/i, "").trim()
-    : "Live";
-  return {
-    videoId: vid[1],
-    title,
-    href: "https://www.youtube.com/watch?v=" + vid[1],
-    thumb: "https://i.ytimg.com/vi/" + vid[1] + "/hqdefault.jpg",
-    state: {
-      ...(state || {}),
-      isLiveNow: true,
-      isLiveContent: true,
-      end: null,
-      views: state?.views || "",
-    },
-  };
+    : "";
+
+  for (const videoId of ids.slice(0, 12)) {
+    const state = await youtubePlayer(videoId);
+    if (!state) continue;
+    // Hard ownership — never hang another channel's live on this card.
+    if (state.channelId && state.channelId !== channelId) continue;
+    if (!state.channelId) continue;
+    const playerLive = state.isLiveNow === true;
+    // Waiting rooms always carry LIVE_STREAM_OFFLINE — never promote those.
+    if (htmlOffline && !playerLive) continue;
+    if (!playerLive && !htmlLive) continue;
+    if (!playerLive && state.isLiveContent === false) continue;
+    const title = (state.title || pageTitle || "Live").trim();
+    return {
+      videoId,
+      title,
+      href: "https://www.youtube.com/watch?v=" + videoId,
+      thumb: "https://i.ytimg.com/vi/" + videoId + "/hqdefault.jpg",
+      state: {
+        ...state,
+        isLiveNow: true,
+        isLiveContent: true,
+        end: null,
+        views: state.views || "",
+      },
+    };
+  }
+  return null;
 }
 
 async function pullYoutube(ch) {

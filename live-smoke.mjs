@@ -32,6 +32,20 @@ const page = await channelLivePage(CANARIES[0].id);
 check("NASA /live page reports live", !!page?.videoId);
 if (page) console.log("  nasa page", page.videoId, page.title);
 
+async function playerOwner(videoId) {
+  const res = await fetch("https://www.youtube.com/youtubei/v1/player?prettyPrint=false", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "User-Agent": "Mozilla/5.0" },
+    body: JSON.stringify({
+      context: { client: { clientName: "WEB", clientVersion: "2.20251130.01.00", hl: "en", gl: "US" } },
+      videoId,
+    }),
+  });
+  if (!res.ok) return null;
+  const json = await res.json();
+  return json.videoDetails?.channelId || null;
+}
+
 async function pullWithRetry(ch) {
   let row = await pullYoutube(ch);
   if (row.live) return row;
@@ -47,8 +61,40 @@ for (const ch of CANARIES) {
   const ok = !!row.live?.href;
   if (ok) console.log("ok " + ch.name + " lands in LIVE");
   else console.log("warn " + ch.name + " miss (YouTube flake or offline) — " + (row.error || "no live card"));
-  if (ok) console.log("  live", ch.name, row.live.title, row.live.href);
+  if (ok) {
+    console.log("  live", ch.name, row.live.title, row.live.href);
+    const vid = String(row.live.href).match(/v=([A-Za-z0-9_-]{11})/);
+    if (vid) {
+      const owner = await playerOwner(vid[1]);
+      check(ch.name + " LIVE video belongs to channel", owner === ch.id);
+      if (owner !== ch.id) console.error("  wrong owner", owner, "expected", ch.id);
+    }
+  }
   await new Promise((r) => setTimeout(r, 800));
+}
+
+const DCC = {
+  name: "Dollar Cost Crypto",
+  id: "UCevYAWbTTlITi1mvFp_i-fA",
+  href: "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+};
+const dccPage = await channelLivePage(DCC.id);
+const dccRow = await pullYoutube(DCC);
+if (dccPage?.videoId) {
+  const owner = await playerOwner(dccPage.videoId);
+  check("DCC /live page owns its videoId", owner === DCC.id);
+  console.log("  dcc page", dccPage.videoId, dccPage.title, "owner=" + owner);
+} else {
+  console.log("  dcc page offline/null (ok if not live)");
+}
+if (dccRow.live?.href) {
+  const vid = String(dccRow.live.href).match(/v=([A-Za-z0-9_-]{11})/);
+  const owner = vid ? await playerOwner(vid[1]) : null;
+  check("DCC pullYoutube LIVE belongs to DCC", owner === DCC.id);
+  check("DCC LIVE title is non-empty", !!String(dccRow.live.title || "").trim());
+  console.log("  dcc live", dccRow.live.title, dccRow.live.href, "owner=" + owner);
+} else {
+  console.log("  dcc pull offline (ok if not live)");
 }
 
 const liveHits = rows.filter((row) => row.live).length;

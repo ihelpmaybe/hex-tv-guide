@@ -105,6 +105,7 @@ check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.inc
 check("section count headings", app.includes("setHeadingCount") && app.includes('setHeadingCount("live-section"'));
 check("offline first page size", app.includes("const FIRST_OFFLINE = 12"));
 check("hub footer mount", html.includes('id="ihmb-footer"') && html.includes("footer.js"));
+check("guide footer skips donate", html.includes('data-ihmb-no-donate'));
 check("dark first paint", html.includes("background:#000") && html.includes('theme-color" content="#000000"'));
 check("seo pack", html.includes('rel="canonical"') && html.includes("og:image") && html.includes("application/ld+json"));
 check("stable document title", !app.includes("document.title ="));
@@ -387,7 +388,7 @@ check("a show ending changes the board", !sameBoard({ updated: "a", live: [{ hre
 const css = fs.readFileSync(path.join(root, "css/app.css"), "utf8");
 check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(css));
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=13"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=14"'));
 check("live row badge", css.includes('.row.live .name::before') && css.includes('content: "LIVE · "'));
 check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));
 check("ticker symbol colors", ["#ffdb01", "#fe01fa", "#00eaff", "#00f878", "#fd8917", "#148bf6"].every((color) => css.includes(color)));

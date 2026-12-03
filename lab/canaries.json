@@ -1,54 +1,127 @@
 {
-  "note": "Lab-only channels. Never written to the public Google Sheet or data/feed.*.",
-  "expectLiveMin": 3,
-  "channels": [
-    {
-      "name": "LAB NASA",
-      "id": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "href": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ/live",
-      "expectLive": true
-    },
-    {
-      "name": "LAB Sky News",
-      "id": "UCoMdktPbSTixAyNGwb-UYkQ",
-      "href": "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ/live",
-      "expectLive": true
-    },
-    {
-      "name": "LAB ABC News",
-      "id": "UCBi2mrWuNuyYy4gbM6fU18Q",
-      "href": "https://www.youtube.com/channel/UCBi2mrWuNuyYy4gbM6fU18Q/live",
-      "expectLive": true
-    },
-    {
-      "name": "LAB France 24",
-      "id": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "href": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg/live",
-      "expectLive": true
-    },
-    {
-      "name": "LAB Al Jazeera English",
-      "id": "UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "href": "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg/live",
-      "expectLive": true
-    },
-    {
-      "name": "LAB RHMax (expect off)",
-      "id": "UCr0gzahZCqgenTvVjr2Kmmg",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "expectLive": false
-    },
-    {
-      "name": "LAB Chrispyman (expect off)",
-      "id": "UCu1_bDtIlBAYXoJzdcgudrA",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "expectLive": false
-    },
-    {
-      "name": "LAB LightWonder (expect off)",
-      "id": "UCSKO0E7neA5ys2A_1zE71ow",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "expectLive": false
-    }
-  ]
+    "note":  "Lab-only channels. Never written to the public Google Sheet or data/feed.*.",
+    "expectLiveMin":  5,
+    "channels":  [
+                     {
+                         "name":  "LAB NASA",
+                         "id":  "UCLA_DiR1FfKNvjuUpBHmylQ",
+                         "href":  "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB Sky News",
+                         "id":  "UCoMdktPbSTixAyNGwb-UYkQ",
+                         "href":  "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB ABC News",
+                         "id":  "UCBi2mrWuNuyYy4gbM6fU18Q",
+                         "href":  "https://www.youtube.com/channel/UCBi2mrWuNuyYy4gbM6fU18Q/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB France 24",
+                         "id":  "UCQfwfsi5VrQ8yKZ-UWmAEFg",
+                         "href":  "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB Al Jazeera English",
+                         "id":  "UCNye-wNBqNL5ZzHSJj3l8Bg",
+                         "href":  "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB Bloomberg Television",
+                         "id":  "UCIALMKvObZNtJ6AmdCLP7Lg",
+                         "href":  "https://www.youtube.com/channel/UCIALMKvObZNtJ6AmdCLP7Lg/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB CBS News",
+                         "id":  "UC8p1vwvWtl6T73JiExfWs1g",
+                         "href":  "https://www.youtube.com/channel/UC8p1vwvWtl6T73JiExfWs1g/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB NBC News",
+                         "id":  "UCeY0bbntWzzVIaj2z3QigXg",
+                         "href":  "https://www.youtube.com/channel/UCeY0bbntWzzVIaj2z3QigXg/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB Fox News",
+                         "id":  "UCXIJgqnII2ZOINSWNOGFThA",
+                         "href":  "https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB LOFI Girl",
+                         "id":  "UCSJ4gkVC6NrvII8umztf0Ow",
+                         "href":  "https://www.youtube.com/channel/UCSJ4gkVC6NrvII8umztf0Ow/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB United Nations",
+                         "id":  "UC5O114-PQNYkurlTg6hekZw",
+                         "href":  "https://www.youtube.com/channel/UC5O114-PQNYkurlTg6hekZw/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB NFL",
+                         "id":  "UCDVYQ4Zhbm3S2dlz7P1GBDg",
+                         "href":  "https://www.youtube.com/channel/UCDVYQ4Zhbm3S2dlz7P1GBDg/live",
+                         "expectLive":  true
+                     },
+                     {
+                         "name":  "LAB CNBC Television",
+                         "id":  "UCrp_UI8XtuYfpiqluWLD7Lw",
+                         "href":  "https://www.youtube.com/channel/UCrp_UI8XtuYfpiqluWLD7Lw/live",
+                         "expectLive":  false,
+                         "expectUpcoming":  true
+                     },
+                     {
+                         "name":  "LAB Euronews",
+                         "id":  "UCSrZ3UV4jOidv8ovy7piRxg",
+                         "href":  "https://www.youtube.com/channel/UCSrZ3UV4jOidv8ovy7piRxg/live",
+                         "expectLive":  false
+                     },
+                     {
+                         "name":  "LAB DW News",
+                         "id":  "UCknLrEdhRCp1aegoBwFo0QQ",
+                         "href":  "https://www.youtube.com/channel/UCknLrEdhRCp1aegoBwFo0QQ/live",
+                         "expectLive":  false
+                     },
+                     {
+                         "name":  "LAB SpaceX",
+                         "id":  "UCtI0Hodo5o5dUb67F6C0wzg",
+                         "href":  "https://www.youtube.com/channel/UCtI0Hodo5o5dUb67F6C0wzg/live",
+                         "expectLive":  false
+                     },
+                     {
+                         "name":  "LAB NBA",
+                         "id":  "UCWJ2lWNubArHWmf3FIHbfcQ",
+                         "href":  "https://www.youtube.com/channel/UCWJ2lWNubArHWmf3FIHbfcQ/live",
+                         "expectLive":  false
+                     },
+                     {
+                         "name":  "LAB RHMax (expect off)",
+                         "id":  "UCr0gzahZCqgenTvVjr2Kmmg",
+                         "href":  "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+                         "expectLive":  false
+                     },
+                     {
+                         "name":  "LAB Chrispyman (expect off)",
+                         "id":  "UCu1_bDtIlBAYXoJzdcgudrA",
+                         "href":  "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+                         "expectLive":  false
+                     },
+                     {
+                         "name":  "LAB LightWonder (expect off)",
+                         "id":  "UCSKO0E7neA5ys2A_1zE71ow",
+                         "href":  "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+                         "expectLive":  false
+                     }
+                 ]
 }

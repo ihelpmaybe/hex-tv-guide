@@ -46,6 +46,20 @@ const liveHits = rows.filter((row) => row.live).length;
 check("at least 3 canaries show live", liveHits >= 3);
 console.log("liveHits=" + liveHits + "/" + CANARIES.length);
 
+const ENDED = [
+  { name: "RHMax", id: "UCr0gzahZCqgenTvVjr2Kmmg", href: "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live" },
+  { name: "Chrispyman", id: "UCu1_bDtIlBAYXoJzdcgudrA", href: "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live" },
+  { name: "LightWonder", id: "UCSKO0E7neA5ys2A_1zE71ow", href: "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live" },
+];
+
+for (const ch of ENDED) {
+  const pageOff = await channelLivePage(ch.id);
+  const row = await pullYoutube(ch);
+  check(ch.name + " /live not falsely on-air", !pageOff);
+  check(ch.name + " pullYoutube not falsely LIVE", !row.live);
+  console.log("  ended", ch.name, "page=" + !!pageOff, "live=" + !!row.live);
+}
+
 if (failed) {
   console.error(failed + " failed");
   process.exit(1);

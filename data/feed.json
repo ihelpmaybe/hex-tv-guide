@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:24:58.013Z",
+  "updated": "2026-12-03T23:56:36.444Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -23,6 +23,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Bitcoin is Dead... AGAIN! Quantum & AI Fears Killed It! + $53,000 BTC & $1,600 ETH - Ep.#1030",
+      "href": "https://www.youtube.com/watch?v=JC_q8EUpSRo",
+      "thumb": "https://i3.ytimg.com/vi/JC_q8EUpSRo/hqdefault.jpg",
+      "start": "2026-12-04T00:05:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
+    },
     {
       "name": "Fat Sammy",
       "title": "Crypto - Where are we headed next?",

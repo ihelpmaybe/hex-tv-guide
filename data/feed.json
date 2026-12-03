@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:40:55.754Z",
+  "updated": "2026-12-03T00:51:30.776Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -42,15 +42,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Kryptonite Show",
-      "title": "PulseChain Has A Face: GasWithFriends",
-      "href": "https://www.youtube.com/watch?v=JvibhQ_uwbU",
-      "thumb": "https://i3.ytimg.com/vi/JvibhQ_uwbU/hqdefault.jpg",
-      "start": "2026-12-03T00:45:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
-    },
     {
       "name": "Vibra Finance",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
@@ -122,6 +113,14 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/JvibhQ_uwbU/hqdefault.jpg",
+      "latest": "2026-12-02T23:56:39+00:00",
+      "title": "PulseChain Has A Face: GasWithFriends",
+      "platform": "youtube"
+    },
+    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i3.ytimg.com/vi/6nrU2pAr6OE/hqdefault.jpg",
@@ -167,14 +166,6 @@
       "thumb": "https://i3.ytimg.com/vi/jzT0r7SOEdU/hqdefault.jpg",
       "latest": "2026-12-02T14:15:04+00:00",
       "title": "Jensen, The FED & How Macro Is Affecting Crypto + $59,500 BTC & $1,650 ETH - Ep.#1029",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/NFoFgR6W9r4/hqdefault.jpg",
-      "latest": "2026-12-02T14:06:23+00:00",
-      "title": "Legendary investor Warren Buffett has passed away at 96",
       "platform": "youtube"
     },
     {

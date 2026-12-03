@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:10:33.988Z",
+  "updated": "2026-12-03T16:21:10.917Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -22,15 +22,6 @@
   "x": [],
   "featured": [],
   "live": [
-    {
-      "name": "Fat Sammy",
-      "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
-      "href": "https://www.youtube.com/watch?v=dXGFr9ZZbPM",
-      "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
-      "viewers": "17",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
-    },
     {
       "name": "PulseRayVision",
       "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK Morning Update",
@@ -112,6 +103,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
+      "latest": "2026-12-03T16:20:43Z",
+      "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
+      "platform": "youtube"
+    },
     {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",

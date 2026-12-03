@@ -45,8 +45,10 @@ function dayOf(name, channel, show, announce, start, end) {
   for (let t = announce; t <= end + 2 * hour; t += 15 * 60 * 1000) steps.push(t);
   let phase = "before";
   for (const now of steps) {
-    const kind = broadcastState(state({ start: iso(start), end: iso(end) }), now);
-    const picked = chooseBroadcasts(name, [{ video: video(show, name + " live"), state: state({ start: iso(start), end: iso(end) }) }], now, channel);
+    const onAir = now >= start && now < end;
+    const st = state({ isLiveNow: onAir, start: iso(start), end: iso(end) });
+    const kind = broadcastState(st, now);
+    const picked = chooseBroadcasts(name, [{ video: video(show, name + " live"), state: st }], now, channel);
     if (now < start) {
       check(name + " stays upcoming before the start", kind === "upcoming" && picked.upcoming && !picked.live);
       check(name + " does not jump backward", phase === "before");
@@ -143,8 +145,9 @@ for (let step = 0; step < 48; step++) {
     const start = during + (i - 10) * 3 * hour;
     const end = start + 2 * hour;
     const channel = "https://www.youtube.com/channel/UC" + String(i).padStart(2, "0") + "channelidxxxx/live";
+    const onAir = now >= start && now < end;
     const picked = chooseBroadcasts("Twin", [
-      { video: video("v" + i, "Show"), state: state({ start: iso(start), end: iso(end) }) },
+      { video: video("v" + i, "Show"), state: state({ isLiveNow: onAir, start: iso(start), end: iso(end) }) },
     ], now, channel);
     const placed = offlineCard({
       name: "Twin",
@@ -195,7 +198,6 @@ for (let i = 0; i < 4000; i++) {
   const ended = end != null && end <= now;
   if (flagged) check("random live flag wins even after end", got === "live");
   else if (ended) check("random ended show is offline", got === "offline");
-  else if (content && start <= now && now - start <= 12 * hour) check("random started show inside the window is live", got === "live");
   else if (content && start > now && start - now < 14 * day && (end == null || end > start)) check("random future show is upcoming", got === "upcoming");
   else check("random leftover show is offline", got === "offline");
 

@@ -163,19 +163,19 @@ const cases = [
   ["past end without live flag is offline", broadcastState({ isLiveNow: false, isLiveContent: true, start: "2026-11-30T19:00:00Z", end: "2026-11-30T20:00:00Z" }, clock) === "offline"],
   ["live flag at end stamp stays live", broadcastState({ isLiveNow: true, end: "2026-11-30T21:00:00Z" }, clock) === "live"],
   ["cleared end with live flag is live", broadcastState({ isLiveNow: true, isLiveContent: true, start: "2026-11-30T19:00:00Z", end: null }, clock) === "live"],
-  ["started show with no end is live", broadcastState(rhmax, clock) === "live"],
-  ["start exactly now is live", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T21:00:00Z" }, clock) === "live"],
+  ["started without live flag is offline", broadcastState(rhmax, clock) === "offline"],
+  ["start exactly now without live flag is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T21:00:00Z" }, clock) === "offline"],
   ["one second before start is upcoming", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T21:00:01Z" }, clock) === "upcoming"],
   ["thirteen days out is upcoming", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock + 13 * 24 * hour).toISOString() }, clock) === "upcoming"],
   ["fifteen days out is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock + 15 * 24 * hour).toISOString() }, clock) === "offline"],
   ["planned end does not hide an upcoming show", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T22:00:00Z", end: "2026-11-30T23:00:00Z" }, clock) === "upcoming"],
   ["end before start is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T22:00:00Z", end: "2026-11-30T21:30:00Z" }, clock) === "offline"],
   ["finished show stays offline without the live flag", broadcastState({ ...rhmax, end: "2026-11-30T20:16:42Z" }, clock) === "offline"],
-  ["twelve hours on air is still live", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock - 12 * hour).toISOString() }, clock) === "live"],
-  ["twelve hours and one second is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock - 12 * hour - 1000).toISOString() }, clock) === "offline"],
+  ["twelve hours on air without live flag is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock - 12 * hour).toISOString() }, clock) === "offline"],
   ["bad start is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: "not-a-date" }, clock) === "offline"],
   ["early live flag wins", broadcastState({ isLiveContent: true, isLiveNow: true, start: "2026-11-30T22:00:00Z" }, clock) === "live"],
-  ["a planned end still ahead is live", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z" }, Date.parse("2026-11-30T21:41:00Z")) === "live"],
+  ["planned end ahead without live flag is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z" }, Date.parse("2026-11-30T21:41:00Z")) === "offline"],
+  ["live flag with planned end ahead is live", broadcastState({ isLiveContent: true, isLiveNow: true, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z" }, Date.parse("2026-11-30T21:41:00Z")) === "live"],
   ["the same show is offline once that end passes", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z" }, Date.parse("2026-11-30T22:10:00Z")) === "offline"],
 ];
 for (const [name, cond] of cases) check(name, cond);
@@ -226,7 +226,7 @@ check("the fifth recent upload is not checked on its own", !watched.some((video)
 check("a stream already in the upload list is not duplicated", watched.filter((video) => video.videoId === "u0").length === 1);
 const wolfDuring = chooseBroadcasts("SaintWolfVision", [
   { video: { videoId: "old", title: "Older", href: "https://www.youtube.com/watch?v=old", thumb: "" }, state: { isLiveContent: true, isLiveNow: false, start: "2026-11-26T04:38:43Z", end: "2026-11-26T06:00:00Z" } },
-  { video: { videoId: "8u8jVJhyJz8", title: "Richard Heart's Extradition", href: "https://www.youtube.com/watch?v=8u8jVJhyJz8", thumb: "" }, state: { isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z", views: "12" } },
+  { video: { videoId: "8u8jVJhyJz8", title: "Richard Heart's Extradition", href: "https://www.youtube.com/watch?v=8u8jVJhyJz8", thumb: "" }, state: { isLiveContent: true, isLiveNow: true, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z", views: "12" } },
   { video: { videoId: "later", title: "Next week", href: "https://www.youtube.com/watch?v=later", thumb: "" }, state: { isLiveContent: true, isLiveNow: false, start: "2026-12-08T20:00:00Z" } },
 ], Date.parse("2026-11-30T21:41:00Z"));
 check("SaintWolf stays live at 2:41pm", wolfDuring.live?.href.endsWith("8u8jVJhyJz8") && wolfDuring.live.viewers === "12");

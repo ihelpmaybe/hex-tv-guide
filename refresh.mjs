@@ -1,6 +1,6 @@
 // Rebuild data/feed.js from the public Google Sheet.
 // YouTube tab: YouTube links, plus a Twitch link if that column is filled in.
-// Twitch, Telegram, TikTok, X, and Featured tabs only count their own links.
+// Twitch, Telegram, TikTok, and Featured tabs only count their own links.
 import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
@@ -25,7 +25,6 @@ const TABS = [
   ["Twitch", ["twitch"]],
   ["Telegram", ["telegram"]],
   ["TikTok", ["tiktok"]],
-  ["X", ["x"]],
   ["Featured", ["featured"]],
 ];
 
@@ -55,10 +54,9 @@ async function loadSheetChannels() {
   const twitch = [];
   const telegram = [];
   const tiktok = [];
-  const x = [];
   const featured = [];
   const seen = new Set();
-  for (const item of [...(feed.featured || []), ...(feed.telegram || []), ...(feed.tiktok || []), ...(feed.x || []), ...feed.offline, ...feed.live, ...feed.upcoming]) {
+  for (const item of [...(feed.featured || []), ...(feed.telegram || []), ...(feed.tiktok || []), ...feed.offline, ...feed.live, ...feed.upcoming]) {
     const key = item.platform + ":" + item.href;
     if (seen.has(key)) continue;
     seen.add(key);
@@ -73,13 +71,11 @@ async function loadSheetChannels() {
       telegram.push({ name: item.name, href: item.href });
     } else if (item.platform === "tiktok") {
       tiktok.push({ name: item.name, href: item.href });
-    } else if (item.platform === "x") {
-      x.push({ name: item.name, href: item.href });
     } else if (item.platform === "featured") {
       featured.push({ name: item.name, href: item.href });
     }
   }
-  return { youtube, twitch, telegram, tiktok, x, featured };
+  return { youtube, twitch, telegram, tiktok, featured };
 }
 
 function decode(s) {
@@ -704,8 +700,8 @@ function byTimeDesc(a, b) {
 
 async function main() {
   console.log("youtube confirm=" + (YOUTUBE_API_KEY ? "dataApi+innertube" : "innertube-only (set YOUTUBE_API_KEY)"));
-  const { youtube, twitch, telegram, tiktok, x, featured } = await loadSheetChannels();
-  console.log(`channels youtube=${youtube.length} twitch=${twitch.length} featured=${featured.length} x=${x.length}`);
+  const { youtube, twitch, telegram, tiktok, featured } = await loadSheetChannels();
+  console.log(`channels youtube=${youtube.length} twitch=${twitch.length} featured=${featured.length}`);
 
   const [ytRows, twRows] = await Promise.all([
     mapPool(youtube, POOL, pullYoutube),
@@ -820,12 +816,7 @@ async function main() {
       platform: "tiktok",
       thumb: "",
     })),
-    x: (x || []).map((item) => ({
-      name: item.name,
-      href: item.href,
-      platform: "x",
-      thumb: "",
-    })),
+    x: [],
     featured: (featured || []).map((item) => ({
       name: item.name,
       href: item.href,

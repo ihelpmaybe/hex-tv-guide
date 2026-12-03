@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:45:55.867Z",
+  "updated": "2026-12-03T15:17:35.081Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -23,6 +23,15 @@
   "featured": [],
   "live": [
     {
+      "name": "Fat Sammy",
+      "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
+      "href": "https://www.youtube.com/watch?v=dXGFr9ZZbPM",
+      "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
+      "viewers": "4",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
+    },
+    {
       "name": "SaintWolfVision",
       "title": "Emergency stream | My targets are in play",
       "href": "https://www.youtube.com/watch?v=0xJmbGXXAsw",
@@ -33,15 +42,6 @@
     }
   ],
   "upcoming": [
-    {
-      "name": "Fat Sammy",
-      "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
-      "href": "https://www.youtube.com/watch?v=dXGFr9ZZbPM",
-      "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
-      "start": "2026-12-03T15:15:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
-    },
     {
       "name": "Vibra Finance",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
@@ -174,14 +174,6 @@
       "thumb": "https://i1.ytimg.com/vi/8oeIeD_3Eec/hqdefault.jpg",
       "latest": "2026-12-03T06:28:15+00:00",
       "title": "PulseChain world wide marketing",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/rPh8HWpi6U4/hqdefault.jpg",
-      "latest": "2026-12-03T04:34:13+00:00",
-      "title": "Crypto's Next Big Move – Are You Backing the Wrong Coins?",
       "platform": "youtube"
     },
     {

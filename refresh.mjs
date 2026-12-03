@@ -445,8 +445,11 @@ async function channelLivePage(channelId) {
   const htmlStyleLive = /"style"\s*:\s*"LIVE"/.test(html);
   const state = await youtubePlayer(vid[1]);
   const playerLive = state?.isLiveNow === true;
-  if (!playerLive && htmlOffline) return null;
-  if (!playerLive && !(htmlStyleLive && state?.isLiveContent)) return null;
+  // Waiting rooms always carry LIVE_STREAM_OFFLINE — never promote those.
+  if (htmlOffline && !playerLive) return null;
+  // Need player live, or a real LIVE style badge (player can 400 under load).
+  if (!playerLive && !htmlStyleLive) return null;
+  if (!playerLive && state && state.isLiveContent === false) return null;
   const titleTag = html.match(/<title>([^<]+)<\/title>/i);
   const title = titleTag
     ? decode(titleTag[1]).replace(/\s*-\s*YouTube\s*$/i, "").trim()
@@ -486,13 +489,11 @@ async function pullYoutube(ch) {
   let chosen = chooseBroadcasts(name, items, now, ch.href || "");
   if (!chosen.live) {
     const page = await channelLivePage(ch.id);
-    // page is null unless the player confirms isLiveNow — no HTML-only promotions.
     if (page?.state?.isLiveNow) {
       const state = {
         ...page.state,
         isLiveNow: true,
         isLiveContent: true,
-        // Drop a premature end stamp when the player still says live.
         end: null,
       };
       if (!seenIds.has(page.videoId)) {
@@ -522,6 +523,21 @@ async function pullYoutube(ch) {
         }
       }
       chosen = chooseBroadcasts(name, items, now, ch.href || "");
+      // Belt: page already proved on-air — never drop it if chooseBroadcasts hesitates.
+      if (!chosen.live) {
+        chosen = {
+          ...chosen,
+          live: {
+            name,
+            title: page.title,
+            href: page.href,
+            thumb: page.thumb,
+            viewers: state.views || "",
+            platform: "youtube",
+            channel: ch.href || "",
+          },
+        };
+      }
     }
   }
   const aired = new Map();

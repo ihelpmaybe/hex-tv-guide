@@ -32,14 +32,23 @@ const page = await channelLivePage(CANARIES[0].id);
 check("NASA /live page reports live", !!page?.videoId);
 if (page) console.log("  nasa page", page.videoId, page.title);
 
+async function pullWithRetry(ch) {
+  let row = await pullYoutube(ch);
+  if (row.live) return row;
+  await new Promise((r) => setTimeout(r, 1500));
+  row = await pullYoutube(ch);
+  return row;
+}
+
 const rows = [];
 for (const ch of CANARIES) {
-  const row = await pullYoutube(ch);
+  const row = await pullWithRetry(ch);
   rows.push(row);
   const ok = !!row.live?.href;
   check(ch.name + " lands in LIVE via pullYoutube", ok);
   if (ok) console.log("  live", ch.name, row.live.title, row.live.href);
   else console.log("  miss", ch.name, row.error || "no live card");
+  await new Promise((r) => setTimeout(r, 800));
 }
 
 const liveHits = rows.filter((row) => row.live).length;

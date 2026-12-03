@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:07:09.545Z",
+  "updated": "2026-12-03T21:17:41.293Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -23,11 +23,20 @@
   "featured": [],
   "live": [
     {
+      "name": "YourFriendSommi",
+      "title": "🧃 Why Soyboys Believe Quantum Fud",
+      "href": "https://www.youtube.com/watch?v=6hlmw-Q-zw4",
+      "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
+      "viewers": "146",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
+    },
+    {
       "name": "WhatTheHEX",
       "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
       "href": "https://www.youtube.com/watch?v=rceytGXfV9g",
       "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "viewers": "18",
+      "viewers": "22",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
     },
@@ -101,14 +110,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "YourFriendSommi",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
-      "latest": "2026-12-03T21:00:00Z",
-      "title": "🧃 Why Soyboys Believe Quantum Fud",
-      "platform": "youtube"
-    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",

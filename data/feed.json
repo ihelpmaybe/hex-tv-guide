@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:42:43.265Z",
+  "updated": "2026-12-03T20:03:50.390Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -23,15 +23,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
-      "href": "https://www.youtube.com/watch?v=rceytGXfV9g",
-      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "start": "2026-12-03T20:00:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
-    },
     {
       "name": "Vibra Finance",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
@@ -93,6 +84,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
+      "latest": "2026-12-03T20:00:00Z",
+      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -203,14 +202,6 @@
       "thumb": "https://i1.ytimg.com/vi/XYZXbvBIdQo/hqdefault.jpg",
       "latest": "2026-12-01T01:44:24+00:00",
       "title": "Will 2027 Be Another Horrible Year?",
-      "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i2.ytimg.com/vi/IaqLV4QCjpk/hqdefault.jpg",
-      "latest": "2026-11-27T09:21:38+00:00",
-      "title": "What the HEX ?!? - Episode 194 the Nvidia saga",
       "platform": "youtube"
     },
     {

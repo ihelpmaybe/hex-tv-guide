@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:03:41.024Z",
+  "updated": "2026-12-03T14:14:16.981Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -27,7 +27,7 @@
       "title": "please god please can we stop getting rekt on crypto - Live AMA Bittcoin Ethereum PulseChain HEX",
       "href": "https://www.youtube.com/watch?v=gHcISXyjggU",
       "thumb": "https://i4.ytimg.com/vi/gHcISXyjggU/hqdefault.jpg",
-      "viewers": "59",
+      "viewers": "65",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
     },
@@ -62,19 +62,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "You Don't Understand Crypto Fundamentals",
+      "href": "https://www.youtube.com/watch?v=EP1ctcifk1E",
+      "thumb": "https://i2.ytimg.com/vi/EP1ctcifk1E/hqdefault.jpg",
+      "published": "2026-12-03T14:00:28+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "privacy is NORMAL. don't get tricked into thinking it's not.",
       "href": "https://www.youtube.com/watch?v=tn8kTNBMNFQ",
       "thumb": "https://i1.ytimg.com/vi/tn8kTNBMNFQ/hqdefault.jpg",
       "published": "2026-12-03T12:11:20+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "This Is Why You're Here",
-      "href": "https://www.youtube.com/watch?v=wMDpOAww-UI",
-      "thumb": "https://i4.ytimg.com/vi/wMDpOAww-UI/hqdefault.jpg",
-      "published": "2026-12-03T11:00:36+00:00",
       "platform": "youtube"
     },
     {

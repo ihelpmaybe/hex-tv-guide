@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:03:38.772Z",
+  "updated": "2026-12-03T23:24:58.013Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -22,7 +22,17 @@
   "x": [],
   "featured": [],
   "live": [],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "name": "Fat Sammy",
+      "title": "Crypto - Where are we headed next?",
+      "href": "https://www.youtube.com/watch?v=piW6yzXZVtc",
+      "thumb": "https://i1.ytimg.com/vi/piW6yzXZVtc/hqdefault.jpg",
+      "start": "2026-12-04T16:00:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
+    }
+  ],
   "videos": [
     {
       "name": "Coexistence Steven",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:22:55.237Z",
+  "updated": "2026-12-03T01:33:27.365Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -42,15 +42,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "ASK ME ANYTHING #224 MAKE IT LIKE BUFFETT",
-      "href": "https://www.youtube.com/watch?v=jlDM7-xmD4k",
-      "thumb": "https://i3.ytimg.com/vi/jlDM7-xmD4k/hqdefault.jpg",
-      "start": "2026-12-03T01:30:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
-    },
     {
       "name": "Vibra Finance",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
@@ -122,6 +113,14 @@
   ],
   "offline": [
     {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/jlDM7-xmD4k/hqdefault.jpg",
+      "latest": "2026-12-03T01:16:49+00:00",
+      "title": "ASK ME ANYTHING #224 MAKE IT LIKE BUFFETT",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i4.ytimg.com/vi/WOhTNlQZ_rk/hqdefault.jpg",
@@ -175,14 +174,6 @@
       "thumb": "https://i3.ytimg.com/vi/rEDUt7kzW2w/hqdefault.jpg",
       "latest": "2026-12-02T14:41:31+00:00",
       "title": "The Bitcoin Cycle Everyone Is Missing w Tony Severino CMT",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/jzT0r7SOEdU/hqdefault.jpg",
-      "latest": "2026-12-02T14:15:04+00:00",
-      "title": "Jensen, The FED & How Macro Is Affecting Crypto + $59,500 BTC & $1,650 ETH - Ep.#1029",
       "platform": "youtube"
     },
     {

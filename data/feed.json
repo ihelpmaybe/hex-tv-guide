@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:07:31.220Z",
+  "updated": "2026-12-03T12:28:38.584Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -24,15 +24,6 @@
   "live": [],
   "upcoming": [
     {
-      "name": "Crypto Seven",
-      "title": "NSA SPARKS FINAL FLUSH IN BITCOIN AND ALTCOINS FROM PULSECHAIN TO SOLANA !!!!",
-      "href": "https://www.youtube.com/watch?v=5X3eFVsQPTc",
-      "thumb": "https://i2.ytimg.com/vi/5X3eFVsQPTc/hqdefault.jpg",
-      "start": "2026-12-03T12:20:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
-    {
       "name": "Vibra Finance",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
       "href": "https://www.youtube.com/watch?v=rXqI4WywddM",
@@ -53,19 +44,19 @@
   ],
   "videos": [
     {
+      "name": "CryptoCoffee",
+      "title": "privacy is NORMAL. don't get tricked into thinking it's not.",
+      "href": "https://www.youtube.com/watch?v=tn8kTNBMNFQ",
+      "thumb": "https://i1.ytimg.com/vi/tn8kTNBMNFQ/hqdefault.jpg",
+      "published": "2026-12-03T12:11:20+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "This Is Why You're Here",
       "href": "https://www.youtube.com/watch?v=wMDpOAww-UI",
       "thumb": "https://i4.ytimg.com/vi/wMDpOAww-UI/hqdefault.jpg",
       "published": "2026-12-03T11:00:36+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "How to do crypto privacy?",
-      "href": "https://www.youtube.com/watch?v=Jmsk2FrP2wc",
-      "thumb": "https://i3.ytimg.com/vi/Jmsk2FrP2wc/hqdefault.jpg",
-      "published": "2026-12-03T07:04:33+00:00",
       "platform": "youtube"
     },
     {
@@ -102,6 +93,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/5X3eFVsQPTc/hqdefault.jpg",
+      "latest": "2026-12-03T12:20:00Z",
+      "title": "NSA SPARKS FINAL FLUSH IN BITCOIN AND ALTCOINS FROM PULSECHAIN TO SOLANA !!!!",
+      "platform": "youtube"
+    },
     {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
@@ -164,14 +163,6 @@
       "thumb": "https://i3.ytimg.com/vi/JvibhQ_uwbU/hqdefault.jpg",
       "latest": "2026-12-03T02:06:27Z",
       "title": "PulseChain Has A Face: GasWithFriends",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i4.ytimg.com/vi/WOhTNlQZ_rk/hqdefault.jpg",
-      "latest": "2026-12-03T00:57:24+00:00",
-      "title": "BREAKING!!!!!!! FINLAND HAS ASKED FOR RICHARD!!!!!!!!!! HEX PRICE - PULSECHAIN - PLSB PRICE - PTGC",
       "platform": "youtube"
     },
     {

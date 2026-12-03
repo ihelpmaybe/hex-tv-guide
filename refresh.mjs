@@ -423,7 +423,12 @@ async function youtubePlayer(videoId) {
   return web || android;
 }
 
-/** Channel /live HTML — catches co-streams and RSS lag the player miss. */
+/**
+ * Channel /live HTML — finds the current broadcast id when RSS lags.
+ * Waiting rooms dump LIVE_STREAM_OFFLINE. Real on-air pages often carry
+ * "style":"LIVE". Player isLiveNow is the strongest confirm; style+LIVE
+ * without OFFLINE covers premature end stamps mid-stream.
+ */
 async function channelLivePage(channelId) {
   if (!channelId) return null;
   const url = "https://www.youtube.com/channel/" + channelId + "/live";
@@ -433,14 +438,14 @@ async function channelLivePage(channelId) {
   });
   if (!res.ok) return null;
   const html = await res.text();
-  const liveHint =
-    /"isLiveNow"\s*:\s*true/.test(html) ||
-    /"isLive"\s*:\s*true/.test(html) ||
-    /liveBadgeRenderer/.test(html) ||
-    /"style"\s*:\s*"LIVE"/.test(html);
-  if (!liveHint) return null;
   const vid = html.match(/"videoId"\s*:\s*"([A-Za-z0-9_-]{11})"/);
   if (!vid) return null;
+  const htmlOffline = /LIVE_STREAM_OFFLINE/.test(html);
+  const htmlStyleLive = /"style"\s*:\s*"LIVE"/.test(html);
+  const state = await youtubePlayer(vid[1]);
+  const playerLive = state?.isLiveNow === true;
+  if (!playerLive && htmlOffline) return null;
+  if (!playerLive && !(htmlStyleLive && state?.isLiveContent)) return null;
   const titleTag = html.match(/<title>([^<]+)<\/title>/i);
   const title = titleTag
     ? decode(titleTag[1]).replace(/\s*-\s*YouTube\s*$/i, "").trim()
@@ -450,6 +455,13 @@ async function channelLivePage(channelId) {
     title,
     href: "https://www.youtube.com/watch?v=" + vid[1],
     thumb: "https://i.ytimg.com/vi/" + vid[1] + "/hqdefault.jpg",
+    state: {
+      ...(state || {}),
+      isLiveNow: true,
+      isLiveContent: true,
+      end: null,
+      views: state?.views || "",
+    },
   };
 }
 
@@ -473,19 +485,15 @@ async function pullYoutube(ch) {
   let chosen = chooseBroadcasts(name, items, now, ch.href || "");
   if (!chosen.live) {
     const page = await channelLivePage(ch.id);
-    if (page) {
-      // /live says on-air: drop a premature end stamp and force the live flag.
-      const forceLive = (state) => ({
-        ...(state || {}),
+    // page is null unless the player confirms isLiveNow — no HTML-only promotions.
+    if (page?.state?.isLiveNow) {
+      const state = {
+        ...page.state,
         isLiveNow: true,
         isLiveContent: true,
+        // Drop a premature end stamp when the player still says live.
         end: null,
-        start: state?.start || new Date(now).toISOString(),
-        views: state?.views || "",
-      });
-      let state = items.find((item) => item.video.videoId === page.videoId)?.state || null;
-      if (!state) state = forceLive(await youtubePlayer(page.videoId));
-      else state = forceLive(state);
+      };
       if (!seenIds.has(page.videoId)) {
         seenIds.add(page.videoId);
         items.push({
@@ -498,34 +506,21 @@ async function pullYoutube(ch) {
           },
           state,
         });
-      }
-      const forced = items.map((item) =>
-        item.video.videoId === page.videoId
-          ? {
+      } else {
+        for (let i = 0; i < items.length; i++) {
+          if (items[i].video.videoId === page.videoId) {
+            items[i] = {
               video: {
-                ...item.video,
-                title: item.video.title || page.title,
-                thumb: item.video.thumb || page.thumb,
+                ...items[i].video,
+                title: items[i].video.title || page.title,
+                thumb: items[i].video.thumb || page.thumb,
               },
-              state: forceLive(item.state),
-            }
-          : item,
-      );
-      chosen = chooseBroadcasts(name, forced, now, ch.href || "");
-      if (!chosen.live) {
-        chosen = {
-          ...chosen,
-          live: {
-            name,
-            title: page.title,
-            href: page.href,
-            thumb: page.thumb,
-            viewers: state.views || "",
-            platform: "youtube",
-            channel: ch.href || "",
-          },
-        };
+              state,
+            };
+          }
+        }
       }
+      chosen = chooseBroadcasts(name, items, now, ch.href || "");
     }
   }
   const aired = new Map();

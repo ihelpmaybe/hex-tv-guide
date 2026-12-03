@@ -18,7 +18,7 @@ const LIVE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const UPCOMING_MS = 14 * 24 * 60 * 60 * 1000;
 const ON_AIR_MS = 12 * 60 * 60 * 1000;
 const RECALL_MS = 30 * 60 * 1000;
-const POOL = 6;
+const POOL = 3;
 
 const TABS = [
   ["YouTube", ["youtube", "twitch"]],
@@ -235,7 +235,7 @@ function chooseBroadcasts(name, items, now, channel) {
       if (rank > liveRank || (rank === liveRank && order >= liveOrder)) {
         live = {
           name,
-          title: video.title,
+          title: video.title || state.title || "",
           href: video.href,
           thumb: video.thumb,
           viewers: state.views,
@@ -415,16 +415,20 @@ async function postPlayer(videoId, clientName, clientVersion, key) {
 }
 
 async function youtubePlayer(videoId) {
-  const web = readPlayer(await postPlayer(videoId, "WEB", "2.20251130.01.00", ""));
-  if (web && (web.isLiveNow || web.start || web.end)) return web;
-  const android = readPlayer(await postPlayer(
-    videoId,
-    "ANDROID",
-    "20.10.38",
-    "AIzaSyA8eiZmM1FaDVjRy-df2KTyQ_vz_yYM39w"
-  ));
-  if (android?.isLiveNow) return { ...web, ...android, isLiveNow: true, isLiveContent: true };
-  return web || android;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const web = readPlayer(await postPlayer(videoId, "WEB", "2.20251130.01.00", ""));
+    if (web && (web.isLiveNow || web.start || web.end)) return web;
+    const android = readPlayer(await postPlayer(
+      videoId,
+      "ANDROID",
+      "20.10.38",
+      "AIzaSyA8eiZmM1FaDVjRy-df2KTyQ_vz_yYM39w"
+    ));
+    if (android?.isLiveNow) return { ...web, ...android, isLiveNow: true, isLiveContent: true };
+    if (web || android) return web || android;
+    if (attempt === 0) await new Promise((r) => setTimeout(r, 500));
+  }
+  return null;
 }
 
 /**
@@ -463,12 +467,13 @@ async function channelLivePage(channelId) {
     ? decode(titleTag[1]).replace(/\s*-\s*YouTube\s*$/i, "").trim()
     : "";
 
-  for (const videoId of ids.slice(0, 12)) {
+  const trustedIds = new Set([fromWatch?.[1], fromLivePath?.[1]].filter(Boolean));
+  for (const videoId of ids.slice(0, 16)) {
     const state = await youtubePlayer(videoId);
     if (!state) continue;
     // Hard ownership — never hang another channel's live on this card.
     if (state.channelId && state.channelId !== channelId) continue;
-    if (!state.channelId) continue;
+    if (!state.channelId && !trustedIds.has(videoId)) continue;
     const playerLive = state.isLiveNow === true;
     // Waiting rooms always carry LIVE_STREAM_OFFLINE — never promote those.
     if (htmlOffline && !playerLive) continue;
@@ -637,6 +642,26 @@ async function main() {
       return twitch.map((t) => ({ ...t, live: null, latest: null, thumb: "", error: err.message }));
     }),
   ]);
+
+  // Pool pressure can miss a real /live. After the batch cools, re-check blanks.
+  const blank = ytRows.filter((row) => row && row.id && !row.live && !row.error);
+  if (blank.length) {
+    const rescued = await mapPool(blank, 2, async (ch) => {
+      const page = await channelLivePage(ch.id);
+      if (!page?.state?.isLiveNow) return null;
+      return pullYoutube(ch);
+    });
+    let fixed = 0;
+    for (const row of rescued) {
+      if (!row?.live || !row.id) continue;
+      const idx = ytRows.findIndex((item) => item && item.id === row.id);
+      if (idx >= 0) {
+        ytRows[idx] = row;
+        fixed += 1;
+      }
+    }
+    if (fixed) console.log("rescued live after pool", fixed);
+  }
 
   const live = [];
   const upcoming = [];

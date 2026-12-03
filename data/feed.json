@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:51:30.776Z",
+  "updated": "2026-12-03T01:01:56.532Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -113,6 +113,14 @@
   ],
   "offline": [
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i4.ytimg.com/vi/WOhTNlQZ_rk/hqdefault.jpg",
+      "latest": "2026-12-03T00:57:24+00:00",
+      "title": "BREAKING!!!!!!! FINLAND HAS ASKED FOR RICHARD!!!!!!!!!! HEX PRICE - PULSECHAIN - PLSB PRICE - PTGC",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/JvibhQ_uwbU/hqdefault.jpg",
@@ -182,14 +190,6 @@
       "thumb": "https://i2.ytimg.com/vi/AXFN3fXkVeU/hqdefault.jpg",
       "latest": "2026-12-02T11:43:02+00:00",
       "title": "$QUBIC CRASHES below $300 per Billion tokens. When will the pain end???",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i4.ytimg.com/vi/WOhTNlQZ_rk/hqdefault.jpg",
-      "latest": "2026-12-02T11:41:57+00:00",
-      "title": "BREAKING!!!!!!! FINLAND HAS ASKED FOR RICHARD!!!!!!!!!! HEX PRICE - PULSECHAIN - PLSB PRICE - PTGC",
       "platform": "youtube"
     },
     {
@@ -457,22 +457,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
-      "latest": "2021-01-05T20:47:42Z",
-      "title": "Price predictions everywhere!! Don't get rekt!!",
-      "platform": "twitch"
-    },
-    {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": "2018-02-20T21:10:04Z",
-      "title": "Playing Fortnite with KimDotCom",
-      "platform": "twitch"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -500,6 +484,22 @@
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

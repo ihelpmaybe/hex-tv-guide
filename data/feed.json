@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:10:56.703Z",
+  "updated": "2026-12-03T13:21:26.433Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,17 +21,7 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [
-    {
-      "name": "Crypto Seven",
-      "title": "NSA SPARKS FINAL FLUSH IN BITCOIN AND ALTCOINS FROM PULSECHAIN TO SOLANA !!!!",
-      "href": "https://www.youtube.com/watch?v=5X3eFVsQPTc",
-      "thumb": "https://i2.ytimg.com/vi/5X3eFVsQPTc/hqdefault.jpg",
-      "viewers": "29",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Vibra Finance",
@@ -103,6 +93,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/5X3eFVsQPTc/hqdefault.jpg",
+      "latest": "2026-12-03T13:20:01Z",
+      "title": "NSA SPARKS FINAL FLUSH IN BITCOIN AND ALTCOINS FROM PULSECHAIN TO SOLANA !!!!",
+      "platform": "youtube"
+    },
     {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",

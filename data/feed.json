@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T04:36:50.099Z",
+  "updated": "2026-12-03T04:54:51.214Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -113,6 +113,14 @@
   ],
   "offline": [
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/rPh8HWpi6U4/hqdefault.jpg",
+      "latest": "2026-12-03T04:34:13+00:00",
+      "title": "Crypto's Next Big Move – Are You Backing the Wrong Coins?",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/jlDM7-xmD4k/hqdefault.jpg",
@@ -174,14 +182,6 @@
       "thumb": "https://i3.ytimg.com/vi/rEDUt7kzW2w/hqdefault.jpg",
       "latest": "2026-12-02T14:41:31+00:00",
       "title": "The Bitcoin Cycle Everyone Is Missing w Tony Severino CMT",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/rPh8HWpi6U4/hqdefault.jpg",
-      "latest": "2026-12-02T12:36:37+00:00",
-      "title": "Crypto's Next Big Move – Are You Backing the Wrong Coins?",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:54:20.237Z",
+  "updated": "2026-12-03T02:04:59.807Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -44,11 +44,20 @@
     {
       "name": "Kryptonite Show",
       "title": "",
-      "href": "https://www.youtube.com/watch?v=n3YQ_p-p4ms",
-      "thumb": "https://i.ytimg.com/vi/n3YQ_p-p4ms/hqdefault.jpg",
-      "viewers": "",
+      "href": "https://www.youtube.com/watch?v=5oSP0HpGNUQ",
+      "thumb": "https://i.ytimg.com/vi/5oSP0HpGNUQ/hqdefault.jpg",
+      "viewers": "6340021",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "",
+      "href": "https://www.youtube.com/watch?v=70V1PfsFEQw",
+      "thumb": "https://i.ytimg.com/vi/70V1PfsFEQw/hqdefault.jpg",
+      "viewers": "",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
     }
   ],
   "upcoming": [
@@ -74,10 +83,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "🧃 Market Maker Admits Crypto Manipulation",
-      "href": "https://www.youtube.com/watch?v=SRmtE0FgkuU",
-      "thumb": "https://i4.ytimg.com/vi/SRmtE0FgkuU/hqdefault.jpg",
-      "published": "2026-12-02T22:17:11+00:00",
+      "title": "What Grok Leaked About The CIA",
+      "href": "https://www.youtube.com/watch?v=YzUJrLHM4ok",
+      "thumb": "https://i2.ytimg.com/vi/YzUJrLHM4ok/hqdefault.jpg",
+      "published": "2026-12-03T02:00:28+00:00",
       "platform": "youtube"
     },
     {
@@ -122,14 +131,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/jlDM7-xmD4k/hqdefault.jpg",
-      "latest": "2026-12-03T01:16:49+00:00",
-      "title": "ASK ME ANYTHING #224 MAKE IT LIKE BUFFETT",
-      "platform": "youtube"
-    },
     {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",

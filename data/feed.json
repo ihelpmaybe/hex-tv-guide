@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:30:24.362Z",
+  "updated": "2026-12-03T08:04:28.084Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -47,7 +47,7 @@
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
       "href": "https://www.youtube.com/watch?v=rXqI4WywddM",
       "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
-      "start": "2026-12-03T20:00:00+00:00",
+      "start": "2026-12-03T20:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
     },
@@ -56,34 +56,34 @@
       "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
       "href": "https://www.youtube.com/watch?v=rceytGXfV9g",
       "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "start": "2026-12-03T20:00:00+00:00",
+      "start": "2026-12-03T20:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
     }
   ],
   "videos": [
     {
+      "name": "CryptoCoffee",
+      "title": "How to do crypto privacy?",
+      "href": "https://www.youtube.com/watch?v=Jmsk2FrP2wc",
+      "thumb": "https://i3.ytimg.com/vi/Jmsk2FrP2wc/hqdefault.jpg",
+      "published": "2026-12-03T07:04:33+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "🚨 Bitcoin New Lows (Quantum Fear)",
+      "href": "https://www.youtube.com/watch?v=it-nZZa-Xas",
+      "thumb": "https://i2.ytimg.com/vi/it-nZZa-Xas/hqdefault.jpg",
+      "published": "2026-12-03T06:06:20+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "title": "3 Years in crypto can change YOUR LIFE",
       "href": "https://www.youtube.com/watch?v=cE2VrzKZQ3E",
       "thumb": "https://i4.ytimg.com/vi/cE2VrzKZQ3E/hqdefault.jpg",
       "published": "2026-12-03T05:07:11+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "☠️ Why They Destroyed The Middle Class",
-      "href": "https://www.youtube.com/watch?v=hPoUE3yUkaU",
-      "thumb": "https://i1.ytimg.com/vi/hPoUE3yUkaU/hqdefault.jpg",
-      "published": "2026-12-03T05:00:26+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "will quantum computers destroy crypto?",
-      "href": "https://www.youtube.com/watch?v=VKQ6dWe2hOA",
-      "thumb": "https://i3.ytimg.com/vi/VKQ6dWe2hOA/hqdefault.jpg",
-      "published": "2026-12-02T12:17:29+00:00",
       "platform": "youtube"
     },
     {
@@ -113,6 +113,14 @@
   ],
   "offline": [
     {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/8oeIeD_3Eec/hqdefault.jpg",
+      "latest": "2026-12-03T06:28:15+00:00",
+      "title": "PulseChain world wide marketing",
+      "platform": "youtube"
+    },
+    {
       "name": "Fat Sammy",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/rPh8HWpi6U4/hqdefault.jpg",
@@ -129,6 +137,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/JvibhQ_uwbU/hqdefault.jpg",
+      "latest": "2026-12-03T02:06:27Z",
+      "title": "PulseChain Has A Face: GasWithFriends",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i4.ytimg.com/vi/WOhTNlQZ_rk/hqdefault.jpg",
@@ -137,51 +153,43 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/JvibhQ_uwbU/hqdefault.jpg",
-      "latest": "2026-12-02T23:56:39+00:00",
-      "title": "PulseChain Has A Face: GasWithFriends",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i3.ytimg.com/vi/6nrU2pAr6OE/hqdefault.jpg",
-      "latest": "2026-12-02T22:38:33+00:00",
+      "latest": "2026-12-03T00:53:44Z",
       "title": "Dialogue With Duke",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "https://i2.ytimg.com/vi/ykrM--z_8Dk/hqdefault.jpg",
-      "latest": "2026-12-02T21:30:12+00:00",
-      "title": "7 years and SMH",
       "platform": "youtube"
     },
     {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i4.ytimg.com/vi/cjTZ4sxcP6k/hqdefault.jpg",
-      "latest": "2026-12-02T21:10:38+00:00",
+      "latest": "2026-12-02T22:25:34Z",
       "title": "HEX 7th Birthday LIVE Re-Stream 🎉",
       "platform": "youtube"
     },
     {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/8oeIeD_3Eec/hqdefault.jpg",
-      "latest": "2026-12-02T17:33:25+00:00",
-      "title": "PulseChain world wide marketing",
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
+      "latest": "2026-12-02T22:25:34Z",
+      "title": "HEX 7th Birthday LIVE Stream 🎉",
       "platform": "youtube"
     },
     {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/rEDUt7kzW2w/hqdefault.jpg",
-      "latest": "2026-12-02T14:41:31+00:00",
+      "latest": "2026-12-02T22:06:04Z",
       "title": "The Bitcoin Cycle Everyone Is Missing w Tony Severino CMT",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i2.ytimg.com/vi/ykrM--z_8Dk/hqdefault.jpg",
+      "latest": "2026-12-02T22:02:46Z",
+      "title": "7 years and SMH",
       "platform": "youtube"
     },
     {
@@ -198,14 +206,6 @@
       "thumb": "https://i1.ytimg.com/vi/XYLxWY3RwM8/hqdefault.jpg",
       "latest": "2026-12-02T01:06:28+00:00",
       "title": "quantum is going to break crypto again 🙄 Live AMA Bitcoin PulseChain HEX Ethereum",
-      "platform": "youtube"
-    },
-    {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
-      "latest": "2026-12-01T17:42:06+00:00",
-      "title": "HEX 7th Birthday LIVE Stream 🎉",
       "platform": "youtube"
     },
     {

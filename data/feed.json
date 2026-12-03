@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:42:23.517Z",
+  "updated": "2026-12-03T22:53:02.589Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,17 +21,7 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [
-    {
-      "name": "YourFriendSommi",
-      "title": "🧃 Why Soyboys Believe Quantum Fud",
-      "href": "https://www.youtube.com/watch?v=6hlmw-Q-zw4",
-      "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
-      "viewers": "332",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [],
   "videos": [
     {
@@ -84,6 +74,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "YourFriendSommi",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
+      "latest": "2026-12-03T22:50:03Z",
+      "title": "🧃 Why Soyboys Believe Quantum Fud",
+      "platform": "youtube"
+    },
     {
       "name": "Vibra Finance",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T10:32:44.584Z",
+  "updated": "2026-12-03T10:43:16.631Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -94,6 +94,14 @@
   ],
   "offline": [
     {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i4.ytimg.com/vi/cjTZ4sxcP6k/hqdefault.jpg",
+      "latest": "2026-12-03T10:33:11+00:00",
+      "title": "HEX 7th Birthday LIVE Re-Stream 🎉",
+      "platform": "youtube"
+    },
+    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
@@ -163,14 +171,6 @@
       "thumb": "https://i3.ytimg.com/vi/6nrU2pAr6OE/hqdefault.jpg",
       "latest": "2026-12-03T00:53:44Z",
       "title": "Dialogue With Duke",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i4.ytimg.com/vi/cjTZ4sxcP6k/hqdefault.jpg",
-      "latest": "2026-12-02T22:25:34Z",
-      "title": "HEX 7th Birthday LIVE Re-Stream 🎉",
       "platform": "youtube"
     },
     {

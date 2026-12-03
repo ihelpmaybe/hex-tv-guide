@@ -443,12 +443,14 @@ async function channelLivePage(channelId) {
   if (!vid) return null;
   const htmlOffline = /LIVE_STREAM_OFFLINE/.test(html);
   const htmlStyleLive = /"style"\s*:\s*"LIVE"/.test(html);
+  const htmlIsLive = /"isLive"\s*:\s*true/.test(html);
   const state = await youtubePlayer(vid[1]);
   const playerLive = state?.isLiveNow === true;
   // Waiting rooms always carry LIVE_STREAM_OFFLINE — never promote those.
   if (htmlOffline && !playerLive) return null;
-  // Need player live, or a real LIVE style badge (player can 400 under load).
-  if (!playerLive && !htmlStyleLive) return null;
+  // Player live, LIVE style badge, or isLive without an offline waiting-room mark.
+  const htmlLive = htmlStyleLive || (htmlIsLive && !htmlOffline);
+  if (!playerLive && !htmlLive) return null;
   if (!playerLive && state && state.isLiveContent === false) return null;
   const titleTag = html.match(/<title>([^<]+)<\/title>/i);
   const title = titleTag

@@ -130,11 +130,11 @@ check("current live stays out of videos", kept.length === 1 && kept[0].videoId =
 check("past stream keeps its title", pastStream([scheduled, stream], null, soon, now)?.title === "Past stream");
 check("upcoming is not a past stream", pastStream([scheduled], null, soon, now) === null);
 const moonEnd = Date.parse("2026-11-30T06:42:05Z");
-check("an ended broadcast is not live", !stillLive({ isLiveNow: true, end: "2026-11-30T06:42:05Z" }, moonEnd + 60000));
+check("premature end with live flag stays live", stillLive({ isLiveNow: true, end: "2026-11-30T06:42:05Z" }, moonEnd + 60000));
 check("broadcast without an end is live", stillLive({ isLiveNow: true, end: null }, moonEnd));
 check(
-  "live page force clears stale end",
-  stillLive({ isLiveNow: true, isLiveContent: true, start: "2026-12-02T21:00:00Z", end: null }, moonEnd + 60000),
+  "ended without live flag is offline",
+  !stillLive({ isLiveNow: false, isLiveContent: true, start: "2026-11-30T05:00:00Z", end: "2026-11-30T06:42:05Z" }, moonEnd + 60000),
 );
 const androidLive = readPlayer({
   videoDetails: { videoId: "XYZXbvBIdQo", isLive: true, isLiveContent: true, viewCount: "20" },
@@ -159,8 +159,9 @@ const cases = [
   ["upload is offline", broadcastState({ isLiveContent: false, isLiveNow: false, start: "2026-11-30T19:00:00Z" }, clock) === "offline"],
   ["flag without an end is live", broadcastState({ isLiveNow: true }, clock) === "live"],
   ["flag with a future end is live", broadcastState({ isLiveNow: true, end: "2026-11-30T22:00:00Z" }, clock) === "live"],
-  ["flag with a past end is offline", broadcastState({ isLiveNow: true, isLiveContent: true, start: "2026-11-30T19:00:00Z", end: "2026-11-30T20:00:00Z" }, clock) === "offline"],
-  ["end exactly now is offline", broadcastState({ isLiveNow: true, end: "2026-11-30T21:00:00Z" }, clock) === "offline"],
+  ["premature past end with live flag stays live", broadcastState({ isLiveNow: true, isLiveContent: true, start: "2026-11-30T19:00:00Z", end: "2026-11-30T20:00:00Z" }, clock) === "live"],
+  ["past end without live flag is offline", broadcastState({ isLiveNow: false, isLiveContent: true, start: "2026-11-30T19:00:00Z", end: "2026-11-30T20:00:00Z" }, clock) === "offline"],
+  ["live flag at end stamp stays live", broadcastState({ isLiveNow: true, end: "2026-11-30T21:00:00Z" }, clock) === "live"],
   ["cleared end with live flag is live", broadcastState({ isLiveNow: true, isLiveContent: true, start: "2026-11-30T19:00:00Z", end: null }, clock) === "live"],
   ["started show with no end is live", broadcastState(rhmax, clock) === "live"],
   ["start exactly now is live", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T21:00:00Z" }, clock) === "live"],
@@ -240,6 +241,19 @@ const flagged = chooseBroadcasts("RHMax", [
   { video: { videoId: "real", title: "Real", href: "https://www.youtube.com/watch?v=real", thumb: "" }, state: { isLiveContent: true, isLiveNow: true, start: "2026-11-30T18:00:00Z" } },
 ], clock);
 check("a live flag beats a later guess", flagged.live?.href.endsWith("real"));
+const prematureCo = chooseBroadcasts("Chrispyman", [
+  {
+    video: { videoId: "co", title: "Re-Stream", href: "https://www.youtube.com/watch?v=co", thumb: "" },
+    state: {
+      isLiveContent: true,
+      isLiveNow: true,
+      start: "2026-12-02T21:21:00Z",
+      end: "2026-12-02T21:45:00Z",
+      views: "91",
+    },
+  },
+], Date.parse("2026-12-02T22:00:00Z"), "https://www.youtube.com/channel/UCchris/live");
+check("co-stream with premature end stays LIVE", prematureCo.live?.href.endsWith("co") && prematureCo.live.viewers === "91");
 const rhmaxLive = offlineCard({
   name: "RHMax",
   href: "https://www.youtube.com/channel/UCrhmax/live",

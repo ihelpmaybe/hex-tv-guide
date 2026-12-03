@@ -171,10 +171,11 @@ function broadcastState(state, now) {
   if (!state) return "offline";
   const startMs = state.start ? new Date(state.start).getTime() : NaN;
   const endMs = state.end ? new Date(state.end).getTime() : NaN;
-  // Past end clears a sticky live flag from the player. channelLivePage can wipe a false
-  // end when /live still shows on-air (co-streams / premature end stamps).
-  if (Number.isFinite(endMs) && endMs <= now) return "offline";
+  // Trust isLiveNow over a past end. YouTube often stamps a scheduled/premature end
+  // while the flag is still true (birthday co-streams). Missing LIVE gets us yelled at;
+  // a sticky flag clears on the next refresh when isLiveNow drops.
   if (state.isLiveNow) return "live";
+  if (Number.isFinite(endMs) && endMs <= now) return "offline";
   const started = state.isLiveContent && Number.isFinite(startMs) && startMs <= now && now - startMs <= ON_AIR_MS;
   if (started) return "live";
   const endOk = !Number.isFinite(endMs) || endMs > startMs;

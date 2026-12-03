@@ -78,10 +78,17 @@ const denver = Date.parse("2026-11-30T19:00:00Z");
 dayOf("RHMax", "https://www.youtube.com/channel/UCrhmax/live", "jgcQcV3DbFM", denver - day, Date.parse("2026-11-30T19:32:17Z"), Date.parse("2026-11-30T20:16:42Z"));
 dayOf("SaintWolfVision", "https://www.youtube.com/channel/UCwolf/live", "8u8jVJhyJz8", denver - 2 * hour, Date.parse("2026-11-30T20:42:41Z"), Date.parse("2026-11-30T22:09:41Z"));
 
-// A stuck live flag with an end time stays offline. Dollar Cost Crypto.
+// Live flag beats a premature end stamp (birthday co-stream failure mode).
 const moonEnd = Date.parse("2026-11-30T06:42:05Z");
 for (let t = moonEnd; t <= moonEnd + 6 * hour; t += 10 * 60 * 1000) {
-  check("an ended show with a stuck live flag stays offline", broadcastState(state({ isLiveNow: true, start: iso(moonEnd - hour), end: iso(moonEnd) }), t) === "offline");
+  check(
+    "live flag beats a premature end stamp",
+    broadcastState(state({ isLiveNow: true, start: iso(moonEnd - hour), end: iso(moonEnd) }), t) === "live",
+  );
+  check(
+    "ended show without live flag stays offline",
+    broadcastState(state({ isLiveNow: false, start: iso(moonEnd - hour), end: iso(moonEnd) }), t) === "offline",
+  );
 }
 
 // The real stream beats a later video that is only flagged early.
@@ -186,8 +193,8 @@ for (let i = 0; i < 4000; i++) {
     end: end == null ? null : iso(end),
   }), now);
   const ended = end != null && end <= now;
-  if (ended) check("random ended show is offline", got === "offline");
-  else if (flagged) check("random live flag before the end is live", got === "live");
+  if (flagged) check("random live flag wins even after end", got === "live");
+  else if (ended) check("random ended show is offline", got === "offline");
   else if (content && start <= now && now - start <= 12 * hour) check("random started show inside the window is live", got === "live");
   else if (content && start > now && start - now < 14 * day && (end == null || end > start)) check("random future show is upcoming", got === "upcoming");
   else check("random leftover show is offline", got === "offline");

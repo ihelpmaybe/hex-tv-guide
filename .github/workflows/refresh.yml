@@ -21,7 +21,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - run: node refresh.mjs
+      - name: Refresh feed
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node refresh.mjs
       - name: Publish when a show starts or ends
         run: |
           git diff --quiet -- data/feed.js data/feed.json && exit 0

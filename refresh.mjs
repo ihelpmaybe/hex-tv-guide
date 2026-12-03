@@ -380,6 +380,8 @@ function pastStream(streams, live, upcoming, now) {
   return null;
 }
 
+const YOUTUBE_API_KEY = String(process.env.YOUTUBE_API_KEY || "").trim();
+
 function readPlayer(json) {
   if (!json || typeof json !== "object") return null;
   const details = json.microformat?.playerMicroformatRenderer?.liveBroadcastDetails || null;
@@ -394,7 +396,61 @@ function readPlayer(json) {
     isLiveContent: video.isLiveContent === true || video.isLive === true,
     channelId: video.channelId || micro.externalChannelId || null,
     title: video.title || "",
+    source: "innertube",
   };
+}
+
+/** Official Data API videos.list item → same shape as readPlayer. */
+function readDataApiItem(item) {
+  if (!item || typeof item !== "object") return null;
+  const live = item.liveStreamingDetails || {};
+  const sn = item.snippet || {};
+  const broadcast = String(sn.liveBroadcastContent || "none");
+  const start = live.actualStartTime || live.scheduledStartTime || null;
+  const end = live.actualEndTime || null;
+  const isLiveNow = broadcast === "live" || (!!live.actualStartTime && !live.actualEndTime);
+  const isLiveContent = isLiveNow || broadcast === "upcoming" || !!live.scheduledStartTime || !!live.actualStartTime;
+  return {
+    isLiveNow,
+    start,
+    end,
+    views: live.concurrentViewers ? String(live.concurrentViewers) : "",
+    isLiveContent,
+    channelId: sn.channelId || null,
+    title: sn.title || "",
+    source: "dataApi",
+  };
+}
+
+/**
+ * Batch-confirm videoIds via YouTube Data API (1 quota unit / call, up to 50 ids).
+ * Returns Map<videoId, state>. Empty map if no key or request fails — callers fall back.
+ */
+async function dataApiVideos(videoIds) {
+  const out = new Map();
+  if (!YOUTUBE_API_KEY) return out;
+  const ids = [...new Set((videoIds || []).filter(Boolean))].slice(0, 50);
+  if (!ids.length) return out;
+  const url =
+    "https://www.googleapis.com/youtube/v3/videos?part=snippet,liveStreamingDetails&id=" +
+    encodeURIComponent(ids.join(",")) +
+    "&key=" +
+    encodeURIComponent(YOUTUBE_API_KEY);
+  try {
+    const res = await fetch(url, { headers: { "User-Agent": "hex-tv-guide-refresh" } });
+    if (!res.ok) {
+      console.error("dataApi videos.list HTTP " + res.status);
+      return out;
+    }
+    const json = await res.json();
+    for (const item of json.items || []) {
+      const state = readDataApiItem(item);
+      if (item.id && state) out.set(item.id, state);
+    }
+  } catch (err) {
+    console.error("dataApi videos.list failed", err && err.message ? err.message : err);
+  }
+  return out;
 }
 
 async function postPlayer(videoId, clientName, clientVersion, key) {
@@ -414,7 +470,7 @@ async function postPlayer(videoId, clientName, clientVersion, key) {
   return res.json();
 }
 
-async function youtubePlayer(videoId) {
+async function innertubePlayer(videoId) {
   for (let attempt = 0; attempt < 2; attempt++) {
     const web = readPlayer(await postPlayer(videoId, "WEB", "2.20251130.01.00", ""));
     if (web && (web.isLiveNow || web.start || web.end)) return web;
@@ -429,6 +485,17 @@ async function youtubePlayer(videoId) {
     if (attempt === 0) await new Promise((r) => setTimeout(r, 500));
   }
   return null;
+}
+
+/** Prefer official Data API confirm; fall back to Innertube scrape. */
+async function youtubePlayer(videoId) {
+  if (!videoId) return null;
+  if (YOUTUBE_API_KEY) {
+    const map = await dataApiVideos([videoId]);
+    const hit = map.get(videoId);
+    if (hit) return hit;
+  }
+  return innertubePlayer(videoId);
 }
 
 /**
@@ -468,8 +535,10 @@ async function channelLivePage(channelId) {
     : "";
 
   const trustedIds = new Set([fromWatch?.[1], fromLivePath?.[1]].filter(Boolean));
-  for (const videoId of ids.slice(0, 16)) {
-    const state = await youtubePlayer(videoId);
+  const candidates = ids.slice(0, 16);
+  const apiMap = await dataApiVideos(candidates);
+  for (const videoId of candidates) {
+    const state = apiMap.get(videoId) || (await innertubePlayer(videoId));
     if (!state) continue;
     // Hard ownership — never hang another channel's live on this card.
     if (state.channelId && state.channelId !== channelId) continue;
@@ -509,9 +578,11 @@ async function pullYoutube(ch) {
   const now = Date.now();
   const items = [];
   const seenIds = new Set();
-  for (const video of watchList(videos, streams, now)) {
+  const watched = watchList(videos, streams, now);
+  const apiMap = await dataApiVideos(watched.map((video) => video.videoId));
+  for (const video of watched) {
     seenIds.add(video.videoId);
-    const state = await youtubePlayer(video.videoId);
+    const state = apiMap.get(video.videoId) || (await innertubePlayer(video.videoId));
     if (state) items.push({ video, state });
   }
   let chosen = chooseBroadcasts(name, items, now, ch.href || "");
@@ -632,6 +703,7 @@ function byTimeDesc(a, b) {
 }
 
 async function main() {
+  console.log("youtube confirm=" + (YOUTUBE_API_KEY ? "dataApi+innertube" : "innertube-only (set YOUTUBE_API_KEY)"));
   const { youtube, twitch, telegram, tiktok, x, featured } = await loadSheetChannels();
   console.log(`channels youtube=${youtube.length} twitch=${twitch.length} featured=${featured.length} x=${x.length}`);
 
@@ -787,4 +859,20 @@ if (invokedDirectly) {
   });
 }
 
-export { videoPicks, pastStream, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, sameBoard, channelLivePage, pullYoutube };
+export {
+  videoPicks,
+  pastStream,
+  stillLive,
+  broadcastState,
+  watchList,
+  chooseBroadcasts,
+  offlineCard,
+  recall,
+  readPlayer,
+  readDataApiItem,
+  dataApiVideos,
+  sameBoard,
+  channelLivePage,
+  pullYoutube,
+  youtubePlayer,
+};

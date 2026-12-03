@@ -1,0 +1,53 @@
+// Network live smoke. Hits real currently-live YouTube channels through pullYoutube.
+// Run: node live-smoke.mjs
+import { pullYoutube, channelLivePage, broadcastState } from "./refresh.mjs";
+
+const CANARIES = [
+  { name: "NASA", id: "UCLA_DiR1FfKNvjuUpBHmylQ", href: "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ/live" },
+  { name: "Sky News", id: "UCoMdktPbSTixAyNGwb-UYkQ", href: "https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ/live" },
+  { name: "ABC News", id: "UCBi2mrWuNuyYy4gbM6fU18Q", href: "https://www.youtube.com/channel/UCBi2mrWuNuyYy4gbM6fU18Q/live" },
+  { name: "France 24", id: "UCQfwfsi5VrQ8yKZ-UWmAEFg", href: "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg/live" },
+  { name: "Al Jazeera English", id: "UCNye-wNBqNL5ZzHSJj3l8Bg", href: "https://www.youtube.com/channel/UCNye-wNBqNL5ZzHSJj3l8Bg/live" },
+];
+
+let failed = 0;
+function check(name, cond) {
+  if (cond) {
+    console.log("ok " + name);
+    return;
+  }
+  failed += 1;
+  console.error("FAIL " + name);
+}
+
+check(
+  "page-forced live clears stale end",
+  broadcastState(
+    { isLiveNow: true, isLiveContent: true, start: "2026-12-02T21:00:00Z", end: null },
+    Date.parse("2026-12-02T22:00:00Z"),
+  ) === "live",
+);
+
+const page = await channelLivePage(CANARIES[0].id);
+check("NASA /live page reports live", !!page?.videoId);
+if (page) console.log("  nasa page", page.videoId, page.title);
+
+const rows = [];
+for (const ch of CANARIES) {
+  const row = await pullYoutube(ch);
+  rows.push(row);
+  const ok = !!row.live?.href;
+  check(ch.name + " lands in LIVE via pullYoutube", ok);
+  if (ok) console.log("  live", ch.name, row.live.title, row.live.href);
+  else console.log("  miss", ch.name, row.error || "no live card");
+}
+
+const liveHits = rows.filter((row) => row.live).length;
+check("at least 3 canaries show live", liveHits >= 3);
+console.log("liveHits=" + liveHits + "/" + CANARIES.length);
+
+if (failed) {
+  console.error(failed + " failed");
+  process.exit(1);
+}
+console.log("live-smoke passed");

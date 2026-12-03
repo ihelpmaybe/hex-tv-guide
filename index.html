@@ -2,13 +2,46 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HEX TV Guide</title>
-  <meta name="description" content="HEX community livestreams, recent videos, and who is offline.">
-  <meta name="theme-color" content="#292929">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <style>html,body{background:#000;color:#e8e8e8;margin:0}</style>
+  <title>HEX TV Guide — PulseChain · ihelpmaybe</title>
+  <meta name="description" content="HEX community livestreams, upcoming shows, recent videos, and offline channels on PulseChain.">
   <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ihelpmaybe.github.io/hex-tv-guide/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ihelpmaybe">
+  <meta property="og:url" content="https://ihelpmaybe.github.io/hex-tv-guide/">
+  <meta property="og:title" content="HEX TV Guide — PulseChain · ihelpmaybe">
+  <meta property="og:description" content="HEX community livestreams, upcoming shows, recent videos, and offline channels.">
+  <meta property="og:image" content="https://ihelpmaybe.github.io/hub-icons/hex-tv-guide.svg">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="HEX TV Guide — PulseChain · ihelpmaybe">
+  <meta name="twitter:description" content="HEX community livestreams, upcoming shows, recent videos, and offline channels.">
+  <meta name="twitter:image" content="https://ihelpmaybe.github.io/hub-icons/hex-tv-guide.svg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "HEX TV Guide",
+    "url": "https://ihelpmaybe.github.io/hex-tv-guide/",
+    "description": "HEX community livestreams, upcoming shows, recent videos, and offline channels.",
+    "applicationCategory": "EntertainmentApplication",
+    "operatingSystem": "Web",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "ihelpmaybe",
+      "url": "https://ihelpmaybe.github.io/"
+    }
+  }
+  </script>
+
   <link rel="icon" href="assets/favicon.ico">
-  <link rel="stylesheet" href="css/app.css?v=10">
+  <link rel="stylesheet" href="css/app.css?v=13">
 </head>
 <body>
   <div class="ticker" id="ticker" hidden>
@@ -28,7 +61,7 @@
 
   <section id="live-section">
     <h2>LIVE</h2>
-    <p class="note">Nobody live.</p>
+    <p class="note">Nobody live right now.</p>
     <div class="grid" id="live"></div>
   </section>
 
@@ -84,41 +117,49 @@
   </section>
 
   <section id="forms">
-    <h2>FORMS</h2>
-    <div class="forms">
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSff-qybKWbKD43f5UrD3lo69XCHpebdV9qi_-3vcrO9mebssg/viewform" target="_blank" rel="noopener noreferrer">Demand</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLScYrXLa-fmQO6vULwF7I4q8hz3SvxgRrUND2L92Y8BtfuLu3w/viewform" target="_blank" rel="noopener noreferrer">Talent</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdK2a4TzXWuX5rDIFjuqWnHsN8fCrLmLWAJCVUlSc8-Z2nw4A/viewform" target="_blank" rel="noopener noreferrer">Projects</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLScRnWQZ4PZNXfd70KinLIovigAqjjt-aq816EDnGpAgMddWLQ/viewform" target="_blank" rel="noopener noreferrer">Content / Media</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSez0Ds2rfBLhEByq397-59qRZ3_Xg8zwmtX4TBBfexNafFlGA/viewform" target="_blank" rel="noopener noreferrer">Education</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdfEMsaMNnG4ihuUEnsuoJtIaKC2OuTEVMx5QfEumIjGRMQCQ/viewform" target="_blank" rel="noopener noreferrer">Onboarding / Rails</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLScTI1nHq_OrG3H2Iv0m5dHG2W7zJ0nAxVKB4wZZmSegmqmR4A/viewform" target="_blank" rel="noopener noreferrer">Safety / Scams</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdHoK-6EUVpVAXruBxL6Yhm7pkeRkQ1_kf49mP__Q3HIikV0w/viewform" target="_blank" rel="noopener noreferrer">DeFi / Yield</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfgoRqYjg99KoY6Kc8lt0GEX6m9YpyE_l35MTnTEoYxXEObog/viewform" target="_blank" rel="noopener noreferrer">Pulse Products</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSeOl4HEefmbCU4Rzn_rP11eRqyHAI_S2in63Ax3KyrOL-7NLg/viewform" target="_blank" rel="noopener noreferrer">Pump.tires</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSe53LGwEz8LpKynHCGOlqFsAhY5MgZgR-8PmCv3fh-5ISkqow/viewform" target="_blank" rel="noopener noreferrer">NFTs / Art</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSc0GuTmYtBk2HfMEYMSbcklbJq5BDUXWOy-6PqvsGyLPQxm8A/viewform" target="_blank" rel="noopener noreferrer">Referral</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLScSvLQke7hTvI-maW6XVHhNY3XdDS56eNRXB6SKG0Y8fQrppw/viewform" target="_blank" rel="noopener noreferrer">Data</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdj674TWuVKIZMB_QAwMycVIzYQyt-dZTemBoW4l3Ja5GA3VQ/viewform" target="_blank" rel="noopener noreferrer">Creators / Cam</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfyAcxAw7epJHnbt4WLCL-GvGkAfJDsjWXN0AaQkFoL6lKCow/viewform" target="_blank" rel="noopener noreferrer">Reach</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSc_OCaGaS-vVfR6CKtp4k_2VDgxV-d9DDgtVfpPVX2d7jNdLQ/viewform" target="_blank" rel="noopener noreferrer">Heartbeat</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSejXtHCBLu84ZMUfH346zhKY5U8tdTkCmzH-x58H-sTQVo-UA/viewform" target="_blank" rel="noopener noreferrer">Collaboration</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdiJfhw2nVPF5Svjzvcx7RNR94KRPe06Y7Z4wdsQnnbi_feEw/viewform" target="_blank" rel="noopener noreferrer">Incentives</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSf5wfrBlfeniLzdfSH8NVap-CyTEAwZq_EpPa_LXa68b3LnVQ/viewform" target="_blank" rel="noopener noreferrer">Problems</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSerGX0t-RkC5SrSP9RdhU0sS0A_seAWjk1buf-FzoGjaI1viA/viewform" target="_blank" rel="noopener noreferrer">Skills detail</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLScfdRBqfCZ8bQ12B16KdphcnH9_pzMQCoIYfmo7iTJwYW50-w/viewform" target="_blank" rel="noopener noreferrer">Balance sheet</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfPm01kY2ExGHJXWvmpoCbEpP3iI6wdWdDROWbwW_8ZuSe3Hg/viewform" target="_blank" rel="noopener noreferrer">Hardware</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSeIKu6664gIIcuaLQhlKSn4XLoMm4JD0hfAeXvU1mVa5RfXzg/viewform" target="_blank" rel="noopener noreferrer">Pulse color</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfMHegDjpJXn0Qa9g0UMqMnBKmRjcoDI0jtdoqLY7rT_GKY9Q/viewform" target="_blank" rel="noopener noreferrer">Open dump</a>
-    </div>
+    <details class="forms-panel">
+      <summary><h2>FORMS</h2></summary>
+      <p class="note">Community intake links. Open only what you need.</p>
+      <div class="forms">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSff-qybKWbKD43f5UrD3lo69XCHpebdV9qi_-3vcrO9mebssg/viewform" target="_blank" rel="noopener noreferrer">Demand</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScYrXLa-fmQO6vULwF7I4q8hz3SvxgRrUND2L92Y8BtfuLu3w/viewform" target="_blank" rel="noopener noreferrer">Talent</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdK2a4TzXWuX5rDIFjuqWnHsN8fCrLmLWAJCVUlSc8-Z2nw4A/viewform" target="_blank" rel="noopener noreferrer">Projects</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScRnWQZ4PZNXfd70KinLIovigAqjjt-aq816EDnGpAgMddWLQ/viewform" target="_blank" rel="noopener noreferrer">Content / Media</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSez0Ds2rfBLhEByq397-59qRZ3_Xg8zwmtX4TBBfexNafFlGA/viewform" target="_blank" rel="noopener noreferrer">Education</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdfEMsaMNnG4ihuUEnsuoJtIaKC2OuTEVMx5QfEumIjGRMQCQ/viewform" target="_blank" rel="noopener noreferrer">Onboarding / Rails</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScTI1nHq_OrG3H2Iv0m5dHG2W7zJ0nAxVKB4wZZmSegmqmR4A/viewform" target="_blank" rel="noopener noreferrer">Safety / Scams</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdHoK-6EUVpVAXruBxL6Yhm7pkeRkQ1_kf49mP__Q3HIikV0w/viewform" target="_blank" rel="noopener noreferrer">DeFi / Yield</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfgoRqYjg99KoY6Kc8lt0GEX6m9YpyE_l35MTnTEoYxXEObog/viewform" target="_blank" rel="noopener noreferrer">Pulse Products</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeOl4HEefmbCU4Rzn_rP11eRqyHAI_S2in63Ax3KyrOL-7NLg/viewform" target="_blank" rel="noopener noreferrer">Pump.tires</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSe53LGwEz8LpKynHCGOlqFsAhY5MgZgR-8PmCv3fh-5ISkqow/viewform" target="_blank" rel="noopener noreferrer">NFTs / Art</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc0GuTmYtBk2HfMEYMSbcklbJq5BDUXWOy-6PqvsGyLPQxm8A/viewform" target="_blank" rel="noopener noreferrer">Referral</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScSvLQke7hTvI-maW6XVHhNY3XdDS56eNRXB6SKG0Y8fQrppw/viewform" target="_blank" rel="noopener noreferrer">Data</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdj674TWuVKIZMB_QAwMycVIzYQyt-dZTemBoW4l3Ja5GA3VQ/viewform" target="_blank" rel="noopener noreferrer">Creators / Cam</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfyAcxAw7epJHnbt4WLCL-GvGkAfJDsjWXN0AaQkFoL6lKCow/viewform" target="_blank" rel="noopener noreferrer">Reach</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc_OCaGaS-vVfR6CKtp4k_2VDgxV-d9DDgtVfpPVX2d7jNdLQ/viewform" target="_blank" rel="noopener noreferrer">Heartbeat</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSejXtHCBLu84ZMUfH346zhKY5U8tdTkCmzH-x58H-sTQVo-UA/viewform" target="_blank" rel="noopener noreferrer">Collaboration</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdiJfhw2nVPF5Svjzvcx7RNR94KRPe06Y7Z4wdsQnnbi_feEw/viewform" target="_blank" rel="noopener noreferrer">Incentives</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSf5wfrBlfeniLzdfSH8NVap-CyTEAwZq_EpPa_LXa68b3LnVQ/viewform" target="_blank" rel="noopener noreferrer">Problems</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSerGX0t-RkC5SrSP9RdhU0sS0A_seAWjk1buf-FzoGjaI1viA/viewform" target="_blank" rel="noopener noreferrer">Skills detail</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScfdRBqfCZ8bQ12B16KdphcnH9_pzMQCoIYfmo7iTJwYW50-w/viewform" target="_blank" rel="noopener noreferrer">Balance sheet</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfPm01kY2ExGHJXWvmpoCbEpP3iI6wdWdDROWbwW_8ZuSe3Hg/viewform" target="_blank" rel="noopener noreferrer">Hardware</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeIKu6664gIIcuaLQhlKSn4XLoMm4JD0hfAeXvU1mVa5RfXzg/viewform" target="_blank" rel="noopener noreferrer">Pulse color</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfMHegDjpJXn0Qa9g0UMqMnBKmRjcoDI0jtdoqLY7rT_GKY9Q/viewform" target="_blank" rel="noopener noreferrer">Open dump</a>
+      </div>
+    </details>
   </section>
 
-  <footer>
-    <a href="https://docs.google.com/spreadsheets/d/1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY/edit" target="_blank" rel="noopener noreferrer">Add a channel</a>
-    · <a href="analytics.html">Analytics</a>
+  <footer class="site-foot">
+    <p class="foot-tagline">
+      <a href="https://docs.google.com/spreadsheets/d/1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY/edit" target="_blank" rel="noopener noreferrer">Add a channel</a>
+      · <a href="analytics.html">Analytics</a>
+    </p>
+    <div id="ihmb-footer"></div>
   </footer>
 
+  <link rel="stylesheet" href="https://ihelpmaybe.github.io/footer.css">
+  <script src="https://ihelpmaybe.github.io/footer.js" defer></script>
   <script src="data/feed.js?v=4"></script>
-  <script src="js/app.js?v=15"></script>
+  <script src="js/app.js?v=19"></script>
 </body>
 </html>

@@ -101,7 +101,14 @@ check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=15"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=19"'));
+check("section count headings", app.includes("setHeadingCount") && app.includes('setHeadingCount("live-section"'));
+check("offline first page size", app.includes("const FIRST_OFFLINE = 12"));
+check("hub footer mount", html.includes('id="ihmb-footer"') && html.includes("footer.js"));
+check("dark first paint", html.includes("background:#000") && html.includes('theme-color" content="#000000"'));
+check("seo pack", html.includes('rel="canonical"') && html.includes("og:image") && html.includes("application/ld+json"));
+check("stable document title", !app.includes("document.title ="));
+check("hides empty secondary lanes", app.includes("setSectionVisible") && app.includes('setSectionVisible("featured-section"'));
 check("status ticker is third", html.indexOf('class="price-ticker"') < html.indexOf('id="status-ticker"') && html.includes("Community livestreams."));
 const tickerFn = app.slice(app.indexOf("function paintTicker"), app.indexOf("function splitBoard"));
 check("show ticker uses offline only", tickerFn.includes("feed.offline") && !tickerFn.includes("feed.videos") && !tickerFn.includes("feed.live"));
@@ -125,6 +132,10 @@ check("upcoming is not a past stream", pastStream([scheduled], null, soon, now) 
 const moonEnd = Date.parse("2026-11-30T06:42:05Z");
 check("an ended broadcast is not live", !stillLive({ isLiveNow: true, end: "2026-11-30T06:42:05Z" }, moonEnd + 60000));
 check("broadcast without an end is live", stillLive({ isLiveNow: true, end: null }, moonEnd));
+check(
+  "live page force clears stale end",
+  stillLive({ isLiveNow: true, isLiveContent: true, start: "2026-12-02T21:00:00Z", end: null }, moonEnd + 60000),
+);
 const androidLive = readPlayer({
   videoDetails: { videoId: "XYZXbvBIdQo", isLive: true, isLiveContent: true, viewCount: "20" },
   playabilityStatus: { status: "OK" },
@@ -150,6 +161,7 @@ const cases = [
   ["flag with a future end is live", broadcastState({ isLiveNow: true, end: "2026-11-30T22:00:00Z" }, clock) === "live"],
   ["flag with a past end is offline", broadcastState({ isLiveNow: true, isLiveContent: true, start: "2026-11-30T19:00:00Z", end: "2026-11-30T20:00:00Z" }, clock) === "offline"],
   ["end exactly now is offline", broadcastState({ isLiveNow: true, end: "2026-11-30T21:00:00Z" }, clock) === "offline"],
+  ["cleared end with live flag is live", broadcastState({ isLiveNow: true, isLiveContent: true, start: "2026-11-30T19:00:00Z", end: null }, clock) === "live"],
   ["started show with no end is live", broadcastState(rhmax, clock) === "live"],
   ["start exactly now is live", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T21:00:00Z" }, clock) === "live"],
   ["one second before start is upcoming", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T21:00:01Z" }, clock) === "upcoming"],
@@ -340,7 +352,8 @@ check("a show ending changes the board", !sameBoard({ updated: "a", live: [{ hre
 const css = fs.readFileSync(path.join(root, "css/app.css"), "utf8");
 check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(css));
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=10"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=13"'));
+check("live row badge", css.includes('.row.live .name::before') && css.includes('content: "LIVE · "'));
 check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));
 check("ticker symbol colors", ["#ffdb01", "#fe01fa", "#00eaff", "#00f878", "#fd8917", "#148bf6"].every((color) => css.includes(color)));
 check("logos exist", fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) && fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")));

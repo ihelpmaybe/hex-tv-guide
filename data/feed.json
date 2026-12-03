@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:03:50.390Z",
+  "updated": "2026-12-03T20:14:21.504Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,7 +21,25 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
+      "href": "https://www.youtube.com/watch?v=rceytGXfV9g",
+      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
+      "viewers": "7",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
+    },
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
+      "viewers": 1,
+      "platform": "twitch"
+    }
+  ],
   "upcoming": [
     {
       "name": "Vibra Finance",
@@ -84,14 +102,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "latest": "2026-12-03T20:00:00Z",
-      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
-      "platform": "youtube"
-    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -211,14 +221,6 @@
       "latest": "2026-11-26T21:07:12+00:00",
       "title": "BTC $60K Bounce in Extreme Fear | Is This the Bottom?",
       "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
-      "latest": "2026-11-26T20:04:53Z",
-      "title": "What the HEX ?!? - Episode 194 the Nvidia saga",
-      "platform": "twitch"
     },
     {
       "name": "Degen Roundtable",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:17:35.081Z",
+  "updated": "2026-12-03T15:28:18.221Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -27,9 +27,18 @@
       "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
       "href": "https://www.youtube.com/watch?v=dXGFr9ZZbPM",
       "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
-      "viewers": "4",
+      "viewers": "9",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK Morning Update",
+      "href": "https://www.youtube.com/watch?v=twbCYbm_E6A",
+      "thumb": "https://i1.ytimg.com/vi/twbCYbm_E6A/hqdefault.jpg",
+      "viewers": "4",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     },
     {
       "name": "SaintWolfVision",
@@ -198,14 +207,6 @@
       "thumb": "https://i1.ytimg.com/vi/XYZXbvBIdQo/hqdefault.jpg",
       "latest": "2026-12-01T01:44:24+00:00",
       "title": "Will 2027 Be Another Horrible Year?",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/5YQEmKbawT4/hqdefault.jpg",
-      "latest": "2026-11-30T01:18:27+00:00",
-      "title": "NFL Football Forecast and Crypto Complaints",
       "platform": "youtube"
     },
     {

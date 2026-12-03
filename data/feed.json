@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:56:38.464Z",
+  "updated": "2026-12-03T21:07:09.545Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -27,7 +27,7 @@
       "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
       "href": "https://www.youtube.com/watch?v=rceytGXfV9g",
       "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "viewers": "17",
+      "viewers": "18",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
     },
@@ -36,7 +36,7 @@
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
       "href": "https://www.youtube.com/watch?v=rXqI4WywddM",
       "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
-      "viewers": "8",
+      "viewers": "11",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
     },
@@ -49,18 +49,16 @@
       "platform": "twitch"
     }
   ],
-  "upcoming": [
-    {
-      "name": "YourFriendSommi",
-      "title": "🧃 Why Soyboys Believe Quantum Fud",
-      "href": "https://www.youtube.com/watch?v=6hlmw-Q-zw4",
-      "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
-      "start": "2026-12-03T21:00:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
-    }
-  ],
+  "upcoming": [],
   "videos": [
+    {
+      "name": "Coexistence Steven",
+      "title": "The True Mind: Love, Oneness, and Life’s Great Paradox #shorts",
+      "href": "https://www.youtube.com/watch?v=ZzkNDq2WFyE",
+      "thumb": "https://i3.ytimg.com/vi/ZzkNDq2WFyE/hqdefault.jpg",
+      "published": "2026-12-03T20:52:12+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "YourFriendSommi",
       "title": "You Don't Understand Crypto Fundamentals",
@@ -86,14 +84,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "Cancer, Coherence & Crypto: The Body Blueprint Behind Atropa (Biomimetic Architecture Pt. 2)",
-      "href": "https://www.youtube.com/watch?v=0ykbQvPgo20",
-      "thumb": "https://i1.ytimg.com/vi/0ykbQvPgo20/hqdefault.jpg",
-      "published": "2026-12-02T10:00:34+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "title": "JOHNNY CHAOS SAYS WAKE UP!! - HEX AND PULSECHAIN CAN DO WELL WITH OR WITHOUT RICHARD HEART!!!!!",
       "href": "https://www.youtube.com/watch?v=IcNa4dX_-Ew",
@@ -111,6 +101,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "YourFriendSommi",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
+      "latest": "2026-12-03T21:00:00Z",
+      "title": "🧃 Why Soyboys Believe Quantum Fud",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -205,14 +203,6 @@
       "thumb": "https://i3.ytimg.com/vi/jlDM7-xmD4k/hqdefault.jpg",
       "latest": "2026-12-03T04:13:53+00:00",
       "title": "ASK ME ANYTHING #224 MAKE IT LIKE BUFFETT",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i1.ytimg.com/vi/XYZXbvBIdQo/hqdefault.jpg",
-      "latest": "2026-12-01T01:44:24+00:00",
-      "title": "Will 2027 Be Another Horrible Year?",
       "platform": "youtube"
     },
     {

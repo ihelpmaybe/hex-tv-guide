@@ -1,0 +1,4 @@
+# Local lab outputs — never ship to Pages
+lab/out/
+proof-audit-out.json
+_*.mjs

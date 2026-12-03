@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T03:28:20.631Z",
+  "updated": "2026-12-03T03:39:02.346Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -40,17 +40,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "",
-      "href": "https://www.youtube.com/watch?v=XPXtmzaR1BA",
-      "thumb": "https://i.ytimg.com/vi/XPXtmzaR1BA/hqdefault.jpg",
-      "viewers": "",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Vibra Finance",
@@ -122,6 +112,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/jlDM7-xmD4k/hqdefault.jpg",
+      "latest": "2026-12-03T01:16:49+00:00",
+      "title": "ASK ME ANYTHING #224 MAKE IT LIKE BUFFETT",
+      "platform": "youtube"
+    },
     {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",

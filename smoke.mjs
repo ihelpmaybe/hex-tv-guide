@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, sameBoard } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, readDataApiItem, sameBoard } from "./refresh.mjs";
 import { simulationFailed } from "./sim.mjs";
 
 const require = createRequire(import.meta.url);
@@ -179,6 +179,27 @@ const cases = [
   ["the same show is offline once that end passes", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z" }, Date.parse("2026-11-30T22:10:00Z")) === "offline"],
 ];
 for (const [name, cond] of cases) check(name, cond);
+
+const dataLive = readDataApiItem({
+  id: "abc",
+  snippet: { title: "On air", channelId: "UCaaaaaaaaaaaaaaaaaaaaaa", liveBroadcastContent: "live" },
+  liveStreamingDetails: { actualStartTime: "2026-12-03T01:00:00Z", concurrentViewers: "42" },
+});
+check("dataApi live item isLiveNow", dataLive?.isLiveNow === true && dataLive.channelId.startsWith("UC") && dataLive.views === "42");
+check("dataApi live maps to broadcast live", broadcastState(dataLive, clock) === "live");
+const dataUp = readDataApiItem({
+  id: "def",
+  snippet: { title: "Soon", channelId: "UCaaaaaaaaaaaaaaaaaaaaaa", liveBroadcastContent: "upcoming" },
+  liveStreamingDetails: { scheduledStartTime: "2026-12-03T22:00:00Z" },
+});
+check("dataApi upcoming is not live yet", dataUp?.isLiveNow === false && dataUp.isLiveContent === true);
+check("dataApi upcoming maps to upcoming", broadcastState(dataUp, Date.parse("2026-12-03T21:00:00Z")) === "upcoming");
+const dataDone = readDataApiItem({
+  id: "ghi",
+  snippet: { title: "Ended", channelId: "UCaaaaaaaaaaaaaaaaaaaaaa", liveBroadcastContent: "none" },
+  liveStreamingDetails: { actualStartTime: "2026-11-30T10:00:00Z", actualEndTime: "2026-11-30T12:00:00Z" },
+});
+check("dataApi ended maps to offline", broadcastState(dataDone, clock) === "offline");
 const splitSrc = app.slice(app.indexOf("function splitBoard"), app.indexOf("function render"));
 const splitBoard = new Function(splitSrc + "\nreturn splitBoard;")();
 const open = splitBoard({

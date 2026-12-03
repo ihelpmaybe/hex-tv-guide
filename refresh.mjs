@@ -171,6 +171,8 @@ function broadcastState(state, now) {
   if (!state) return "offline";
   const startMs = state.start ? new Date(state.start).getTime() : NaN;
   const endMs = state.end ? new Date(state.end).getTime() : NaN;
+  // Past end clears a sticky live flag from the player. channelLivePage can wipe a false
+  // end when /live still shows on-air (co-streams / premature end stamps).
   if (Number.isFinite(endMs) && endMs <= now) return "offline";
   if (state.isLiveNow) return "live";
   const started = state.isLiveContent && Number.isFinite(startMs) && startMs <= now && now - startMs <= ON_AIR_MS;
@@ -421,6 +423,36 @@ async function youtubePlayer(videoId) {
   return web || android;
 }
 
+/** Channel /live HTML — catches co-streams and RSS lag the player miss. */
+async function channelLivePage(channelId) {
+  if (!channelId) return null;
+  const url = "https://www.youtube.com/channel/" + channelId + "/live";
+  const res = await fetch(url, {
+    headers: { "User-Agent": "Mozilla/5.0", "Accept-Language": "en" },
+    redirect: "follow",
+  });
+  if (!res.ok) return null;
+  const html = await res.text();
+  const liveHint =
+    /"isLiveNow"\s*:\s*true/.test(html) ||
+    /"isLive"\s*:\s*true/.test(html) ||
+    /liveBadgeRenderer/.test(html) ||
+    /"style"\s*:\s*"LIVE"/.test(html);
+  if (!liveHint) return null;
+  const vid = html.match(/"videoId"\s*:\s*"([A-Za-z0-9_-]{11})"/);
+  if (!vid) return null;
+  const titleTag = html.match(/<title>([^<]+)<\/title>/i);
+  const title = titleTag
+    ? decode(titleTag[1]).replace(/\s*-\s*YouTube\s*$/i, "").trim()
+    : "Live";
+  return {
+    videoId: vid[1],
+    title,
+    href: "https://www.youtube.com/watch?v=" + vid[1],
+    thumb: "https://i.ytimg.com/vi/" + vid[1] + "/hqdefault.jpg",
+  };
+}
+
 async function pullYoutube(ch) {
   if (!ch.id) return { ...ch, videos: [], streams: [], live: null, upcoming: null, error: null };
   const [feed, liveFeed] = await Promise.all([
@@ -432,16 +464,75 @@ async function pullYoutube(ch) {
   const name = /^UC[\w-]{10,}$/.test(ch.name) && feed.title ? feed.title : ch.name;
   const now = Date.now();
   const items = [];
+  const seenIds = new Set();
   for (const video of watchList(videos, streams, now)) {
+    seenIds.add(video.videoId);
     const state = await youtubePlayer(video.videoId);
     if (state) items.push({ video, state });
   }
-  const chosen = chooseBroadcasts(name, items, now, ch.href || "");
+  let chosen = chooseBroadcasts(name, items, now, ch.href || "");
+  if (!chosen.live) {
+    const page = await channelLivePage(ch.id);
+    if (page) {
+      // /live says on-air: drop a premature end stamp and force the live flag.
+      const forceLive = (state) => ({
+        ...(state || {}),
+        isLiveNow: true,
+        isLiveContent: true,
+        end: null,
+        start: state?.start || new Date(now).toISOString(),
+        views: state?.views || "",
+      });
+      let state = items.find((item) => item.video.videoId === page.videoId)?.state || null;
+      if (!state) state = forceLive(await youtubePlayer(page.videoId));
+      else state = forceLive(state);
+      if (!seenIds.has(page.videoId)) {
+        seenIds.add(page.videoId);
+        items.push({
+          video: {
+            videoId: page.videoId,
+            title: page.title,
+            href: page.href,
+            thumb: page.thumb,
+            published: new Date(now).toISOString(),
+          },
+          state,
+        });
+      }
+      const forced = items.map((item) =>
+        item.video.videoId === page.videoId
+          ? {
+              video: {
+                ...item.video,
+                title: item.video.title || page.title,
+                thumb: item.video.thumb || page.thumb,
+              },
+              state: forceLive(item.state),
+            }
+          : item,
+      );
+      chosen = chooseBroadcasts(name, forced, now, ch.href || "");
+      if (!chosen.live) {
+        chosen = {
+          ...chosen,
+          live: {
+            name,
+            title: page.title,
+            href: page.href,
+            thumb: page.thumb,
+            viewers: state.views || "",
+            platform: "youtube",
+            channel: ch.href || "",
+          },
+        };
+      }
+    }
+  }
   const aired = new Map();
   for (const item of items) {
     const endMs = item.state?.end ? new Date(item.state.end).getTime() : NaN;
     const startMs = item.state?.start ? new Date(item.state.start).getTime() : NaN;
-    if (Number.isFinite(endMs) && endMs <= now) aired.set(item.video.videoId, item.state.end);
+    if (Number.isFinite(endMs) && endMs <= now && !item.state?.isLiveNow) aired.set(item.video.videoId, item.state.end);
     else if (item.state?.isLiveContent && Number.isFinite(startMs) && startMs <= now) aired.set(item.video.videoId, item.state.start);
   }
   const stamp = (video) => (video && aired.has(video.videoId) ? { ...video, aired: aired.get(video.videoId) } : video);
@@ -636,4 +727,4 @@ if (invokedDirectly) {
   });
 }
 
-export { videoPicks, pastStream, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, sameBoard };
+export { videoPicks, pastStream, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, sameBoard, channelLivePage, pullYoutube };

@@ -1,4 +1,8 @@
-const SHEET = "1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY";
+/**
+ * Guide-local analytics — reads THIS product's Sheet2 on the guide spreadsheet only.
+ * Not the hub-wide visits sheet. Hub rollup uses a separate spreadsheet.
+ */
+const GUIDE_SHEET = "1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY";
 
 function cellText(cell) {
   if (!cell || cell.v == null || cell.v === "") return "";
@@ -16,8 +20,15 @@ function visitRows(table) {
   const totals = new Map();
   for (const row of table?.rows || []) {
     const date = cellText(row.c?.[0]).slice(0, 10);
-    const visits = Number(cellText(row.c?.[1]));
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(visits)) continue;
+    const second = cellText(row.c?.[1]);
+    const third = cellText(row.c?.[2]);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
+    // Accept legacy (date, visits) or (date, site, visits) with site=guide / empty.
+    const hasSite = !/^\d/.test(second) && second.length > 0;
+    const site = hasSite ? String(second).toLowerCase() : "guide";
+    const visits = Number(hasSite ? third : second);
+    if (!Number.isFinite(visits)) continue;
+    if (hasSite && site !== "guide" && site !== "hex-tv-guide") continue;
     totals.set(date, (totals.get(date) || 0) + visits);
   }
   return [...totals.entries()]
@@ -30,21 +41,29 @@ function paint(rows) {
   const days = document.getElementById("days");
   const sum = rows.reduce((n, row) => n + row.visits, 0);
   const label = sum === 1 ? "1 visit" : sum + " visits";
-  total.textContent = rows.length ? label : "No visits yet.";
-  days.replaceChildren(...rows.map((row) => {
-    const card = document.createElement("article");
-    card.className = "day";
-    const count = document.createElement("b");
-    count.textContent = String(row.visits);
-    const when = document.createElement("span");
-    when.textContent = row.date;
-    card.append(count, when);
-    return card;
-  }));
+  total.textContent = rows.length
+    ? label + " (guide Sheet2 only)"
+    : "No visits yet.";
+  days.replaceChildren(
+    ...rows.map((row) => {
+      const card = document.createElement("article");
+      card.className = "day";
+      const count = document.createElement("b");
+      count.textContent = String(row.visits);
+      const when = document.createElement("span");
+      when.textContent = row.date;
+      card.append(count, when);
+      return card;
+    }),
+  );
 }
 
 async function loadCounts() {
-  const url = "https://docs.google.com/spreadsheets/d/" + SHEET + "/gviz/tq?tqx=out:json&sheet=Sheet2&ts=" + Date.now();
+  const url =
+    "https://docs.google.com/spreadsheets/d/" +
+    GUIDE_SHEET +
+    "/gviz/tq?tqx=out:json&sheet=Sheet2&ts=" +
+    Date.now();
   const res = await fetch(url, { cache: "no-store" });
   if (!res.ok) throw new Error("sheet");
   const text = await res.text();

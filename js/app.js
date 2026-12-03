@@ -1,6 +1,8 @@
-const FIRST_OFFLINE = 8;
+const FIRST_OFFLINE = 12;
 const FEED_MS = 60 * 1000;
-const COUNT_URL = "https://script.google.com/macros/s/AKfycbwSS6alY-CPq0jURZY6ktjB2PLqn9rfG3qwEbwdtU8GX1Ld5nk1FXBhZ2-JltZvA0KKJQ/exec";
+/** Guide-local visit pixel → this spreadsheet's Sheet2 only (not a shared product sheet). */
+const GUIDE_COUNT_URL =
+  "https://script.google.com/macros/s/AKfycbwSS6alY-CPq0jURZY6ktjB2PLqn9rfG3qwEbwdtU8GX1Ld5nk1FXBhZ2-JltZvA0KKJQ/exec";
 let offlineOpen = false;
 const QUOTES = [
   { label: "$PLS", tone: "pls", pair: "0xE56043671df55dE5CDf8459710433C10324DE0aE" },
@@ -101,6 +103,8 @@ function card(item, kind) {
   else if (kind === "offline" && item.latest) meta = ago(item.latest);
   else if (kind === "upcoming") meta = ahead(item.start);
   if (meta) a.append(el("span", "meta", meta));
+  const bits = [item.name, item.title, kind === "live" ? "live" : kind === "upcoming" ? "upcoming" : ""].filter(Boolean);
+  a.setAttribute("aria-label", bits.join(" — "));
   return a;
 }
 
@@ -109,6 +113,18 @@ function fill(id, rows, kind) {
   box.replaceChildren(...rows.map((row) => card(row, kind)));
   const note = box.previousElementSibling;
   if (note && note.classList.contains("note")) note.hidden = rows.length > 0;
+}
+
+/** Keep primary lanes visible; tuck empty secondary lanes so an empty sheet does not look broken. */
+function setSectionVisible(sectionId, show) {
+  const section = document.getElementById(sectionId);
+  if (section) section.hidden = !show;
+}
+
+function setHeadingCount(sectionId, label, count) {
+  const h2 = document.querySelector("#" + sectionId + " > h2, #" + sectionId + " summary > h2");
+  if (!h2) return;
+  h2.textContent = count > 0 ? label + " · " + count : label;
 }
 
 function paintTicker(feed) {
@@ -172,8 +188,19 @@ function render(feed) {
   const twitchOff = offlineAll.filter((row) => row.platform === "twitch");
   const offline = offlineAll.filter((row) => row.platform !== "twitch");
 
-  fill("featured", feed.featured || [], "featured");
+  const featured = feed.featured || [];
+  const tiktok = feed.tiktok || [];
+  const xLinks = feed.x || [];
+  const telegram = feed.telegram || [];
+
+  fill("featured", featured, "featured");
   fill("live", live, "live");
+  const liveNote = document.querySelector("#live-section > .note");
+  if (liveNote && !live.length) {
+    liveNote.textContent = upcoming.length
+      ? "Nobody live right now — next show is below."
+      : "Nobody live right now.";
+  }
   const twitchLive = live.filter((row) => row.platform === "twitch");
   const twitchBox = document.getElementById("twitch");
   twitchBox.replaceChildren(
@@ -186,9 +213,26 @@ function render(feed) {
   fill("videos", videos, "video");
 
   const chats = document.getElementById("community-grid");
-  if (chats) chats.replaceChildren(...(feed.telegram || []).map((row) => card(row, "offline")));
-  fill("tiktok", feed.tiktok || [], "offline");
-  fill("x", feed.x || [], "offline");
+  if (chats) chats.replaceChildren(...telegram.map((row) => card(row, "offline")));
+  fill("tiktok", tiktok, "offline");
+  fill("x", xLinks, "offline");
+
+  setSectionVisible("featured-section", featured.length > 0);
+  setSectionVisible("video-section", videos.length > 0);
+  setSectionVisible("twitch-section", twitchLive.length + twitchOff.length > 0);
+  setSectionVisible("x-section", xLinks.length > 0);
+  setSectionVisible("tiktok-section", tiktok.length > 0);
+  setSectionVisible("community", telegram.length > 0);
+
+  setHeadingCount("live-section", "LIVE", live.length);
+  setHeadingCount("upcoming-section", "UPCOMING", upcoming.length);
+  setHeadingCount("offline-section", "OFFLINE", offline.length);
+  setHeadingCount("featured-section", "FEATURED", featured.length);
+  setHeadingCount("video-section", "VIDEOS", videos.length);
+  setHeadingCount("twitch-section", "TWITCH", twitchLive.length + twitchOff.length);
+  setHeadingCount("x-section", "X", xLinks.length);
+  setHeadingCount("tiktok-section", "TIKTOK", tiktok.length);
+  setHeadingCount("community", "COMMUNITY", telegram.length);
 
   const box = document.getElementById("offline");
   const more = document.getElementById("show-more");
@@ -198,7 +242,9 @@ function render(feed) {
     box.replaceChildren(...slice.map((row) => card(row, "offline")));
     const note = box.previousElementSibling;
     if (note && note.classList.contains("note")) note.hidden = offline.length > 0;
-    more.hidden = offlineOpen || offline.length <= FIRST_OFFLINE;
+    const leftover = Math.max(0, offline.length - FIRST_OFFLINE);
+    more.textContent = leftover ? "View more · " + leftover : "View more";
+    more.hidden = offlineOpen || leftover === 0;
     less.hidden = !offlineOpen;
   }
   more.onclick = () => {
@@ -213,18 +259,25 @@ function render(feed) {
   paint();
 
   const when = feed.updated ? new Date(feed.updated).toLocaleString() : "unknown";
-  const status = [
-    "Community livestreams.",
-    "Updated " + when,
-    (feed.youtube || 0) + " YouTube",
-    feed.twitch ? feed.twitch + " Twitch" : "",
-    videos.length ? "videos from the last " + (feed.videoDays || 14) + " days" : "no uploads in that window",
-    feed.missed ? feed.missed + " feeds missed" : "",
-  ].filter(Boolean).join(" · ");
+  const emptyBoard =
+    !live.length && !upcoming.length && !offline.length && !videos.length && !featured.length;
+  const status = emptyBoard
+    ? [
+        "Community livestreams.",
+        "Channel list starts empty.",
+        "Add a channel from the footer when you have one.",
+        "Updated " + when,
+      ].join(" · ")
+    : [
+        "Community livestreams.",
+        "Updated " + when,
+        (feed.youtube || 0) + " YouTube",
+        feed.twitch ? feed.twitch + " Twitch" : "",
+        videos.length ? "videos from the last " + (feed.videoDays || 14) + " days" : "no uploads in that window",
+        feed.missed ? feed.missed + " feeds missed" : "",
+      ].filter(Boolean).join(" · ");
   paintStatus(status);
   paintTicker({ offline: board.offline });
-  if (live.length) document.title = "HEX TV Guide · " + live.length + " live";
-  else if (document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide";
 }
 
 function paintStatus(text) {
@@ -285,8 +338,6 @@ async function loadPrices() {
       return { label: quote.label, tone: quote.tone, usd: pair.priceUsd, url: pair.url || "https://dexscreener.com/pulsechain/" + quote.pair };
     }))).filter(Boolean);
     paintPrices(rows);
-    const hex = rows.find((row) => row.label === "$HEX");
-    if (hex && !document.title.startsWith("HEX TV Guide ·")) document.title = "HEX TV Guide $" + quoteMoney(hex.usd);
   } catch {
     /* prices are extra; the guide still stands */
   }
@@ -307,7 +358,8 @@ function countVisit() {
   }
   const hit = new Image();
   hit.referrerPolicy = "no-referrer";
-  hit.src = COUNT_URL + "?ts=" + Date.now();
+  // site=guide keeps rows labeled if Sheet2 is ever migrated; still guide-local Apps Script.
+  hit.src = GUIDE_COUNT_URL + "?site=guide&ts=" + Date.now();
 }
 
 countVisit();

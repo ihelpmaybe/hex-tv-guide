@@ -366,13 +366,36 @@ function shownTime(video) {
   return video.published || null;
 }
 
+/** Prefer actual air/end over RSS announce time when picking the last show. */
 function pastStream(streams, live, upcoming, now) {
+  let best = null;
+  let bestT = -Infinity;
   for (const stream of streams || []) {
+    if (!stream) continue;
     if (live && live.href === stream.href) continue;
     if (upcoming && upcoming.href === stream.href) continue;
-    const t = new Date(stream.published).getTime();
-    if (Number.isFinite(t) && t <= now) return stream;
+    const t = new Date(shownTime(stream) || 0).getTime();
+    if (Number.isFinite(t) && t <= now && t >= bestT) {
+      best = stream;
+      bestT = t;
+    }
   }
+  return best;
+}
+
+/** Start/end (or live-now) means we can date or place the show. Empty Data API shells are not enough. */
+function playerUseful(state) {
+  if (!state) return false;
+  if (state.isLiveNow) return true;
+  return !!(state.start || state.end);
+}
+
+function airStamp(state, now) {
+  if (!state) return null;
+  const endMs = state.end ? new Date(state.end).getTime() : NaN;
+  const startMs = state.start ? new Date(state.start).getTime() : NaN;
+  if (Number.isFinite(endMs) && endMs <= now && !state.isLiveNow) return state.end;
+  if (state.isLiveContent && Number.isFinite(startMs) && startMs <= now) return state.start;
   return null;
 }
 
@@ -483,13 +506,13 @@ async function innertubePlayer(videoId) {
   return null;
 }
 
-/** Prefer official Data API confirm; fall back to Innertube scrape. */
+/** Prefer official Data API confirm; fall back to Innertube when the hit has no broadcast times. */
 async function youtubePlayer(videoId) {
   if (!videoId) return null;
   if (YOUTUBE_API_KEY) {
     const map = await dataApiVideos([videoId]);
     const hit = map.get(videoId);
-    if (hit) return hit;
+    if (playerUseful(hit)) return hit;
   }
   return innertubePlayer(videoId);
 }
@@ -578,7 +601,8 @@ async function pullYoutube(ch) {
   const apiMap = await dataApiVideos(watched.map((video) => video.videoId));
   for (const video of watched) {
     seenIds.add(video.videoId);
-    const state = apiMap.get(video.videoId) || (await innertubePlayer(video.videoId));
+    const apiState = apiMap.get(video.videoId);
+    const state = playerUseful(apiState) ? apiState : await innertubePlayer(video.videoId);
     if (state) items.push({ video, state });
   }
   let chosen = chooseBroadcasts(name, items, now, ch.href || "");
@@ -637,15 +661,24 @@ async function pullYoutube(ch) {
   }
   const aired = new Map();
   for (const item of items) {
-    const endMs = item.state?.end ? new Date(item.state.end).getTime() : NaN;
-    const startMs = item.state?.start ? new Date(item.state.start).getTime() : NaN;
-    if (Number.isFinite(endMs) && endMs <= now && !item.state?.isLiveNow) aired.set(item.video.videoId, item.state.end);
-    else if (item.state?.isLiveContent && Number.isFinite(startMs) && startMs <= now) aired.set(item.video.videoId, item.state.start);
+    const when = airStamp(item.state, now);
+    if (when && item.video?.videoId) aired.set(item.video.videoId, when);
   }
   const stamp = (video) => (video && aired.has(video.videoId) ? { ...video, aired: aired.get(video.videoId) } : video);
-  const merged = streams.map(stamp);
+  let merged = streams.map(stamp);
   for (const video of chosen.caught) {
     if (!merged.some((item) => item.videoId === video.videoId)) merged.push(stamp(video));
+  }
+  // Scheduled livestreams often keep the RSS announce day as published. Offline
+  // "ago" must use actual start/end — re-probe the last show if that stamp missed.
+  const past = pastStream(merged, chosen.live, chosen.upcoming, now);
+  if (past?.videoId && !past.aired) {
+    const state = await youtubePlayer(past.videoId);
+    const when = airStamp(state, now);
+    if (when) {
+      aired.set(past.videoId, when);
+      merged = merged.map((video) => (video.videoId === past.videoId ? { ...video, aired: when } : video));
+    }
   }
   return { ...ch, name, videos: videos.map(stamp), streams: merged, live: chosen.live, upcoming: chosen.upcoming, error: null };
 }
@@ -866,4 +899,7 @@ export {
   channelLivePage,
   pullYoutube,
   youtubePlayer,
+  playerUseful,
+  airStamp,
+  shownTime,
 };

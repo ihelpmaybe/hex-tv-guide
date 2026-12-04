@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:33:29.445Z",
+  "updated": "2026-12-04T22:50:48.598Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -28,7 +28,7 @@
       "title": "This Week in the Stock Market / Crypto Futures & More",
       "href": "https://www.youtube.com/watch?v=AU2PHO7YHHE",
       "thumb": "https://i2.ytimg.com/vi/AU2PHO7YHHE/hqdefault.jpg",
-      "start": "2026-12-06T01:00:00Z",
+      "start": "2026-12-06T01:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
     }

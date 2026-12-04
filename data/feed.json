@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:33:44.857Z",
+  "updated": "2026-12-04T11:44:26.284Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,17 +21,7 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [
-    {
-      "name": "Crypto Seven",
-      "title": "THE RECOVERY NEARS AS SENTIMENT REACHES RECORD LOWS !!! - PULSECHAIN - HEX PRICE - SOLANA PRICE",
-      "href": "https://www.youtube.com/watch?v=yQzsTFNZEW8",
-      "thumb": "https://i2.ytimg.com/vi/yQzsTFNZEW8/hqdefault.jpg",
-      "viewers": "36",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Fat Sammy",
@@ -94,6 +84,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/yQzsTFNZEW8/hqdefault.jpg",
+      "latest": "2026-12-04T11:35:34Z",
+      "title": "THE RECOVERY NEARS AS SENTIMENT REACHES RECORD LOWS !!! - PULSECHAIN - HEX PRICE - SOLANA PRICE",
+      "platform": "youtube"
+    },
     {
       "name": "WhatTheHEX",
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",

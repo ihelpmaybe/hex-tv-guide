@@ -95,10 +95,8 @@ check("second tab cannot add a youtube channel", named.youtube === 1 && named.tw
 
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const app = fs.readFileSync(path.join(root, "js/app.js"), "utf8");
-const forms = [...html.matchAll(/docs\.google\.com\/forms\/d\/e\/([^/"']+)/g)].map((match) => match[1]);
-check("24 forms", forms.length === 24);
+check("no local forms warehouse", !html.includes("docs.google.com/forms"));
 check("no twitter unblock form", !html.includes("Request Twitter unblock"));
-check("forms are unique", new Set(forms).size === forms.length);
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
 check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=20"'));
@@ -117,7 +115,7 @@ check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf(
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 check(
   "section order",
-  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,TIKTOK,COMMUNITY,FORMS"
+  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,TIKTOK,COMMUNITY"
 );
 check("shared footer chats cache", html.includes("footer.js?v=4") && html.includes("footer.css?v=3"));
 const now = Date.parse("2026-11-29T12:00:00Z");

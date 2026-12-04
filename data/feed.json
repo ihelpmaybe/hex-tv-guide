@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:43:15.111Z",
+  "updated": "2026-12-04T01:59:31.615Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,24 +21,14 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Bitcoin is Dead... AGAIN! Quantum & AI Fears Killed It! + $53,000 BTC & $1,600 ETH - Ep.#1030",
-      "href": "https://www.youtube.com/watch?v=JC_q8EUpSRo",
-      "thumb": "https://i.ytimg.com/vi/JC_q8EUpSRo/hqdefault.jpg",
-      "viewers": "83",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Fat Sammy",
       "title": "Crypto - Where are we headed next?",
       "href": "https://www.youtube.com/watch?v=piW6yzXZVtc",
       "thumb": "https://i1.ytimg.com/vi/piW6yzXZVtc/hqdefault.jpg",
-      "start": "2026-12-04T16:00:00Z",
+      "start": "2026-12-04T16:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
     }
@@ -111,6 +101,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/JC_q8EUpSRo/hqdefault.jpg",
+      "latest": "2026-12-03T23:54:37+00:00",
+      "title": "Bitcoin is Dead... AGAIN! Quantum & AI Fears Killed It! + $53,000 BTC & $1,600 ETH - Ep.#1030",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
@@ -130,7 +128,7 @@
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/twbCYbm_E6A/hqdefault.jpg",
-      "latest": "2026-12-03T16:49:32Z",
+      "latest": "2026-12-03T15:23:41+00:00",
       "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK Morning Update",
       "platform": "youtube"
     },
@@ -138,7 +136,7 @@
       "name": "Fat Sammy",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
-      "latest": "2026-12-03T16:20:43Z",
+      "latest": "2026-12-03T14:37:43+00:00",
       "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
       "platform": "youtube"
     },

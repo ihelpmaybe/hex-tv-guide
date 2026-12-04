@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, readDataApiItem, sameBoard } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, readDataApiItem, sameBoard, playerUseful, airStamp } from "./refresh.mjs";
 import { simulationFailed } from "./sim.mjs";
 
 const require = createRequire(import.meta.url);
@@ -301,6 +301,32 @@ const rhmaxAfter = offlineCard({
   upcoming: null,
 }, Date.parse("2026-12-01T06:47:00Z"));
 check("a finished stream is dated from when it ended", rhmaxAfter.card?.latest === "2026-11-30T20:16:42Z");
+const whatTheHex = offlineCard({
+  name: "WhatTheHEX",
+  href: "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+  videos: [{ videoId: "rceytGXfV9g", published: "2026-11-30T12:48:13+00:00", thumb: "ep195" }],
+  streams: [{
+    videoId: "rceytGXfV9g",
+    href: "https://www.youtube.com/watch?v=rceytGXfV9g",
+    published: "2026-11-30T12:48:13+00:00",
+    aired: "2026-12-03T21:27:00+00:00",
+    title: "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
+    thumb: "ep195",
+  }],
+  live: null,
+  upcoming: null,
+}, Date.parse("2026-12-04T06:43:00Z"));
+check(
+  "scheduled announce day is not the offline ago",
+  whatTheHex.card?.latest === "2026-12-03T21:27:00+00:00" &&
+    whatTheHex.card?.title.includes("Episode 195")
+);
+check("empty data-api shell is not useful", playerUseful({ isLiveNow: false, start: null, end: null, isLiveContent: false }) === false);
+check("ended broadcast times are useful", playerUseful({ isLiveNow: false, start: "2026-12-03T20:07:07Z", end: "2026-12-03T21:27:00Z", isLiveContent: true }));
+check(
+  "air stamp prefers the real end",
+  airStamp({ isLiveNow: false, start: "2026-12-03T20:07:07Z", end: "2026-12-03T21:27:00Z", isLiveContent: true }, Date.parse("2026-12-04T06:43:00Z")) === "2026-12-03T21:27:00Z"
+);
 const quiet = offlineCard({
   name: "Hexologist",
   id: "UChex",

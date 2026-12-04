@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:58:22.394Z",
+  "updated": "2026-12-04T10:30:10.672Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -24,11 +24,20 @@
   "live": [],
   "upcoming": [
     {
+      "name": "Crypto Seven",
+      "title": "THE RECOVERY NEARS AS SENTIMENT REACHES RECORD LOWS !!! - PULSECHAIN - HEX PRICE - SOLANA PRICE",
+      "href": "https://www.youtube.com/watch?v=yQzsTFNZEW8",
+      "thumb": "https://i2.ytimg.com/vi/yQzsTFNZEW8/hqdefault.jpg",
+      "start": "2026-12-04T10:55:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
+    {
       "name": "Fat Sammy",
       "title": "Crypto - Where are we headed next?",
       "href": "https://www.youtube.com/watch?v=piW6yzXZVtc",
       "thumb": "https://i1.ytimg.com/vi/piW6yzXZVtc/hqdefault.jpg",
-      "start": "2026-12-05T16:00:00Z",
+      "start": "2026-12-04T15:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
     }

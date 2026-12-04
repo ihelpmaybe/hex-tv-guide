@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:12:38.558Z",
+  "updated": "2026-12-04T08:54:56.653Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -35,6 +35,14 @@
   ],
   "videos": [
     {
+      "name": "Dollar Cost Crypto",
+      "title": "How to get back stolen crypto",
+      "href": "https://www.youtube.com/watch?v=k0q8xsmOHLg",
+      "thumb": "https://i4.ytimg.com/vi/k0q8xsmOHLg/hqdefault.jpg",
+      "published": "2026-12-04T08:47:56+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "😵 Bitcoin $37,000",
       "href": "https://www.youtube.com/watch?v=022feK7GrD4",
@@ -56,14 +64,6 @@
       "href": "https://www.youtube.com/watch?v=tn8kTNBMNFQ",
       "thumb": "https://i1.ytimg.com/vi/tn8kTNBMNFQ/hqdefault.jpg",
       "published": "2026-12-03T12:11:20+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "3 Years in crypto can change YOUR LIFE",
-      "href": "https://www.youtube.com/watch?v=cE2VrzKZQ3E",
-      "thumb": "https://i4.ytimg.com/vi/cE2VrzKZQ3E/hqdefault.jpg",
-      "published": "2026-12-03T05:07:11+00:00",
       "platform": "youtube"
     },
     {

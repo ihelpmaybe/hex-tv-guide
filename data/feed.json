@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:07:27.086Z",
+  "updated": "2026-12-04T15:18:08.514Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -27,9 +27,18 @@
       "title": "Crypto - Where are we headed next?",
       "href": "https://www.youtube.com/watch?v=piW6yzXZVtc",
       "thumb": "https://i1.ytimg.com/vi/piW6yzXZVtc/hqdefault.jpg",
-      "viewers": "2",
+      "viewers": "6",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK TGIF!",
+      "href": "https://www.youtube.com/watch?v=0nUKOt03gO8",
+      "thumb": "https://i1.ytimg.com/vi/0nUKOt03gO8/hqdefault.jpg",
+      "viewers": "1",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
   ],
   "upcoming": [
@@ -95,14 +104,6 @@
   ],
   "offline": [
     {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i1.ytimg.com/vi/0nUKOt03gO8/hqdefault.jpg",
-      "latest": "2026-12-04T14:54:16Z",
-      "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK TGIF!",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i2.ytimg.com/vi/uSESqIA6FvQ/hqdefault.jpg",
@@ -157,6 +158,14 @@
       "latest": "2026-12-03T22:55:22+00:00",
       "title": "🧃 Why Soyboys Believe Quantum Fud",
       "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
+      "latest": "2026-12-03T20:07:05Z",
+      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
+      "platform": "twitch"
     },
     {
       "name": "DukeOfBooze",
@@ -431,6 +440,14 @@
       "platform": "twitch"
     },
     {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
+      "latest": "2018-02-20T21:10:04Z",
+      "title": "Playing Fortnite with KimDotCom",
+      "platform": "twitch"
+    },
+    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -463,25 +480,9 @@
       "platform": "twitch"
     },
     {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

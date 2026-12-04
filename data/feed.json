@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:40:45.387Z",
+  "updated": "2026-12-04T11:01:59.643Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,17 +21,18 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "Crypto Seven",
       "title": "THE RECOVERY NEARS AS SENTIMENT REACHES RECORD LOWS !!! - PULSECHAIN - HEX PRICE - SOLANA PRICE",
       "href": "https://www.youtube.com/watch?v=yQzsTFNZEW8",
       "thumb": "https://i2.ytimg.com/vi/yQzsTFNZEW8/hqdefault.jpg",
-      "start": "2026-12-04T10:55:00Z",
+      "viewers": "15",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "name": "Fat Sammy",
       "title": "Crypto - Where are we headed next?",
@@ -44,19 +45,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "Are We Doomed?",
+      "href": "https://www.youtube.com/watch?v=wIFLO_cQyqs",
+      "thumb": "https://i4.ytimg.com/vi/wIFLO_cQyqs/hqdefault.jpg",
+      "published": "2026-12-04T11:00:05+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "title": "How to get back stolen crypto",
       "href": "https://www.youtube.com/watch?v=k0q8xsmOHLg",
       "thumb": "https://i4.ytimg.com/vi/k0q8xsmOHLg/hqdefault.jpg",
       "published": "2026-12-04T08:47:56+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "😵 Bitcoin $37,000",
-      "href": "https://www.youtube.com/watch?v=022feK7GrD4",
-      "thumb": "https://i1.ytimg.com/vi/022feK7GrD4/hqdefault.jpg",
-      "published": "2026-12-04T08:00:00+00:00",
       "platform": "youtube"
     },
     {
@@ -147,14 +148,6 @@
       "thumb": "https://i2.ytimg.com/vi/uSESqIA6FvQ/hqdefault.jpg",
       "latest": "2026-12-04T02:05:03Z",
       "title": "Crypto, AI & Quantum: Bitcoin, Ethereum, Solana & PulseChain!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/5X3eFVsQPTc/hqdefault.jpg",
-      "latest": "2026-12-04T01:27:44+00:00",
-      "title": "NSA SPARKS FINAL FLUSH IN BITCOIN AND ALTCOINS FROM PULSECHAIN TO SOLANA !!!!",
       "platform": "youtube"
     },
     {

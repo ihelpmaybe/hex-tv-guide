@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:22:30.323Z",
+  "updated": "2026-12-04T21:33:10.005Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -147,14 +147,6 @@
       "latest": "2026-12-03T22:55:22+00:00",
       "title": "🧃 Why Soyboys Believe Quantum Fud",
       "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
-      "latest": "2026-12-03T20:07:05Z",
-      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
-      "platform": "twitch"
     },
     {
       "name": "DukeOfBooze",
@@ -429,14 +421,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
-      "latest": "2021-01-05T20:47:42Z",
-      "title": "Price predictions everywhere!! Don't get rekt!!",
-      "platform": "twitch"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -477,9 +461,25 @@
       "platform": "twitch"
     },
     {
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:37:18.011Z",
+  "updated": "2026-12-04T09:47:50.736Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -85,6 +85,14 @@
   ],
   "offline": [
     {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
+      "latest": "2026-12-04T09:47:31+00:00",
+      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/lQ9FgXUZoR8/hqdefault.jpg",
@@ -146,14 +154,6 @@
       "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
       "latest": "2026-12-03T21:29:58Z",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
-      "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "latest": "2026-12-03T21:27:00Z",
-      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
       "platform": "youtube"
     },
     {

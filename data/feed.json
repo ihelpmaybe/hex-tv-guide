@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:35:41.193Z",
+  "updated": "2026-12-04T02:52:45.582Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,17 +21,7 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Bitcoin is Dead... AGAIN! Quantum & AI Fears Killed It! + $53,000 BTC & $1,600 ETH - Ep.#1030",
-      "href": "https://www.youtube.com/watch?v=JC_q8EUpSRo",
-      "thumb": "https://i.ytimg.com/vi/JC_q8EUpSRo/hqdefault.jpg",
-      "viewers": "95",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Fat Sammy",
@@ -111,6 +101,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/JC_q8EUpSRo/hqdefault.jpg",
+      "latest": "2026-12-03T23:54:37+00:00",
+      "title": "Bitcoin is Dead... AGAIN! Quantum & AI Fears Killed It! + $53,000 BTC & $1,600 ETH - Ep.#1030",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
@@ -130,7 +128,7 @@
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/twbCYbm_E6A/hqdefault.jpg",
-      "latest": "2026-12-03T15:23:41+00:00",
+      "latest": "2026-12-03T16:49:32Z",
       "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK Morning Update",
       "platform": "youtube"
     },

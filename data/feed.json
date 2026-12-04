@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:28:27.400Z",
+  "updated": "2026-12-04T06:57:05.445Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -28,7 +28,7 @@
       "title": "Crypto - Where are we headed next?",
       "href": "https://www.youtube.com/watch?v=piW6yzXZVtc",
       "thumb": "https://i1.ytimg.com/vi/piW6yzXZVtc/hqdefault.jpg",
-      "start": "2026-12-04T16:00:00+00:00",
+      "start": "2026-12-05T16:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
     }
@@ -36,10 +36,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "The Retail Crowd Was Right About Crypto (100% Win Rate)",
-      "href": "https://www.youtube.com/watch?v=gKawjapqwG0",
-      "thumb": "https://i4.ytimg.com/vi/gKawjapqwG0/hqdefault.jpg",
-      "published": "2026-12-04T01:50:47+00:00",
+      "title": "☠️ They Were Right About Crypto",
+      "href": "https://www.youtube.com/watch?v=xaBRdX1ab6U",
+      "thumb": "https://i1.ytimg.com/vi/xaBRdX1ab6U/hqdefault.jpg",
+      "published": "2026-12-04T05:00:33+00:00",
       "platform": "youtube"
     },
     {
@@ -85,11 +85,35 @@
   ],
   "offline": [
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i1.ytimg.com/vi/twbCYbm_E6A/hqdefault.jpg",
+      "latest": "2026-12-04T05:02:35+00:00",
+      "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK Morning Update",
+      "platform": "youtube"
+    },
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
+      "latest": "2026-12-04T04:38:55+00:00",
+      "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/JC_q8EUpSRo/hqdefault.jpg",
-      "latest": "2026-12-04T02:48:20+00:00",
-      "title": "Bitcoin is Dead... AGAIN! Quantum & AI Fears Killed It! + $53,000 BTC & $1,600 ETH - Ep.#1030",
+      "thumb": "https://i3.ytimg.com/vi/vIZ2daPDYgE/hqdefault.jpg",
+      "latest": "2026-12-04T04:03:28+00:00",
+      "title": "ASK ME ANYTHING #225 WHEN DOES BITCOIN BOTTOM",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/gHcISXyjggU/hqdefault.jpg",
+      "latest": "2026-12-04T04:00:22+00:00",
+      "title": "please god please can we stop getting rekt on crypto - Live AMA Bittcoin Ethereum PulseChain HEX",
       "platform": "youtube"
     },
     {
@@ -125,35 +149,11 @@
       "platform": "twitch"
     },
     {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i1.ytimg.com/vi/twbCYbm_E6A/hqdefault.jpg",
-      "latest": "2026-12-03T15:23:41+00:00",
-      "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK Morning Update",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
-      "latest": "2026-12-03T14:37:43+00:00",
-      "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i3.ytimg.com/vi/6nrU2pAr6OE/hqdefault.jpg",
       "latest": "2026-12-03T13:31:43+00:00",
       "title": "Dialogue With Duke",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/gHcISXyjggU/hqdefault.jpg",
-      "latest": "2026-12-03T13:27:08+00:00",
-      "title": "please god please can we stop getting rekt on crypto - Live AMA Bittcoin Ethereum PulseChain HEX",
       "platform": "youtube"
     },
     {

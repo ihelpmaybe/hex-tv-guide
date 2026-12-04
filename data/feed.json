@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:17:39.100Z",
+  "updated": "2026-12-04T02:35:41.193Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,7 +21,17 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Bitcoin is Dead... AGAIN! Quantum & AI Fears Killed It! + $53,000 BTC & $1,600 ETH - Ep.#1030",
+      "href": "https://www.youtube.com/watch?v=JC_q8EUpSRo",
+      "thumb": "https://i.ytimg.com/vi/JC_q8EUpSRo/hqdefault.jpg",
+      "viewers": "95",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "Fat Sammy",
@@ -101,27 +111,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/JC_q8EUpSRo/hqdefault.jpg",
-      "latest": "2026-12-03T23:54:37+00:00",
-      "title": "Bitcoin is Dead... AGAIN! Quantum & AI Fears Killed It! + $53,000 BTC & $1,600 ETH - Ep.#1030",
-      "platform": "youtube"
-    },
-    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
       "latest": "2026-12-03T22:55:22+00:00",
       "title": "🧃 Why Soyboys Believe Quantum Fud",
-      "platform": "youtube"
-    },
-    {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
-      "latest": "2026-12-03T21:29:58Z",
-      "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
       "platform": "youtube"
     },
     {
@@ -149,19 +143,19 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/gHcISXyjggU/hqdefault.jpg",
-      "latest": "2026-12-03T14:28:16Z",
-      "title": "please god please can we stop getting rekt on crypto - Live AMA Bittcoin Ethereum PulseChain HEX",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i3.ytimg.com/vi/6nrU2pAr6OE/hqdefault.jpg",
       "latest": "2026-12-03T13:31:43+00:00",
       "title": "Dialogue With Duke",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/gHcISXyjggU/hqdefault.jpg",
+      "latest": "2026-12-03T13:27:08+00:00",
+      "title": "please god please can we stop getting rekt on crypto - Live AMA Bittcoin Ethereum PulseChain HEX",
       "platform": "youtube"
     },
     {
@@ -202,6 +196,14 @@
       "thumb": "https://i1.ytimg.com/vi/8oeIeD_3Eec/hqdefault.jpg",
       "latest": "2026-12-03T06:28:15+00:00",
       "title": "PulseChain world wide marketing",
+      "platform": "youtube"
+    },
+    {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
+      "latest": "2026-12-02T20:01:47+00:00",
+      "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
       "platform": "youtube"
     },
     {

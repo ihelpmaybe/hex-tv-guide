@@ -506,7 +506,34 @@ async function innertubePlayer(videoId) {
   return null;
 }
 
-/** Prefer official Data API confirm; fall back to Innertube when the hit has no broadcast times. */
+/** Watch HTML often still carries start/end when player endpoints are blocked (GitHub runners). */
+async function watchPageTimes(videoId) {
+  if (!videoId) return null;
+  try {
+    const res = await fetch("https://www.youtube.com/watch?v=" + videoId, {
+      headers: { "User-Agent": "Mozilla/5.0", "Accept-Language": "en" },
+    });
+    if (!res.ok) return null;
+    const html = await res.text();
+    const start = html.match(/"startTimestamp"\s*:\s*"([^"]+)"/);
+    const end = html.match(/"endTimestamp"\s*:\s*"([^"]+)"/);
+    if (!start && !end) return null;
+    return {
+      isLiveNow: false,
+      start: start ? start[1] : null,
+      end: end ? end[1] : null,
+      views: "",
+      isLiveContent: true,
+      channelId: null,
+      title: "",
+      source: "watchPage",
+    };
+  } catch {
+    return null;
+  }
+}
+
+/** Prefer Data API; fall back to Innertube, then watch-page timestamps. */
 async function youtubePlayer(videoId) {
   if (!videoId) return null;
   if (YOUTUBE_API_KEY) {
@@ -514,7 +541,9 @@ async function youtubePlayer(videoId) {
     const hit = map.get(videoId);
     if (playerUseful(hit)) return hit;
   }
-  return innertubePlayer(videoId);
+  const tube = await innertubePlayer(videoId);
+  if (playerUseful(tube)) return tube;
+  return watchPageTimes(videoId);
 }
 
 /**

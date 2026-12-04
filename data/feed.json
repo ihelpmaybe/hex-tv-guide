@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:20:39.934Z",
+  "updated": "2026-12-04T18:42:01.011Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -85,19 +85,19 @@
   ],
   "offline": [
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i1.ytimg.com/vi/lQ9FgXUZoR8/hqdefault.jpg",
+      "latest": "2026-12-04T18:33:26+00:00",
+      "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK Evening Update",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/vIZ2daPDYgE/hqdefault.jpg",
       "latest": "2026-12-04T18:03:09+00:00",
       "title": "ASK ME ANYTHING #225 WHEN DOES BITCOIN BOTTOM",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i1.ytimg.com/vi/0nUKOt03gO8/hqdefault.jpg",
-      "latest": "2026-12-04T16:02:31Z",
-      "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK TGIF!",
       "platform": "youtube"
     },
     {

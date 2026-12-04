@@ -117,11 +117,9 @@ check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf(
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 check(
   "section order",
-  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,TIKTOK,COMMUNITY,FORMS,GROUP CHATS"
+  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,TIKTOK,COMMUNITY,FORMS"
 );
-const groupChats = [...html.matchAll(/x\.com\/i\/chat\/group_join\/[^"']+/g)].map((match) => match[0]);
-check("six group chats", groupChats.length === 6);
-check("group chats are unique", new Set(groupChats).size === groupChats.length);
+check("shared footer chats cache", html.includes("footer.js?v=4") && html.includes("footer.css?v=3"));
 const now = Date.parse("2026-11-29T12:00:00Z");
 const stream = { videoId: "s1", href: "https://www.youtube.com/watch?v=s1", published: "2026-11-29T10:00:00Z", title: "Past stream" };
 const upload = { videoId: "v1", href: "https://www.youtube.com/watch?v=v1", published: "2026-11-28T10:00:00Z", title: "Real video" };

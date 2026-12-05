@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:16:54.823Z",
+  "updated": "2026-12-05T20:27:37.432Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,17 +21,18 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "SaintWolfVision",
       "title": "Bitcoin Bottom | Pulsechain Lows",
       "href": "https://www.youtube.com/watch?v=EMJ7rWoMeTY",
       "thumb": "https://i2.ytimg.com/vi/EMJ7rWoMeTY/hqdefault.jpg",
-      "start": "2026-12-05T20:21:00Z",
+      "viewers": "38",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "name": "DukeOfBooze",
       "title": "This Week in the Stock Market / Crypto Futures & More",
@@ -203,14 +204,6 @@
       "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
       "latest": "2026-12-03T10:30:47+00:00",
       "title": "HEX 7th Birthday LIVE Stream 🎉",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i3.ytimg.com/vi/rEDUt7kzW2w/hqdefault.jpg",
-      "latest": "2026-12-03T10:28:53+00:00",
-      "title": "The Bitcoin Cycle Everyone Is Missing w Tony Severino CMT *echo fixed about 10mins in",
       "platform": "youtube"
     },
     {
@@ -438,6 +431,22 @@
       "platform": "youtube"
     },
     {
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
+      "latest": "2021-01-05T20:47:42Z",
+      "title": "Price predictions everywhere!! Don't get rekt!!",
+      "platform": "twitch"
+    },
+    {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
+      "latest": "2018-02-20T21:10:04Z",
+      "title": "Playing Fortnite with KimDotCom",
+      "platform": "twitch"
+    },
+    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -465,22 +474,6 @@
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

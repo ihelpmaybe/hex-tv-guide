@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:42:33.947Z",
+  "updated": "2026-12-05T09:14:23.809Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -35,19 +35,19 @@
   ],
   "videos": [
     {
+      "name": "Dollar Cost Crypto",
+      "title": "Bitcoin will stop going down when THIS HAPPENS",
+      "href": "https://www.youtube.com/watch?v=l2GHA-D_eoU",
+      "thumb": "https://i1.ytimg.com/vi/l2GHA-D_eoU/hqdefault.jpg",
+      "published": "2026-12-05T09:08:11+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "☠️ Darkness.",
       "href": "https://www.youtube.com/watch?v=Gs-i1C9qf-Q",
       "thumb": "https://i4.ytimg.com/vi/Gs-i1C9qf-Q/hqdefault.jpg",
       "published": "2026-12-05T08:00:18+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "How to get back stolen crypto",
-      "href": "https://www.youtube.com/watch?v=k0q8xsmOHLg",
-      "thumb": "https://i4.ytimg.com/vi/k0q8xsmOHLg/hqdefault.jpg",
-      "published": "2026-12-04T08:47:56+00:00",
       "platform": "youtube"
     },
     {

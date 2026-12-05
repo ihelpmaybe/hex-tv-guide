@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:59:13.830Z",
+  "updated": "2026-12-05T23:16:29.044Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -24,20 +24,11 @@
   "live": [],
   "upcoming": [
     {
-      "name": "Chrispyman",
-      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
-      "href": "https://www.youtube.com/watch?v=qD7XLSL62to",
-      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
-      "start": "2026-12-05T23:00:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
-    },
-    {
       "name": "DukeOfBooze",
       "title": "This Week in the Stock Market / Crypto Futures & More",
       "href": "https://www.youtube.com/watch?v=AU2PHO7YHHE",
       "thumb": "https://i2.ytimg.com/vi/AU2PHO7YHHE/hqdefault.jpg",
-      "start": "2026-12-06T01:00:00Z",
+      "start": "2026-12-06T01:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
     }
@@ -94,10 +85,18 @@
   ],
   "offline": [
     {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
+      "latest": "2026-12-05T22:28:55+00:00",
+      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/EMJ7rWoMeTY/hqdefault.jpg",
-      "latest": "2026-12-05T21:48:24Z",
+      "latest": "2026-12-05T19:58:30+00:00",
       "title": "Bitcoin Bottom | Pulsechain Lows",
       "platform": "youtube"
     },
@@ -113,7 +112,7 @@
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/l1neRqawBGo/hqdefault.jpg",
-      "latest": "2026-12-05T19:13:34Z",
+      "latest": "2026-12-05T18:46:11+00:00",
       "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
       "platform": "youtube"
     },
@@ -195,14 +194,6 @@
       "thumb": "https://i3.ytimg.com/vi/6nrU2pAr6OE/hqdefault.jpg",
       "latest": "2026-12-03T13:31:43+00:00",
       "title": "Dialogue With Duke",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i4.ytimg.com/vi/cjTZ4sxcP6k/hqdefault.jpg",
-      "latest": "2026-12-03T10:33:11+00:00",
-      "title": "HEX 7th Birthday LIVE Re-Stream 🎉",
       "platform": "youtube"
     },
     {

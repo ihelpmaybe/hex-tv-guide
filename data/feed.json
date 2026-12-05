@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T11:14:30.510Z",
+  "updated": "2026-12-05T11:35:41.753Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -35,6 +35,14 @@
   ],
   "videos": [
     {
+      "name": "Coexistence Steven",
+      "title": "pMINT 4 Ways to Earn Yield | Passive Income is the Holy Grail of Investing",
+      "href": "https://www.youtube.com/watch?v=0ls7Wgp5r5M",
+      "thumb": "https://i1.ytimg.com/vi/0ls7Wgp5r5M/hqdefault.jpg",
+      "published": "2026-12-05T11:30:05+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "Why The Crypto Industry Collapsed",
       "href": "https://www.youtube.com/watch?v=XmFRX55e7jE",
@@ -48,14 +56,6 @@
       "href": "https://www.youtube.com/watch?v=l2GHA-D_eoU",
       "thumb": "https://i1.ytimg.com/vi/l2GHA-D_eoU/hqdefault.jpg",
       "published": "2026-12-05T09:08:11+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "The True Mind: Love, Oneness, and Life’s Great Paradox #shorts",
-      "href": "https://www.youtube.com/watch?v=ZzkNDq2WFyE",
-      "thumb": "https://i3.ytimg.com/vi/ZzkNDq2WFyE/hqdefault.jpg",
-      "published": "2026-12-03T20:52:12+00:00",
       "platform": "youtube"
     },
     {

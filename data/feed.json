@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:16:29.044Z",
+  "updated": "2026-12-05T23:34:18.240Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,7 +21,17 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Chrispyman",
+      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
+      "href": "https://www.youtube.com/watch?v=qD7XLSL62to",
+      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
+      "viewers": "18",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "DukeOfBooze",
@@ -84,14 +94,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
-      "latest": "2026-12-05T22:28:55+00:00",
-      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
     {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",

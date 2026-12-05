@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:26:38.126Z",
+  "updated": "2026-12-05T22:42:34.198Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -24,11 +24,20 @@
   "live": [],
   "upcoming": [
     {
+      "name": "Chrispyman",
+      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
+      "href": "https://www.youtube.com/watch?v=qD7XLSL62to",
+      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
+      "start": "2026-12-05T23:00:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
+    },
+    {
       "name": "DukeOfBooze",
       "title": "This Week in the Stock Market / Crypto Futures & More",
       "href": "https://www.youtube.com/watch?v=AU2PHO7YHHE",
       "thumb": "https://i2.ytimg.com/vi/AU2PHO7YHHE/hqdefault.jpg",
-      "start": "2026-12-06T01:00:00Z",
+      "start": "2026-12-06T01:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
     }

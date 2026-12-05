@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:34:20.333Z",
+  "updated": "2026-12-05T06:48:13.637Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -24,6 +24,15 @@
   "live": [],
   "upcoming": [
     {
+      "name": "Kryptonite Show",
+      "title": "How Solana Is Going Post-Quantum?!",
+      "href": "https://www.youtube.com/watch?v=kqSyJf8W2vU",
+      "thumb": "https://i4.ytimg.com/vi/kqSyJf8W2vU/hqdefault.jpg",
+      "start": "2026-12-05T06:45:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
+    },
+    {
       "name": "DukeOfBooze",
       "title": "This Week in the Stock Market / Crypto Futures & More",
       "href": "https://www.youtube.com/watch?v=AU2PHO7YHHE",
@@ -36,10 +45,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "Crypto Is A Disaster",
-      "href": "https://www.youtube.com/watch?v=rllGfpbUF-s",
-      "thumb": "https://i3.ytimg.com/vi/rllGfpbUF-s/hqdefault.jpg",
-      "published": "2026-12-05T05:00:32+00:00",
+      "title": "🚨 Willy Woo Just Sold All His Bitcoin",
+      "href": "https://www.youtube.com/watch?v=EWAyfHVhPvQ",
+      "thumb": "https://i2.ytimg.com/vi/EWAyfHVhPvQ/hqdefault.jpg",
+      "published": "2026-12-05T06:14:19+00:00",
       "platform": "youtube"
     },
     {
@@ -84,6 +93,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Hans Crypto",
+      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
+      "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
+      "latest": "2026-12-05T06:29:33+00:00",
+      "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -210,14 +227,6 @@
       "thumb": "https://i4.ytimg.com/vi/WOhTNlQZ_rk/hqdefault.jpg",
       "latest": "2026-12-03T00:57:24+00:00",
       "title": "BREAKING!!!!!!! FINLAND HAS ASKED FOR RICHARD!!!!!!!!!! HEX PRICE - PULSECHAIN - PLSB PRICE - PTGC",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hans Crypto",
-      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
-      "thumb": "https://i3.ytimg.com/vi/JCqWAYA6hAw/hqdefault.jpg",
-      "latest": "2026-11-26T21:07:12+00:00",
-      "title": "BTC $60K Bounce in Extreme Fear | Is This the Bottom?",
       "platform": "youtube"
     },
     {

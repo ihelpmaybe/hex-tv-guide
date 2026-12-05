@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:09:01.535Z",
+  "updated": "2026-12-05T18:51:41.424Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,7 +21,17 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "PulseRayVision",
+      "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
+      "href": "https://www.youtube.com/watch?v=l1neRqawBGo",
+      "thumb": "https://i1.ytimg.com/vi/l1neRqawBGo/hqdefault.jpg",
+      "viewers": "1",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "DukeOfBooze",
@@ -106,14 +116,6 @@
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T07:09:59Z",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i1.ytimg.com/vi/0nUKOt03gO8/hqdefault.jpg",
-      "latest": "2026-12-05T04:06:37+00:00",
-      "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK TGIF!",
       "platform": "youtube"
     },
     {

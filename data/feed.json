@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:34:18.240Z",
+  "updated": "2026-12-05T23:52:32.698Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,17 +21,7 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [
-    {
-      "name": "Chrispyman",
-      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
-      "href": "https://www.youtube.com/watch?v=qD7XLSL62to",
-      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
-      "viewers": "18",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "DukeOfBooze",
@@ -95,6 +85,22 @@
   ],
   "offline": [
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i4.ytimg.com/vi/GhZRmcXzzqE/hqdefault.jpg",
+      "latest": "2026-12-05T23:33:01+00:00",
+      "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
+      "latest": "2026-12-05T22:28:55+00:00",
+      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/EMJ7rWoMeTY/hqdefault.jpg",
@@ -111,27 +117,19 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i1.ytimg.com/vi/l1neRqawBGo/hqdefault.jpg",
-      "latest": "2026-12-05T18:46:11+00:00",
-      "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/wK_JiJGkBMs/hqdefault.jpg",
+      "latest": "2026-12-05T16:01:19+00:00",
+      "title": "Bitcoin Hits $44,000! PQ Management! Inflation & Fed Decision Loom!",
       "platform": "youtube"
     },
     {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
-      "latest": "2026-12-05T16:20:29Z",
+      "latest": "2026-12-05T15:02:43+00:00",
       "title": "BITCOIN IS IN BIG TROUBLE BUT NOT GOOD ALTCOINS!!!!!!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/wK_JiJGkBMs/hqdefault.jpg",
-      "latest": "2026-12-05T16:01:19+00:00",
-      "title": "Bitcoin Hits $44,000! PQ Management! Inflation & Fed Decision Loom!",
       "platform": "youtube"
     },
     {

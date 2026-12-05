@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:11:53.878Z",
+  "updated": "2026-12-05T16:22:34.509Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,17 +21,7 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [
-    {
-      "name": "Crypto Seven",
-      "title": "BITCOIN IS IN BIG TROUBLE BUT NOT GOOD ALTCOINS!!!!!!",
-      "href": "https://www.youtube.com/watch?v=49SefaKH_cc",
-      "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
-      "viewers": "28",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "DukeOfBooze",
@@ -94,6 +84,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
+      "latest": "2026-12-05T16:20:29Z",
+      "title": "BITCOIN IS IN BIG TROUBLE BUT NOT GOOD ALTCOINS!!!!!!",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",

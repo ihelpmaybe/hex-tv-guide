@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:29:19.066Z",
+  "updated": "2026-12-05T15:39:53.551Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,7 +21,17 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Crypto Seven",
+      "title": "BITCOIN IS IN BIG TROUBLE BUT NOT GOOD ALTCOINS!!!!!!",
+      "href": "https://www.youtube.com/watch?v=49SefaKH_cc",
+      "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
+      "viewers": "12",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "DukeOfBooze",
@@ -84,14 +94,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
-      "latest": "2026-12-05T15:25:00Z",
-      "title": "BITCOIN IS IN BIG TROUBLE BUT NOT GOOD ALTCOINS!!!!!!",
-      "platform": "youtube"
-    },
     {
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",

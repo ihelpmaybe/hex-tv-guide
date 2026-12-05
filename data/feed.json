@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:34:32.613Z",
+  "updated": "2026-12-05T00:53:56.783Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -24,13 +24,13 @@
   "live": [],
   "upcoming": [
     {
-      "name": "Dollar Cost Crypto",
-      "title": "Cryptocurrency Request Show / AMA / It's So Over + $45,500 BTC & $1,400 ETH - Ep.#1031",
-      "href": "https://www.youtube.com/watch?v=ICuFx1h8miI",
-      "thumb": "https://i2.ytimg.com/vi/ICuFx1h8miI/hqdefault.jpg",
-      "start": "2026-12-05T00:30:00+00:00",
+      "name": "Kryptonite Show",
+      "title": "Bitcoin Hits $44,000! PQ Management! Inflation & Fed Decision Loom!",
+      "href": "https://www.youtube.com/watch?v=wK_JiJGkBMs",
+      "thumb": "https://i4.ytimg.com/vi/wK_JiJGkBMs/hqdefault.jpg",
+      "start": "2026-12-05T00:55:00+00:00",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
     },
     {
       "name": "DukeOfBooze",
@@ -94,19 +94,19 @@
   ],
   "offline": [
     {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i2.ytimg.com/vi/ICuFx1h8miI/hqdefault.jpg",
+      "latest": "2026-12-05T00:22:31+00:00",
+      "title": "Cryptocurrency Request Show / AMA / It's So Over + $45,500 BTC & $1,400 ETH - Ep.#1031",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/lQ9FgXUZoR8/hqdefault.jpg",
       "latest": "2026-12-04T18:33:26+00:00",
       "title": "$DRKR $HEX $PULSX $CURB $NUTS $WICK Evening Update",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/vIZ2daPDYgE/hqdefault.jpg",
-      "latest": "2026-12-04T18:03:09+00:00",
-      "title": "ASK ME ANYTHING #225 WHEN DOES BITCOIN BOTTOM",
       "platform": "youtube"
     },
     {

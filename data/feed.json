@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:06:16.611Z",
+  "updated": "2026-12-05T07:23:27.392Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -85,19 +85,19 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/kqSyJf8W2vU/hqdefault.jpg",
+      "latest": "2026-12-05T07:04:17+00:00",
+      "title": "How Solana Is Going Post-Quantum?!",
+      "platform": "youtube"
+    },
+    {
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T06:29:33+00:00",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/kqSyJf8W2vU/hqdefault.jpg",
-      "latest": "2026-12-05T06:26:06+00:00",
-      "title": "How Solana Is Going Post-Quantum?!",
       "platform": "youtube"
     },
     {

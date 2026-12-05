@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:18:43.229Z",
+  "updated": "2026-12-05T15:29:19.066Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -23,15 +23,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Crypto Seven",
-      "title": "BITCOIN IS IN BIG TROUBLE BUT NOT GOOD ALTCOINS!!!!!!",
-      "href": "https://www.youtube.com/watch?v=49SefaKH_cc",
-      "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
-      "start": "2026-12-05T15:25:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
     {
       "name": "DukeOfBooze",
       "title": "This Week in the Stock Market / Crypto Futures & More",
@@ -93,6 +84,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
+      "latest": "2026-12-05T15:25:00Z",
+      "title": "BITCOIN IS IN BIG TROUBLE BUT NOT GOOD ALTCOINS!!!!!!",
+      "platform": "youtube"
+    },
     {
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
@@ -166,6 +165,14 @@
       "platform": "youtube"
     },
     {
+      "name": "WhatTheHEX",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
+      "latest": "2026-12-03T20:07:05Z",
+      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
+      "platform": "twitch"
+    },
+    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i3.ytimg.com/vi/6nrU2pAr6OE/hqdefault.jpg",
@@ -211,14 +218,6 @@
       "thumb": "https://i1.ytimg.com/vi/8oeIeD_3Eec/hqdefault.jpg",
       "latest": "2026-12-03T06:28:15+00:00",
       "title": "PulseChain world wide marketing",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i4.ytimg.com/vi/WOhTNlQZ_rk/hqdefault.jpg",
-      "latest": "2026-12-03T00:57:24+00:00",
-      "title": "BREAKING!!!!!!! FINLAND HAS ASKED FOR RICHARD!!!!!!!!!! HEX PRICE - PULSECHAIN - PLSB PRICE - PTGC",
       "platform": "youtube"
     },
     {
@@ -430,6 +429,22 @@
       "platform": "youtube"
     },
     {
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
+      "latest": "2021-01-05T20:47:42Z",
+      "title": "Price predictions everywhere!! Don't get rekt!!",
+      "platform": "twitch"
+    },
+    {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
+      "latest": "2018-02-20T21:10:04Z",
+      "title": "Playing Fortnite with KimDotCom",
+      "platform": "twitch"
+    },
+    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -462,33 +477,9 @@
       "platform": "twitch"
     },
     {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

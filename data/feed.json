@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:03:17.094Z",
+  "updated": "2026-12-05T00:34:32.613Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -23,6 +23,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Cryptocurrency Request Show / AMA / It's So Over + $45,500 BTC & $1,400 ETH - Ep.#1031",
+      "href": "https://www.youtube.com/watch?v=ICuFx1h8miI",
+      "thumb": "https://i2.ytimg.com/vi/ICuFx1h8miI/hqdefault.jpg",
+      "start": "2026-12-05T00:30:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
+    },
     {
       "name": "DukeOfBooze",
       "title": "This Week in the Stock Market / Crypto Futures & More",

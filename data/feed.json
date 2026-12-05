@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:48:13.637Z",
+  "updated": "2026-12-05T07:06:16.611Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -23,15 +23,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Kryptonite Show",
-      "title": "How Solana Is Going Post-Quantum?!",
-      "href": "https://www.youtube.com/watch?v=kqSyJf8W2vU",
-      "thumb": "https://i4.ytimg.com/vi/kqSyJf8W2vU/hqdefault.jpg",
-      "start": "2026-12-05T06:45:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
-    },
     {
       "name": "DukeOfBooze",
       "title": "This Week in the Stock Market / Crypto Futures & More",
@@ -102,6 +93,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/kqSyJf8W2vU/hqdefault.jpg",
+      "latest": "2026-12-05T06:26:06+00:00",
+      "title": "How Solana Is Going Post-Quantum?!",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/0nUKOt03gO8/hqdefault.jpg",
@@ -115,14 +114,6 @@
       "thumb": "https://i2.ytimg.com/vi/ICuFx1h8miI/hqdefault.jpg",
       "latest": "2026-12-05T03:35:28+00:00",
       "title": "Cryptocurrency Request Show / AMA / It's So Over + $45,500 BTC & $1,400 ETH - Ep.#1031",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/wK_JiJGkBMs/hqdefault.jpg",
-      "latest": "2026-12-05T00:36:14+00:00",
-      "title": "Bitcoin Hits $44,000! PQ Management! Inflation & Fed Decision Loom!",
       "platform": "youtube"
     },
     {

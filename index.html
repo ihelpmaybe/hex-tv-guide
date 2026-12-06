@@ -45,7 +45,7 @@
   </script>
 
   <link rel="icon" href="assets/favicon.ico">
-  <link rel="stylesheet" href="css/app.css?v=16">
+  <link rel="stylesheet" href="css/app.css?v=17">
 </head>
 <body>
   <a class="skip" href="#main">Skip to guide</a>
@@ -54,15 +54,17 @@
     <div class="ticker-track" id="ticker-track"></div>
   </div>
   <div class="price-ticker">
-    <h1>HEX TV Guide</h1>
-    <div class="price-crawl">
+    <div class="brand-block">
+      <h1>HEX TV Guide</h1>
+      <p class="lede">Community livestreams · unofficial · not advice</p>
+    </div>
+    <div class="price-crawl" aria-label="PulseChain prices">
       <div class="ticker-track" id="price-track"></div>
     </div>
   </div>
-  <div class="status-ticker" id="status-ticker">
-    <div class="ticker-track" id="status-track" aria-live="polite">
-      <span class="tick">Community livestreams. · Loading the guide…</span>
-    </div>
+  <div class="meta-bar" id="meta-bar">
+    <p class="meta-line" id="meta-line" aria-live="polite">Loading the guide…</p>
+    <button type="button" id="refresh-feed" class="meta-refresh">Refresh</button>
   </div>
   </header>
 
@@ -127,7 +129,7 @@
 
   <footer class="site-foot">
     <p class="foot-tagline">
-      <a href="https://docs.google.com/spreadsheets/d/1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY/edit" target="_blank" rel="noopener noreferrer">Add a channel</a>
+      <a href="https://docs.google.com/spreadsheets/d/1cye_PUjUmvki5-V7wlj7Z66XpYA6RaBdFjyHIxZlrhY/edit" target="_blank" rel="noopener noreferrer">Suggest a channel</a>
       · <a href="analytics.html">Analytics</a>
     </p>
     <div id="ihmb-footer" data-ihmb-no-donate role="presentation"></div>
@@ -136,6 +138,6 @@
   <link rel="stylesheet" href="https://ihelpmaybe.github.io/footer.css?v=3">
   <script src="https://ihelpmaybe.github.io/footer.js?v=4" defer></script>
   <script src="data/feed.js?v=4"></script>
-  <script src="js/app.js?v=22"></script>
+  <script src="js/app.js?v=23"></script>
 </body>
 </html>

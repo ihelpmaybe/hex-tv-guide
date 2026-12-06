@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:50:30.136Z",
+  "updated": "2026-12-06T13:01:07.669Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -49,26 +49,26 @@
       "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
       "href": "https://www.youtube.com/watch?v=qjriv5XTG1U",
       "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
-      "viewers": "67",
+      "viewers": "74",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
-      "href": "https://twitch.tv/cryptocoffee369",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "viewers": 3,
-      "platform": "twitch"
     },
     {
       "name": "PulseRayVision",
       "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
       "href": "https://www.youtube.com/watch?v=GhZRmcXzzqE",
       "thumb": "https://i4.ytimg.com/vi/GhZRmcXzzqE/hqdefault.jpg",
-      "viewers": "",
+      "viewers": "1",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
+      "viewers": 1,
+      "platform": "twitch"
     }
   ],
   "upcoming": [],

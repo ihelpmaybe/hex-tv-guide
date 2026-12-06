@@ -425,7 +425,7 @@ check("a stream one second ahead is not past", pastStream([{ href: "https://www.
 check("clock change is not a board change", sameBoard({ updated: "a", live: [] }, { updated: "b", live: [] }));
 check("a show ending changes the board", !sameBoard({ updated: "a", live: [{ href: "https://www.youtube.com/watch?v=s1" }] }, { updated: "a", live: [] }));
 const css = fs.readFileSync(path.join(root, "css/app.css"), "utf8");
-check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(css));
+check("title is red", /h1\s*\{[^}]*color:\s*#ff4d4d/.test(css));
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
 check("stylesheet cache bust", html.includes('href="css/app.css?v=17"'));
 check("live row badge", css.includes('.row.live .name::before') && css.includes('content: "LIVE · "'));

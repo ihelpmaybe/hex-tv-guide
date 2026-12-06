@@ -1,0 +1,10 @@
+# Public client constants (YouTube Innertube Android + Twitch web) are not private secrets.
+title = "hex-tv-guide"
+
+[[allowlists]]
+description = "Public YouTube Innertube Android client key + Twitch web Client-ID + channel IDs"
+regexes = [
+  '''AIzaSyA8eiZmM1FaDVjRy-df2KTyQ_vz_yYM39w''',
+  '''kimne78kx3ncx6brgo4mv6wki5h1ko''',
+  '''UCFO_al51LpPRg5kxVfFYB1w'''
+]

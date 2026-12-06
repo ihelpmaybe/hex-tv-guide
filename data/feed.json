@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:46:54.912Z",
+  "updated": "2026-12-06T17:57:33.493Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -54,7 +54,17 @@
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "name": "Mati Allin",
+      "title": "Honest Money Live E10",
+      "href": "https://www.youtube.com/watch?v=og99rfnbBkc",
+      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
+      "start": "2026-12-06T18:00:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live"
+    }
+  ],
   "videos": [
     {
       "name": "YourFriendSommi",
@@ -209,6 +219,14 @@
       "latest": "2026-12-03T22:55:22+00:00",
       "title": "🧃 Why Soyboys Believe Quantum Fud",
       "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
+      "latest": "2026-12-03T20:07:05Z",
+      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
+      "platform": "twitch"
     },
     {
       "name": "RHMax",
@@ -451,6 +469,14 @@
       "platform": "twitch"
     },
     {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
+      "latest": "2018-02-20T21:10:04Z",
+      "title": "Playing Fortnite with KimDotCom",
+      "platform": "twitch"
+    },
+    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -483,25 +509,9 @@
       "platform": "twitch"
     },
     {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

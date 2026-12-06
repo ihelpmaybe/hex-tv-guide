@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:01:45.597Z",
+  "updated": "2026-12-06T21:12:24.108Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -49,8 +49,17 @@
       "title": "[HEX-N-HOUSE] :: [Soulful, Deep & Disco House music] :: [not everyone understands] :: [staking music] :: [lots of vinyl ] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 131,
+      "viewers": 132,
       "platform": "twitch"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "49ers @ Giants! Little diamond hands is taking over!",
+      "href": "https://www.youtube.com/watch?v=GAeQIA2JpFg",
+      "thumb": "https://i4.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
+      "viewers": "3",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
   ],
   "upcoming": [
@@ -123,14 +132,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i4.ytimg.com/vi/GhZRmcXzzqE/hqdefault.jpg",
-      "latest": "2026-12-06T20:56:54Z",
-      "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
-      "platform": "youtube"
-    },
     {
       "name": "Mati Allin",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
@@ -476,14 +477,6 @@
       "platform": "twitch"
     },
     {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": "2018-02-20T21:10:04Z",
-      "title": "Playing Fortnite with KimDotCom",
-      "platform": "twitch"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -503,6 +496,14 @@
       "name": "DiscourseSyndicate",
       "href": "https://twitch.tv/discoursesyndicate",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c22149af-8065-4119-8ea1-ba51ed57a69b-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

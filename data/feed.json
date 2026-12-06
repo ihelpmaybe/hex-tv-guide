@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:57:33.493Z",
+  "updated": "2026-12-06T18:08:13.121Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -45,6 +45,24 @@
   "featured": [],
   "live": [
     {
+      "name": "Dollar Cost Crypto",
+      "title": "Dollar Cost Crypto Live Stream",
+      "href": "https://www.youtube.com/watch?v=k4eYMVw5stI",
+      "thumb": "https://i.ytimg.com/vi/k4eYMVw5stI/hqdefault.jpg",
+      "viewers": "24",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
+    },
+    {
+      "name": "Mati Allin",
+      "title": "Honest Money Live E10",
+      "href": "https://www.youtube.com/watch?v=og99rfnbBkc",
+      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
+      "viewers": "8",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live"
+    },
+    {
       "name": "PulseRayVision",
       "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
       "href": "https://www.youtube.com/watch?v=GhZRmcXzzqE",
@@ -54,17 +72,7 @@
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
   ],
-  "upcoming": [
-    {
-      "name": "Mati Allin",
-      "title": "Honest Money Live E10",
-      "href": "https://www.youtube.com/watch?v=og99rfnbBkc",
-      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
-      "start": "2026-12-06T18:00:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live"
-    }
-  ],
+  "upcoming": [],
   "videos": [
     {
       "name": "YourFriendSommi",
@@ -154,14 +162,6 @@
       "thumb": "https://i2.ytimg.com/vi/EMJ7rWoMeTY/hqdefault.jpg",
       "latest": "2026-12-06T10:06:32+00:00",
       "title": "Bitcoin Bottom | Pulsechain Lows",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i4.ytimg.com/vi/sHvaNUzAIEU/hqdefault.jpg",
-      "latest": "2026-12-06T06:11:59+00:00",
-      "title": "ASK ME ANYTHING #226 DIP OF DIP'S",
       "platform": "youtube"
     },
     {
@@ -282,14 +282,6 @@
       "thumb": "https://i2.ytimg.com/vi/udZ3uwXmAP0/hqdefault.jpg",
       "latest": "2026-11-08T13:36:09+00:00",
       "title": "🔥 The PulseChain Campfire 🔥",
-      "platform": "youtube"
-    },
-    {
-      "name": "Mati Allin",
-      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
-      "thumb": "https://i4.ytimg.com/vi/_Fl-6fo5d0E/hqdefault.jpg",
-      "latest": "2026-11-07T07:32:46+00:00",
-      "title": "Mati Allin Tells All",
       "platform": "youtube"
     },
     {

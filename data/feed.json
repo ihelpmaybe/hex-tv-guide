@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:30:41.002Z",
+  "updated": "2026-12-06T22:58:50.123Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -48,8 +48,8 @@
       "name": "PulseRayVision",
       "title": "49ers @ Giants! Little diamond hands is taking over!",
       "href": "https://www.youtube.com/watch?v=GAeQIA2JpFg",
-      "thumb": "https://i4.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
-      "viewers": "2",
+      "thumb": "https://i.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
+      "viewers": "1",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
@@ -60,7 +60,7 @@
       "title": "My Top Crypto Picks for 2027",
       "href": "https://www.youtube.com/watch?v=21WN4buJ0yQ",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "start": "2026-12-07T19:00:00Z",
+      "start": "2026-12-07T19:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
     }

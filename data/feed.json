@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:18:09.752Z",
+  "updated": "2026-12-06T04:33:49.629Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,7 +21,17 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "DukeOfBooze",
+      "title": "This Week in the Stock Market / Crypto Futures & More",
+      "href": "https://www.youtube.com/watch?v=AU2PHO7YHHE",
+      "thumb": "https://i2.ytimg.com/vi/AU2PHO7YHHE/hqdefault.jpg",
+      "viewers": "",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
+    }
+  ],
   "upcoming": [],
   "videos": [
     {
@@ -94,7 +104,7 @@
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/GhZRmcXzzqE/hqdefault.jpg",
-      "latest": "2026-12-05T23:33:01+00:00",
+      "latest": "2026-12-05T23:33:44+00:00",
       "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
       "platform": "youtube"
     },
@@ -136,14 +146,6 @@
       "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
       "latest": "2026-12-05T15:02:43+00:00",
       "title": "BITCOIN IS IN BIG TROUBLE BUT NOT GOOD ALTCOINS!!!!!!",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i2.ytimg.com/vi/AU2PHO7YHHE/hqdefault.jpg",
-      "latest": "2026-12-04T14:37:10+00:00",
-      "title": "This Week in the Stock Market / Crypto Futures & More",
       "platform": "youtube"
     },
     {

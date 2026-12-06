@@ -74,5 +74,7 @@ async function loadCounts() {
 }
 
 loadCounts().catch(() => {
-  document.getElementById("total").textContent = "Couldn't read the counts.";
+  const total = document.getElementById("total");
+  total.setAttribute("role", "alert");
+  total.textContent = "Couldn't read the counts.";
 });

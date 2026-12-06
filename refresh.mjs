@@ -879,6 +879,12 @@ async function main() {
       thumb: "",
     })),
     x: [],
+    reddit: [
+      { name: "r/Pulsechain", href: "https://www.reddit.com/r/Pulsechain/", platform: "reddit" },
+      { name: "r/HEXcrypto", href: "https://www.reddit.com/r/HEXcrypto/", platform: "reddit" },
+      { name: "r/pulseX", href: "https://www.reddit.com/r/pulseX/", platform: "reddit" },
+      { name: "r/PulsechainAltcoins", href: "https://www.reddit.com/r/PulsechainAltcoins/", platform: "reddit" },
+    ],
     featured: (featured || []).map((item) => ({
       name: item.name,
       href: item.href,

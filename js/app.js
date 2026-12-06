@@ -1,5 +1,12 @@
 const FIRST_OFFLINE = 12;
 const FEED_MS = 60 * 1000;
+/** Community subs — same set as hub socials Reddit group. */
+const REDDIT = [
+  { name: "r/Pulsechain", href: "https://www.reddit.com/r/Pulsechain/", platform: "reddit" },
+  { name: "r/HEXcrypto", href: "https://www.reddit.com/r/HEXcrypto/", platform: "reddit" },
+  { name: "r/pulseX", href: "https://www.reddit.com/r/pulseX/", platform: "reddit" },
+  { name: "r/PulsechainAltcoins", href: "https://www.reddit.com/r/PulsechainAltcoins/", platform: "reddit" },
+];
 /** Guide-local visit pixel → this spreadsheet's Sheet2 only (not a shared product sheet). */
 const GUIDE_COUNT_URL =
   "https://script.google.com/macros/s/AKfycbwSS6alY-CPq0jURZY6ktjB2PLqn9rfG3qwEbwdtU8GX1Ld5nk1FXBhZ2-JltZvA0KKJQ/exec";
@@ -16,6 +23,18 @@ function el(tag, className, text) {
   if (className) node.className = className;
   if (text != null) node.textContent = text;
   return node;
+}
+
+/** Only paint absolute https URLs from the feed (blocks javascript:/data: and http). */
+function safeHttpsUrl(value) {
+  if (!value || typeof value !== "string") return "";
+  try {
+    const url = new URL(value.trim());
+    if (url.protocol !== "https:") return "";
+    return url.href;
+  } catch {
+    return "";
+  }
 }
 
 function ago(iso, now = Date.now()) {
@@ -80,20 +99,23 @@ function money(n) {
 }
 
 function card(item, kind) {
+  const href = safeHttpsUrl(item.href);
+  if (!href) return el("span", "row dead", item.name || "Unavailable");
   const a = el("a", "row " + (item.platform || "youtube") + (kind === "upcoming" ? " upcoming" : "") + (kind === "live" ? " live" : ""));
-  a.href = item.href;
+  a.href = href;
   a.target = "_blank";
   a.rel = "noopener noreferrer";
   const info = el("span", "info");
   info.append(el("span", "name", item.name));
   if (item.title) info.append(el("span", "title", item.title));
-  if (item.thumb) {
+  const thumb = safeHttpsUrl(item.thumb);
+  if (thumb) {
     const img = el("img", "icon");
     img.width = 70;
     img.height = 70;
     img.alt = "";
     img.loading = "lazy";
-    img.src = item.thumb;
+    img.src = thumb;
     a.append(img, info);
   } else {
     a.append(el("span", "icon ph", (item.name || "?").slice(0, 1).toUpperCase()), info);
@@ -103,7 +125,8 @@ function card(item, kind) {
   else if (kind === "offline" && item.latest) meta = ago(item.latest);
   else if (kind === "upcoming") meta = ahead(item.start);
   if (meta) a.append(el("span", "meta", meta));
-  const bits = [item.name, item.title, kind === "live" ? "live" : kind === "upcoming" ? "upcoming" : ""].filter(Boolean);
+  const lane = kind === "live" ? "live" : kind === "upcoming" ? "upcoming" : kind === "featured" ? "featured" : "";
+  const bits = [item.name, item.title, lane, meta].filter(Boolean);
   a.setAttribute("aria-label", bits.join(" — "));
   return a;
 }
@@ -132,8 +155,8 @@ function paintTicker(feed) {
   const track = document.getElementById("ticker-track");
   if (!bar || !track) return;
   const items = (feed.offline || [])
-    .filter((row) => row.platform !== "twitch")
-    .map((row) => ({ mark: "", row }));
+    .filter((row) => row.platform !== "twitch" && safeHttpsUrl(row.href))
+    .map((row) => ({ mark: "", row: { ...row, href: safeHttpsUrl(row.href) } }));
   if (!items.length) {
     bar.hidden = true;
     track.replaceChildren();
@@ -150,7 +173,10 @@ function paintTicker(feed) {
     if (item.mark) link.append(el("b", "", item.mark));
     const text = item.row.title ? item.row.name + " — " + item.row.title : item.row.name;
     link.append(document.createTextNode((item.mark ? " " : "") + text));
-    if (index >= items.length) link.setAttribute("aria-hidden", "true");
+    if (index >= items.length) {
+      link.setAttribute("aria-hidden", "true");
+      link.tabIndex = -1;
+    }
     return link;
   }));
   track.style.animationDuration = Math.max(28, items.length * 6) + "s";
@@ -214,12 +240,15 @@ function render(feed) {
   const chats = document.getElementById("community-grid");
   if (chats) chats.replaceChildren(...telegram.map((row) => card(row, "offline")));
   fill("tiktok", tiktok, "offline");
+  const reddit = feed.reddit && feed.reddit.length ? feed.reddit : REDDIT;
+  fill("reddit", reddit, "offline");
 
   setSectionVisible("featured-section", featured.length > 0);
   setSectionVisible("video-section", videos.length > 0);
   setSectionVisible("twitch-section", twitchLive.length + twitchOff.length > 0);
   setSectionVisible("tiktok-section", tiktok.length > 0);
   setSectionVisible("community", telegram.length > 0);
+  setSectionVisible("reddit-section", reddit.length > 0);
 
   setHeadingCount("live-section", "LIVE", live.length);
   setHeadingCount("upcoming-section", "UPCOMING", upcoming.length);
@@ -229,6 +258,7 @@ function render(feed) {
   setHeadingCount("twitch-section", "TWITCH", twitchLive.length + twitchOff.length);
   setHeadingCount("tiktok-section", "TIKTOK", tiktok.length);
   setHeadingCount("community", "COMMUNITY", telegram.length);
+  setHeadingCount("reddit-section", "REDDIT", reddit.length);
 
   const box = document.getElementById("offline");
   const more = document.getElementById("show-more");
@@ -242,6 +272,8 @@ function render(feed) {
     more.textContent = leftover ? "View more · " + leftover : "View more";
     more.hidden = offlineOpen || leftover === 0;
     less.hidden = !offlineOpen;
+    more.setAttribute("aria-expanded", offlineOpen ? "true" : "false");
+    less.setAttribute("aria-expanded", offlineOpen ? "true" : "false");
   }
   more.onclick = () => {
     offlineOpen = true;
@@ -284,12 +316,16 @@ function paintStatus(text) {
   const half = [];
   for (let i = 0; i < copies; i++) {
     const node = el("span", "tick", text);
-    if (i > 0) node.setAttribute("aria-hidden", "true");
+    if (i > 0) {
+      node.setAttribute("aria-hidden", "true");
+      node.tabIndex = -1;
+    }
     half.push(node);
   }
   const rest = reduce ? [] : half.map((node) => {
     const copy = node.cloneNode(true);
     copy.setAttribute("aria-hidden", "true");
+    copy.tabIndex = -1;
     return copy;
   });
   track.replaceChildren(...half, ...rest);
@@ -302,13 +338,20 @@ function quoteLink(row, hidden) {
   link.rel = "noopener noreferrer";
   link.append(el("b", "sym " + row.tone, row.label));
   link.append(document.createTextNode(" $" + quoteMoney(row.usd)));
-  if (hidden) link.setAttribute("aria-hidden", "true");
+  if (hidden) {
+    link.setAttribute("aria-hidden", "true");
+    link.tabIndex = -1;
+  }
   return link;
 }
 
 function paintPrices(rows) {
   const track = document.getElementById("price-track");
-  if (!track || !rows.length) return;
+  if (!track) return;
+  if (!rows.length) {
+    track.replaceChildren(el("span", "tick muted", "Prices unavailable"));
+    return;
+  }
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const half = [];
   const copies = reduce ? 1 : 4;
@@ -318,6 +361,7 @@ function paintPrices(rows) {
   const rest = reduce ? [] : half.map((node) => {
     const copy = node.cloneNode(true);
     copy.setAttribute("aria-hidden", "true");
+    copy.tabIndex = -1;
     return copy;
   });
   track.replaceChildren(...half, ...rest);
@@ -331,17 +375,22 @@ async function loadPrices() {
       const json = await res.json();
       const pair = json?.pair ?? json?.pairs?.[0];
       if (!pair?.priceUsd) return null;
-      return { label: quote.label, tone: quote.tone, usd: pair.priceUsd, url: pair.url || "https://dexscreener.com/pulsechain/" + quote.pair };
+      const fallback = "https://dexscreener.com/pulsechain/" + quote.pair;
+      const url = safeHttpsUrl(pair.url) || fallback;
+      return { label: quote.label, tone: quote.tone, usd: pair.priceUsd, url };
     }))).filter(Boolean);
     paintPrices(rows);
   } catch {
-    /* prices are extra; the guide still stands */
+    paintPrices([]);
   }
 }
 
 async function loadFeed() {
   const res = await fetch("data/feed.json?ts=" + Date.now(), { cache: "no-store" });
-  if (!res.ok) return;
+  if (!res.ok) {
+    paintStatus("Community livestreams. · Couldn't refresh the list.");
+    return;
+  }
   render(await res.json());
 }
 

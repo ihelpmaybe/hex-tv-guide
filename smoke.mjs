@@ -99,13 +99,16 @@ check("no local forms warehouse", !html.includes("docs.google.com/forms"));
 check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=20"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=22"'));
 check("section count headings", app.includes("setHeadingCount") && app.includes('setHeadingCount("live-section"'));
 check("offline first page size", app.includes("const FIRST_OFFLINE = 12"));
 check("hub footer mount", html.includes('id="ihmb-footer"') && html.includes("footer.js"));
 check("guide footer skips donate", html.includes('data-ihmb-no-donate'));
 check("dark first paint", html.includes("background:#000") && html.includes('theme-color" content="#000000"'));
 check("seo pack", html.includes('rel="canonical"') && html.includes("og:image") && html.includes("application/ld+json"));
+check("og png card", html.includes("/hex-tv-guide/og.png") && html.includes("summary_large_image"));
+check("https-only feed urls", app.includes("function safeHttpsUrl") && app.includes("safeHttpsUrl(item.href)"));
+check("focus and live region", html.includes('aria-live="polite"') && html.includes('id="main"') && html.includes('class="skip"'));
 check("stable document title", !app.includes("document.title ="));
 check("hides empty secondary lanes", app.includes("setSectionVisible") && app.includes('setSectionVisible("featured-section"'));
 check("status ticker is third", html.indexOf('class="price-ticker"') < html.indexOf('id="status-ticker"') && html.includes("Community livestreams."));
@@ -115,8 +118,11 @@ check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf(
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 check(
   "section order",
-  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,TIKTOK,COMMUNITY"
+  headings.join(",") === "LIVE,UPCOMING,OFFLINE,FEATURED,VIDEOS,TWITCH,TIKTOK,COMMUNITY,REDDIT"
 );
+check("robots and sitemap on disk", fs.existsSync(path.join(root, "robots.txt")) && fs.existsSync(path.join(root, "sitemap.xml")) && fs.existsSync(path.join(root, "og.png")));
+check("remote-aware contract", fs.existsSync(path.join(root, "remote-aware.json")));
+check("reddit block lists four subs", app.includes("r/Pulsechain") && app.includes("r/HEXcrypto") && app.includes("r/pulseX") && app.includes("r/PulsechainAltcoins"));
 check("shared footer chats cache", html.includes("footer.js?v=4") && html.includes("footer.css?v=3"));
 const now = Date.parse("2026-11-29T12:00:00Z");
 const stream = { videoId: "s1", href: "https://www.youtube.com/watch?v=s1", published: "2026-11-29T10:00:00Z", title: "Past stream" };
@@ -413,14 +419,14 @@ check("a show ending changes the board", !sameBoard({ updated: "a", live: [{ hre
 const css = fs.readFileSync(path.join(root, "css/app.css"), "utf8");
 check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(css));
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=14"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=16"'));
 check("live row badge", css.includes('.row.live .name::before') && css.includes('content: "LIVE · "'));
 check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));
 check("ticker symbol colors", ["#ffdb01", "#fe01fa", "#00eaff", "#00f878", "#fd8917", "#148bf6"].every((color) => css.includes(color)));
 check("logos exist", fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) && fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")));
 
 const feed = JSON.parse(fs.readFileSync(path.join(root, "data/feed.json"), "utf8"));
-const buckets = ["live", "upcoming", "videos", "offline", "telegram", "tiktok", "x", "featured"];
+const buckets = ["live", "upcoming", "videos", "offline", "telegram", "tiktok", "x", "featured", "reddit"];
 check("feed buckets", buckets.every((key) => Array.isArray(feed[key])));
 const cards = buckets.flatMap((key) => feed[key]);
 check("feed links are https or a local logo", cards.every((item) => {

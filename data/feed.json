@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:39:54.210Z",
+  "updated": "2026-12-06T12:50:30.136Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -49,7 +49,7 @@
       "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
       "href": "https://www.youtube.com/watch?v=qjriv5XTG1U",
       "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
-      "viewers": "62",
+      "viewers": "67",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
     },
@@ -58,7 +58,7 @@
       "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "viewers": 1,
+      "viewers": 3,
       "platform": "twitch"
     },
     {
@@ -132,6 +132,14 @@
   ],
   "offline": [
     {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
+      "latest": "2026-12-06T12:40:46+00:00",
+      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
@@ -161,14 +169,6 @@
       "thumb": "https://i2.ytimg.com/vi/AU2PHO7YHHE/hqdefault.jpg",
       "latest": "2026-12-06T05:11:22+00:00",
       "title": "This Week in the Stock Market / Crypto Futures & More",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
-      "latest": "2026-12-06T00:20:51Z",
-      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:08:09.216Z",
+  "updated": "2026-12-06T09:39:51.612Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -20,6 +20,28 @@
   ],
   "tiktok": [],
   "x": [],
+  "reddit": [
+    {
+      "name": "r/Pulsechain",
+      "href": "https://www.reddit.com/r/Pulsechain/",
+      "platform": "reddit"
+    },
+    {
+      "name": "r/HEXcrypto",
+      "href": "https://www.reddit.com/r/HEXcrypto/",
+      "platform": "reddit"
+    },
+    {
+      "name": "r/pulseX",
+      "href": "https://www.reddit.com/r/pulseX/",
+      "platform": "reddit"
+    },
+    {
+      "name": "r/PulsechainAltcoins",
+      "href": "https://www.reddit.com/r/PulsechainAltcoins/",
+      "platform": "reddit"
+    }
+  ],
   "featured": [],
   "live": [
     {
@@ -34,6 +56,14 @@
   ],
   "upcoming": [],
   "videos": [
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Why is pepe not dumping like Bitcoin",
+      "href": "https://www.youtube.com/watch?v=hepQ7ML_8Gg",
+      "thumb": "https://i1.ytimg.com/vi/hepQ7ML_8Gg/hqdefault.jpg",
+      "published": "2026-12-06T09:22:55+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "YourFriendSommi",
       "title": "Bitcoin Spot ETF Was a Trojan Horse",
@@ -56,14 +86,6 @@
       "href": "https://www.youtube.com/watch?v=0ls7Wgp5r5M",
       "thumb": "https://i1.ytimg.com/vi/0ls7Wgp5r5M/hqdefault.jpg",
       "published": "2026-12-05T11:30:05+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Bitcoin will stop going down when THIS HAPPENS",
-      "href": "https://www.youtube.com/watch?v=l2GHA-D_eoU",
-      "thumb": "https://i1.ytimg.com/vi/l2GHA-D_eoU/hqdefault.jpg",
-      "published": "2026-12-05T09:08:11+00:00",
       "platform": "youtube"
     },
     {
@@ -483,28 +505,6 @@
       "latest": null,
       "title": "",
       "platform": "twitch"
-    }
-  ],
-  "reddit": [
-    {
-      "name": "r/Pulsechain",
-      "href": "https://www.reddit.com/r/Pulsechain/",
-      "platform": "reddit"
-    },
-    {
-      "name": "r/HEXcrypto",
-      "href": "https://www.reddit.com/r/HEXcrypto/",
-      "platform": "reddit"
-    },
-    {
-      "name": "r/pulseX",
-      "href": "https://www.reddit.com/r/pulseX/",
-      "platform": "reddit"
-    },
-    {
-      "name": "r/PulsechainAltcoins",
-      "href": "https://www.reddit.com/r/PulsechainAltcoins/",
-      "platform": "reddit"
     }
   ]
 }

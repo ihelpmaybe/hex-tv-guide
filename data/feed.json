@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:22:23.259Z",
+  "updated": "2026-12-06T02:41:10.296Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -22,17 +22,7 @@
   "x": [],
   "featured": [],
   "live": [],
-  "upcoming": [
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "ASK ME ANYTHING #226 DIP OF DIP'S",
-      "href": "https://www.youtube.com/watch?v=sHvaNUzAIEU",
-      "thumb": "https://i4.ytimg.com/vi/sHvaNUzAIEU/hqdefault.jpg",
-      "start": "2026-12-06T02:15:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
-    }
-  ],
+  "upcoming": [],
   "videos": [
     {
       "name": "KG",
@@ -93,6 +83,14 @@
   ],
   "offline": [
     {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i4.ytimg.com/vi/sHvaNUzAIEU/hqdefault.jpg",
+      "latest": "2026-12-06T00:46:48+00:00",
+      "title": "ASK ME ANYTHING #226 DIP OF DIP'S",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/GhZRmcXzzqE/hqdefault.jpg",
@@ -125,14 +123,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
-      "latest": "2026-12-05T16:20:29Z",
-      "title": "BITCOIN IS IN BIG TROUBLE BUT NOT GOOD ALTCOINS!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/wK_JiJGkBMs/hqdefault.jpg",
@@ -141,11 +131,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/ICuFx1h8miI/hqdefault.jpg",
-      "latest": "2026-12-05T03:35:28+00:00",
-      "title": "Cryptocurrency Request Show / AMA / It's So Over + $45,500 BTC & $1,400 ETH - Ep.#1031",
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
+      "latest": "2026-12-05T15:02:43+00:00",
+      "title": "BITCOIN IS IN BIG TROUBLE BUT NOT GOOD ALTCOINS!!!!!!",
       "platform": "youtube"
     },
     {
@@ -195,14 +185,6 @@
       "latest": "2026-12-03T22:55:22+00:00",
       "title": "🧃 Why Soyboys Believe Quantum Fud",
       "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
-      "latest": "2026-12-03T20:07:05Z",
-      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
-      "platform": "twitch"
     },
     {
       "name": "RHMax",
@@ -437,22 +419,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
-      "latest": "2021-01-05T20:47:42Z",
-      "title": "Price predictions everywhere!! Don't get rekt!!",
-      "platform": "twitch"
-    },
-    {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": "2018-02-20T21:10:04Z",
-      "title": "Playing Fortnite with KimDotCom",
-      "platform": "twitch"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -485,9 +451,33 @@
       "platform": "twitch"
     },
     {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

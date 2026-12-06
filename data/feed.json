@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:11:53.352Z",
+  "updated": "2026-12-06T10:22:27.199Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "LightWonder",
+      "title": "Iroso Umbo",
+      "href": "https://www.youtube.com/watch?v=9EuqSIiJK1k",
+      "thumb": "https://i2.ytimg.com/vi/9EuqSIiJK1k/hqdefault.jpg",
+      "published": "2026-12-06T10:05:25+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "title": "Why is pepe not dumping like Bitcoin",
       "href": "https://www.youtube.com/watch?v=hepQ7ML_8Gg",
@@ -102,14 +110,6 @@
       "href": "https://www.youtube.com/watch?v=IcNa4dX_-Ew",
       "thumb": "https://i2.ytimg.com/vi/IcNa4dX_-Ew/hqdefault.jpg",
       "published": "2026-11-27T17:31:02+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "title": "Wondr Hero",
-      "href": "https://www.youtube.com/watch?v=bgP6mVtaW00",
-      "thumb": "https://i3.ytimg.com/vi/bgP6mVtaW00/hqdefault.jpg",
-      "published": "2026-11-25T03:48:18+00:00",
       "platform": "youtube"
     }
   ],

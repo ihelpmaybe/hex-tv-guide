@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /analytics.html
+Disallow: /lab/
+Disallow: /*.mjs$
+
+Sitemap: https://ihelpmaybe.github.io/hex-tv-guide/sitemap.xml

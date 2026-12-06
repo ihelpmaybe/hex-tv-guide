@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "hex-tv-guide",
+  "name": "HEX TV Guide",
+  "visit_slug": "guide",
+  "public": true,
+  "repo": "https://github.com/ihelpmaybe/hex-tv-guide",
+  "faces": [
+    { "role": "hub", "url": "https://ihelpmaybe.github.io/hex-tv-guide/" }
+  ],
+  "health_url": null,
+  "dependabot": true,
+  "package_dirs": [],
+  "footer": true,
+  "analytics": true,
+  "sealed": false,
+  "notes": "Static GitHub Pages board. Feed refresh is GitHub Actions writing data/feed.json — not an always-on server. Visit counts use guide Sheet2 (Apps Script), not the hub-wide visits sheet. Analytics page is noindex."
+}

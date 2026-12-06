@@ -4,7 +4,17 @@ Community livestream board for HEX / PulseChain. The channel list starts empty u
 
 Live: https://ihelpmaybe.github.io/hex-tv-guide/
 
-License: MIT.
+License: MIT. Not financial advice.
+
+## Run locally
+
+```bash
+# any static server from the repo root, e.g.
+npx --yes serve .
+# or: python -m http.server 8080
+```
+
+Open the local URL. No build step. No wallet.
 
 ## Add someone
 
@@ -12,4 +22,23 @@ The list is a Google Sheet. Each platform has its own tab at the bottom: YouTube
 
 Channel name plus a YouTube or Twitch channel link is enough. Nobody types a start time. Live means the channel is actually live. Upcoming means they posted a show that has not started. The sheet alone cannot see that.
 
-HEX price opens the PulseChain HEX market on DexScreener. The guide counts one visit per browser session into **this spreadsheet’s Sheet2 only** (channel tabs stay on the same file; that file is not the hub-wide visits sheet). Local Analytics reads Sheet2. Cross-product rollup uses a separate dedicated visits spreadsheet. No names, and no third-party tracker.
+GitHub Actions runs `refresh.mjs` on a schedule and commits `data/feed.json` / `data/feed.js`. That is the only “server” — there is no always-on host for strangers.
+
+## Prices, visits, footer
+
+- **HEX / PLS / PLSX / PRVX crawl** opens the matching PulseChain market on DexScreener (public API). If DexScreener is down, the board still works and the price strip says unavailable.
+- **Visit counts** — one hit per browser session into **this spreadsheet’s Sheet2** via Apps Script (`site=guide`). Channel tabs stay on the same file. That file is **not** the hub-wide visits sheet. Local Analytics reads Sheet2 only.
+- **Hub footer** — shared ihelpmaybe chrome (Hub / Surveys / Socials). Tip jar is hidden on this face (`data-ihmb-no-donate`).
+- No Google Analytics / Meta SDK.
+
+## Teach
+
+Class kit: [`teach/COURSE.md`](./teach/COURSE.md) · PPTX · speech · Google Slides path.
+
+## Security
+
+See [`SECURITY.md`](./SECURITY.md). Read-only board. Client drops non-`https` feed links before paint.
+
+## Machine contract
+
+[`remote-aware.json`](./remote-aware.json) — faces + Dependabot (GitHub Actions only; no npm root).

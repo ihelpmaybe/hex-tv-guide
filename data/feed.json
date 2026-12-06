@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:22:27.199Z",
+  "updated": "2026-12-06T11:15:11.005Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "🥊 It Can't End Like This",
+      "href": "https://www.youtube.com/watch?v=sTjXryB7wKk",
+      "thumb": "https://i4.ytimg.com/vi/sTjXryB7wKk/hqdefault.jpg",
+      "published": "2026-12-06T11:00:03+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "LightWonder",
       "title": "Iroso Umbo",
       "href": "https://www.youtube.com/watch?v=9EuqSIiJK1k",
@@ -70,14 +78,6 @@
       "href": "https://www.youtube.com/watch?v=hepQ7ML_8Gg",
       "thumb": "https://i1.ytimg.com/vi/hepQ7ML_8Gg/hqdefault.jpg",
       "published": "2026-12-06T09:22:55+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "Bitcoin Spot ETF Was a Trojan Horse",
-      "href": "https://www.youtube.com/watch?v=L_S4qt0Ctvw",
-      "thumb": "https://i1.ytimg.com/vi/L_S4qt0Ctvw/hqdefault.jpg",
-      "published": "2026-12-06T08:00:39+00:00",
       "platform": "youtube"
     },
     {

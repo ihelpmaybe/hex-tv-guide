@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:32:51.340Z",
+  "updated": "2026-12-06T13:43:29.192Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -44,23 +44,6 @@
   ],
   "featured": [],
   "live": [
-    {
-      "name": "CryptoCoffee",
-      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
-      "href": "https://www.youtube.com/watch?v=qjriv5XTG1U",
-      "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
-      "viewers": "86",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
-      "href": "https://twitch.tv/cryptocoffee369",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "viewers": 3,
-      "platform": "twitch"
-    },
     {
       "name": "PulseRayVision",
       "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
@@ -131,6 +114,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
+      "latest": "2026-12-06T13:36:43Z",
+      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
+      "platform": "youtube"
+    },
     {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
@@ -479,6 +470,14 @@
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

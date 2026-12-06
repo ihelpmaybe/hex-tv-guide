@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:34:44.528Z",
+  "updated": "2026-12-06T23:52:27.906Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,26 +43,25 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "PulseRayVision",
-      "title": "49ers @ Giants! Little diamond hands is taking over!",
-      "href": "https://www.youtube.com/watch?v=GAeQIA2JpFg",
-      "thumb": "https://i.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
-      "viewers": "2",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Fat Sammy",
       "title": "My Top Crypto Picks for 2027",
       "href": "https://www.youtube.com/watch?v=21WN4buJ0yQ",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "start": "2026-12-07T19:00:00+00:00",
+      "start": "2026-12-07T19:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
+    },
+    {
+      "name": "RHMax",
+      "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
+      "href": "https://www.youtube.com/watch?v=jMAQHQquLMY",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "start": "2026-12-07T20:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
     }
   ],
   "videos": [
@@ -125,10 +124,18 @@
   ],
   "offline": [
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i4.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
+      "latest": "2026-12-06T21:03:50+00:00",
+      "title": "49ers @ Giants! Little diamond hands is taking over!",
+      "platform": "youtube"
+    },
+    {
       "name": "Mati Allin",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
-      "latest": "2026-12-06T19:15:25Z",
+      "latest": "2026-12-06T17:54:36+00:00",
       "title": "Honest Money Live E10",
       "platform": "youtube"
     },

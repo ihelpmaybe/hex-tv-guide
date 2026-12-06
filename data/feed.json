@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:08:12.275Z",
+  "updated": "2026-12-06T12:18:45.272Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -49,9 +49,18 @@
       "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
       "href": "https://www.youtube.com/watch?v=fMofTOII7b0",
       "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
-      "viewers": "18",
+      "viewers": "23",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
+      "href": "https://www.youtube.com/watch?v=qjriv5XTG1U",
+      "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
+      "viewers": "22",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
     },
     {
       "name": "PulseRayVision",
@@ -61,19 +70,17 @@
       "viewers": "",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
-    }
-  ],
-  "upcoming": [
+    },
     {
       "name": "CryptoCoffee",
       "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
-      "href": "https://www.youtube.com/watch?v=qjriv5XTG1U",
-      "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
-      "start": "2026-12-06T12:20:32Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
+      "viewers": 0,
+      "platform": "twitch"
     }
   ],
+  "upcoming": [],
   "videos": [
     {
       "name": "YourFriendSommi",
@@ -203,14 +210,6 @@
       "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
       "latest": "2026-12-04T04:38:55+00:00",
       "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/gHcISXyjggU/hqdefault.jpg",
-      "latest": "2026-12-04T04:00:22+00:00",
-      "title": "please god please can we stop getting rekt on crypto - Live AMA Bittcoin Ethereum PulseChain HEX",
       "platform": "youtube"
     },
     {
@@ -481,14 +480,6 @@
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://twitch.tv/cryptocoffee369",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

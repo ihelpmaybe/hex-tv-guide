@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:58:50.123Z",
+  "updated": "2026-12-06T23:18:07.862Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,17 +43,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "PulseRayVision",
-      "title": "49ers @ Giants! Little diamond hands is taking over!",
-      "href": "https://www.youtube.com/watch?v=GAeQIA2JpFg",
-      "thumb": "https://i.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
-      "viewers": "1",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Fat Sammy",
@@ -125,19 +115,19 @@
   ],
   "offline": [
     {
-      "name": "Mati Allin",
-      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
-      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
-      "latest": "2026-12-06T19:15:25Z",
-      "title": "Honest Money Live E10",
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i4.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
+      "latest": "2026-12-06T21:03:50+00:00",
+      "title": "49ers @ Giants! Little diamond hands is taking over!",
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
-      "latest": "2026-12-06T13:36:43Z",
-      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
+      "name": "Mati Allin",
+      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
+      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
+      "latest": "2026-12-06T17:54:36+00:00",
+      "title": "Honest Money Live E10",
       "platform": "youtube"
     },
     {
@@ -149,10 +139,18 @@
       "platform": "youtube"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
+      "latest": "2026-12-06T11:37:39+00:00",
+      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
-      "latest": "2026-12-06T12:37:38Z",
+      "latest": "2026-12-06T11:34:58+00:00",
       "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
       "platform": "youtube"
     },

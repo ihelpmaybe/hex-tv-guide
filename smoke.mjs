@@ -99,7 +99,7 @@ check("no local forms warehouse", !html.includes("docs.google.com/forms"));
 check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=22"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=23"'));
 check("section count headings", app.includes("setHeadingCount") && app.includes('setHeadingCount("live-section"'));
 check("offline first page size", app.includes("const FIRST_OFFLINE = 12"));
 check("hub footer mount", html.includes('id="ihmb-footer"') && html.includes("footer.js"));
@@ -111,7 +111,15 @@ check("https-only feed urls", app.includes("function safeHttpsUrl") && app.inclu
 check("focus and live region", html.includes('aria-live="polite"') && html.includes('id="main"') && html.includes('class="skip"'));
 check("stable document title", !app.includes("document.title ="));
 check("hides empty secondary lanes", app.includes("setSectionVisible") && app.includes('setSectionVisible("featured-section"'));
-check("status ticker is third", html.indexOf('class="price-ticker"') < html.indexOf('id="status-ticker"') && html.includes("Community livestreams."));
+check(
+  "meta bar after brand",
+  html.indexOf('class="price-ticker"') < html.indexOf('id="meta-bar"') &&
+    html.includes("unofficial") &&
+    html.includes('id="refresh-feed"') &&
+    html.includes("Community livestreams"),
+);
+check("soft refresh keeps last board", app.includes("lastGoodFeed") && app.includes("Couldn't refresh — showing the last good list"));
+check("hide offline ticker while live", app.includes("liveCount > 0"));
 const tickerFn = app.slice(app.indexOf("function paintTicker"), app.indexOf("function splitBoard"));
 check("show ticker uses offline only", tickerFn.includes("feed.offline") && !tickerFn.includes("feed.videos") && !tickerFn.includes("feed.live"));
 check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') && html.indexOf("<h1") < html.indexOf('id="price-track"'));
@@ -366,7 +374,7 @@ check("a show days away names the day", thursday.length > 0 && !thursday.include
 check("a tiny price keeps eight places", quoteMoney("0.00000447") === "0.00000447");
 check("a sub-cent price keeps six places", quoteMoney("0.000918") === "0.000918");
 check("a missing price is blank", quoteMoney("nope") === "");
-check("the crawl follows the board", app.includes("paintTicker({ offline: board.offline })"));
+check("the crawl follows the board", app.includes("paintTicker({ offline: board.offline }, live.length)"));
 const previous = {
   updated: "2026-11-30T20:40:00Z",
   live: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM", title: "PulseChain is unstoppable" }],
@@ -419,7 +427,7 @@ check("a show ending changes the board", !sameBoard({ updated: "a", live: [{ hre
 const css = fs.readFileSync(path.join(root, "css/app.css"), "utf8");
 check("title is red", /h1\s*\{[^}]*color:\s*#ff0000/.test(css));
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=16"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=17"'));
 check("live row badge", css.includes('.row.live .name::before') && css.includes('content: "LIVE · "'));
 check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));
 check("ticker symbol colors", ["#ffdb01", "#fe01fa", "#00eaff", "#00f878", "#fd8917", "#148bf6"].every((color) => css.includes(color)));

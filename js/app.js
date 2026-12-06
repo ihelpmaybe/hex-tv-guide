@@ -11,6 +11,8 @@ const REDDIT = [
 const GUIDE_COUNT_URL =
   "https://script.google.com/macros/s/AKfycbwSS6alY-CPq0jURZY6ktjB2PLqn9rfG3qwEbwdtU8GX1Ld5nk1FXBhZ2-JltZvA0KKJQ/exec";
 let offlineOpen = false;
+let lastGoodFeed = null;
+let refreshBusy = false;
 const QUOTES = [
   { label: "$PLS", tone: "pls", pair: "0xE56043671df55dE5CDf8459710433C10324DE0aE" },
   { label: "$HEX", tone: "hex", pair: "0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65" },
@@ -150,10 +152,16 @@ function setHeadingCount(sectionId, label, count) {
   h2.textContent = count > 0 ? label + " · " + count : label;
 }
 
-function paintTicker(feed) {
+function paintTicker(feed, liveCount) {
   const bar = document.getElementById("ticker");
   const track = document.getElementById("ticker-track");
   if (!bar || !track) return;
+  // While someone is LIVE, keep the job above the fold — hide the offline crawl.
+  if (liveCount > 0) {
+    bar.hidden = true;
+    track.replaceChildren();
+    return;
+  }
   const items = (feed.offline || [])
     .filter((row) => row.platform !== "twitch" && safeHttpsUrl(row.href))
     .map((row) => ({ mark: "", row: { ...row, href: safeHttpsUrl(row.href) } }));
@@ -286,49 +294,34 @@ function render(feed) {
   };
   paint();
 
+  lastGoodFeed = feed;
   const when = feed.updated ? new Date(feed.updated).toLocaleString() : "unknown";
   const emptyBoard =
     !live.length && !upcoming.length && !offline.length && !videos.length && !featured.length;
   const status = emptyBoard
-    ? [
-        "Community livestreams.",
-        "Channel list starts empty.",
-        "Add a channel from the footer when you have one.",
-        "Updated " + when,
-      ].join(" · ")
+    ? ["Updated " + when, "Channel list starts empty", "Suggest a channel in the footer"].join(" · ")
     : [
-        "Community livestreams.",
         "Updated " + when,
         (feed.youtube || 0) + " YouTube",
         feed.twitch ? feed.twitch + " Twitch" : "",
-        videos.length ? "videos from the last " + (feed.videoDays || 14) + " days" : "no uploads in that window",
+        videos.length ? "videos · last " + (feed.videoDays || 14) + " days" : "no recent uploads",
         feed.missed ? feed.missed + " feeds missed" : "",
       ].filter(Boolean).join(" · ");
-  paintStatus(status);
-  paintTicker({ offline: board.offline });
+  paintMeta(status);
+  paintTicker({ offline: board.offline }, live.length);
 }
 
-function paintStatus(text) {
-  const track = document.getElementById("status-track");
-  if (!track) return;
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const copies = reduce ? 1 : 4;
-  const half = [];
-  for (let i = 0; i < copies; i++) {
-    const node = el("span", "tick", text);
-    if (i > 0) {
-      node.setAttribute("aria-hidden", "true");
-      node.tabIndex = -1;
-    }
-    half.push(node);
-  }
-  const rest = reduce ? [] : half.map((node) => {
-    const copy = node.cloneNode(true);
-    copy.setAttribute("aria-hidden", "true");
-    copy.tabIndex = -1;
-    return copy;
-  });
-  track.replaceChildren(...half, ...rest);
+function paintMeta(text) {
+  const line = document.getElementById("meta-line");
+  if (line) line.textContent = text;
+}
+
+function setRefreshBusy(busy) {
+  refreshBusy = busy;
+  const btn = document.getElementById("refresh-feed");
+  if (!btn) return;
+  btn.disabled = busy;
+  btn.textContent = busy ? "Refreshing…" : "Refresh";
 }
 
 function quoteLink(row, hidden) {
@@ -385,13 +378,28 @@ async function loadPrices() {
   }
 }
 
-async function loadFeed() {
-  const res = await fetch("data/feed.json?ts=" + Date.now(), { cache: "no-store" });
-  if (!res.ok) {
-    paintStatus("Community livestreams. · Couldn't refresh the list.");
-    return;
+async function loadFeed(manual) {
+  if (manual) setRefreshBusy(true);
+  try {
+    const res = await fetch("data/feed.json?ts=" + Date.now(), { cache: "no-store" });
+    if (!res.ok) {
+      paintMeta(
+        lastGoodFeed
+          ? "Couldn't refresh — showing the last good list. Try Refresh."
+          : "Couldn't load the list. Try Refresh.",
+      );
+      return;
+    }
+    render(await res.json());
+  } catch {
+    paintMeta(
+      lastGoodFeed
+        ? "Couldn't refresh — showing the last good list. Try Refresh."
+        : "Couldn't load the list. Try Refresh.",
+    );
+  } finally {
+    if (manual) setRefreshBusy(false);
   }
-  render(await res.json());
 }
 
 function countVisit() {
@@ -411,11 +419,19 @@ countVisit();
 loadPrices();
 try {
   if (window.HEX_TV) render(window.HEX_TV);
-  else paintStatus("Community livestreams. · Couldn't read the list.");
+  else paintMeta("Couldn't read the list. Try Refresh.");
 } catch {
-  paintStatus("Community livestreams. · Couldn't read the list.");
+  paintMeta("Couldn't read the list. Try Refresh.");
+}
+const refreshBtn = document.getElementById("refresh-feed");
+if (refreshBtn) {
+  refreshBtn.addEventListener("click", () => {
+    if (refreshBusy) return;
+    loadFeed(true);
+  });
 }
 loadFeed().catch(() => {});
 setInterval(() => {
+  if (refreshBusy) return;
   loadFeed().catch(() => {});
 }, FEED_MS);

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:15:36.247Z",
+  "updated": "2026-12-06T19:26:12.696Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -45,30 +45,12 @@
   "featured": [],
   "live": [
     {
-      "name": "Dollar Cost Crypto",
-      "title": "Dollar Cost Crypto Live Stream",
-      "href": "https://www.youtube.com/watch?v=k4eYMVw5stI",
-      "thumb": "https://i.ytimg.com/vi/k4eYMVw5stI/hqdefault.jpg",
-      "viewers": "84",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
-    },
-    {
       "name": "DJcRYPTOMATic",
       "title": "[HEX-N-HOUSE] :: [Soulful, Deep & Disco House music] :: [not everyone understands] :: [staking music] :: [lots of vinyl ] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 31,
+      "viewers": 100,
       "platform": "twitch"
-    },
-    {
-      "name": "Mati Allin",
-      "title": "Honest Money Live E10",
-      "href": "https://www.youtube.com/watch?v=og99rfnbBkc",
-      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
-      "viewers": "13",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live"
     },
     {
       "name": "PulseRayVision",
@@ -151,6 +133,14 @@
   ],
   "offline": [
     {
+      "name": "Mati Allin",
+      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
+      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
+      "latest": "2026-12-06T19:15:25Z",
+      "title": "Honest Money Live E10",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
@@ -180,6 +170,14 @@
       "thumb": "https://i2.ytimg.com/vi/EMJ7rWoMeTY/hqdefault.jpg",
       "latest": "2026-12-06T10:06:32+00:00",
       "title": "Bitcoin Bottom | Pulsechain Lows",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i4.ytimg.com/vi/sHvaNUzAIEU/hqdefault.jpg",
+      "latest": "2026-12-06T06:11:59+00:00",
+      "title": "ASK ME ANYTHING #226 DIP OF DIP'S",
       "platform": "youtube"
     },
     {

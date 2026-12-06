@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:29:21.090Z",
+  "updated": "2026-12-06T12:39:54.210Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -49,18 +49,9 @@
       "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
       "href": "https://www.youtube.com/watch?v=qjriv5XTG1U",
       "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
-      "viewers": "42",
+      "viewers": "62",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
-    },
-    {
-      "name": "Crypto Seven",
-      "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
-      "href": "https://www.youtube.com/watch?v=fMofTOII7b0",
-      "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
-      "viewers": "23",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
     },
     {
       "name": "CryptoCoffee",
@@ -140,6 +131,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
+      "latest": "2026-12-06T12:37:38Z",
+      "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
+      "platform": "youtube"
+    },
     {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:51:00.777Z",
+  "updated": "2026-12-06T21:01:45.597Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -49,17 +49,8 @@
       "title": "[HEX-N-HOUSE] :: [Soulful, Deep & Disco House music] :: [not everyone understands] :: [staking music] :: [lots of vinyl ] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 127,
+      "viewers": 131,
       "platform": "twitch"
-    },
-    {
-      "name": "PulseRayVision",
-      "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
-      "href": "https://www.youtube.com/watch?v=GhZRmcXzzqE",
-      "thumb": "https://i4.ytimg.com/vi/GhZRmcXzzqE/hqdefault.jpg",
-      "viewers": "",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
   ],
   "upcoming": [
@@ -132,6 +123,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i4.ytimg.com/vi/GhZRmcXzzqE/hqdefault.jpg",
+      "latest": "2026-12-06T20:56:54Z",
+      "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
+      "platform": "youtube"
+    },
     {
       "name": "Mati Allin",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:04:32.116Z",
+  "updated": "2026-12-06T08:15:06.940Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -21,15 +21,25 @@
   "tiktok": [],
   "x": [],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "PulseRayVision",
+      "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
+      "href": "https://www.youtube.com/watch?v=GhZRmcXzzqE",
+      "thumb": "https://i4.ytimg.com/vi/GhZRmcXzzqE/hqdefault.jpg",
+      "viewers": "2",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
+    }
+  ],
   "upcoming": [],
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "☠️ We Have To Buy More Crypto",
-      "href": "https://www.youtube.com/watch?v=9KoUPF_OUmw",
-      "thumb": "https://i2.ytimg.com/vi/9KoUPF_OUmw/hqdefault.jpg",
-      "published": "2026-12-06T05:00:24+00:00",
+      "title": "Bitcoin Spot ETF Was a Trojan Horse",
+      "href": "https://www.youtube.com/watch?v=L_S4qt0Ctvw",
+      "thumb": "https://i1.ytimg.com/vi/L_S4qt0Ctvw/hqdefault.jpg",
+      "published": "2026-12-06T08:00:39+00:00",
       "platform": "youtube"
     },
     {
@@ -83,6 +93,22 @@
   ],
   "offline": [
     {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i4.ytimg.com/vi/sHvaNUzAIEU/hqdefault.jpg",
+      "latest": "2026-12-06T06:11:59+00:00",
+      "title": "ASK ME ANYTHING #226 DIP OF DIP'S",
+      "platform": "youtube"
+    },
+    {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i2.ytimg.com/vi/AU2PHO7YHHE/hqdefault.jpg",
+      "latest": "2026-12-06T05:11:22+00:00",
+      "title": "This Week in the Stock Market / Crypto Futures & More",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i1.ytimg.com/vi/49SefaKH_cc/hqdefault.jpg",
@@ -91,26 +117,10 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i4.ytimg.com/vi/sHvaNUzAIEU/hqdefault.jpg",
-      "latest": "2026-12-06T00:46:48+00:00",
-      "title": "ASK ME ANYTHING #226 DIP OF DIP'S",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i4.ytimg.com/vi/GhZRmcXzzqE/hqdefault.jpg",
-      "latest": "2026-12-05T23:33:01+00:00",
-      "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
-      "platform": "youtube"
-    },
-    {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
-      "latest": "2026-12-05T22:28:55+00:00",
+      "latest": "2026-12-06T00:20:51Z",
       "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
       "platform": "youtube"
     },
@@ -118,7 +128,7 @@
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/EMJ7rWoMeTY/hqdefault.jpg",
-      "latest": "2026-12-05T19:58:30+00:00",
+      "latest": "2026-12-05T21:48:24Z",
       "title": "Bitcoin Bottom | Pulsechain Lows",
       "platform": "youtube"
     },
@@ -136,14 +146,6 @@
       "thumb": "https://i4.ytimg.com/vi/wK_JiJGkBMs/hqdefault.jpg",
       "latest": "2026-12-05T16:01:19+00:00",
       "title": "Bitcoin Hits $44,000! PQ Management! Inflation & Fed Decision Loom!",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i2.ytimg.com/vi/AU2PHO7YHHE/hqdefault.jpg",
-      "latest": "2026-12-04T14:37:10+00:00",
-      "title": "This Week in the Stock Market / Crypto Futures & More",
       "platform": "youtube"
     },
     {

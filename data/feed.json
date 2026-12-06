@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:15:11.005Z",
+  "updated": "2026-12-06T11:36:30.215Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -54,7 +54,17 @@
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "name": "Crypto Seven",
+      "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
+      "href": "https://www.youtube.com/watch?v=fMofTOII7b0",
+      "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
+      "start": "2026-12-06T11:50:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    }
+  ],
   "videos": [
     {
       "name": "YourFriendSommi",

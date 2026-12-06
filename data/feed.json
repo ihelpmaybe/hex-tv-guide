@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:57:38.699Z",
+  "updated": "2026-12-06T12:08:12.275Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -44,6 +44,15 @@
   ],
   "featured": [],
   "live": [
+    {
+      "name": "Crypto Seven",
+      "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
+      "href": "https://www.youtube.com/watch?v=fMofTOII7b0",
+      "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
+      "viewers": "18",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
     {
       "name": "PulseRayVision",
       "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
@@ -124,14 +133,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
-      "latest": "2026-12-06T11:50:00Z",
-      "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
-      "platform": "youtube"
-    },
     {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:43:23.385Z",
+  "updated": "2026-12-07T05:01:31.541Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,15 +53,24 @@
       "start": "2026-12-07T19:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
+    },
+    {
+      "name": "RHMax",
+      "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
+      "href": "https://www.youtube.com/watch?v=jMAQHQquLMY",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "start": "2026-12-07T20:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
     }
   ],
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "🧃 Altcoins Lead The Recovery",
-      "href": "https://www.youtube.com/watch?v=5bY_hfHoDuE",
-      "thumb": "https://i2.ytimg.com/vi/5bY_hfHoDuE/hqdefault.jpg",
-      "published": "2026-12-06T21:33:07+00:00",
+      "title": "The Market Is Eating Everyone Alive",
+      "href": "https://www.youtube.com/watch?v=7EHCAk8mMug",
+      "thumb": "https://i4.ytimg.com/vi/7EHCAk8mMug/hqdefault.jpg",
+      "published": "2026-12-07T02:00:10+00:00",
       "platform": "youtube"
     },
     {
@@ -115,6 +124,22 @@
   ],
   "offline": [
     {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/JVoz5rHrq8I/hqdefault.jpg",
+      "latest": "2026-12-07T04:46:54+00:00",
+      "title": "MOONGANG #238 CRYPTO IS OVER",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
+      "latest": "2026-12-07T01:39:50+00:00",
+      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
@@ -139,14 +164,6 @@
       "platform": "youtube"
     },
     {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-06T23:33:34+00:00",
-      "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
       "name": "Mati Allin",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
@@ -163,14 +180,6 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
-      "latest": "2026-12-06T11:37:39+00:00",
-      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
-      "platform": "youtube"
-    },
-    {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/EMJ7rWoMeTY/hqdefault.jpg",
@@ -184,14 +193,6 @@
       "thumb": "https://i1.ytimg.com/vi/l1neRqawBGo/hqdefault.jpg",
       "latest": "2026-12-06T07:16:45+00:00",
       "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i4.ytimg.com/vi/sHvaNUzAIEU/hqdefault.jpg",
-      "latest": "2026-12-06T06:11:59+00:00",
-      "title": "ASK ME ANYTHING #226 DIP OF DIP'S",
       "platform": "youtube"
     },
     {
@@ -249,6 +250,14 @@
       "latest": "2026-12-03T20:07:05Z",
       "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
       "platform": "twitch"
+    },
+    {
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
+      "latest": "2026-12-03T10:30:47+00:00",
+      "title": "HEX 7th Birthday LIVE Stream 🎉",
+      "platform": "youtube"
     },
     {
       "name": "LightWonder",
@@ -467,14 +476,6 @@
       "platform": "twitch"
     },
     {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": "2018-02-20T21:10:04Z",
-      "title": "Playing Fortnite with KimDotCom",
-      "platform": "twitch"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -502,6 +503,14 @@
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "latest": null,
+      "title": "",
+      "platform": "twitch"
+    },
+    {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

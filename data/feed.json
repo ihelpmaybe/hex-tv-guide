@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T14:34:00.417Z",
+  "updated": "2026-12-07T15:06:52.924Z",
   "videoDays": 14,
-  "missed": 0,
+  "missed": 1,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -146,14 +146,6 @@
       "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
       "latest": "2026-12-07T13:50:58Z",
       "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
-      "latest": "2026-12-07T13:36:10+00:00",
-      "title": "DRT.457 - No plan",
       "platform": "youtube"
     },
     {
@@ -491,6 +483,13 @@
       "latest": "2018-02-20T21:10:04Z",
       "title": "Playing Fortnite with KimDotCom",
       "platform": "twitch"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "",
+      "latest": null,
+      "platform": "youtube"
     },
     {
       "name": "Cabana Crypto",

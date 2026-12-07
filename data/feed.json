@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:05:50.895Z",
+  "updated": "2026-12-07T19:16:38.828Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,7 +43,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Fat Sammy",
+      "title": "My Top Crypto Picks for 2027",
+      "href": "https://www.youtube.com/watch?v=21WN4buJ0yQ",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "viewers": "7",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "RHMax",
@@ -114,14 +124,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T19:00:00Z",
-      "title": "My Top Crypto Picks for 2027",
-      "platform": "youtube"
-    },
     {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",

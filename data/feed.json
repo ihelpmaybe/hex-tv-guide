@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:56:28.176Z",
+  "updated": "2026-12-07T13:07:18.418Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,7 +43,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Crypto Seven",
+      "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
+      "href": "https://www.youtube.com/watch?v=5exrBT2hzxw",
+      "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
+      "viewers": "13",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "Fat Sammy",
@@ -123,14 +133,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
-      "latest": "2026-12-07T12:40:00Z",
-      "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
-      "platform": "youtube"
-    },
     {
       "name": "Mati Allin",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",

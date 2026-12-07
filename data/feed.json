@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:32:03.922Z",
+  "updated": "2026-12-07T20:42:59.035Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "RHMax",
-      "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
-      "href": "https://www.youtube.com/watch?v=jMAQHQquLMY",
-      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "viewers": "57",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
-    }
-  ],
+  "live": [],
   "upcoming": [],
   "videos": [
     {
@@ -124,6 +114,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "latest": "2026-12-07T20:37:41Z",
+      "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
+      "platform": "youtube"
+    },
     {
       "name": "Fat Sammy",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",

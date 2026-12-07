@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:02:21.1386557Z",
+  "updated": "2026-12-07T19:27:27.268Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,23 +53,24 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "Fat Sammy",
       "title": "My Top Crypto Picks for 2027",
       "href": "https://www.youtube.com/watch?v=21WN4buJ0yQ",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "start": "2026-12-07T19:00:00+00:00",
+      "viewers": "11",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "name": "RHMax",
       "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
       "href": "https://www.youtube.com/watch?v=jMAQHQquLMY",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "start": "2026-12-07T20:00:00+00:00",
+      "start": "2026-12-07T20:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
     }
@@ -137,7 +138,7 @@
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/4KxDZ-0HIZs/hqdefault.jpg",
-      "latest": "2026-12-07T18:49:45+00:00",
+      "latest": "2026-12-07T19:18:06+00:00",
       "title": "If you bought Trump's coin, you might be one of the people down $2.3 billion  he made $1.4 billion.",
       "platform": "youtube"
     },
@@ -153,7 +154,7 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
-      "latest": "2026-12-07T13:50:58+00:00",
+      "latest": "2026-12-07T13:50:58Z",
       "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
       "platform": "youtube"
     },
@@ -251,14 +252,6 @@
       "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
       "latest": "2026-12-04T09:37:56+00:00",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
-      "latest": "2026-12-04T04:38:55+00:00",
-      "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
       "platform": "youtube"
     },
     {
@@ -406,6 +399,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Johnny Chaos",
+      "href": "https://twitch.tv/chaosexperience",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
+      "latest": "2026-03-23T00:54:04.014409Z",
+      "title": "Using V3 Liquidity",
+      "platform": "twitch"
+    },
+    {
       "name": "WhalesOnly",
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
@@ -486,6 +487,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
+      "latest": "2023-08-04T03:34:55.552878Z",
+      "title": "Movie Review: THE HIGHEST OF STAKES",
+      "platform": "twitch"
+    },
+    {
       "name": "Richard Heart",
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
@@ -516,22 +525,6 @@
       "latest": "2021-11-18T19:17:48+00:00",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
-    },
-    {
-      "name": "Johnny Chaos",
-      "href": "https://twitch.tv/chaosexperience",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
-      "latest": "2026-03-23T00:54:04.014409Z",
-      "title": "Using V3 Liquidity",
-      "platform": "twitch"
-    },
-    {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": "2023-08-04T03:34:55.552878Z",
-      "title": "Movie Review: THE HIGHEST OF STAKES",
-      "platform": "twitch"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:49:29.265Z",
+  "updated": "2026-12-07T18:00:30.040Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -49,7 +49,7 @@
       "title": "If you bought Trump's coin, you might be one of the people down $2.3 billion  he made $1.4 billion.",
       "href": "https://www.youtube.com/watch?v=4KxDZ-0HIZs",
       "thumb": "https://i1.ytimg.com/vi/4KxDZ-0HIZs/hqdefault.jpg",
-      "viewers": "3",
+      "viewers": "2",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
     }
@@ -76,6 +76,14 @@
   ],
   "videos": [
     {
+      "name": "Dollar Cost Crypto",
+      "title": "IPA's are the Abry's of beer",
+      "href": "https://www.youtube.com/watch?v=OIcGlFPF4hk",
+      "thumb": "https://i4.ytimg.com/vi/OIcGlFPF4hk/hqdefault.jpg",
+      "published": "2026-12-07T17:47:58+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "He Knows Where Crypto Is Going Next",
       "href": "https://www.youtube.com/watch?v=mQ6Xl4MY_uM",
@@ -97,14 +105,6 @@
       "href": "https://www.youtube.com/watch?v=9EuqSIiJK1k",
       "thumb": "https://i2.ytimg.com/vi/9EuqSIiJK1k/hqdefault.jpg",
       "published": "2026-12-06T10:05:25+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Why is pepe not dumping like Bitcoin",
-      "href": "https://www.youtube.com/watch?v=hepQ7ML_8Gg",
-      "thumb": "https://i1.ytimg.com/vi/hepQ7ML_8Gg/hqdefault.jpg",
-      "published": "2026-12-06T09:22:55+00:00",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:46:58.467Z",
+  "updated": "2026-12-07T09:09:47.600Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -140,6 +140,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/Wzy0YXByVyw/hqdefault.jpg",
+      "latest": "2026-12-07T02:02:00+00:00",
+      "title": "BitcoinPushes Over $46k! AI & Quantum Solutions! This Week: Fed Decision & CPI!",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
@@ -148,27 +156,19 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "latest": "2026-12-07T01:26:24+00:00",
+      "title": "DRT.457 - No plan",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
       "latest": "2026-12-07T00:46:03+00:00",
       "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/Wzy0YXByVyw/hqdefault.jpg",
-      "latest": "2026-12-07T00:23:45+00:00",
-      "title": "BitcoinPushes Over $46k! AI & Quantum Solutions! This Week: Fed Decision & CPI!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
-      "latest": "2026-12-06T23:49:03+00:00",
-      "title": "DRT.457 - No plan",
       "platform": "youtube"
     },
     {

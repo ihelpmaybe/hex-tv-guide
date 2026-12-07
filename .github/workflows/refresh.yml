@@ -2,12 +2,11 @@ name: Refresh the guide
 
 on:
   schedule:
-    - cron: "7,17,27,37,47,57 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: refresh-guide
@@ -18,14 +17,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Skip when the feed is fresh
+        id: fresh
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          now=$(date +%s)
+          then=$(git log -1 --format=%ct -- data/feed.json || echo 0)
+          age=$((now - then))
+          echo "feed_age_sec=$age"
+          if [ "$age" -lt 1500 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-node@v4
+        if: steps.fresh.outputs.skip != 'true'
         with:
           node-version: "22"
       - name: Refresh feed
+        if: steps.fresh.outputs.skip != 'true'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: node refresh.mjs
       - name: Publish when a show starts or ends
+        if: steps.fresh.outputs.skip != 'true'
         run: |
           git diff --quiet -- data/feed.js data/feed.json && exit 0
           git config user.name "ihelpmaybe"
@@ -33,16 +51,3 @@ jobs:
           git add data/feed.js data/feed.json
           git commit -m "Update who is live."
           git push
-      - name: Wait ten minutes
-        if: always() && !cancelled()
-        run: sleep 600
-      - name: Queue the next check
-        if: always() && !cancelled()
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          queued=$(gh run list --repo "${{ github.repository }}" --workflow refresh.yml --status queued --json databaseId --jq length)
-          active=$(gh run list --repo "${{ github.repository }}" --workflow refresh.yml --status in_progress --json databaseId --jq length)
-          if [ "$queued" = "0" ] && [ "$active" -le 1 ]; then
-            gh workflow run refresh.yml --repo "${{ github.repository }}" --ref main
-          fi

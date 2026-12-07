@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:11:04.103Z",
+  "updated": "2026-12-07T00:48:12.431Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,14 +43,33 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "PulseRayVision",
+      "title": "49ers @ Giants! Little diamond hands is taking over!",
+      "href": "https://www.youtube.com/watch?v=GAeQIA2JpFg",
+      "thumb": "https://i.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
+      "viewers": "1",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
+    }
+  ],
   "upcoming": [
+    {
+      "name": "Kryptonite Show",
+      "title": "BitcoinPushes Over $46k! AI & Quantum Solutions! This Week: Fed Decision & CPI!",
+      "href": "https://www.youtube.com/watch?v=Wzy0YXByVyw",
+      "thumb": "https://i4.ytimg.com/vi/Wzy0YXByVyw/hqdefault.jpg",
+      "start": "2026-12-07T00:45:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
+    },
     {
       "name": "Degen Roundtable",
       "title": "DRT.457 - No plan",
       "href": "https://www.youtube.com/watch?v=9OihxTbh6Y8",
       "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
-      "start": "2026-12-07T01:00:00+00:00",
+      "start": "2026-12-07T01:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live"
     },
@@ -133,14 +152,6 @@
   ],
   "offline": [
     {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i4.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
-      "latest": "2026-12-06T21:03:50+00:00",
-      "title": "49ers @ Giants! Little diamond hands is taking over!",
-      "platform": "youtube"
-    },
-    {
       "name": "Mati Allin",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
@@ -157,19 +168,19 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
+      "latest": "2026-12-06T12:37:38Z",
+      "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
       "latest": "2026-12-06T11:37:39+00:00",
       "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
-      "latest": "2026-12-06T11:34:58+00:00",
-      "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
       "platform": "youtube"
     },
     {

@@ -99,7 +99,14 @@ check("no local forms warehouse", !html.includes("docs.google.com/forms"));
 check("no twitter unblock form", !html.includes("Request Twitter unblock"));
 check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=23"'));
+check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=36"') && html.includes('id="status-ticker"') && html.includes('brand-mark'));
+check(
+  "idle tab pauses polls",
+  app.includes("tabVisible") &&
+    app.includes("visibilitychange") &&
+    app.includes("PRICE_MS") &&
+    app.includes("softRefresh"),
+);
 check("section count headings", app.includes("setHeadingCount") && app.includes('setHeadingCount("live-section"'));
 check("offline first page size", app.includes("const FIRST_OFFLINE = 12"));
 check("hub footer mount", html.includes('id="ihmb-footer"') && html.includes("footer.js"));
@@ -108,21 +115,24 @@ check("dark first paint", html.includes("background:#000") && html.includes('the
 check("seo pack", html.includes('rel="canonical"') && html.includes("og:image") && html.includes("application/ld+json"));
 check("og png card", html.includes("/hex-tv-guide/og.png") && html.includes("summary_large_image"));
 check("https-only feed urls", app.includes("function safeHttpsUrl") && app.includes("safeHttpsUrl(item.href)"));
+check("local asset thumbs allowed", app.includes("function safeThumbUrl") && app.includes("safeThumbUrl(item.thumb)") && app.includes("decorateLane"));
 check("focus and live region", html.includes('aria-live="polite"') && html.includes('id="main"') && html.includes('class="skip"'));
 check("stable document title", !app.includes("document.title ="));
 check("hides empty secondary lanes", app.includes("setSectionVisible") && app.includes('setSectionVisible("featured-section"'));
 check(
-  "meta bar after brand",
-  html.indexOf('class="price-ticker"') < html.indexOf('id="meta-bar"') &&
-    html.includes("unofficial") &&
+  "three ticker rows",
+  html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') &&
+    html.indexOf('class="price-ticker"') < html.indexOf('id="status-ticker"') &&
     html.includes('id="refresh-feed"') &&
-    html.includes("Community livestreams"),
+    html.includes("Community livestreams") &&
+    html.includes("brand-mark"),
 );
 check("soft refresh keeps last board", app.includes("lastGoodFeed") && app.includes("Couldn't refresh — showing the last good list"));
-check("hide offline ticker while live", app.includes("liveCount > 0"));
+check("channel ticker keeps offline crawl while live", app.includes("liveItems.concat(offlineItems)"));
 const tickerFn = app.slice(app.indexOf("function paintTicker"), app.indexOf("function splitBoard"));
-check("show ticker uses offline only", tickerFn.includes("feed.offline") && !tickerFn.includes("feed.videos") && !tickerFn.includes("feed.live"));
+check("show ticker uses live then offline", tickerFn.includes("board.offline") && tickerFn.includes("board.live") && !tickerFn.includes("feed.videos"));
 check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') && html.indexOf("<h1") < html.indexOf('id="price-track"'));
+check("prices stay beside brand", html.includes('id="price-track"') && html.indexOf('id="price-track"') < html.indexOf('id="status-track"') && app.includes("getElementById(\"price-track\")"));
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 check(
   "section order",
@@ -374,7 +384,7 @@ check("a show days away names the day", thursday.length > 0 && !thursday.include
 check("a tiny price keeps eight places", quoteMoney("0.00000447") === "0.00000447");
 check("a sub-cent price keeps six places", quoteMoney("0.000918") === "0.000918");
 check("a missing price is blank", quoteMoney("nope") === "");
-check("the crawl follows the board", app.includes("paintTicker({ offline: board.offline }, live.length)"));
+check("the crawl follows the board", app.includes("paintTicker(board)"));
 const previous = {
   updated: "2026-11-30T20:40:00Z",
   live: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM", title: "PulseChain is unstoppable" }],
@@ -425,13 +435,66 @@ check("a stream one second ahead is not past", pastStream([{ href: "https://www.
 check("clock change is not a board change", sameBoard({ updated: "a", live: [] }, { updated: "b", live: [] }));
 check("a show ending changes the board", !sameBoard({ updated: "a", live: [{ href: "https://www.youtube.com/watch?v=s1" }] }, { updated: "a", live: [] }));
 const css = fs.readFileSync(path.join(root, "css/app.css"), "utf8");
-check("title is red", /h1\s*\{[^}]*color:\s*#ff4d4d/.test(css));
+check(
+  "community reddit lane faces",
+  app.includes("assets/reddit-pulsechain.png") &&
+    app.includes("assets/hextelegramlogo.webp") &&
+    css.includes(".row.community") &&
+    css.includes(".row.reddit .name::before"),
+);
+check("title uses HEX gradient", /h1\s*\{[^}]*background:\s*linear-gradient/.test(css) && css.includes("color: transparent"));
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=17"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=36"'));
+check(
+  "tickers skip rebuild when unchanged",
+  app.includes("track.dataset.sig") &&
+    app.includes("feedBoardSig") &&
+    app.includes("titleDelay") &&
+    css.includes("padding-right: 2.5rem"),
+);
+check(
+  "solo live upcoming stretch",
+  css.includes("#live,") &&
+    css.includes("#upcoming") &&
+    css.includes("repeat(auto-fit, minmax(min(100%, 520px), 1fr))") &&
+    css.includes("repeat(auto-fit, minmax(340px, 1fr))"),
+);
+check(
+  "community socials row",
+  app.includes("SOCIALS_ROW") &&
+    app.includes('href: "https://ihelpmaybe.github.io/socials/"') &&
+    app.includes("communityRows") &&
+    !html.includes('class="lane-btn"'),
+);
+check("live hero sits on top", html.indexOf('id="live-section"') < html.indexOf('class="board-chrome"') && html.includes('class="live-hero"'));
+check("price ticks show direction", app.includes('priceChange?.h24') && app.includes('"px " + dir') && css.includes(".tick .px.up") && css.includes(".tick .px.down"));
+check("title tickers when long", app.includes("armTitleTickers") && app.includes("is-ticker") && css.includes("title-crawl"));
 check("live row badge", css.includes('.row.live .name::before') && css.includes('content: "LIVE · "'));
+check("live cards heartbeat", css.includes("live-heartbeat") && css.includes(".row.live") && css.includes("upcoming-pulse"));
+check(
+  "imminent upcoming green pulse",
+  app.includes("upcomingUrgencyClass") &&
+    app.includes("imminent-hot") &&
+    css.includes("upcoming-imminent-pulse") &&
+    css.includes("upcoming-imminent-hot-pulse") &&
+    css.includes('.row.upcoming.imminent'),
+);
+const refreshSrc = fs.readFileSync(path.join(root, "refresh.mjs"), "utf8");
+check(
+  "twitch lastBroadcast fallback",
+  refreshSrc.includes("lastBroadcast") && refreshSrc.includes("useLast") && refreshSrc.includes("last?.startedAt"),
+);
 check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));
 check("ticker symbol colors", ["#ffdb01", "#fe01fa", "#00eaff", "#00f878", "#fd8917", "#148bf6"].every((color) => css.includes(color)));
-check("logos exist", fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) && fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")));
+check(
+  "logos exist",
+  fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) &&
+    fs.existsSync(path.join(root, "assets/pulsechainlogo.webp")) &&
+    fs.existsSync(path.join(root, "assets/reddit-pulsechain.png")) &&
+    fs.existsSync(path.join(root, "assets/reddit-hex.png")) &&
+    fs.existsSync(path.join(root, "assets/reddit-pulsex.png")) &&
+    fs.existsSync(path.join(root, "assets/reddit-alts.png")),
+);
 
 const feed = JSON.parse(fs.readFileSync(path.join(root, "data/feed.json"), "utf8"));
 const buckets = ["live", "upcoming", "videos", "offline", "telegram", "tiktok", "x", "featured", "reddit"];

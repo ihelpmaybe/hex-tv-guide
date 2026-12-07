@@ -45,36 +45,41 @@
   </script>
 
   <link rel="icon" href="assets/favicon.ico">
-  <link rel="stylesheet" href="css/app.css?v=17">
+  <link rel="stylesheet" href="css/app.css?v=36">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to guide</a>
+  <a class="skip" href="#live-section">Skip to guide</a>
+  <section id="live-section" class="live-hero" hidden>
+    <h2>LIVE</h2>
+    <p class="note">Nobody live right now.</p>
+    <div class="grid" id="live"></div>
+  </section>
   <header class="board-chrome" aria-label="Guide status">
   <div class="ticker" id="ticker" hidden>
     <div class="ticker-track" id="ticker-track"></div>
   </div>
   <div class="price-ticker">
     <div class="brand-block">
-      <h1>HEX TV Guide</h1>
-      <p class="lede">Community livestreams · unofficial · not advice</p>
+      <img class="brand-mark" src="assets/hex-mark.png" width="32" height="32" alt="" />
+      <div class="brand-copy">
+        <h1>HEX TV Guide</h1>
+      </div>
     </div>
     <div class="price-crawl" aria-label="PulseChain prices">
       <div class="ticker-track" id="price-track"></div>
     </div>
   </div>
-  <div class="meta-bar" id="meta-bar">
-    <p class="meta-line" id="meta-line" aria-live="polite">Loading the guide…</p>
-    <button type="button" id="refresh-feed" class="meta-refresh">Refresh</button>
+  <div class="status-ticker" id="status-ticker">
+    <div class="status-crawl" aria-label="Guide status">
+      <div class="ticker-track" id="status-track" aria-live="polite">
+        <span class="tick">Community livestreams. · Loading the guide…</span>
+      </div>
+    </div>
+    <button type="button" id="refresh-feed" class="meta-refresh"><span class="btn-label">Refresh</span></button>
   </div>
   </header>
 
   <main id="main">
-  <section id="live-section">
-    <h2>LIVE</h2>
-    <p class="note">Nobody live right now.</p>
-    <div class="grid" id="live"></div>
-  </section>
-
   <section id="upcoming-section">
     <h2>UPCOMING</h2>
     <p class="note">Nothing scheduled.</p>
@@ -86,8 +91,8 @@
     <p class="note">No channels yet.</p>
     <div class="grid" id="offline"></div>
     <div class="more-wrap">
-      <button type="button" id="show-more" hidden aria-controls="offline" aria-expanded="false">View more</button>
-      <button type="button" id="show-less" hidden aria-controls="offline" aria-expanded="true">Show less</button>
+      <button type="button" id="show-more" hidden aria-controls="offline" aria-expanded="false"><span class="btn-label">View more</span></button>
+      <button type="button" id="show-less" hidden aria-controls="offline" aria-expanded="true"><span class="btn-label">Show less</span></button>
     </div>
   </section>
 
@@ -139,6 +144,6 @@
   <link rel="stylesheet" href="https://ihelpmaybe.github.io/footer.css?v=3">
   <script src="https://ihelpmaybe.github.io/footer.js?v=4" defer></script>
   <script src="data/feed.js?v=4"></script>
-  <script src="js/app.js?v=23"></script>
+  <script src="js/app.js?v=36"></script>
 </body>
 </html>

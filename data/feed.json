@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:16:38.828Z",
+  "updated": "2026-12-07T19:02:21.1386557Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -9,12 +9,14 @@
       "name": "HEX Chat",
       "href": "https://t.me/HEXcrypto",
       "platform": "community",
+      "title": "Official HEX Telegram",
       "thumb": "assets/hextelegramlogo.webp"
     },
     {
       "name": "PulseChain Chat",
       "href": "https://t.me/PulsechainCom",
       "platform": "community",
+      "title": "Official PulseChain Telegram",
       "thumb": "assets/pulsechainlogo.webp"
     }
   ],
@@ -24,43 +26,50 @@
     {
       "name": "r/Pulsechain",
       "href": "https://www.reddit.com/r/Pulsechain/",
-      "platform": "reddit"
+      "platform": "reddit",
+      "title": "PulseChain community",
+      "thumb": "assets/reddit-pulsechain.png"
     },
     {
       "name": "r/HEXcrypto",
       "href": "https://www.reddit.com/r/HEXcrypto/",
-      "platform": "reddit"
+      "platform": "reddit",
+      "title": "HEX community",
+      "thumb": "assets/reddit-hex.png"
     },
     {
       "name": "r/pulseX",
       "href": "https://www.reddit.com/r/pulseX/",
-      "platform": "reddit"
+      "platform": "reddit",
+      "title": "PulseX community",
+      "thumb": "assets/reddit-pulsex.png"
     },
     {
       "name": "r/PulsechainAltcoins",
       "href": "https://www.reddit.com/r/PulsechainAltcoins/",
-      "platform": "reddit"
+      "platform": "reddit",
+      "title": "PulseChain alts",
+      "thumb": "assets/reddit-alts.png"
     }
   ],
   "featured": [],
-  "live": [
+  "live": [],
+  "upcoming": [
     {
       "name": "Fat Sammy",
       "title": "My Top Crypto Picks for 2027",
       "href": "https://www.youtube.com/watch?v=21WN4buJ0yQ",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "viewers": "7",
+      "start": "2026-12-07T19:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
-    }
-  ],
-  "upcoming": [
+    },
     {
       "name": "RHMax",
       "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
       "href": "https://www.youtube.com/watch?v=jMAQHQquLMY",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "start": "2026-12-07T20:00:00Z",
+      "start": "2026-12-07T20:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
     }
@@ -128,7 +137,7 @@
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/4KxDZ-0HIZs/hqdefault.jpg",
-      "latest": "2026-12-07T18:49:45Z",
+      "latest": "2026-12-07T18:49:45+00:00",
       "title": "If you bought Trump's coin, you might be one of the people down $2.3 billion  he made $1.4 billion.",
       "platform": "youtube"
     },
@@ -144,7 +153,7 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
-      "latest": "2026-12-07T13:50:58Z",
+      "latest": "2026-12-07T13:50:58+00:00",
       "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
       "platform": "youtube"
     },
@@ -179,6 +188,22 @@
       "latest": "2026-12-07T01:39:50+00:00",
       "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
       "platform": "youtube"
+    },
+    {
+      "name": "DJcRYPTOMATic",
+      "href": "https://twitch.tv/dj_cryptomatic",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "latest": "2026-12-06T21:22:23.93325Z",
+      "title": "[HEX-N-HOUSE] :: [Soulful, Deep & Disco House music] :: [not everyone understands] :: [staking music] :: [lots of vinyl ] :: [ENG/GER/FR]",
+      "platform": "twitch"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
+      "latest": "2026-12-06T13:36:43.979231Z",
+      "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
+      "platform": "twitch"
     },
     {
       "name": "Chrispyman",
@@ -229,6 +254,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
+      "latest": "2026-12-04T04:38:55+00:00",
+      "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
@@ -240,7 +273,7 @@
       "name": "WhatTheHEX",
       "href": "https://twitch.tv/whatthehexofficial",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
-      "latest": "2026-12-03T20:07:05Z",
+      "latest": "2026-12-03T21:27:06.8049Z",
       "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
       "platform": "twitch"
     },
@@ -293,6 +326,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Mati Allin",
+      "href": "https://twitch.tv/matiallin",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
+      "latest": "2026-11-06T19:06:05.855325Z",
+      "title": "Mati Allin Tells All",
+      "platform": "twitch"
+    },
+    {
       "name": "Hexologist",
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
@@ -315,6 +356,22 @@
       "latest": "2026-10-02T23:57:27+00:00",
       "title": "Happy Hour Season 7 Premiere with Dollar Cost Crypto!",
       "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://twitch.tv/cabanacrypto",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
+      "latest": "2026-10-02T23:51:57.120029Z",
+      "title": "Happy Hour Season 7 Premiere with Dollar Cost Crypto!",
+      "platform": "twitch"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "href": "https://twitch.tv/discoursesyndicate",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c22149af-8065-4119-8ea1-ba51ed57a69b-profile_image-150x150.png",
+      "latest": "2026-08-28T04:23:32.563105Z",
+      "title": "🏴‍☠️ BURN IT ALL:  Man Down!",
+      "platform": "twitch"
     },
     {
       "name": "Crypto Cairo",
@@ -464,56 +521,16 @@
       "name": "Johnny Chaos",
       "href": "https://twitch.tv/chaosexperience",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
-      "latest": "2021-01-05T20:47:42Z",
-      "title": "Price predictions everywhere!! Don't get rekt!!",
+      "latest": "2026-03-23T00:54:04.014409Z",
+      "title": "Using V3 Liquidity",
       "platform": "twitch"
     },
     {
       "name": "Hexologist",
       "href": "https://twitch.tv/thehexologist",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
-      "latest": "2018-02-20T21:10:04Z",
-      "title": "Playing Fortnite with KimDotCom",
-      "platform": "twitch"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://twitch.tv/cabanacrypto",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://twitch.tv/cryptocoffee369",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "href": "https://twitch.tv/discoursesyndicate",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c22149af-8065-4119-8ea1-ba51ed57a69b-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "DJcRYPTOMATic",
-      "href": "https://twitch.tv/dj_cryptomatic",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "Mati Allin",
-      "href": "https://twitch.tv/matiallin",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
+      "latest": "2023-08-04T03:34:55.552878Z",
+      "title": "Movie Review: THE HIGHEST OF STAKES",
       "platform": "twitch"
     }
   ]

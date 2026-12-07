@@ -726,7 +726,7 @@ async function pullTwitch(list) {
     body: JSON.stringify(
       list.map((t) => ({
         query:
-          "query($login:String!){ user(login:$login){ displayName profileImageURL(width:150) stream { viewersCount title } videos(first:1) { edges { node { title publishedAt } } } } }",
+          "query($login:String!){ user(login:$login){ displayName profileImageURL(width:150) stream { viewersCount title } lastBroadcast { startedAt title } videos(first:1) { edges { node { title publishedAt } } } } }",
         variables: { login: t.login },
       }))
     ),
@@ -737,7 +737,14 @@ async function pullTwitch(list) {
   return list.map((t, i) => {
     const user = rows[i]?.data?.user || null;
     const vod = user?.videos?.edges?.[0]?.node || null;
+    const last = user?.lastBroadcast || null;
     const stream = user?.stream || null;
+    // Prefer the newer of VOD vs lastBroadcast (some channels keep ancient VODs public).
+    const vodAt = vod?.publishedAt ? Date.parse(vod.publishedAt) : 0;
+    const lastAt = last?.startedAt ? Date.parse(last.startedAt) : 0;
+    const useLast = Number.isFinite(lastAt) && lastAt > (Number.isFinite(vodAt) ? vodAt : 0);
+    const latest = useLast ? last.startedAt : vod?.publishedAt || last?.startedAt || null;
+    const latestTitle = useLast ? last?.title || "" : vod?.title || last?.title || "";
     return {
       ...t,
       name: t.name || user?.displayName || t.login,
@@ -753,8 +760,8 @@ async function pullTwitch(list) {
             platform: "twitch",
           }
         : null,
-      latest: vod?.publishedAt || null,
-      latestTitle: vod?.title || "",
+      latest,
+      latestTitle,
     };
   });
 }
@@ -864,17 +871,27 @@ async function main() {
     missed,
     youtube: youtube.length,
     twitch: twitch.length,
-    telegram: (telegram || []).map((item) => ({
-      name: item.name,
-      href: item.href,
-      platform: "community",
-      thumb:
-        item.href.toLowerCase() === "https://t.me/hexcrypto"
-          ? "assets/hextelegramlogo.webp"
-          : item.href.toLowerCase() === "https://t.me/pulsechaincom"
-            ? "assets/pulsechainlogo.webp"
-            : "",
-    })),
+    telegram: (telegram || []).map((item) => {
+      const href = String(item.href || "").trim();
+      const key = href.toLowerCase().replace(/\/$/, "");
+      return {
+        name: item.name,
+        href,
+        platform: "community",
+        title:
+          key === "https://t.me/hexcrypto"
+            ? "Official HEX Telegram"
+            : key === "https://t.me/pulsechaincom"
+              ? "Official PulseChain Telegram"
+              : "Telegram chat",
+        thumb:
+          key === "https://t.me/hexcrypto"
+            ? "assets/hextelegramlogo.webp"
+            : key === "https://t.me/pulsechaincom"
+              ? "assets/pulsechainlogo.webp"
+              : "",
+      };
+    }),
     tiktok: (tiktok || []).map((item) => ({
       name: item.name,
       href: item.href,
@@ -883,10 +900,34 @@ async function main() {
     })),
     x: [],
     reddit: [
-      { name: "r/Pulsechain", href: "https://www.reddit.com/r/Pulsechain/", platform: "reddit" },
-      { name: "r/HEXcrypto", href: "https://www.reddit.com/r/HEXcrypto/", platform: "reddit" },
-      { name: "r/pulseX", href: "https://www.reddit.com/r/pulseX/", platform: "reddit" },
-      { name: "r/PulsechainAltcoins", href: "https://www.reddit.com/r/PulsechainAltcoins/", platform: "reddit" },
+      {
+        name: "r/Pulsechain",
+        href: "https://www.reddit.com/r/Pulsechain/",
+        platform: "reddit",
+        title: "PulseChain community",
+        thumb: "assets/reddit-pulsechain.png",
+      },
+      {
+        name: "r/HEXcrypto",
+        href: "https://www.reddit.com/r/HEXcrypto/",
+        platform: "reddit",
+        title: "HEX community",
+        thumb: "assets/reddit-hex.png",
+      },
+      {
+        name: "r/pulseX",
+        href: "https://www.reddit.com/r/pulseX/",
+        platform: "reddit",
+        title: "PulseX community",
+        thumb: "assets/reddit-pulsex.png",
+      },
+      {
+        name: "r/PulsechainAltcoins",
+        href: "https://www.reddit.com/r/PulsechainAltcoins/",
+        platform: "reddit",
+        title: "PulseChain alts",
+        thumb: "assets/reddit-alts.png",
+      },
     ],
     featured: (featured || []).map((item) => ({
       name: item.name,

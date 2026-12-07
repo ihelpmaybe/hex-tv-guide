@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T01:06:51.371Z",
+  "updated": "2026-12-07T01:24:54.477Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -45,15 +45,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.457 - No plan",
-      "href": "https://www.youtube.com/watch?v=9OihxTbh6Y8",
-      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
-      "start": "2026-12-07T01:00:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live"
-    },
     {
       "name": "Fat Sammy",
       "title": "My Top Crypto Picks for 2027",
@@ -149,11 +140,11 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i4.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
-      "latest": "2026-12-06T21:03:50+00:00",
-      "title": "49ers @ Giants! Little diamond hands is taking over!",
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "latest": "2026-12-06T23:49:03+00:00",
+      "title": "DRT.457 - No plan",
       "platform": "youtube"
     },
     {
@@ -186,6 +177,14 @@
       "thumb": "https://i2.ytimg.com/vi/EMJ7rWoMeTY/hqdefault.jpg",
       "latest": "2026-12-06T10:06:32+00:00",
       "title": "Bitcoin Bottom | Pulsechain Lows",
+      "platform": "youtube"
+    },
+    {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i1.ytimg.com/vi/l1neRqawBGo/hqdefault.jpg",
+      "latest": "2026-12-06T07:16:45+00:00",
+      "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
       "platform": "youtube"
     },
     {
@@ -274,14 +273,6 @@
       "thumb": "https://i1.ytimg.com/vi/8oeIeD_3Eec/hqdefault.jpg",
       "latest": "2026-12-03T06:28:15+00:00",
       "title": "PulseChain world wide marketing",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/UHaqLDcVqIQ/hqdefault.jpg",
-      "latest": "2026-11-26T01:14:29+00:00",
-      "title": "DRT.457 — Happy Bearsgiving!",
       "platform": "youtube"
     },
     {

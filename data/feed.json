@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:17:29.806Z",
+  "updated": "2026-12-07T16:01:06.048Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,17 +43,18 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "DukeOfBooze",
       "title": "If you bought Trump's coin, you might be one of the people down $2.3 billion  he made $1.4 billion.",
       "href": "https://www.youtube.com/watch?v=4KxDZ-0HIZs",
       "thumb": "https://i1.ytimg.com/vi/4KxDZ-0HIZs/hqdefault.jpg",
-      "start": "2026-12-07T16:00:00Z",
+      "viewers": "",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "name": "Fat Sammy",
       "title": "My Top Crypto Picks for 2027",
@@ -202,14 +203,6 @@
       "thumb": "https://i1.ytimg.com/vi/l1neRqawBGo/hqdefault.jpg",
       "latest": "2026-12-06T07:16:45+00:00",
       "title": "Texas vs. Georgia $DRKR $HEX $PULSX $CURB $NUTS $WICK",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i2.ytimg.com/vi/AU2PHO7YHHE/hqdefault.jpg",
-      "latest": "2026-12-06T05:11:22+00:00",
-      "title": "This Week in the Stock Market / Crypto Futures & More",
       "platform": "youtube"
     },
     {

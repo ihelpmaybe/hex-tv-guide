@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T05:01:31.541Z",
+  "updated": "2026-12-07T08:15:53.311Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -50,7 +50,7 @@
       "title": "My Top Crypto Picks for 2027",
       "href": "https://www.youtube.com/watch?v=21WN4buJ0yQ",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "start": "2026-12-07T19:00:00+00:00",
+      "start": "2026-12-07T19:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
     },
@@ -59,7 +59,7 @@
       "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
       "href": "https://www.youtube.com/watch?v=jMAQHQquLMY",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "start": "2026-12-07T20:00:00+00:00",
+      "start": "2026-12-07T20:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
     }
@@ -67,10 +67,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "The Market Is Eating Everyone Alive",
-      "href": "https://www.youtube.com/watch?v=7EHCAk8mMug",
-      "thumb": "https://i4.ytimg.com/vi/7EHCAk8mMug/hqdefault.jpg",
-      "published": "2026-12-07T02:00:10+00:00",
+      "title": "We're Coming Back",
+      "href": "https://www.youtube.com/watch?v=hYxB0Uchopg",
+      "thumb": "https://i1.ytimg.com/vi/hYxB0Uchopg/hqdefault.jpg",
+      "published": "2026-12-07T08:00:22+00:00",
       "platform": "youtube"
     },
     {
@@ -124,11 +124,27 @@
   ],
   "offline": [
     {
+      "name": "Mati Allin",
+      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
+      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
+      "latest": "2026-12-07T07:27:23+00:00",
+      "title": "Honest Money Live E10",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/JVoz5rHrq8I/hqdefault.jpg",
-      "latest": "2026-12-07T04:46:54+00:00",
-      "title": "MOONGANG #238 CRYPTO IS OVER",
+      "thumb": "https://i4.ytimg.com/vi/k4eYMVw5stI/hqdefault.jpg",
+      "latest": "2026-12-07T07:23:56+00:00",
+      "title": "Dollar Cost Crypto Live Stream",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/Wzy0YXByVyw/hqdefault.jpg",
+      "latest": "2026-12-07T02:02:00Z",
+      "title": "BitcoinPushes Over $46k! AI & Quantum Solutions! This Week: Fed Decision & CPI!",
       "platform": "youtube"
     },
     {
@@ -140,35 +156,19 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "latest": "2026-12-07T01:26:24Z",
+      "title": "DRT.457 - No plan",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
       "latest": "2026-12-07T00:46:03+00:00",
       "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/Wzy0YXByVyw/hqdefault.jpg",
-      "latest": "2026-12-07T00:23:45+00:00",
-      "title": "BitcoinPushes Over $46k! AI & Quantum Solutions! This Week: Fed Decision & CPI!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
-      "latest": "2026-12-06T23:49:03+00:00",
-      "title": "DRT.457 - No plan",
-      "platform": "youtube"
-    },
-    {
-      "name": "Mati Allin",
-      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
-      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
-      "latest": "2026-12-06T17:54:36+00:00",
-      "title": "Honest Money Live E10",
       "platform": "youtube"
     },
     {
@@ -476,6 +476,14 @@
       "platform": "twitch"
     },
     {
+      "name": "Hexologist",
+      "href": "https://twitch.tv/thehexologist",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
+      "latest": "2018-02-20T21:10:04Z",
+      "title": "Playing Fortnite with KimDotCom",
+      "platform": "twitch"
+    },
+    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -503,14 +511,6 @@
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "latest": null,
-      "title": "",
-      "platform": "twitch"
-    },
-    {
-      "name": "Hexologist",
-      "href": "https://twitch.tv/thehexologist",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/faf8e8fb-cbc1-41cd-bd46-a6fc7d01a18c-profile_image-150x150.png",
       "latest": null,
       "title": "",
       "platform": "twitch"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:28:48.959Z",
+  "updated": "2026-12-07T13:39:27.108Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -134,6 +134,14 @@
   ],
   "offline": [
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "latest": "2026-12-07T13:36:10+00:00",
+      "title": "DRT.457 - No plan",
+      "platform": "youtube"
+    },
+    {
       "name": "Mati Allin",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
@@ -163,14 +171,6 @@
       "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
       "latest": "2026-12-07T01:39:50+00:00",
       "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
-      "latest": "2026-12-07T01:26:24Z",
-      "title": "DRT.457 - No plan",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:35:39.545Z",
+  "updated": "2026-12-07T23:50:35.265Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "YourFriendSommi",
+      "title": "Is It Time To Finally Admit Its Over?",
+      "href": "https://www.youtube.com/watch?v=_OtjfDroT2s",
+      "thumb": "https://i.ytimg.com/vi/_OtjfDroT2s/hqdefault.jpg",
+      "viewers": "20",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
+    }
+  ],
   "upcoming": [],
   "videos": [
     {
@@ -147,19 +157,19 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
-      "latest": "2026-12-07T13:50:58+00:00",
-      "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
       "latest": "2026-12-07T13:36:10+00:00",
       "title": "DRT.457 - No plan",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
+      "latest": "2026-12-07T12:12:03+00:00",
+      "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
       "platform": "youtube"
     },
     {
@@ -248,14 +258,6 @@
       "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
       "latest": "2026-12-04T09:37:56+00:00",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i3.ytimg.com/vi/6hlmw-Q-zw4/hqdefault.jpg",
-      "latest": "2026-12-03T22:55:22+00:00",
-      "title": "🧃 Why Soyboys Believe Quantum Fud",
       "platform": "youtube"
     },
     {

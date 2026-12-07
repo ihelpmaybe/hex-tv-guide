@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T12:45:51.388Z",
+  "updated": "2026-12-07T12:56:28.176Z",
   "videoDays": 14,
-  "missed": 1,
+  "missed": 0,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -112,9 +112,25 @@
       "thumb": "https://i1.ytimg.com/vi/tn8kTNBMNFQ/hqdefault.jpg",
       "published": "2026-12-03T12:11:20+00:00",
       "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "title": "JOHNNY CHAOS SAYS WAKE UP!! - HEX AND PULSECHAIN CAN DO WELL WITH OR WITHOUT RICHARD HEART!!!!!",
+      "href": "https://www.youtube.com/watch?v=IcNa4dX_-Ew",
+      "thumb": "https://i2.ytimg.com/vi/IcNa4dX_-Ew/hqdefault.jpg",
+      "published": "2026-11-27T17:31:02+00:00",
+      "platform": "youtube"
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
+      "latest": "2026-12-07T12:40:00Z",
+      "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
+      "platform": "youtube"
+    },
     {
       "name": "Mati Allin",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
@@ -466,13 +482,6 @@
       "latest": "2018-02-20T21:10:04Z",
       "title": "Playing Fortnite with KimDotCom",
       "platform": "twitch"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "",
-      "latest": null,
-      "platform": "youtube"
     },
     {
       "name": "Cabana Crypto",

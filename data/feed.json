@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:00:03.606Z",
+  "updated": "2026-12-07T20:10:50.557Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,26 +55,16 @@
   "featured": [],
   "live": [
     {
-      "name": "Fat Sammy",
-      "title": "My Top Crypto Picks for 2027",
-      "href": "https://www.youtube.com/watch?v=21WN4buJ0yQ",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "viewers": "15",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
-    }
-  ],
-  "upcoming": [
-    {
       "name": "RHMax",
       "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
       "href": "https://www.youtube.com/watch?v=jMAQHQquLMY",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "start": "2026-12-07T20:00:00Z",
+      "viewers": "21",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
     }
   ],
+  "upcoming": [],
   "videos": [
     {
       "name": "Dollar Cost Crypto",
@@ -134,6 +124,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-07T20:01:57Z",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
     {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
@@ -269,14 +267,6 @@
       "latest": "2026-12-03T21:27:06.8049Z",
       "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
       "platform": "twitch"
-    },
-    {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i4.ytimg.com/vi/ot8Hn5Y_h7w/hqdefault.jpg",
-      "latest": "2026-12-03T10:30:47+00:00",
-      "title": "HEX 7th Birthday LIVE Stream 🎉",
-      "platform": "youtube"
     },
     {
       "name": "LightWonder",

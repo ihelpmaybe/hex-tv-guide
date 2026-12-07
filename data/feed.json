@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:12:19.891Z",
+  "updated": "2026-12-07T14:22:58.898Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -124,6 +124,14 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/Wzy0YXByVyw/hqdefault.jpg",
+      "latest": "2026-12-07T14:13:03+00:00",
+      "title": "BitcoinPushes Over $46k! AI & Quantum Solutions! This Week: Fed Decision & CPI!",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
@@ -153,14 +161,6 @@
       "thumb": "https://i4.ytimg.com/vi/k4eYMVw5stI/hqdefault.jpg",
       "latest": "2026-12-07T07:23:56+00:00",
       "title": "Dollar Cost Crypto Live Stream",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/Wzy0YXByVyw/hqdefault.jpg",
-      "latest": "2026-12-07T02:02:00Z",
-      "title": "BitcoinPushes Over $46k! AI & Quantum Solutions! This Week: Fed Decision & CPI!",
       "platform": "youtube"
     },
     {

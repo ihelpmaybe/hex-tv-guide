@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:52:27.906Z",
+  "updated": "2026-12-07T00:11:04.103Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -46,11 +46,20 @@
   "live": [],
   "upcoming": [
     {
+      "name": "Degen Roundtable",
+      "title": "DRT.457 - No plan",
+      "href": "https://www.youtube.com/watch?v=9OihxTbh6Y8",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "start": "2026-12-07T01:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live"
+    },
+    {
       "name": "Fat Sammy",
       "title": "My Top Crypto Picks for 2027",
       "href": "https://www.youtube.com/watch?v=21WN4buJ0yQ",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "start": "2026-12-07T19:00:00Z",
+      "start": "2026-12-07T19:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
     },

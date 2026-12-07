@@ -452,11 +452,14 @@ async function dataApiVideos(videoIds) {
   if (!ids.length) return out;
   const url =
     "https://www.googleapis.com/youtube/v3/videos?part=snippet,liveStreamingDetails&id=" +
-    encodeURIComponent(ids.join(",")) +
-    "&key=" +
-    encodeURIComponent(YOUTUBE_API_KEY);
+    encodeURIComponent(ids.join(","));
   try {
-    const res = await fetch(url, { headers: { "User-Agent": "hex-tv-guide-refresh" } });
+    const res = await fetch(url, {
+      headers: {
+        "User-Agent": "hex-tv-guide-refresh",
+        "x-goog-api-key": YOUTUBE_API_KEY,
+      },
+    });
     if (!res.ok) {
       console.error("dataApi videos.list HTTP " + res.status);
       return out;

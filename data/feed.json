@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T12:12:59.374Z",
+  "updated": "2026-12-07T12:45:51.388Z",
   "videoDays": 14,
-  "missed": 0,
+  "missed": 1,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -45,15 +45,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Crypto Seven",
-      "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
-      "href": "https://www.youtube.com/watch?v=5exrBT2hzxw",
-      "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
-      "start": "2026-12-07T12:40:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
     {
       "name": "Fat Sammy",
       "title": "My Top Crypto Picks for 2027",
@@ -121,14 +112,6 @@
       "thumb": "https://i1.ytimg.com/vi/tn8kTNBMNFQ/hqdefault.jpg",
       "published": "2026-12-03T12:11:20+00:00",
       "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "title": "JOHNNY CHAOS SAYS WAKE UP!! - HEX AND PULSECHAIN CAN DO WELL WITH OR WITHOUT RICHARD HEART!!!!!",
-      "href": "https://www.youtube.com/watch?v=IcNa4dX_-Ew",
-      "thumb": "https://i2.ytimg.com/vi/IcNa4dX_-Ew/hqdefault.jpg",
-      "published": "2026-11-27T17:31:02+00:00",
-      "platform": "youtube"
     }
   ],
   "offline": [
@@ -170,14 +153,6 @@
       "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
       "latest": "2026-12-07T01:26:24Z",
       "title": "DRT.457 - No plan",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
-      "latest": "2026-12-07T00:46:03+00:00",
-      "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
       "platform": "youtube"
     },
     {
@@ -491,6 +466,13 @@
       "latest": "2018-02-20T21:10:04Z",
       "title": "Playing Fortnite with KimDotCom",
       "platform": "twitch"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "",
+      "latest": null,
+      "platform": "youtube"
     },
     {
       "name": "Cabana Crypto",

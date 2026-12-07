@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:32:59.629Z",
+  "updated": "2026-12-07T18:55:00.328Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -43,17 +43,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "DukeOfBooze",
-      "title": "If you bought Trump's coin, you might be one of the people down $2.3 billion  he made $1.4 billion.",
-      "href": "https://www.youtube.com/watch?v=4KxDZ-0HIZs",
-      "thumb": "https://i1.ytimg.com/vi/4KxDZ-0HIZs/hqdefault.jpg",
-      "viewers": "2",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Fat Sammy",
@@ -133,6 +123,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/4KxDZ-0HIZs/hqdefault.jpg",
+      "latest": "2026-12-07T18:49:45Z",
+      "title": "If you bought Trump's coin, you might be one of the people down $2.3 billion  he made $1.4 billion.",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",

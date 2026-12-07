@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:55:00.328Z",
+  "updated": "2026-12-07T19:05:50.895Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -45,15 +45,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Fat Sammy",
-      "title": "My Top Crypto Picks for 2027",
-      "href": "https://www.youtube.com/watch?v=21WN4buJ0yQ",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "start": "2026-12-07T19:00:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
-    },
     {
       "name": "RHMax",
       "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
@@ -123,6 +114,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-07T19:00:00Z",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
     {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
@@ -225,14 +224,6 @@
       "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
       "latest": "2026-12-04T09:37:56+00:00",
       "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i1.ytimg.com/vi/dXGFr9ZZbPM/hqdefault.jpg",
-      "latest": "2026-12-04T04:38:55+00:00",
-      "title": "ZCASH Pumps while market dumps on Quantum FUD  ! Guest Host - Seven!",
       "platform": "youtube"
     },
     {

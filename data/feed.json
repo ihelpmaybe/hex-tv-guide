@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:15:53.311Z",
+  "updated": "2026-12-07T08:22:19.836Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -50,7 +50,7 @@
       "title": "My Top Crypto Picks for 2027",
       "href": "https://www.youtube.com/watch?v=21WN4buJ0yQ",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "start": "2026-12-07T19:00:00Z",
+      "start": "2026-12-07T19:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live"
     },
@@ -59,7 +59,7 @@
       "title": "Spoiler Alert 🚨 Richard Heart wins + PulseChain updates",
       "href": "https://www.youtube.com/watch?v=jMAQHQquLMY",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "start": "2026-12-07T20:00:00Z",
+      "start": "2026-12-07T20:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live"
     }
@@ -67,10 +67,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "We're Coming Back",
-      "href": "https://www.youtube.com/watch?v=hYxB0Uchopg",
-      "thumb": "https://i1.ytimg.com/vi/hYxB0Uchopg/hqdefault.jpg",
-      "published": "2026-12-07T08:00:22+00:00",
+      "title": "☠️ I'm Done With Crypto",
+      "href": "https://www.youtube.com/watch?v=JYBKJMBuEGc",
+      "thumb": "https://i3.ytimg.com/vi/JYBKJMBuEGc/hqdefault.jpg",
+      "published": "2026-12-07T05:00:14+00:00",
       "platform": "youtube"
     },
     {
@@ -140,14 +140,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/Wzy0YXByVyw/hqdefault.jpg",
-      "latest": "2026-12-07T02:02:00Z",
-      "title": "BitcoinPushes Over $46k! AI & Quantum Solutions! This Week: Fed Decision & CPI!",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
@@ -156,19 +148,27 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
-      "latest": "2026-12-07T01:26:24Z",
-      "title": "DRT.457 - No plan",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/fMofTOII7b0/hqdefault.jpg",
       "latest": "2026-12-07T00:46:03+00:00",
       "title": "PEAK PANIC MARKED THE BITCOIN SOLANA ETHEREUM PULSECHAIN BOTTOM!!!!!",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/Wzy0YXByVyw/hqdefault.jpg",
+      "latest": "2026-12-07T00:23:45+00:00",
+      "title": "BitcoinPushes Over $46k! AI & Quantum Solutions! This Week: Fed Decision & CPI!",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "latest": "2026-12-06T23:49:03+00:00",
+      "title": "DRT.457 - No plan",
       "platform": "youtube"
     },
     {

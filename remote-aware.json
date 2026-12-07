@@ -14,5 +14,5 @@
   "footer": true,
   "analytics": true,
   "sealed": false,
-  "notes": "Static GitHub Pages board. The always-on host publishes data/feed.json. GitHub Actions refreshes only when that feed is older than 25 minutes. Visit counts use guide Sheet2 (Apps Script), not the hub-wide visits sheet. Analytics page is noindex."
+  "notes": "Static GitHub Pages board. The always-on host publishes data/feed.json. GitHub Actions checks every two hours and refreshes only when that feed is older than about 90 minutes. Visit counts use guide Sheet2 (Apps Script), not the hub-wide visits sheet. Analytics page is noindex."
 }

@@ -2,7 +2,8 @@ name: Refresh the guide
 
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    # Fallback only. The always-on host publishes while the house has power.
+    - cron: "17 */2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,7 +29,8 @@ jobs:
           then=$(git log -1 --format=%ct -- data/feed.json || echo 0)
           age=$((now - then))
           echo "feed_age_sec=$age"
-          if [ "$age" -lt 1500 ]; then
+          # ~90 minutes. Normal host updates are far fresher than this.
+          if [ "$age" -lt 5400 ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"

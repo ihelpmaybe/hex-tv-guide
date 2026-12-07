@@ -22,7 +22,7 @@ The list is a Google Sheet. Each platform has its own tab at the bottom: YouTube
 
 Channel name plus a YouTube or Twitch channel link is enough. Nobody types a start time. Live means the channel is actually live. Upcoming means they posted a show that has not started. The sheet alone cannot see that.
 
-A scheduled publisher runs `refresh.mjs` and commits `data/feed.json` / `data/feed.js`. GitHub Actions runs the same refresh if that feed goes stale. There is no separate app server for visitors.
+An always-on host runs `refresh.mjs` and commits `data/feed.json` / `data/feed.js`. GitHub Actions is a rare fallback: it checks every two hours and only refreshes if that feed is older than about 90 minutes. There is no separate app server for visitors.
 
 ## Prices, visits, footer
 

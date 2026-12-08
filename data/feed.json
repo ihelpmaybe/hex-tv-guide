@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:00:16.932Z",
+  "updated": "2026-12-08T19:11:01.196Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Soul Train - A Global Celebration of Soulful Music curated by @djvolatile UP NEXT @djicyice",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 126,
+      "viewers": 169,
       "platform": "twitch"
     }
   ],
@@ -75,6 +75,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "Crypto Seven",
+      "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
+      "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
+      "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
+      "published": "2026-12-08T18:53:54+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "Dollar Cost Crypto",
       "title": "$9,000 Bitcoin if THIS HAPPENS",
@@ -121,14 +129,6 @@
       "href": "https://www.youtube.com/watch?v=JrX3wGNLksU",
       "thumb": "https://i3.ytimg.com/vi/JrX3wGNLksU/hqdefault.jpg",
       "published": "2026-12-06T02:11:06+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "title": "JOHNNY CHAOS SAYS WAKE UP!! - HEX AND PULSECHAIN CAN DO WELL WITH OR WITHOUT RICHARD HEART!!!!!",
-      "href": "https://www.youtube.com/watch?v=IcNa4dX_-Ew",
-      "thumb": "https://i2.ytimg.com/vi/IcNa4dX_-Ew/hqdefault.jpg",
-      "published": "2026-11-27T17:31:02+00:00",
       "platform": "youtube"
     }
   ],

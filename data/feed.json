@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:04:15.887Z",
+  "updated": "2026-12-08T08:15:00.445Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -68,10 +68,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "Who's Behind The Crypto Dump?",
-      "href": "https://www.youtube.com/watch?v=4NpZKwALePo",
-      "thumb": "https://i1.ytimg.com/vi/4NpZKwALePo/hqdefault.jpg",
-      "published": "2026-12-08T05:00:32+00:00",
+      "title": "☠️ Welcome To The New Bull",
+      "href": "https://www.youtube.com/watch?v=9lBCAcoGmT4",
+      "thumb": "https://i2.ytimg.com/vi/9lBCAcoGmT4/hqdefault.jpg",
+      "published": "2026-12-08T08:00:32+00:00",
       "platform": "youtube"
     },
     {
@@ -125,6 +125,14 @@
   ],
   "offline": [
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-08T08:10:33+00:00",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
@@ -162,14 +170,6 @@
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "latest": "2026-12-07T20:37:41Z",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T20:01:57Z",
-      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {

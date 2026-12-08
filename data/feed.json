@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:05:23.333Z",
+  "updated": "2026-12-08T20:38:02.076Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,6 +66,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "Degen Roundtable",
+      "title": "Don't leave crack out in front of a heroin addict",
+      "href": "https://www.youtube.com/watch?v=hFFXNt82djc",
+      "thumb": "https://i1.ytimg.com/vi/hFFXNt82djc/hqdefault.jpg",
+      "published": "2026-12-08T20:33:45+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "Crypto Seven",
       "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",

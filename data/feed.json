@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:00:47.660Z",
+  "updated": "2026-12-08T14:09:17.336Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,14 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "Bitcoin HardFork Altseason",
+      "href": "https://www.youtube.com/watch?v=S5OKn2bPbYg",
+      "thumb": "https://i4.ytimg.com/vi/S5OKn2bPbYg/hqdefault.jpg",
+      "published": "2026-12-08T14:00:28+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "title": "The Flow State: Where True Mind and Self Align #shorts",
       "href": "https://www.youtube.com/watch?v=LzFSTepzvoo",
@@ -80,14 +88,6 @@
       "href": "https://www.youtube.com/watch?v=Bo4tyNceHcM",
       "thumb": "https://i3.ytimg.com/vi/Bo4tyNceHcM/hqdefault.jpg",
       "published": "2026-12-08T11:08:14+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "They're Saying Crypto Is Dead",
-      "href": "https://www.youtube.com/watch?v=xD9farr7Kn8",
-      "thumb": "https://i1.ytimg.com/vi/xD9farr7Kn8/hqdefault.jpg",
-      "published": "2026-12-08T11:00:39+00:00",
       "platform": "youtube"
     },
     {
@@ -185,7 +185,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
       "latest": "2026-12-07T13:36:10+00:00",
-      "title": "DRT.457 - No plan",
+      "title": "DRT.458 - No plan",
       "platform": "youtube"
     },
     {

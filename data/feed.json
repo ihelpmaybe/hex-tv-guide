@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:41:27.428Z",
+  "updated": "2026-12-08T14:52:27.576Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "CryptoCoffee",
+      "title": "The truth about the crypto + AI panic - Live AMA Bitcoin PulseChain HEX Ethereum",
+      "href": "https://www.youtube.com/watch?v=qzmLxzgdrlQ",
+      "thumb": "https://i2.ytimg.com/vi/qzmLxzgdrlQ/hqdefault.jpg",
+      "start": "2026-12-08T14:59:40Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
+    },
     {
       "name": "Vibra Finance",
       "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",

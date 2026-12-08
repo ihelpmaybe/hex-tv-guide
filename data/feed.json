@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:54:31.439Z",
+  "updated": "2026-12-08T20:05:23.333Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,16 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "DJcRYPTOMATic",
-      "title": "Soul Train - A Global Celebration of Soulful Music curated by @djvolatile UP NEXT @djicyice",
-      "href": "https://twitch.tv/dj_cryptomatic",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 171,
-      "platform": "twitch"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -133,6 +124,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "DJcRYPTOMATic",
+      "href": "https://twitch.tv/dj_cryptomatic",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "latest": "2026-12-08T20:01:10.931627Z",
+      "title": "Soul Train - A Global Celebration of Soulful Music curated by @djvolatile UP NEXT @djicyice",
+      "platform": "twitch"
+    },
     {
       "name": "Vibra Finance",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",

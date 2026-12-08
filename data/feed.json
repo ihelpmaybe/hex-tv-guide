@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T06:54:52.934Z",
+  "updated": "2026-12-08T07:13:02.041Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -165,14 +165,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T20:01:57+00:00",
-      "title": "My Top Crypto Picks for 2027",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/4KxDZ-0HIZs/hqdefault.jpg",
@@ -211,6 +203,14 @@
       "latest": "2026-12-06T21:22:23.93325Z",
       "title": "[HEX-N-HOUSE] :: [Soulful, Deep & Disco House music] :: [not everyone understands] :: [staking music] :: [lots of vinyl ] :: [ENG/GER/FR]",
       "platform": "twitch"
+    },
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-06T18:34:20+00:00",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
     },
     {
       "name": "CryptoCoffee",

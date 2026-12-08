@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:55:55.508Z",
+  "updated": "2026-12-08T11:17:25.948Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -56,15 +56,6 @@
   "live": [],
   "upcoming": [
     {
-      "name": "Crypto Seven",
-      "title": "BEN COWEN ISSUES URGENT WARNING TO HEX AND PULSECHAIN INVESTORS!!!!!",
-      "href": "https://www.youtube.com/watch?v=WFa0StxPusE",
-      "thumb": "https://i4.ytimg.com/vi/WFa0StxPusE/hqdefault.jpg",
-      "start": "2026-12-08T11:15:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
-    {
       "name": "Vibra Finance",
       "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",
       "href": "https://www.youtube.com/watch?v=C0NBrS85aNI",
@@ -76,19 +67,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "They're Saying Crypto Is Dead",
+      "href": "https://www.youtube.com/watch?v=xD9farr7Kn8",
+      "thumb": "https://i1.ytimg.com/vi/xD9farr7Kn8/hqdefault.jpg",
+      "published": "2026-12-08T11:00:39+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "don't fall for the quantum FUD in crypto",
       "href": "https://www.youtube.com/watch?v=N0X0Q_trc38",
       "thumb": "https://i3.ytimg.com/vi/N0X0Q_trc38/hqdefault.jpg",
       "published": "2026-12-08T08:29:16+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "☠️ Welcome To The New Bull",
-      "href": "https://www.youtube.com/watch?v=9lBCAcoGmT4",
-      "thumb": "https://i2.ytimg.com/vi/9lBCAcoGmT4/hqdefault.jpg",
-      "published": "2026-12-08T08:00:32+00:00",
       "platform": "youtube"
     },
     {
@@ -134,6 +125,14 @@
   ],
   "offline": [
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i4.ytimg.com/vi/WFa0StxPusE/hqdefault.jpg",
+      "latest": "2026-12-08T11:15:00Z",
+      "title": "BEN COWEN ISSUES URGENT WARNING TO HEX AND PULSECHAIN INVESTORS!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
@@ -163,14 +162,6 @@
       "thumb": "https://i3.ytimg.com/vi/fZOdnOOGWHU/hqdefault.jpg",
       "latest": "2026-12-08T02:22:54Z",
       "title": "Bitcoin & Ethereum! Weekly DAT Updates! PulseChain Markets!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
-      "latest": "2026-12-08T01:56:27+00:00",
-      "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
       "platform": "youtube"
     },
     {

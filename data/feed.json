@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:03:09.536Z",
+  "updated": "2026-12-08T00:17:56.862Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,13 +59,21 @@
       "title": "Is It Time To Finally Admit Its Over?",
       "href": "https://www.youtube.com/watch?v=_OtjfDroT2s",
       "thumb": "https://i4.ytimg.com/vi/_OtjfDroT2s/hqdefault.jpg",
-      "viewers": "184",
+      "viewers": "307",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
     }
   ],
   "upcoming": [],
   "videos": [
+    {
+      "name": "CryptoCoffee",
+      "title": "Don't Panic Sell Your Crypto Over Quantum. Do This Instead. (bitcoin pulsechain ethereum hex)",
+      "href": "https://www.youtube.com/watch?v=LWBZh3DMavw",
+      "thumb": "https://i1.ytimg.com/vi/LWBZh3DMavw/hqdefault.jpg",
+      "published": "2026-12-08T00:00:15+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "YourFriendSommi",
       "title": "🧃 Satanic Deep State In Control",
@@ -104,14 +112,6 @@
       "href": "https://www.youtube.com/watch?v=JrX3wGNLksU",
       "thumb": "https://i3.ytimg.com/vi/JrX3wGNLksU/hqdefault.jpg",
       "published": "2026-12-06T02:11:06+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "privacy is NORMAL. don't get tricked into thinking it's not.",
-      "href": "https://www.youtube.com/watch?v=tn8kTNBMNFQ",
-      "thumb": "https://i1.ytimg.com/vi/tn8kTNBMNFQ/hqdefault.jpg",
-      "published": "2026-12-03T12:11:20+00:00",
       "platform": "youtube"
     },
     {

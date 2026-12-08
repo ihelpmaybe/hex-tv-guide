@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:07:27.810Z",
+  "updated": "2026-12-08T05:27:05.400Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "TIME TO DEPLOY DRY POWDER",
       "href": "https://www.youtube.com/watch?v=a6Hcb6MzP2E",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "viewers": "1259",
+      "viewers": "1342",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
     }
@@ -159,14 +159,6 @@
       "platform": "youtube"
     },
     {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-07T20:37:41+00:00",
-      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
       "name": "Fat Sammy",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
@@ -204,6 +196,14 @@
       "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
       "latest": "2026-12-07T01:39:50+00:00",
       "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
+      "platform": "youtube"
+    },
+    {
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "latest": "2026-12-06T23:33:34+00:00",
+      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
     {

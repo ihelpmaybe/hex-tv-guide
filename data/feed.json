@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:53:32.743Z",
+  "updated": "2026-12-08T05:07:27.810Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "TIME TO DEPLOY DRY POWDER",
+      "href": "https://www.youtube.com/watch?v=a6Hcb6MzP2E",
+      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "viewers": "1259",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "Vibra Finance",
@@ -67,19 +77,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "Who's Behind The Crypto Dump?",
+      "href": "https://www.youtube.com/watch?v=4NpZKwALePo",
+      "thumb": "https://i1.ytimg.com/vi/4NpZKwALePo/hqdefault.jpg",
+      "published": "2026-12-08T05:00:32+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "Don't Panic Sell Your Crypto Over Quantum. Do This Instead. (bitcoin pulsechain ethereum hex)",
       "href": "https://www.youtube.com/watch?v=LWBZh3DMavw",
       "thumb": "https://i1.ytimg.com/vi/LWBZh3DMavw/hqdefault.jpg",
       "published": "2026-12-08T00:00:15+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "🧃 Satanic Deep State In Control",
-      "href": "https://www.youtube.com/watch?v=5NGFdpzvBOM",
-      "thumb": "https://i2.ytimg.com/vi/5NGFdpzvBOM/hqdefault.jpg",
-      "published": "2026-12-07T21:00:38+00:00",
       "platform": "youtube"
     },
     {
@@ -149,11 +159,19 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T00:37:34+00:00",
-      "title": "TIME TO DEPLOY DRY POWDER",
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "latest": "2026-12-07T20:37:41+00:00",
+      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
+      "platform": "youtube"
+    },
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-07T20:01:57+00:00",
+      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -189,28 +207,12 @@
       "platform": "youtube"
     },
     {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-06T23:33:34+00:00",
-      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
       "latest": "2026-12-06T21:22:23.93325Z",
       "title": "[HEX-N-HOUSE] :: [Soulful, Deep & Disco House music] :: [not everyone understands] :: [staking music] :: [lots of vinyl ] :: [ENG/GER/FR]",
       "platform": "twitch"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-06T18:34:20+00:00",
-      "title": "My Top Crypto Picks for 2027",
-      "platform": "youtube"
     },
     {
       "name": "CryptoCoffee",

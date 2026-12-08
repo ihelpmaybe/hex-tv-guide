@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:14:58.643Z",
+  "updated": "2026-12-08T02:31:49.476Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,21 +59,22 @@
       "title": "TIME TO DEPLOY DRY POWDER",
       "href": "https://www.youtube.com/watch?v=a6Hcb6MzP2E",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "viewers": "352",
+      "viewers": "392",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
-    },
-    {
-      "name": "Kryptonite Show",
-      "title": "Bitcoin & Ethereum! Weekly DAT Updates! PulseChain Markets!",
-      "href": "https://www.youtube.com/watch?v=fZOdnOOGWHU",
-      "thumb": "https://i3.ytimg.com/vi/fZOdnOOGWHU/hqdefault.jpg",
-      "viewers": "4",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "name": "Vibra Finance",
+      "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",
+      "href": "https://www.youtube.com/watch?v=C0NBrS85aNI",
+      "thumb": "https://i4.ytimg.com/vi/C0NBrS85aNI/hqdefault.jpg",
+      "start": "2026-12-08T18:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
+    }
+  ],
   "videos": [
     {
       "name": "CryptoCoffee",
@@ -147,6 +148,14 @@
       "thumb": "https://i4.ytimg.com/vi/_OtjfDroT2s/hqdefault.jpg",
       "latest": "2026-12-08T01:22:49+00:00",
       "title": "Is It Time To Finally Admit Its Over?",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/fZOdnOOGWHU/hqdefault.jpg",
+      "latest": "2026-12-08T00:35:25+00:00",
+      "title": "Bitcoin & Ethereum! Weekly DAT Updates! PulseChain Markets!",
       "platform": "youtube"
     },
     {

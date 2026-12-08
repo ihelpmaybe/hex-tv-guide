@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:47:16.693Z",
+  "updated": "2026-12-08T10:55:55.508Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Crypto Seven",
+      "title": "BEN COWEN ISSUES URGENT WARNING TO HEX AND PULSECHAIN INVESTORS!!!!!",
+      "href": "https://www.youtube.com/watch?v=WFa0StxPusE",
+      "thumb": "https://i4.ytimg.com/vi/WFa0StxPusE/hqdefault.jpg",
+      "start": "2026-12-08T11:15:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
     {
       "name": "Vibra Finance",
       "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",

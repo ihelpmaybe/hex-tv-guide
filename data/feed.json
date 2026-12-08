@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:07:25.658Z",
+  "updated": "2026-12-08T01:22:39.150Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,20 +55,11 @@
   "featured": [],
   "live": [
     {
-      "name": "YourFriendSommi",
-      "title": "Is It Time To Finally Admit Its Over?",
-      "href": "https://www.youtube.com/watch?v=_OtjfDroT2s",
-      "thumb": "https://i4.ytimg.com/vi/_OtjfDroT2s/hqdefault.jpg",
-      "viewers": "588",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "title": "TIME TO DEPLOY DRY POWDER",
       "href": "https://www.youtube.com/watch?v=a6Hcb6MzP2E",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "viewers": "83",
+      "thumb": "https://i.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "viewers": "156",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
     },
@@ -77,7 +68,7 @@
       "title": "Bitcoin & Ethereum! Weekly DAT Updates! PulseChain Markets!",
       "href": "https://www.youtube.com/watch?v=fZOdnOOGWHU",
       "thumb": "https://i3.ytimg.com/vi/fZOdnOOGWHU/hqdefault.jpg",
-      "viewers": "1",
+      "viewers": "3",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
     }
@@ -143,19 +134,19 @@
   ],
   "offline": [
     {
+      "name": "YourFriendSommi",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i4.ytimg.com/vi/_OtjfDroT2s/hqdefault.jpg",
+      "latest": "2026-12-08T01:18:11+00:00",
+      "title": "Is It Time To Finally Admit Its Over?",
+      "platform": "youtube"
+    },
+    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "latest": "2026-12-07T20:37:41+00:00",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T20:01:57+00:00",
-      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -205,6 +196,14 @@
       "latest": "2026-12-06T21:22:23.93325Z",
       "title": "[HEX-N-HOUSE] :: [Soulful, Deep & Disco House music] :: [not everyone understands] :: [staking music] :: [lots of vinyl ] :: [ENG/GER/FR]",
       "platform": "twitch"
+    },
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-06T18:34:20+00:00",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
     },
     {
       "name": "CryptoCoffee",

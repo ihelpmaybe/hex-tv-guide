@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:38:19.557Z",
+  "updated": "2026-12-08T22:52:47.263Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -60,7 +60,7 @@
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "href": "https://www.youtube.com/watch?v=OuCia4Glyi4",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
-      "start": "2026-12-10T21:00:00Z",
+      "start": "2026-12-10T21:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
     }
@@ -168,7 +168,7 @@
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/qzmLxzgdrlQ/hqdefault.jpg",
-      "latest": "2026-12-08T15:54:34Z",
+      "latest": "2026-12-08T15:54:34+00:00",
       "title": "The truth about the crypto + AI panic - Live AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "youtube"
     },
@@ -192,7 +192,7 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i4.ytimg.com/vi/WFa0StxPusE/hqdefault.jpg",
-      "latest": "2026-12-08T11:55:52Z",
+      "latest": "2026-12-08T11:55:52+00:00",
       "title": "BEN COWEN ISSUES URGENT WARNING TO HEX AND PULSECHAIN INVESTORS!!!!!",
       "platform": "youtube"
     },

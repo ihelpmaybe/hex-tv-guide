@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:09:17.336Z",
+  "updated": "2026-12-08T14:41:27.428Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -125,6 +125,14 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/fZOdnOOGWHU/hqdefault.jpg",
+      "latest": "2026-12-08T14:39:32+00:00",
+      "title": "Bitcoin & Ethereum! Weekly DAT Updates! PulseChain Markets!",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i4.ytimg.com/vi/WFa0StxPusE/hqdefault.jpg",
@@ -154,14 +162,6 @@
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
       "title": "TIME TO DEPLOY DRY POWDER",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/fZOdnOOGWHU/hqdefault.jpg",
-      "latest": "2026-12-08T02:22:54Z",
-      "title": "Bitcoin & Ethereum! Weekly DAT Updates! PulseChain Markets!",
       "platform": "youtube"
     },
     {

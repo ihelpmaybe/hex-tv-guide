@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T03:40:56.266Z",
+  "updated": "2026-12-08T03:55:35.600Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -58,8 +58,8 @@
       "name": "Dollar Cost Crypto",
       "title": "TIME TO DEPLOY DRY POWDER",
       "href": "https://www.youtube.com/watch?v=a6Hcb6MzP2E",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "viewers": "679",
+      "thumb": "https://i.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "viewers": "776",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
     }
@@ -135,6 +135,14 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/fZOdnOOGWHU/hqdefault.jpg",
+      "latest": "2026-12-08T02:22:54+00:00",
+      "title": "Bitcoin & Ethereum! Weekly DAT Updates! PulseChain Markets!",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
@@ -151,11 +159,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/fZOdnOOGWHU/hqdefault.jpg",
-      "latest": "2026-12-08T00:35:25+00:00",
-      "title": "Bitcoin & Ethereum! Weekly DAT Updates! PulseChain Markets!",
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "latest": "2026-12-07T20:37:41+00:00",
+      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
     {
@@ -196,14 +204,6 @@
       "thumb": "https://i2.ytimg.com/vi/qjriv5XTG1U/hqdefault.jpg",
       "latest": "2026-12-07T01:39:50+00:00",
       "title": "Crypto: This time it's different (it's worse) - LIVE AMA Bitcoin PulseChain Ethereum HEX",
-      "platform": "youtube"
-    },
-    {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-06T23:33:34+00:00",
-      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
     {

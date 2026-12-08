@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:56:56.711Z",
+  "updated": "2026-12-08T16:50:29.265Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -63,6 +63,15 @@
       "start": "2026-12-08T18:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
+    },
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "href": "https://www.youtube.com/watch?v=OuCia4Glyi4",
+      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
+      "start": "2026-12-10T21:00:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
     }
   ],
   "videos": [
@@ -225,7 +234,7 @@
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
       "latest": "2026-12-06T21:22:23.93325Z",
-      "title": "[HEX-N-HOUSE] :: [Soulful, Deep & Disco House music] :: [not everyone understands] :: [staking music] :: [lots of vinyl ] :: [ENG/GER/FR]",
+      "title": "Soul Train - A Global Celebration of Soulful Music curated by @djvolatile UP NEXT @djicyice",
       "platform": "twitch"
     },
     {

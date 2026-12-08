@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:39:18.813Z",
+  "updated": "2026-12-08T11:49:56.964Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "BEN COWEN ISSUES URGENT WARNING TO HEX AND PULSECHAIN INVESTORS!!!!!",
       "href": "https://www.youtube.com/watch?v=WFa0StxPusE",
       "thumb": "https://i4.ytimg.com/vi/WFa0StxPusE/hqdefault.jpg",
-      "viewers": "42",
+      "viewers": "41",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
     }
@@ -76,6 +76,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "Coexistence Steven",
+      "title": "The Flow State: Where True Mind and Self Align #shorts",
+      "href": "https://www.youtube.com/watch?v=LzFSTepzvoo",
+      "thumb": "https://i1.ytimg.com/vi/LzFSTepzvoo/hqdefault.jpg",
+      "published": "2026-12-08T11:35:21+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "CryptoCoffee",
       "title": "All you need to do is this in order to not lose all your crypto... pulsechaincards.com",
@@ -98,14 +106,6 @@
       "href": "https://www.youtube.com/watch?v=OIcGlFPF4hk",
       "thumb": "https://i4.ytimg.com/vi/OIcGlFPF4hk/hqdefault.jpg",
       "published": "2026-12-07T17:47:58+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "Bitcoin: Peer-to-Peer Cash or Just a Store of Value? #shorts",
-      "href": "https://www.youtube.com/watch?v=NiK4UpLuzs0",
-      "thumb": "https://i3.ytimg.com/vi/NiK4UpLuzs0/hqdefault.jpg",
-      "published": "2026-12-07T10:22:20+00:00",
       "platform": "youtube"
     },
     {

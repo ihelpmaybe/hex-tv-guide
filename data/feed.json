@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:50:29.265Z",
+  "updated": "2026-12-08T18:06:18.425Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,18 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "Vibra Finance",
       "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",
       "href": "https://www.youtube.com/watch?v=C0NBrS85aNI",
       "thumb": "https://i4.ytimg.com/vi/C0NBrS85aNI/hqdefault.jpg",
-      "start": "2026-12-08T18:00:00Z",
+      "viewers": "3",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "name": "WhatTheHEX",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
@@ -267,14 +268,6 @@
       "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
       "latest": "2026-12-04T09:47:31+00:00",
       "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
-      "platform": "youtube"
-    },
-    {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i3.ytimg.com/vi/rXqI4WywddM/hqdefault.jpg",
-      "latest": "2026-12-04T09:37:56+00:00",
-      "title": "$XLM and $SHX Stronghold are CHOSEN WINNERS.  Ill show you why.",
       "platform": "youtube"
     },
     {

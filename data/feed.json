@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:27:50.817Z",
+  "updated": "2026-12-08T18:38:28.536Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Soul Train - A Global Celebration of Soulful Music curated by @djvolatile UP NEXT @djicyice",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 28,
+      "viewers": 80,
       "platform": "twitch"
     },
     {
@@ -67,7 +67,7 @@
       "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",
       "href": "https://www.youtube.com/watch?v=C0NBrS85aNI",
       "thumb": "https://i4.ytimg.com/vi/C0NBrS85aNI/hqdefault.jpg",
-      "viewers": "5",
+      "viewers": "9",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
     }
@@ -84,6 +84,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "$9,000 Bitcoin if THIS HAPPENS",
+      "href": "https://www.youtube.com/watch?v=AJG-jlZAFTo",
+      "thumb": "https://i2.ytimg.com/vi/AJG-jlZAFTo/hqdefault.jpg",
+      "published": "2026-12-08T18:25:49+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "YourFriendSommi",
       "title": "Bitcoin HardFork Altseason",
@@ -106,14 +114,6 @@
       "href": "https://www.youtube.com/watch?v=Bo4tyNceHcM",
       "thumb": "https://i3.ytimg.com/vi/Bo4tyNceHcM/hqdefault.jpg",
       "published": "2026-12-08T11:08:14+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "IPA's are the Abry's of beer",
-      "href": "https://www.youtube.com/watch?v=OIcGlFPF4hk",
-      "thumb": "https://i4.ytimg.com/vi/OIcGlFPF4hk/hqdefault.jpg",
-      "published": "2026-12-07T17:47:58+00:00",
       "platform": "youtube"
     },
     {

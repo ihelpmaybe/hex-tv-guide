@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:56:48.347Z",
+  "updated": "2026-12-08T02:14:58.643Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "TIME TO DEPLOY DRY POWDER",
       "href": "https://www.youtube.com/watch?v=a6Hcb6MzP2E",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "viewers": "299",
+      "viewers": "352",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live"
     },
@@ -134,6 +134,14 @@
   ],
   "offline": [
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
+      "latest": "2026-12-08T01:56:27+00:00",
+      "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i4.ytimg.com/vi/_OtjfDroT2s/hqdefault.jpg",
@@ -145,7 +153,7 @@
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-07T20:37:41Z",
+      "latest": "2026-12-07T20:37:41+00:00",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
@@ -163,14 +171,6 @@
       "thumb": "https://i1.ytimg.com/vi/4KxDZ-0HIZs/hqdefault.jpg",
       "latest": "2026-12-07T19:18:06+00:00",
       "title": "If you bought Trump's coin, you might be one of the people down $2.3 billion  he made $1.4 billion.",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/5exrBT2hzxw/hqdefault.jpg",
-      "latest": "2026-12-07T13:50:58+00:00",
-      "title": "CRYPTO RALLIES AS QUANTUM FEARS EASE!!!!!! SOLANA PRICE - PULSECHAIN PRICE - ALGORAND PRICE",
       "platform": "youtube"
     },
     {

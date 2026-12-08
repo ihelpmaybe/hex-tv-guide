@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:15:00.445Z",
+  "updated": "2026-12-08T08:36:26.195Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,19 +67,19 @@
   ],
   "videos": [
     {
+      "name": "CryptoCoffee",
+      "title": "don't fall for the quantum FUD in crypto",
+      "href": "https://www.youtube.com/watch?v=N0X0Q_trc38",
+      "thumb": "https://i3.ytimg.com/vi/N0X0Q_trc38/hqdefault.jpg",
+      "published": "2026-12-08T08:29:16+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "☠️ Welcome To The New Bull",
       "href": "https://www.youtube.com/watch?v=9lBCAcoGmT4",
       "thumb": "https://i2.ytimg.com/vi/9lBCAcoGmT4/hqdefault.jpg",
       "published": "2026-12-08T08:00:32+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "Don't Panic Sell Your Crypto Over Quantum. Do This Instead. (bitcoin pulsechain ethereum hex)",
-      "href": "https://www.youtube.com/watch?v=LWBZh3DMavw",
-      "thumb": "https://i1.ytimg.com/vi/LWBZh3DMavw/hqdefault.jpg",
-      "published": "2026-12-08T00:00:15+00:00",
       "platform": "youtube"
     },
     {

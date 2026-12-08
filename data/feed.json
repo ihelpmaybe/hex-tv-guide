@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:36:26.195Z",
+  "updated": "2026-12-08T08:47:16.693Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -125,6 +125,14 @@
   ],
   "offline": [
     {
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "latest": "2026-12-08T08:39:26+00:00",
+      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
+      "platform": "youtube"
+    },
+    {
       "name": "Fat Sammy",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
@@ -162,14 +170,6 @@
       "thumb": "https://i4.ytimg.com/vi/_OtjfDroT2s/hqdefault.jpg",
       "latest": "2026-12-08T01:22:49+00:00",
       "title": "Is It Time To Finally Admit Its Over?",
-      "platform": "youtube"
-    },
-    {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-07T20:37:41Z",
-      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
     {

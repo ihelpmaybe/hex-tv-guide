@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:49:56.964Z",
+  "updated": "2026-12-08T12:00:47.660Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "Crypto Seven",
-      "title": "BEN COWEN ISSUES URGENT WARNING TO HEX AND PULSECHAIN INVESTORS!!!!!",
-      "href": "https://www.youtube.com/watch?v=WFa0StxPusE",
-      "thumb": "https://i4.ytimg.com/vi/WFa0StxPusE/hqdefault.jpg",
-      "viewers": "41",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Vibra Finance",
@@ -134,6 +124,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i4.ytimg.com/vi/WFa0StxPusE/hqdefault.jpg",
+      "latest": "2026-12-08T11:55:52Z",
+      "title": "BEN COWEN ISSUES URGENT WARNING TO HEX AND PULSECHAIN INVESTORS!!!!!",
+      "platform": "youtube"
+    },
     {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",

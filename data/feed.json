@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:21:22.809Z",
+  "updated": "2026-12-08T21:42:58.520Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,14 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "🧃 Bob Loukas Says It's Getting Much Worse",
+      "href": "https://www.youtube.com/watch?v=QL2G-fB7tLE",
+      "thumb": "https://i2.ytimg.com/vi/QL2G-fB7tLE/hqdefault.jpg",
+      "published": "2026-12-08T21:32:13+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "title": "Don't leave crack out in front of a heroin addict",
       "href": "https://www.youtube.com/watch?v=hFFXNt82djc",
@@ -88,14 +96,6 @@
       "href": "https://www.youtube.com/watch?v=AJG-jlZAFTo",
       "thumb": "https://i2.ytimg.com/vi/AJG-jlZAFTo/hqdefault.jpg",
       "published": "2026-12-08T18:25:49+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "Bitcoin HardFork Altseason",
-      "href": "https://www.youtube.com/watch?v=S5OKn2bPbYg",
-      "thumb": "https://i4.ytimg.com/vi/S5OKn2bPbYg/hqdefault.jpg",
-      "published": "2026-12-08T14:00:28+00:00",
       "platform": "youtube"
     },
     {

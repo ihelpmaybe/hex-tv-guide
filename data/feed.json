@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:47:38.642Z",
+  "updated": "2026-12-09T07:06:45.814Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -133,10 +133,18 @@
   ],
   "offline": [
     {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i4.ytimg.com/vi/C0NBrS85aNI/hqdefault.jpg",
+      "latest": "2026-12-09T06:54:39+00:00",
+      "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/0_26OO56FUY/hqdefault.jpg",
-      "latest": "2026-12-09T06:03:28+00:00",
+      "latest": "2026-12-09T05:35:47+00:00",
       "title": "UFC 335 Pavlovich vs Pereira $DRKR $HEX $PULSX $CURB $NUTS $WICK",
       "platform": "youtube"
     },
@@ -179,14 +187,6 @@
       "latest": "2026-12-08T20:01:10.931627Z",
       "title": "Soul Train - A Global Celebration of Soulful Music curated by @djvolatile UP NEXT @djicyice",
       "platform": "twitch"
-    },
-    {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i4.ytimg.com/vi/C0NBrS85aNI/hqdefault.jpg",
-      "latest": "2026-12-08T18:48:19+00:00",
-      "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",
-      "platform": "youtube"
     },
     {
       "name": "CryptoCoffee",

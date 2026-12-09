@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:13:59.216Z",
+  "updated": "2026-12-09T11:21:47.610Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,19 +67,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "Why They All Sold Bitcoin",
+      "href": "https://www.youtube.com/watch?v=6RBwVbHL5Hw",
+      "thumb": "https://i3.ytimg.com/vi/6RBwVbHL5Hw/hqdefault.jpg",
+      "published": "2026-12-09T11:00:03+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "deceptive marketing on crypto prediction markets",
       "href": "https://www.youtube.com/watch?v=j3PIZltJ6xE",
       "thumb": "https://i3.ytimg.com/vi/j3PIZltJ6xE/hqdefault.jpg",
       "published": "2026-12-09T09:03:47+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "Bob Loukas Says Game Over For 2027",
-      "href": "https://www.youtube.com/watch?v=toXhSGsErWw",
-      "thumb": "https://i1.ytimg.com/vi/toXhSGsErWw/hqdefault.jpg",
-      "published": "2026-12-09T08:00:38+00:00",
       "platform": "youtube"
     },
     {

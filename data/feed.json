@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:21:22.595Z",
+  "updated": "2026-12-09T05:40:47.136Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -173,14 +173,6 @@
       "platform": "twitch"
     },
     {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i4.ytimg.com/vi/C0NBrS85aNI/hqdefault.jpg",
-      "latest": "2026-12-08T18:48:19+00:00",
-      "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
@@ -218,6 +210,14 @@
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
       "title": "TIME TO DEPLOY DRY POWDER",
+      "platform": "youtube"
+    },
+    {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i4.ytimg.com/vi/C0NBrS85aNI/hqdefault.jpg",
+      "latest": "2026-12-08T02:11:01+00:00",
+      "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",
       "platform": "youtube"
     },
     {

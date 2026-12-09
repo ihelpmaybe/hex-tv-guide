@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:09:24.979Z",
+  "updated": "2026-12-09T01:21:49.800Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Kryptonite Show",
+      "title": "Bitcoin & Alt-coins! Fed & Inflation?",
+      "href": "https://www.youtube.com/watch?v=7yXB3PViw6o",
+      "thumb": "https://i4.ytimg.com/vi/7yXB3PViw6o/hqdefault.jpg",
+      "viewers": "12",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -133,14 +143,6 @@
   ],
   "offline": [
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/7yXB3PViw6o/hqdefault.jpg",
-      "latest": "2026-12-09T00:32:31+00:00",
-      "title": "Bitcoin & Alt-coins! Fed & Inflation?",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i4.ytimg.com/vi/WFa0StxPusE/hqdefault.jpg",
@@ -165,6 +167,14 @@
       "platform": "twitch"
     },
     {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i4.ytimg.com/vi/C0NBrS85aNI/hqdefault.jpg",
+      "latest": "2026-12-08T18:48:19+00:00",
+      "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
@@ -173,19 +183,19 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/qzmLxzgdrlQ/hqdefault.jpg",
+      "latest": "2026-12-08T15:54:34+00:00",
+      "title": "The truth about the crypto + AI panic - Live AMA Bitcoin PulseChain HEX Ethereum",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
       "latest": "2026-12-08T15:49:22+00:00",
       "title": "49ers @ Giants! Little diamond hands is taking over!",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/qzmLxzgdrlQ/hqdefault.jpg",
-      "latest": "2026-12-08T14:46:51+00:00",
-      "title": "The truth about the crypto + AI panic - Live AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "youtube"
     },
     {
@@ -210,14 +220,6 @@
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
       "title": "TIME TO DEPLOY DRY POWDER",
-      "platform": "youtube"
-    },
-    {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i4.ytimg.com/vi/C0NBrS85aNI/hqdefault.jpg",
-      "latest": "2026-12-08T02:11:01+00:00",
-      "title": "Was the Crypto COLLAPSE warranted? Or was this coordinated to wipe out traders?",
       "platform": "youtube"
     },
     {

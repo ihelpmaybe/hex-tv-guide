@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:48:10.728Z",
+  "updated": "2026-12-09T01:09:24.979Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,15 +55,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Kryptonite Show",
-      "title": "Bitcoin & Alt-coins! Fed & Inflation?",
-      "href": "https://www.youtube.com/watch?v=7yXB3PViw6o",
-      "thumb": "https://i4.ytimg.com/vi/7yXB3PViw6o/hqdefault.jpg",
-      "start": "2026-12-09T00:50:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
-    },
     {
       "name": "WhatTheHEX",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
@@ -142,6 +133,14 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/7yXB3PViw6o/hqdefault.jpg",
+      "latest": "2026-12-09T00:32:31+00:00",
+      "title": "Bitcoin & Alt-coins! Fed & Inflation?",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i4.ytimg.com/vi/WFa0StxPusE/hqdefault.jpg",
@@ -174,14 +173,6 @@
       "platform": "twitch"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/qzmLxzgdrlQ/hqdefault.jpg",
-      "latest": "2026-12-08T15:54:34+00:00",
-      "title": "The truth about the crypto + AI panic - Live AMA Bitcoin PulseChain HEX Ethereum",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/GAeQIA2JpFg/hqdefault.jpg",
@@ -190,11 +181,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/fZOdnOOGWHU/hqdefault.jpg",
-      "latest": "2026-12-08T14:39:32+00:00",
-      "title": "Bitcoin & Ethereum! Weekly DAT Updates! PulseChain Markets!",
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/qzmLxzgdrlQ/hqdefault.jpg",
+      "latest": "2026-12-08T14:46:51+00:00",
+      "title": "The truth about the crypto + AI panic - Live AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "youtube"
     },
     {

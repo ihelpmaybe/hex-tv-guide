@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:58:07.434Z",
+  "updated": "2026-12-10T15:08:43.151Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,25 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "CryptoCoffee",
-      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
-      "href": "https://www.youtube.com/watch?v=t7vB7nJvvdY",
-      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
-      "viewers": "54",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
-      "href": "https://twitch.tv/cryptocoffee369",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "viewers": 3,
-      "platform": "twitch"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -86,10 +68,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "Longest Bear Market In History",
-      "href": "https://www.youtube.com/watch?v=Nb_Cl_qHClE",
-      "thumb": "https://i3.ytimg.com/vi/Nb_Cl_qHClE/hqdefault.jpg",
-      "published": "2026-12-10T14:00:38+00:00",
+      "title": "Satoshi's 1 million Bitcoin is a honeypot",
+      "href": "https://www.youtube.com/watch?v=Adh0kfODvtw",
+      "thumb": "https://i2.ytimg.com/vi/Adh0kfODvtw/hqdefault.jpg",
+      "published": "2026-12-10T15:00:34+00:00",
       "platform": "youtube"
     },
     {
@@ -150,6 +132,22 @@
     }
   ],
   "offline": [
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
+      "latest": "2026-12-10T14:58:27Z",
+      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
+      "latest": "2026-12-10T14:58:23.660519Z",
+      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
+      "platform": "twitch"
+    },
     {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",

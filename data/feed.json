@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:19:27.843Z",
+  "updated": "2026-12-10T16:12:58.019Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -63,6 +63,15 @@
       "start": "2026-12-10T21:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
+    },
+    {
+      "name": "Vibra Finance",
+      "title": "Pulsechain holders, What is happening to Richard Heart?",
+      "href": "https://www.youtube.com/watch?v=s1uRyMzMD40",
+      "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
+      "start": "2026-12-11T01:00:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
     }
   ],
   "videos": [

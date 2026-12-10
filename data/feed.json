@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:20:48.860Z",
+  "updated": "2026-12-10T13:53:14.701Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "CryptoCoffee",
+      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
+      "href": "https://www.youtube.com/watch?v=t7vB7nJvvdY",
+      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
+      "start": "2026-12-10T14:05:50Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
+    },
     {
       "name": "WhatTheHEX",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:08:43.151Z",
+  "updated": "2026-12-10T15:19:27.843Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -133,6 +133,14 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/s1FY_nlvH54/hqdefault.jpg",
+      "latest": "2026-12-10T15:17:12+00:00",
+      "title": "Bitcoin Back Over $50,000! Hawkish Fed Outlook?! Will CPI Be A Soft Print Today?!",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
@@ -194,14 +202,6 @@
       "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
       "latest": "2026-12-10T04:00:25Z",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/s1FY_nlvH54/hqdefault.jpg",
-      "latest": "2026-12-10T02:11:04Z",
-      "title": "Bitcoin Back Over $50,000! Hawkish Fed Outlook?! Will CPI Be A Soft Print Today?!",
       "platform": "youtube"
     },
     {

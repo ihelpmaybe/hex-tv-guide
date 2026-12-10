@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:47:19.958Z",
+  "updated": "2026-12-10T19:58:19.840Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "YourFriendSommi",
+      "title": "🧃 The Most Hated Assets In The World",
+      "href": "https://www.youtube.com/watch?v=wYjWi9ePIjU",
+      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
+      "viewers": "93",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -150,14 +160,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "YourFriendSommi",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
-      "latest": "2026-12-10T19:45:00Z",
-      "title": "🧃 The Most Hated Assets In The World",
-      "platform": "youtube"
-    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",

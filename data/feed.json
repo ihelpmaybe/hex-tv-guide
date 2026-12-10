@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:14:58.095Z",
+  "updated": "2026-12-10T19:36:30.368Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "YourFriendSommi",
+      "title": "🧃 The Most Hated Assets In The World",
+      "href": "https://www.youtube.com/watch?v=wYjWi9ePIjU",
+      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
+      "start": "2026-12-10T19:45:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
+    },
     {
       "name": "WhatTheHEX",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",

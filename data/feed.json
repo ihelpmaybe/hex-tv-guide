@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:18:57.783Z",
+  "updated": "2026-12-10T22:42:13.301Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "href": "https://www.youtube.com/watch?v=OuCia4Glyi4",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
-      "viewers": "27",
+      "viewers": "60",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
     },
@@ -70,6 +70,15 @@
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "viewers": 1,
       "platform": "twitch"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "Thursday night football, Vikings Vs Patriots. $HEX $PLSX $DRKR $CURB",
+      "href": "https://www.youtube.com/watch?v=excAvGUfhuU",
+      "thumb": "https://i2.ytimg.com/vi/excAvGUfhuU/hqdefault.jpg",
+      "viewers": "0",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
   ],
   "upcoming": [
@@ -87,7 +96,7 @@
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "href": "https://www.youtube.com/watch?v=_fnuVJgg7JA",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "start": "2026-12-11T22:00:00Z",
+      "start": "2026-12-11T22:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live"
     }
@@ -165,14 +174,6 @@
       "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
       "latest": "2026-12-10T20:55:08+00:00",
       "title": "🧃 The Most Hated Assets In The World",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/qMCkgTq5NLg/hqdefault.jpg",
-      "latest": "2026-12-10T18:49:13+00:00",
-      "title": "$DRKR",
       "platform": "youtube"
     },
     {

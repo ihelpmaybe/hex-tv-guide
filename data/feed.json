@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:53:43.342Z",
+  "updated": "2026-12-10T19:14:58.095Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -72,6 +72,15 @@
       "start": "2026-12-11T01:00:00Z",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
+    },
+    {
+      "name": "Cabana Crypto",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "href": "https://www.youtube.com/watch?v=_fnuVJgg7JA",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "start": "2026-12-11T22:00:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live"
     }
   ],
   "videos": [

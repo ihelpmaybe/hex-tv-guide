@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:43:55.982Z",
+  "updated": "2026-12-10T13:20:48.860Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -133,6 +133,14 @@
   ],
   "offline": [
     {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/8F-Tq30RTXs/hqdefault.jpg",
+      "latest": "2026-12-10T13:17:18+00:00",
+      "title": "How To Amplify Your Voice on X",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/EOftjLpDWtk/hqdefault.jpg",
@@ -186,14 +194,6 @@
       "thumb": "https://i2.ytimg.com/vi/mo1wiHYXDaI/hqdefault.jpg",
       "latest": "2026-12-10T01:41:52+00:00",
       "title": "NYC is Going to Implode",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/8F-Tq30RTXs/hqdefault.jpg",
-      "latest": "2026-12-10T00:59:18Z",
-      "title": "How To Amplify Your Voice on X",
       "platform": "youtube"
     },
     {

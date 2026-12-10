@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:36:30.368Z",
+  "updated": "2026-12-10T19:47:19.958Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,15 +55,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "YourFriendSommi",
-      "title": "🧃 The Most Hated Assets In The World",
-      "href": "https://www.youtube.com/watch?v=wYjWi9ePIjU",
-      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
-      "start": "2026-12-10T19:45:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
-    },
     {
       "name": "WhatTheHEX",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
@@ -159,6 +150,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "YourFriendSommi",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
+      "latest": "2026-12-10T19:45:00Z",
+      "title": "🧃 The Most Hated Assets In The World",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -277,14 +276,6 @@
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
       "title": "TIME TO DEPLOY DRY POWDER",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i4.ytimg.com/vi/_OtjfDroT2s/hqdefault.jpg",
-      "latest": "2026-12-08T01:22:49+00:00",
-      "title": "Is It Time To Finally Admit Its Over?",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:03:20.259Z",
+  "updated": "2026-12-10T21:14:17.434Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,25 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "href": "https://www.youtube.com/watch?v=OuCia4Glyi4",
+      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
+      "viewers": "7",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
+    },
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
+      "viewers": 0,
+      "platform": "twitch"
+    }
+  ],
   "upcoming": [
     {
       "name": "Vibra Finance",
@@ -141,14 +159,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
-      "latest": "2026-12-10T21:00:00Z",
-      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
-      "platform": "youtube"
-    },
     {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
@@ -308,14 +318,6 @@
       "latest": "2026-12-05T19:29:22+00:00",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
-      "latest": "2026-12-03T21:27:06.8049Z",
-      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
-      "platform": "twitch"
     },
     {
       "name": "Hex Asians",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:41:28.655Z",
+  "updated": "2026-12-10T21:03:20.259Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,27 +53,8 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "YourFriendSommi",
-      "title": "🧃 The Most Hated Assets In The World",
-      "href": "https://www.youtube.com/watch?v=wYjWi9ePIjU",
-      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
-      "viewers": "182",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
-    {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
-      "href": "https://www.youtube.com/watch?v=OuCia4Glyi4",
-      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
-      "start": "2026-12-10T21:00:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
-    },
     {
       "name": "Vibra Finance",
       "title": "Pulsechain holders, What is happening to Richard Heart?",
@@ -160,6 +141,22 @@
     }
   ],
   "offline": [
+    {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
+      "latest": "2026-12-10T21:00:00Z",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
+      "latest": "2026-12-10T20:55:08+00:00",
+      "title": "🧃 The Most Hated Assets In The World",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -310,14 +307,6 @@
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T19:29:22+00:00",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
-      "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i3.ytimg.com/vi/rceytGXfV9g/hqdefault.jpg",
-      "latest": "2026-12-04T09:47:31+00:00",
-      "title": "What the HEX ?!? - Episode 195 the return of DukeOfBooze",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:12:58.019Z",
+  "updated": "2026-12-10T17:59:57.981Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -142,6 +142,14 @@
   ],
   "offline": [
     {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
+      "latest": "2026-12-10T17:57:21+00:00",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/s1FY_nlvH54/hqdefault.jpg",
@@ -195,14 +203,6 @@
       "thumb": "https://i2.ytimg.com/vi/5IWr9NBfltc/hqdefault.jpg",
       "latest": "2026-12-10T04:30:36+00:00",
       "title": "BITCOIN PUMPS OVER 50K!!!!!!!!!! - HEX PRICE - PULECHAIN PRICE - PLSX PRICE - PLSB PRICE",
-      "platform": "youtube"
-    },
-    {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25Z",
-      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {

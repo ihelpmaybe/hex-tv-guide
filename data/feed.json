@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:42:13.301Z",
+  "updated": "2026-12-10T22:57:53.234Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,28 +55,11 @@
   "featured": [],
   "live": [
     {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
-      "href": "https://www.youtube.com/watch?v=OuCia4Glyi4",
-      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
-      "viewers": "60",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
-    },
-    {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
-      "viewers": 1,
-      "platform": "twitch"
-    },
-    {
       "name": "PulseRayVision",
       "title": "Thursday night football, Vikings Vs Patriots. $HEX $PLSX $DRKR $CURB",
       "href": "https://www.youtube.com/watch?v=excAvGUfhuU",
       "thumb": "https://i2.ytimg.com/vi/excAvGUfhuU/hqdefault.jpg",
-      "viewers": "0",
+      "viewers": "4",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
@@ -87,7 +70,7 @@
       "title": "Pulsechain holders, What is happening to Richard Heart?",
       "href": "https://www.youtube.com/watch?v=s1uRyMzMD40",
       "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
-      "start": "2026-12-11T01:00:00Z",
+      "start": "2026-12-11T01:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live"
     },
@@ -169,6 +152,22 @@
   ],
   "offline": [
     {
+      "name": "WhatTheHEX",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
+      "latest": "2026-12-10T22:43:30.778829Z",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "platform": "twitch"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
+      "latest": "2026-12-10T22:43:24+00:00",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
@@ -204,7 +203,7 @@
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
-      "latest": "2026-12-10T14:58:27Z",
+      "latest": "2026-12-10T14:58:27+00:00",
       "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:04:19.653Z",
+  "updated": "2026-12-10T14:15:13.792Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,26 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "CryptoCoffee",
       "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
       "href": "https://www.youtube.com/watch?v=t7vB7nJvvdY",
       "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
-      "start": "2026-12-10T14:05:50Z",
+      "viewers": "15",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
     },
+    {
+      "name": "CryptoCoffee",
+      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
+      "viewers": 0,
+      "platform": "twitch"
+    }
+  ],
+  "upcoming": [
     {
       "name": "WhatTheHEX",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
@@ -214,27 +223,11 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/qzmLxzgdrlQ/hqdefault.jpg",
-      "latest": "2026-12-09T04:12:19+00:00",
-      "title": "The truth about the crypto + AI panic - Live AMA Bitcoin PulseChain HEX Ethereum",
-      "platform": "youtube"
-    },
-    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
       "latest": "2026-12-08T20:01:10.931627Z",
       "title": "Soul Train - A Global Celebration of Soulful Music curated by @djvolatile UP NEXT @djicyice",
-      "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://twitch.tv/cryptocoffee369",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "latest": "2026-12-08T15:54:38.887597Z",
-      "title": "The truth about the crypto + AI panic - Live AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "twitch"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:04:47.219Z",
+  "updated": "2026-12-11T23:13:03.497Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,18 +57,9 @@
     {
       "name": "Cabana Crypto",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "href": "https://www.youtube.com/watch?v=_fnuVJgg7JA",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "viewers": "54",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live"
-    },
-    {
-      "name": "Cabana Crypto",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
-      "viewers": 8,
+      "viewers": 6,
       "platform": "twitch"
     }
   ],
@@ -171,7 +162,7 @@
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
-      "latest": "2026-12-11T20:25:21+00:00",
+      "latest": "2026-12-11T21:21:37+00:00",
       "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
       "platform": "youtube"
     },
@@ -237,6 +228,14 @@
       "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
       "latest": "2026-12-10T20:55:08+00:00",
       "title": "🧃 The Most Hated Assets In The World",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-10T19:05:20+00:00",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {

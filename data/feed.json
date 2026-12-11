@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:39:27.884Z",
+  "updated": "2026-12-11T23:48:48.227Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,15 @@
   "featured": [],
   "live": [
     {
+      "name": "Coexistence Steven",
+      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
+      "href": "https://www.youtube.com/watch?v=qWDRQiYtvw8",
+      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
+      "viewers": "11",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live"
+    },
+    {
       "name": "Cabana Crypto",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "href": "https://twitch.tv/cabanacrypto",
@@ -63,13 +72,13 @@
       "platform": "twitch"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
-      "href": "https://www.youtube.com/watch?v=qWDRQiYtvw8",
-      "thumb": "https://i.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
-      "viewers": "2",
+      "name": "LightWonder",
+      "title": "Global Refund Canceled Event SMH",
+      "href": "https://www.youtube.com/watch?v=8A9jI5CKuyo",
+      "thumb": "https://i1.ytimg.com/vi/8A9jI5CKuyo/hqdefault.jpg",
+      "viewers": "5",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live"
+      "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live"
     }
   ],
   "upcoming": [],
@@ -141,6 +150,14 @@
   ],
   "offline": [
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "latest": "2026-12-11T23:38:10+00:00",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
@@ -173,27 +190,11 @@
       "platform": "youtube"
     },
     {
-      "name": "LightWonder",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "https://i4.ytimg.com/vi/CV4P4jAmYW8/hqdefault.jpg",
-      "latest": "2026-12-11T12:16:17+00:00",
-      "title": "Question Everything",
-      "platform": "youtube"
-    },
-    {
       "name": "WhatTheHEX",
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
       "latest": "2026-12-11T11:02:34+00:00",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "latest": "2026-12-11T10:14:12+00:00",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
       "platform": "youtube"
     },
     {

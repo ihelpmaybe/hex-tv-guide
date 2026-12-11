@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:33:48.445Z",
+  "updated": "2026-12-11T14:44:49.314Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "LightWonder",
+      "title": "Heavy Heart? MY AZZ...GIVE ME MY REFUND",
+      "href": "https://www.youtube.com/watch?v=uyVY1iiiO0s",
+      "thumb": "https://i2.ytimg.com/vi/uyVY1iiiO0s/hqdefault.jpg",
+      "start": "2026-12-11T16:35:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live"
+    },
     {
       "name": "Cabana Crypto",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",

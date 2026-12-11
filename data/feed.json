@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:04:06.250Z",
+  "updated": "2026-12-11T07:20:25.295Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "PulseRayVision",
-      "title": "Results: Thursday night football, Vikings Vs Patriots. $HEX $PLSX $DRKR $CURB",
-      "href": "https://www.youtube.com/watch?v=W0avcxTg-PQ",
-      "thumb": "https://i4.ytimg.com/vi/W0avcxTg-PQ/hqdefault.jpg",
-      "viewers": "4",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Cabana Crypto",
@@ -78,10 +68,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "☠️ Is More Pain Coming 2027?",
-      "href": "https://www.youtube.com/watch?v=u3CM8-SkTOM",
-      "thumb": "https://i2.ytimg.com/vi/u3CM8-SkTOM/hqdefault.jpg",
-      "published": "2026-12-11T05:00:32+00:00",
+      "title": "Why a $25 minimum wage is bullish for altcoins",
+      "href": "https://www.youtube.com/watch?v=FxeyUDqew3k",
+      "thumb": "https://i3.ytimg.com/vi/FxeyUDqew3k/hqdefault.jpg",
+      "published": "2026-12-11T07:00:17+00:00",
       "platform": "youtube"
     },
     {
@@ -143,6 +133,14 @@
   ],
   "offline": [
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i4.ytimg.com/vi/W0avcxTg-PQ/hqdefault.jpg",
+      "latest": "2026-12-11T07:01:09+00:00",
+      "title": "Results: Thursday night football, Vikings Vs Patriots. $HEX $PLSX $DRKR $CURB",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
@@ -156,6 +154,14 @@
       "thumb": "https://i3.ytimg.com/vi/vDKhiCq4FCU/hqdefault.jpg",
       "latest": "2026-12-11T02:35:36+00:00",
       "title": "Crypto Markets & News! Inline CPI Print! Ethereum’s PQAI Cryptographic War Mode!",
+      "platform": "youtube"
+    },
+    {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
+      "latest": "2026-12-11T01:42:42+00:00",
+      "title": "Pulsechain holders, What is happening to Richard Heart?",
       "platform": "youtube"
     },
     {
@@ -204,14 +210,6 @@
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
       "latest": "2026-12-10T17:57:21+00:00",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
-      "platform": "youtube"
-    },
-    {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
-      "latest": "2026-12-10T16:11:43+00:00",
-      "title": "Pulsechain holders, What is happening to Richard Heart?",
       "platform": "youtube"
     },
     {

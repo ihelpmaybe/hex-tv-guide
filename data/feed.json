@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:48:46.802Z",
+  "updated": "2026-12-11T10:59:34.913Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Crypto Seven",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "href": "https://www.youtube.com/watch?v=ez8z-KVd47g",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "viewers": "12",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "Cabana Crypto",
@@ -132,14 +142,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "latest": "2026-12-11T10:40:00Z",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
-      "platform": "youtube"
-    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",

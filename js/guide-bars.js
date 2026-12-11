@@ -3,15 +3,22 @@
     typeof window !== "undefined" && window.IHMB_GUIDE_BARS && typeof window.IHMB_GUIDE_BARS === "object"
       ? window.IHMB_GUIDE_BARS
       : {};
-  const FEED_URL =
-    hostCfg.feedUrl || "https://ihelpmaybe.github.io/hex-tv-guide/data/feed.js";
-  const PAPERBOY_URL = hostCfg.paperboyUrl || "./paperboy.json";
-  const CONFIG_URL = hostCfg.configUrl || "./config.json";
+  const SHARED_FEED = "https://ihelpmaybe.github.io/hex-tv-guide/data/feed.js";
+  const SHARED_CONFIG = "https://ihelpmaybe.github.io/hex-tv-guide/data/bars-config.json";
+  const SHARED_PAPERBOY = "https://ihelpmaybe.github.io/hex-tv-guide/data/paperboy.json";
+  const FEED_URL = hostCfg.feedUrl || SHARED_FEED;
+  const PAPERBOY_URL = hostCfg.paperboyUrl || SHARED_PAPERBOY;
+  const CONFIG_URL = hostCfg.configUrl || SHARED_CONFIG;
   /** When true, host app paints live bar via setFeed — this kit only owns prices + news (+ optional own feed). */
   const FEED_FROM_HOST = hostCfg.feedFromHost === true;
-  const PRICE_MS = 5 * 60 * 1000;
-  const FEED_MS = 60 * 1000;
-  const NEWS_MS = 2 * 60 * 1000;
+  /** Host may force-hide prices (e.g. chart masthead). Shared config still owns symbols/speeds. */
+  const HOST_ALLOW_PRICES = hostCfg.showPrices !== false;
+  const SHOW_NEWS = hostCfg.showNews !== false;
+  /** Live + prices re-check often; shared config is the global control plane. */
+  const PRICE_MS = 60 * 1000;
+  const FEED_MS = 30 * 1000;
+  const NEWS_MS = 60 * 1000;
+  const CONFIG_MS = 60 * 1000;
   const UPCOMING_WINDOW_MS = 12 * 60 * 60 * 1000;
 
   function $(id) {
@@ -38,15 +45,32 @@
   function chromeRoot() {
     return $("lt-guide-bars") || document.querySelector("header.board-chrome");
   }
-  const QUOTES = [
-    { label: "$PLS", tone: "pls", pair: "0xE56043671df55dE5CDf8459710433C10324DE0aE" },
-    { label: "$HEX", tone: "hex", pair: "0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65" },
-    { label: "$PLSX", tone: "plsx", pair: "0x1b45b9148791d3a104184Cd5DFE5CE57193a3ee9" },
-    { label: "$PRVX", tone: "prvx", pair: "0x7f681a5aD615238357bA148C281E2EAEfd2dE55A" },
+  const SYMBOL_META = [
+    { key: "HEX", label: "$HEX", tone: "hex", token: "0x2b591e99afE9f32eAA6214f7B7629768c40Eeb39" },
+    { key: "eHEX", label: "$eHEX", tone: "ehex", token: "0x57fde0a71132198BBeC939B98976993d8D89D225" },
+    { key: "PLS", label: "$PLS", tone: "pls", token: "0xA1077a294dDE1B09bB078844df40758a5D0f9a27" },
+    { key: "PLSX", label: "$PLSX", tone: "plsx", token: "0x95B303987A60C71504D99Aa1b13B4DA07b0790ab" },
+    { key: "INC", label: "$INC", tone: "inc", token: "0x2fa878Ab3F87CC1C9737Fc071108F904C0B0C95d" },
+    { key: "PRVX", label: "$PRVX", tone: "prvx", token: "0xf6f8Db0aBa00007681f8fAF16a0Fda1C9b030b11" },
+    { key: "pDAI", label: "$pDAI", tone: "pdai", token: "0x75C84Ca7eC3f14e4f53AcaBf6Edd628cD1b22Bc1" },
+    { key: "pCOCK", label: "$pCOCK", tone: "pcock", token: "0xc10a4Ed9B4042222d69Ff0b374edDd47eD90Fc1F" },
   ];
+  const TOKEN_TO_KEY = Object.fromEntries(
+    SYMBOL_META.map((s) => [s.token.toLowerCase(), s.key])
+  );
+  const DEX_URL =
+    "https://api.dexscreener.com/latest/dex/tokens/" +
+    SYMBOL_META.map((s) => s.token).join(",");
 
   /** @type {{ live: number, prices: number, news: number }} */
   let barSpeeds = { live: 36, prices: 44, news: 18 };
+  /** @type {Record<string, boolean>} */
+  let symbolFlags = Object.fromEntries(SYMBOL_META.map((s) => [s.key, true]));
+  let pricesEnabled = true;
+  let paperboyEnabledFlag = true;
+  let hexTvEnabled = true;
+  /** @type {any} */
+  let lastFeed = null;
 
   function clampSpeed(n, fallback) {
     const x = Number(n);
@@ -129,23 +153,49 @@
   function paperboyEnabled() {
     const box = document.getElementById("paperboy-on");
     if (box) return !!box.checked;
-    return true;
+    return paperboyEnabledFlag;
+  }
+
+  function pricesAllowed() {
+    const box = document.getElementById("prices-on");
+    if (box) return HOST_ALLOW_PRICES && !!box.checked;
+    return HOST_ALLOW_PRICES && pricesEnabled;
+  }
+
+  function hexTvAllowed() {
+    const box = document.getElementById("hextv-on");
+    if (box) return !!box.checked;
+    return hexTvEnabled;
   }
 
   function paintLiveSoon(feed) {
     const bar = liveBar();
     const track = liveTrack();
     if (!bar || !track) return;
+    if (feed) lastFeed = feed;
+
+    if (!hexTvAllowed()) {
+      bar.hidden = true;
+      track.replaceChildren();
+      delete track.dataset.sig;
+      return;
+    }
+
+    const src = feed || lastFeed;
+    if (!src) {
+      bar.hidden = true;
+      return;
+    }
 
     const now = Date.now();
-    const liveItems = (feed.live || [])
+    const liveItems = (src.live || [])
       .filter((row) => safeHttpsUrl(row.href))
       .map((row) => ({
         mark: "LIVE",
         row: { ...row, href: safeHttpsUrl(row.href) },
       }));
 
-    const soonItems = (feed.upcoming || [])
+    const soonItems = (src.upcoming || [])
       .map((row) => ({ ...row, _start: Date.parse(row.start || "") }))
       .filter(
         (row) =>
@@ -160,7 +210,7 @@
         row: { ...row, href: safeHttpsUrl(row.href) },
       }));
 
-    const offlineItems = (feed.offline || [])
+    const offlineItems = (src.offline || [])
       .filter((row) => row.platform !== "twitch" && safeHttpsUrl(row.href))
       .map((row) => ({
         mark: "",
@@ -359,66 +409,101 @@
     }
   }
 
-  async function loadConfigMeta() {
-    if (hostCfg.barSpeeds) barSpeeds = normalizeBarSpeeds(hostCfg.barSpeeds);
-    if (typeof hostCfg.paperboy === "boolean") {
-      const box = document.getElementById("paperboy-on");
-      return { paperboy: box ? !!box.checked : hostCfg.paperboy };
+  function applyConfigData(data) {
+    if (data && data.barSpeeds) barSpeeds = normalizeBarSpeeds(data.barSpeeds);
+    else if (hostCfg.barSpeeds) barSpeeds = normalizeBarSpeeds(hostCfg.barSpeeds);
+
+    if (data && data.symbols && typeof data.symbols === "object") {
+      for (const s of SYMBOL_META) {
+        if (typeof data.symbols[s.key] === "boolean") symbolFlags[s.key] = data.symbols[s.key];
+      }
     }
+
+    if (data && typeof data.prices === "boolean") pricesEnabled = data.prices;
+    if (data && typeof data.hexTv === "boolean") hexTvEnabled = data.hexTv;
+    if (data && typeof data.paperboy === "boolean") paperboyEnabledFlag = data.paperboy;
+    else if (typeof hostCfg.paperboy === "boolean") paperboyEnabledFlag = hostCfg.paperboy;
+
+    applyAllCrawlSpeeds();
+    const priceWrap = priceTrack() && priceTrack().closest(".price-ticker");
+    if (priceWrap) priceWrap.hidden = !pricesAllowed();
+  }
+
+  async function loadConfigMeta() {
     try {
       const data = await fetch(CONFIG_URL, { cache: "no-store" }).then((r) => {
         if (!r.ok) throw new Error(String(r.status));
         return r.json();
       });
-      barSpeeds = normalizeBarSpeeds(data.barSpeeds);
-      const box = document.getElementById("paperboy-on");
-      return {
-        paperboy: box ? !!box.checked : !!data.paperboy,
-      };
+      applyConfigData(data);
     } catch {
-      const box = document.getElementById("paperboy-on");
-      return { paperboy: box ? !!box.checked : true };
+      applyConfigData(null);
     }
-  }
-
-  async function loadConfigPaperboy() {
-    const meta = await loadConfigMeta();
-    return meta.paperboy;
+    return { paperboy: paperboyEnabled() };
   }
 
   async function loadPrices() {
+    const track = priceTrack();
+    const priceWrap = track && track.closest(".price-ticker");
+    if (!pricesAllowed()) {
+      if (priceWrap) priceWrap.hidden = true;
+      if (track) {
+        track.replaceChildren();
+        delete track.dataset.sig;
+      }
+      return;
+    }
+    if (priceWrap) priceWrap.hidden = false;
+    const enabledKeys = SYMBOL_META.map((s) => s.key).filter((k) => symbolFlags[k] !== false);
+    if (!enabledKeys.length) {
+      paintPrices([]);
+      return;
+    }
     try {
-      const rows = (
-        await Promise.all(
-          QUOTES.map(async (quote) => {
-            const res = await fetch(
-              "https://api.dexscreener.com/latest/dex/pairs/pulsechain/" + quote.pair
-            );
-            if (!res.ok) return null;
-            const json = await res.json();
-            const pair = json?.pair ?? json?.pairs?.[0];
-            if (!pair?.priceUsd) return null;
-            const fallback = "https://dexscreener.com/pulsechain/" + quote.pair;
-            const url = safeHttpsUrl(pair.url) || fallback;
-            const change = Number(pair.priceChange?.h24);
-            const dir = Number.isFinite(change)
-              ? change > 0
-                ? "up"
-                : change < 0
-                  ? "down"
-                  : "flat"
-              : "flat";
-            return {
-              label: quote.label,
-              tone: quote.tone,
-              usd: pair.priceUsd,
-              url,
-              dir,
-              change,
-            };
-          })
-        )
-      ).filter(Boolean);
+      const data = await fetch(DEX_URL, { cache: "no-store" }).then((r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.json();
+      });
+      const best = new Map();
+      for (const p of data.pairs || []) {
+        const addr = String(p?.baseToken?.address || "").toLowerCase();
+        const key = TOKEN_TO_KEY[addr];
+        if (!key || !enabledKeys.includes(key)) continue;
+        const liq = Number(p.liquidity?.usd || 0);
+        const prev = best.get(key);
+        if (!prev || liq > prev.liq) {
+          const change = Number(p.priceChange?.h24);
+          const dir = Number.isFinite(change)
+            ? change > 0
+              ? "up"
+              : change < 0
+                ? "down"
+                : "flat"
+            : "flat";
+          best.set(key, {
+            liq,
+            usd: p.priceUsd,
+            url: safeHttpsUrl(p.url) || "https://dexscreener.com/pulsechain/" + (p.pairAddress || ""),
+            dir,
+            change,
+          });
+        }
+      }
+      const rows = enabledKeys
+        .map((key) => {
+          const meta = SYMBOL_META.find((s) => s.key === key);
+          const hit = best.get(key);
+          if (!meta || !hit || !hit.usd) return null;
+          return {
+            label: meta.label,
+            tone: meta.tone,
+            usd: hit.usd,
+            url: hit.url,
+            dir: hit.dir,
+            change: hit.change,
+          };
+        })
+        .filter(Boolean);
       paintPrices(rows);
     } catch {
       paintPrices([]);
@@ -426,9 +511,14 @@
   }
 
   async function refreshNews() {
-    const enabled = await loadConfigPaperboy();
+    if (!SHOW_NEWS) {
+      const bar = newsBar();
+      if (bar) bar.hidden = true;
+      return;
+    }
+    await loadConfigMeta();
     const data = await loadPaperboyFile();
-    paintNews(data.items, { enabled, home: data.home });
+    paintNews(data.items, { enabled: paperboyEnabled(), home: data.home });
   }
 
   async function refresh(manual) {
@@ -468,6 +558,18 @@
     refreshNews().catch(() => {});
   }
 
+  function softConfig() {
+    if (!tabVisible()) return;
+    loadConfigMeta()
+      .then(() => {
+        if (FEED_FROM_HOST) paintLiveSoon(lastFeed);
+        else softRefresh();
+        softPrices();
+        softNews();
+      })
+      .catch(() => {});
+  }
+
   const chrome = chromeRoot();
   if (!chrome) return;
 
@@ -483,6 +585,18 @@
   if (paperboyBox) {
     paperboyBox.addEventListener("change", () => {
       refreshNews().catch(() => {});
+    });
+  }
+  const pricesBox = document.getElementById("prices-on");
+  if (pricesBox) {
+    pricesBox.addEventListener("change", () => {
+      loadPrices().catch(() => {});
+    });
+  }
+  const hexTvBox = document.getElementById("hextv-on");
+  if (hexTvBox) {
+    hexTvBox.addEventListener("change", () => {
+      softRefresh();
     });
   }
 
@@ -515,11 +629,10 @@
     });
   if (!FEED_FROM_HOST) setInterval(softRefresh, FEED_MS);
   setInterval(softPrices, PRICE_MS);
-  setInterval(softNews, NEWS_MS);
+  if (SHOW_NEWS) setInterval(softNews, NEWS_MS);
+  setInterval(softConfig, CONFIG_MS);
   document.addEventListener("visibilitychange", () => {
     if (!tabVisible()) return;
-    softRefresh();
-    softPrices();
-    softNews();
+    softConfig();
   });
 })();

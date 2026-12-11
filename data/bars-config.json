@@ -1,0 +1,22 @@
+{
+  "hexTv": true,
+  "prices": true,
+  "paperboy": true,
+  "speed": 40,
+  "barSpeeds": {
+    "live": 36,
+    "prices": 44,
+    "news": 18
+  },
+  "style": "classic",
+  "symbols": {
+    "HEX": true,
+    "eHEX": true,
+    "PLS": true,
+    "PLSX": true,
+    "INC": true,
+    "PRVX": true,
+    "pDAI": true,
+    "pCOCK": true
+  }
+}

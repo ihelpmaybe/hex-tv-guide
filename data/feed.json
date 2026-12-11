@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:59:34.913Z",
+  "updated": "2026-12-11T11:10:32.940Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
       "href": "https://www.youtube.com/watch?v=ez8z-KVd47g",
       "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "viewers": "12",
+      "viewers": "23",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
     }
@@ -77,19 +77,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "Why Everyone Is At Breaking Point",
+      "href": "https://www.youtube.com/watch?v=YtfpCSuYCB0",
+      "thumb": "https://i2.ytimg.com/vi/YtfpCSuYCB0/hqdefault.jpg",
+      "published": "2026-12-11T11:00:18+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "KG",
       "title": "DDD is GOD TIER in Master Duel (High level gameplay with commentary)",
       "href": "https://www.youtube.com/watch?v=ug9jdERp0Jg",
       "thumb": "https://i2.ytimg.com/vi/ug9jdERp0Jg/hqdefault.jpg",
       "published": "2026-12-11T08:01:09+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "Crypto Just Got Even Crazier",
-      "href": "https://www.youtube.com/watch?v=_Q4NPGEngHI",
-      "thumb": "https://i4.ytimg.com/vi/_Q4NPGEngHI/hqdefault.jpg",
-      "published": "2026-12-11T08:00:22+00:00",
       "platform": "youtube"
     },
     {
@@ -143,6 +143,14 @@
   ],
   "offline": [
     {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
+      "latest": "2026-12-11T11:02:34+00:00",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/W0avcxTg-PQ/hqdefault.jpg",
@@ -189,14 +197,6 @@
       "latest": "2026-12-10T22:43:30.778829Z",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "platform": "twitch"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
-      "latest": "2026-12-10T22:43:24Z",
-      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
-      "platform": "youtube"
     },
     {
       "name": "YourFriendSommi",

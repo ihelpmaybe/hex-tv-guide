@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:38:11.920Z",
+  "updated": "2026-12-11T10:48:46.802Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,15 +55,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Crypto Seven",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
-      "href": "https://www.youtube.com/watch?v=ez8z-KVd47g",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "start": "2026-12-11T10:40:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
     {
       "name": "Cabana Crypto",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
@@ -141,6 +132,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "latest": "2026-12-11T10:40:00Z",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -243,14 +242,6 @@
       "thumb": "https://i2.ytimg.com/vi/EOftjLpDWtk/hqdefault.jpg",
       "latest": "2026-12-10T08:53:49+00:00",
       "title": "Crypto market which way? | FOMC | Satoshi found!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/5IWr9NBfltc/hqdefault.jpg",
-      "latest": "2026-12-10T04:30:36+00:00",
-      "title": "BITCOIN PUMPS OVER 50K!!!!!!!!!! - HEX PRICE - PULECHAIN PRICE - PLSX PRICE - PLSB PRICE",
       "platform": "youtube"
     },
     {

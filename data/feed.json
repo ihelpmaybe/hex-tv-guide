@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:31:46.208Z",
+  "updated": "2026-12-11T11:42:19.550Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "Crypto Seven",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
-      "href": "https://www.youtube.com/watch?v=ez8z-KVd47g",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "viewers": "29",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Cabana Crypto",
@@ -143,19 +133,27 @@
   ],
   "offline": [
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i2.ytimg.com/vi/excAvGUfhuU/hqdefault.jpg",
+      "latest": "2026-12-11T11:35:32+00:00",
+      "title": "Thursday night football, Vikings Vs Patriots. $HEX $PLSX $DRKR $CURB",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "latest": "2026-12-11T11:35:06Z",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "WhatTheHEX",
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
       "latest": "2026-12-11T11:02:34+00:00",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i4.ytimg.com/vi/W0avcxTg-PQ/hqdefault.jpg",
-      "latest": "2026-12-11T07:01:09Z",
-      "title": "Results: Thursday night football, Vikings Vs Patriots. $HEX $PLSX $DRKR $CURB",
       "platform": "youtube"
     },
     {

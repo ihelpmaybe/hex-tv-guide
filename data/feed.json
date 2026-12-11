@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:26:23.482Z",
+  "updated": "2026-12-11T23:39:27.884Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,21 +59,20 @@
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
-      "viewers": 7,
+      "viewers": 6,
       "platform": "twitch"
-    }
-  ],
-  "upcoming": [
+    },
     {
-      "name": "LightWonder",
-      "title": "CANCELED.... REFUND TIME",
-      "href": "https://www.youtube.com/watch?v=uyVY1iiiO0s",
-      "thumb": "https://i2.ytimg.com/vi/uyVY1iiiO0s/hqdefault.jpg",
-      "start": "2026-12-11T23:35:00+00:00",
+      "name": "Coexistence Steven",
+      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
+      "href": "https://www.youtube.com/watch?v=qWDRQiYtvw8",
+      "thumb": "https://i.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
+      "viewers": "2",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live"
+      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live"
     }
   ],
+  "upcoming": [],
   "videos": [
     {
       "name": "YourFriendSommi",
@@ -148,14 +147,6 @@
       "latest": "2026-12-11T22:22:14.616511Z",
       "title": "[HEX-N-STEAK] :: [Country & Western music throwdown] :: [sad tissue box music] :: [happyhour-pregame] :: [ENG/GER/FR]",
       "platform": "twitch"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
-      "latest": "2026-12-11T22:15:09+00:00",
-      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
-      "platform": "youtube"
     },
     {
       "name": "PulseRayVision",

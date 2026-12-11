@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:31:59.663Z",
+  "updated": "2026-12-11T19:47:09.112Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,16 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "DJcRYPTOMATic",
+      "title": "[HEX-N-STEAK] :: [Country & Western music throwdown] :: [sad tissue box music] :: [happyhour-pregame] :: [ENG/GER/FR]",
+      "href": "https://twitch.tv/dj_cryptomatic",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "viewers": 5,
+      "platform": "twitch"
+    }
+  ],
   "upcoming": [
     {
       "name": "Cabana Crypto",
@@ -142,6 +151,14 @@
   ],
   "offline": [
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i4.ytimg.com/vi/W0avcxTg-PQ/hqdefault.jpg",
+      "latest": "2026-12-11T19:25:39+00:00",
+      "title": "Results: Thursday night football, Vikings Vs Patriots. $HEX $PLSX $DRKR $CURB",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/vDKhiCq4FCU/hqdefault.jpg",
@@ -163,14 +180,6 @@
       "thumb": "https://i4.ytimg.com/vi/CV4P4jAmYW8/hqdefault.jpg",
       "latest": "2026-12-11T12:16:17+00:00",
       "title": "Question Everything",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/excAvGUfhuU/hqdefault.jpg",
-      "latest": "2026-12-11T11:35:32+00:00",
-      "title": "Thursday night football, Vikings Vs Patriots. $HEX $PLSX $DRKR $CURB",
       "platform": "youtube"
     },
     {
@@ -252,14 +261,6 @@
       "latest": "2026-12-10T08:53:49+00:00",
       "title": "Crypto market which way? | FOMC | Satoshi found!",
       "platform": "youtube"
-    },
-    {
-      "name": "DJcRYPTOMATic",
-      "href": "https://twitch.tv/dj_cryptomatic",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "latest": "2026-12-08T20:01:10.931627Z",
-      "title": "[HEX-N-STEAK] :: [Country & Western music throwdown] :: [sad tissue box music] :: [happyhour-pregame] :: [ENG/GER/FR]",
-      "platform": "twitch"
     },
     {
       "name": "RHMax",

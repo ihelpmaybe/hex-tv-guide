@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:16:37.422Z",
+  "updated": "2026-12-11T22:21:20.277Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,11 +59,37 @@
       "title": "[HEX-N-STEAK] :: [Country & Western music throwdown] :: [sad tissue box music] :: [happyhour-pregame] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 115,
+      "viewers": 121,
+      "platform": "twitch"
+    },
+    {
+      "name": "Cabana Crypto",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "href": "https://www.youtube.com/watch?v=_fnuVJgg7JA",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "viewers": "13",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live"
+    },
+    {
+      "name": "Cabana Crypto",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "href": "https://twitch.tv/cabanacrypto",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
+      "viewers": 1,
       "platform": "twitch"
     }
   ],
   "upcoming": [
+    {
+      "name": "Coexistence Steven",
+      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
+      "href": "https://www.youtube.com/watch?v=qWDRQiYtvw8",
+      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
+      "start": "2026-12-11T23:15:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live"
+    },
     {
       "name": "LightWonder",
       "title": "CANCELED.... REFUND TIME",
@@ -214,14 +240,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-10T19:05:20+00:00",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
-    },
-    {
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
@@ -356,14 +374,6 @@
       "latest": "2026-10-12T09:34:43+00:00",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://twitch.tv/cabanacrypto",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
-      "latest": "2026-10-02T23:51:57.120029Z",
-      "title": "Happy Hour Season 7 Premiere with Dollar Cost Crypto!",
-      "platform": "twitch"
     },
     {
       "name": "DiscourseSyndicate",

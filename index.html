@@ -45,7 +45,8 @@
   </script>
 
   <link rel="icon" href="assets/favicon.ico">
-  <link rel="stylesheet" href="css/app.css?v=36">
+  <link rel="stylesheet" href="css/guide-bars.css?v=1">
+  <link rel="stylesheet" href="css/app.css?v=37">
 </head>
 <body data-ihmb-site="guide">
   <a class="skip" href="#live-section">Skip to guide</a>
@@ -54,29 +55,29 @@
     <p class="note">Nobody live right now.</p>
     <div class="grid" id="live"></div>
   </section>
-  <header class="board-chrome" aria-label="Guide status">
-  <div class="ticker" id="ticker" hidden>
-    <div class="ticker-track" id="ticker-track"></div>
-  </div>
-  <div class="price-ticker">
-    <div class="brand-block">
-      <img class="brand-mark" src="assets/hex-mark.png" width="32" height="32" alt="" />
-      <div class="brand-copy">
-        <h1>HEX TV Guide</h1>
+  <header class="board-chrome" id="lt-guide-bars" aria-label="HEX TV Guide feeds">
+    <div class="ticker" id="lt-live-bar" hidden>
+      <div class="ticker-track" id="lt-live-track"></div>
+    </div>
+    <div class="price-ticker">
+      <div class="brand-block">
+        <img class="brand-mark" src="assets/hex-mark.png" width="32" height="32" alt="" />
+        <div class="brand-copy">
+          <h1>HEX TV Guide</h1>
+        </div>
+      </div>
+      <div class="price-crawl" aria-label="PulseChain prices">
+        <div class="ticker-track" id="lt-price-track"></div>
       </div>
     </div>
-    <div class="price-crawl" aria-label="PulseChain prices">
-      <div class="ticker-track" id="price-track"></div>
-    </div>
-  </div>
-  <div class="status-ticker" id="status-ticker">
-    <div class="status-crawl" aria-label="Guide status">
-      <div class="ticker-track" id="status-track" aria-live="polite">
-        <span class="tick">Community livestreams. · Loading the guide…</span>
+    <div class="news-ticker" id="lt-news-ticker">
+      <div class="news-crawl" aria-label="News">
+        <div class="ticker-track" id="lt-news-track" aria-live="polite">
+          <span class="tick muted">NEWS · Loading headlines…</span>
+        </div>
       </div>
+      <button type="button" id="refresh-feed" class="meta-refresh"><span class="btn-label">Refresh</span></button>
     </div>
-    <button type="button" id="refresh-feed" class="meta-refresh"><span class="btn-label">Refresh</span></button>
-  </div>
   </header>
 
   <main id="main">
@@ -143,7 +144,16 @@
 
   <link rel="stylesheet" href="https://ihelpmaybe.github.io/footer.css?v=14">
   <script src="https://ihelpmaybe.github.io/footer.js?v=14" defer></script>
+  <script>
+    window.IHMB_GUIDE_BARS = {
+      feedFromHost: true,
+      paperboyUrl: "data/paperboy.json",
+      paperboy: true,
+      barSpeeds: { live: 36, prices: 44, news: 18 },
+    };
+  </script>
   <script src="data/feed.js?v=4"></script>
-  <script src="js/app.js?v=36"></script>
+  <script src="js/guide-bars.js?v=1" defer></script>
+  <script src="js/app.js?v=37" defer></script>
 </body>
 </html>

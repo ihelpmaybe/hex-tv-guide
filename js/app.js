@@ -1,6 +1,5 @@
 const FIRST_OFFLINE = 12;
 const FEED_MS = 60 * 1000;
-const PRICE_MS = 5 * 60 * 1000;
 /** Community subs — same set as hub socials Reddit group. */
 const REDDIT = [
   {
@@ -67,12 +66,6 @@ const GUIDE_COUNT_URL =
 let offlineOpen = false;
 let lastGoodFeed = null;
 let refreshBusy = false;
-const QUOTES = [
-  { label: "$PLS", tone: "pls", pair: "0xE56043671df55dE5CDf8459710433C10324DE0aE" },
-  { label: "$HEX", tone: "hex", pair: "0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65" },
-  { label: "$PLSX", tone: "plsx", pair: "0x1b45b9148791d3a104184Cd5DFE5CE57193a3ee9" },
-  { label: "$PRVX", tone: "prvx", pair: "0x7f681a5aD615238357bA148C281E2EAEfd2dE55A" },
-];
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -178,15 +171,6 @@ function count(n) {
   const x = Number(n);
   if (!Number.isFinite(x)) return "";
   return x.toLocaleString();
-}
-
-function quoteMoney(n) {
-  const x = Number(n);
-  if (!Number.isFinite(x)) return "";
-  if (x >= 1) return x.toLocaleString(undefined, { maximumFractionDigits: 2 });
-  if (x >= 0.01) return x.toFixed(4);
-  if (x >= 0.0001) return x.toFixed(6);
-  return x.toFixed(8);
 }
 
 function money(n) {
@@ -315,48 +299,15 @@ function setHeadingCount(sectionId, label, count) {
   h2.textContent = count > 0 ? label + " · " + count : label;
 }
 
-function paintTicker(board) {
-  const bar = document.getElementById("ticker");
-  const track = document.getElementById("ticker-track");
-  if (!bar || !track) return;
-  const liveItems = (board.live || [])
-    .filter((row) => safeHttpsUrl(row.href))
-    .map((row) => ({ mark: "LIVE", row: { ...row, href: safeHttpsUrl(row.href) } }));
-  const offlineItems = (board.offline || [])
-    .filter((row) => row.platform !== "twitch" && safeHttpsUrl(row.href))
-    .map((row) => ({ mark: "", row: { ...row, href: safeHttpsUrl(row.href) } }));
-  // Keep both crawls: LIVE first when someone is on air, then the offline channel crawl.
-  const items = liveItems.concat(offlineItems);
-  if (!items.length) {
-    bar.hidden = true;
-    track.replaceChildren();
-    delete track.dataset.sig;
-    return;
+function syncGuideBars(feed) {
+  const board = splitBoard(feed, Date.now());
+  if (window.IHMBGuideBars && typeof window.IHMBGuideBars.setFeed === "function") {
+    window.IHMBGuideBars.setFeed({
+      live: board.live,
+      upcoming: board.upcoming,
+      offline: board.offline,
+    });
   }
-  const sig = items
-    .map((item) => [item.mark, item.row.href, item.row.name, item.row.title || ""].join("\t"))
-    .join("\n");
-  // Rebuilding the track restarts CSS animation — skip when the crawl is unchanged.
-  if (track.dataset.sig === sig && !bar.hidden) return;
-  track.dataset.sig = sig;
-  bar.hidden = false;
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const shown = reduce ? items : items.concat(items);
-  track.replaceChildren(...shown.map((item, index) => {
-    const link = el("a", "tick");
-    link.href = item.row.href;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    if (item.mark) link.append(el("b", "", item.mark));
-    const text = item.row.title ? item.row.name + " — " + item.row.title : item.row.name;
-    link.append(document.createTextNode((item.mark ? " " : "") + text));
-    if (index >= items.length) {
-      link.setAttribute("aria-hidden", "true");
-      link.tabIndex = -1;
-    }
-    return link;
-  }));
-  track.style.animationDuration = Math.max(28, items.length * 6) + "s";
 }
 
 function splitBoard(feed, now) {
@@ -420,20 +371,7 @@ function render(feed) {
   const unchanged = lastGoodFeed && feedBoardSig(lastGoodFeed) === feedBoardSig(feed);
   if (unchanged) {
     refreshUpcomingTimers(upcoming);
-    paintTicker(board);
-    const when = new Date(feed.updated || Date.now()).toLocaleString();
-    const emptyBoard =
-      !live.length && !upcoming.length && !offline.length && !videos.length && !featured.length;
-    const status = emptyBoard
-      ? ["Updated " + when, "Channel list starts empty", "Suggest a channel in the footer"].join(" · ")
-      : [
-          "Updated " + when,
-          (feed.youtube || 0) + " YouTube",
-          feed.twitch ? feed.twitch + " Twitch" : "",
-          videos.length ? "videos · last " + (feed.videoDays || 14) + " days" : "no recent uploads",
-          feed.missed ? feed.missed + " feeds missed" : "",
-        ].filter(Boolean).join(" · ");
-    paintStatus(status);
+    syncGuideBars(feed);
     lastGoodFeed = feed;
     return;
   }
@@ -518,58 +456,7 @@ function render(feed) {
   paint();
 
   lastGoodFeed = feed;
-  const when = feed.updated ? new Date(feed.updated).toLocaleString() : "unknown";
-  const emptyBoard =
-    !live.length && !upcoming.length && !offline.length && !videos.length && !featured.length;
-  const status = emptyBoard
-    ? ["Updated " + when, "Channel list starts empty", "Suggest a channel in the footer"].join(" · ")
-    : [
-        "Updated " + when,
-        (feed.youtube || 0) + " YouTube",
-        feed.twitch ? feed.twitch + " Twitch" : "",
-        videos.length ? "videos · last " + (feed.videoDays || 14) + " days" : "no recent uploads",
-        feed.missed ? feed.missed + " feeds missed" : "",
-      ].filter(Boolean).join(" · ");
-  paintStatus(status);
-  paintTicker(board);
-}
-
-function paintStatus(text) {
-  const track = document.getElementById("status-track");
-  if (!track) return;
-  // Ignore the rotating "Updated …" clock so soft refresh does not restart the crawl.
-  const stable = String(text || "").replace(/^Updated [^·]+·\s*/, "");
-  if (track.dataset.sig === stable && track.childElementCount) {
-    track.querySelectorAll(".tick").forEach((node) => {
-      node.textContent = text;
-    });
-    return;
-  }
-  track.dataset.sig = stable;
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const copies = reduce ? 1 : 4;
-  const half = [];
-  for (let i = 0; i < copies; i++) {
-    const node = el("span", "tick", text);
-    if (i > 0) {
-      node.setAttribute("aria-hidden", "true");
-      node.tabIndex = -1;
-    }
-    half.push(node);
-  }
-  const rest = reduce
-    ? []
-    : half.map((node) => {
-        const copy = node.cloneNode(true);
-        copy.setAttribute("aria-hidden", "true");
-        copy.tabIndex = -1;
-        return copy;
-      });
-  track.replaceChildren(...half, ...rest);
-}
-
-function paintMeta(text) {
-  paintStatus(text);
+  syncGuideBars(feed);
 }
 
 function setRefreshBusy(busy) {
@@ -581,91 +468,21 @@ function setRefreshBusy(busy) {
   label.textContent = busy ? "Refreshing…" : "Refresh";
 }
 
-function quoteLink(row, hidden) {
-  const link = el("a", "tick");
-  link.href = row.url;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-  link.append(el("b", "sym " + row.tone, row.label));
-  link.append(document.createTextNode(" "));
-  const dir = row.dir === "up" || row.dir === "down" ? row.dir : "flat";
-  link.append(el("span", "px " + dir, "$" + quoteMoney(row.usd)));
-  if (hidden) {
-    link.setAttribute("aria-hidden", "true");
-    link.tabIndex = -1;
-  }
-  return link;
-}
-
-function paintPrices(rows) {
-  const track = document.getElementById("price-track");
-  if (!track) return;
-  if (!rows.length) {
-    track.replaceChildren(el("span", "tick muted", "Prices unavailable"));
-    delete track.dataset.sig;
-    return;
-  }
-  const sig = rows.map((row) => [row.label, row.usd, row.dir, row.url].join("\t")).join("\n");
-  if (track.dataset.sig === sig) return;
-  track.dataset.sig = sig;
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const half = [];
-  const copies = reduce ? 1 : 4;
-  for (let i = 0; i < copies; i++) {
-    for (const row of rows) half.push(quoteLink(row, i > 0));
-  }
-  const rest = reduce
-    ? []
-    : half.map((node) => {
-        const copy = node.cloneNode(true);
-        copy.setAttribute("aria-hidden", "true");
-        copy.tabIndex = -1;
-        return copy;
-      });
-  track.replaceChildren(...half, ...rest);
-}
-
-async function loadPrices() {
-  try {
-    const rows = (await Promise.all(QUOTES.map(async (quote) => {
-      const res = await fetch("https://api.dexscreener.com/latest/dex/pairs/pulsechain/" + quote.pair);
-      if (!res.ok) return null;
-      const json = await res.json();
-      const pair = json?.pair ?? json?.pairs?.[0];
-      if (!pair?.priceUsd) return null;
-      const fallback = "https://dexscreener.com/pulsechain/" + quote.pair;
-      const url = safeHttpsUrl(pair.url) || fallback;
-      const change = Number(pair.priceChange?.h24);
-      const dir = Number.isFinite(change) ? (change > 0 ? "up" : change < 0 ? "down" : "flat") : "flat";
-      return { label: quote.label, tone: quote.tone, usd: pair.priceUsd, url, dir, change };
-    }))).filter(Boolean);
-    paintPrices(rows);
-  } catch {
-    paintPrices([]);
-  }
-}
-
 async function loadFeed(manual) {
   if (manual) setRefreshBusy(true);
   try {
     const res = await fetch("data/feed.json?ts=" + Date.now(), { cache: "no-store" });
-    if (!res.ok) {
-      paintMeta(
-        lastGoodFeed
-          ? "Couldn't refresh — showing the last good list. Try Refresh."
-          : "Couldn't load the list. Try Refresh.",
-      );
-      return;
-    }
+    if (!res.ok) return;
     render(await res.json());
   } catch {
-    paintMeta(
-      lastGoodFeed
-        ? "Couldn't refresh — showing the last good list. Try Refresh."
-        : "Couldn't load the list. Try Refresh.",
-    );
+    /* keep last good board */
   } finally {
-    if (manual) setRefreshBusy(false);
+    if (manual) {
+      setRefreshBusy(false);
+      if (window.IHMBGuideBars && typeof window.IHMBGuideBars.refreshChrome === "function") {
+        window.IHMBGuideBars.refreshChrome().catch(() => {});
+      }
+    }
   }
 }
 
@@ -683,12 +500,10 @@ function countVisit() {
 }
 
 countVisit();
-loadPrices();
 try {
   if (window.HEX_TV) render(window.HEX_TV);
-  else paintMeta("Couldn't read the list. Try Refresh.");
 } catch {
-  paintMeta("Couldn't read the list. Try Refresh.");
+  /* board stays empty until feed.json loads */
 }
 const refreshBtn = document.getElementById("refresh-feed");
 if (refreshBtn) {
@@ -708,18 +523,11 @@ function softRefresh() {
   loadFeed().catch(() => {});
 }
 
-function softPrices() {
-  if (!tabVisible()) return;
-  loadPrices().catch(() => {});
-}
-
 // Pause polling while the tab is hidden; catch up when he comes back.
 setInterval(softRefresh, FEED_MS);
-setInterval(softPrices, PRICE_MS);
 document.addEventListener("visibilitychange", () => {
   if (!tabVisible()) return;
   softRefresh();
-  softPrices();
 });
 
 let titleResizeTimer = 0;

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:13:03.497Z",
+  "updated": "2026-12-11T23:26:23.482Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,20 +59,11 @@
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
-      "viewers": 6,
+      "viewers": 7,
       "platform": "twitch"
     }
   ],
   "upcoming": [
-    {
-      "name": "Coexistence Steven",
-      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
-      "href": "https://www.youtube.com/watch?v=qWDRQiYtvw8",
-      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
-      "start": "2026-12-11T23:15:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live"
-    },
     {
       "name": "LightWonder",
       "title": "CANCELED.... REFUND TIME",
@@ -86,10 +77,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "Every Bitcoin price model is completely broken",
-      "href": "https://www.youtube.com/watch?v=SMs6rtuFEgA",
-      "thumb": "https://i4.ytimg.com/vi/SMs6rtuFEgA/hqdefault.jpg",
-      "published": "2026-12-11T15:00:08+00:00",
+      "title": "🧃 You Couldn't Make This Up",
+      "href": "https://www.youtube.com/watch?v=MVdt2DRL5bw",
+      "thumb": "https://i2.ytimg.com/vi/MVdt2DRL5bw/hqdefault.jpg",
+      "published": "2026-12-11T23:00:49+00:00",
       "platform": "youtube"
     },
     {
@@ -159,10 +150,18 @@
       "platform": "twitch"
     },
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
+      "latest": "2026-12-11T22:15:09+00:00",
+      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
-      "latest": "2026-12-11T21:21:37+00:00",
+      "latest": "2026-12-11T20:25:21+00:00",
       "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
       "platform": "youtube"
     },
@@ -340,14 +339,6 @@
       "thumb": "https://i1.ytimg.com/vi/hngus7SUesM/hqdefault.jpg",
       "latest": "2026-11-19T04:01:59+00:00",
       "title": "The Last Hexasian Livestream before GTA VI",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i2.ytimg.com/vi/udZ3uwXmAP0/hqdefault.jpg",
-      "latest": "2026-11-08T13:36:09+00:00",
-      "title": "🔥 The PulseChain Campfire 🔥",
       "platform": "youtube"
     },
     {

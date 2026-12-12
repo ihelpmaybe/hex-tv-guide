@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:52:12.099Z",
+  "updated": "2026-12-12T01:54:40.365Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -113,14 +113,6 @@
       "platform": "youtube"
     },
     {
-      "name": "DasBaum",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
       "name": "Defi Downunder",
       "title": "",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
@@ -129,33 +121,9 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
       "name": "DJcRYPTOMATic",
       "title": "",
       "href": "https://www.youtube.com/channel/UCVcevh0Nv4G5jJ4J35k62hQ/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
@@ -247,6 +215,38 @@
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "",
+      "published": "2026-12-12T01:28:27.265Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "",
+      "published": "2026-12-12T01:28:27.265Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "Zeroknowledge Crypto",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCeL2MnDGWuz_6SNEDhDVBrA/live",
+      "thumb": "",
+      "published": "2026-12-12T01:28:27.265Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "title": "Crypto Markets & News! Inline CPI Print! Ethereum’s PQAI Cryptographic War Mode!",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/vDKhiCq4FCU/hqdefault.jpg",
+      "published": "2026-12-11T18:21:53+00:00",
+      "platform": "youtube"
     }
   ],
   "offline": [
@@ -307,14 +307,6 @@
       "platform": "youtube"
     },
     {
-      "name": "DasBaum",
-      "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "",
@@ -323,32 +315,8 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "DJcRYPTOMATic",
       "href": "https://www.youtube.com/channel/UCVcevh0Nv4G5jJ4J35k62hQ/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "",
       "latest": "2026-12-12T01:28:27.265Z",
       "title": "",
@@ -507,6 +475,14 @@
       "platform": "twitch"
     },
     {
+      "name": "DiscourseSyndicate",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "latest": "2026-12-10T18:12:45+00:00",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "platform": "youtube"
+    },
+    {
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
@@ -523,6 +499,14 @@
       "platform": "twitch"
     },
     {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/8F-Tq30RTXs/hqdefault.jpg",
+      "latest": "2026-12-10T13:17:18+00:00",
+      "title": "How To Amplify Your Voice on X",
+      "platform": "youtube"
+    },
+    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
@@ -536,6 +520,14 @@
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
       "title": "TIME TO DEPLOY DRY POWDER",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "latest": "2026-12-07T13:36:10+00:00",
+      "title": "DRT.458 - No plan",
       "platform": "youtube"
     },
     {
@@ -632,6 +624,14 @@
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T14:38:03+00:00",
       "title": "Market Updates, Geopolitical Games + Crypto",
+      "platform": "youtube"
+    },
+    {
+      "name": "DasBaum",
+      "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
+      "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
+      "latest": "2023-11-27T10:29:25+00:00",
+      "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
     {

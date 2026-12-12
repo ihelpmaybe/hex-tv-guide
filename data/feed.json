@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:37:51.518Z",
+  "updated": "2026-12-12T01:40:10.942Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -209,25 +209,9 @@
       "platform": "youtube"
     },
     {
-      "name": "Hex Asians",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
       "name": "HexGeta",
       "title": "",
       "href": "https://www.youtube.com/channel/UClMCwGCgqVLXXRV-ZYjepdQ/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hexologist",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
@@ -244,6 +228,22 @@
       "name": "HodlDog",
       "title": "",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
+      "thumb": "",
+      "published": "2026-12-12T01:28:27.265Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "KG",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
+      "thumb": "",
+      "published": "2026-12-12T01:28:27.265Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
@@ -403,24 +403,8 @@
       "platform": "youtube"
     },
     {
-      "name": "Hex Asians",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "HexGeta",
       "href": "https://www.youtube.com/channel/UClMCwGCgqVLXXRV-ZYjepdQ/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hexologist",
-      "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "",
       "latest": "2026-12-12T01:28:27.265Z",
       "title": "",
@@ -611,12 +595,28 @@
       "platform": "youtube"
     },
     {
+      "name": "Hex Asians",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i1.ytimg.com/vi/hngus7SUesM/hqdefault.jpg",
+      "latest": "2026-11-19T04:01:59+00:00",
+      "title": "The Last Hexasian Livestream before GTA VI",
+      "platform": "youtube"
+    },
+    {
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
       "latest": "2026-11-06T19:06:05.855325Z",
       "title": "Mati Allin Tells All",
       "platform": "twitch"
+    },
+    {
+      "name": "Hexologist",
+      "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
+      "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
+      "latest": "2026-10-18T02:59:16+00:00",
+      "title": "We're F*cked",
+      "platform": "youtube"
     },
     {
       "name": "DiscourseSyndicate",

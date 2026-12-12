@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:53:00.219Z",
+  "updated": "2026-12-12T11:23:27.917Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,52 +53,31 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "DJcRYPTOMATic",
-      "title": "[HEX-N-STEAK] :: [Country & Western music throwdown] :: [sad tissue box music] :: [happyhour-pregame] :: [ENG/GER/FR]",
-      "href": "https://twitch.tv/dj_cryptomatic",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 134,
-      "platform": "twitch"
-    },
-    {
-      "name": "PulseRayVision",
-      "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
-      "href": "https://www.youtube.com/watch?v=TuElGRnVq1Q",
-      "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
-      "viewers": "3",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
-    }
-  ],
-  "upcoming": [
-    {
-      "name": "Cabana Crypto",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "href": "https://www.youtube.com/watch?v=_fnuVJgg7JA",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "start": "2026-12-11T22:00:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live"
-    },
-    {
-      "name": "LightWonder",
-      "title": "CANCELED.... REFUND TIME",
-      "href": "https://www.youtube.com/watch?v=uyVY1iiiO0s",
-      "thumb": "https://i2.ytimg.com/vi/uyVY1iiiO0s/hqdefault.jpg",
-      "start": "2026-12-11T23:35:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live"
-    }
-  ],
+  "live": [],
+  "upcoming": [],
   "videos": [
     {
+      "name": "CryptoCoffee",
+      "title": "PulseChain Can’t Have a Bank Run, here's why",
+      "href": "https://www.youtube.com/watch?v=AdKAzGYto9Y",
+      "thumb": "https://i2.ytimg.com/vi/AdKAzGYto9Y/hqdefault.jpg",
+      "published": "2026-12-12T11:13:35+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
-      "title": "Every Bitcoin price model is completely broken",
-      "href": "https://www.youtube.com/watch?v=SMs6rtuFEgA",
-      "thumb": "https://i4.ytimg.com/vi/SMs6rtuFEgA/hqdefault.jpg",
-      "published": "2026-12-11T15:00:08+00:00",
+      "title": "What I'm Really Thinking For 2027",
+      "href": "https://www.youtube.com/watch?v=LBHsTE0LnvE",
+      "thumb": "https://i1.ytimg.com/vi/LBHsTE0LnvE/hqdefault.jpg",
+      "published": "2026-12-12T11:00:16+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "What's a decent PEPE bag to hold",
+      "href": "https://www.youtube.com/watch?v=477BweTEgQM",
+      "thumb": "https://i1.ytimg.com/vi/477BweTEgQM/hqdefault.jpg",
+      "published": "2026-12-12T02:30:33+00:00",
       "platform": "youtube"
     },
     {
@@ -110,27 +89,11 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "title": "it's cheap and it could cost you everything...",
-      "href": "https://www.youtube.com/watch?v=4t5yyoCywNQ",
-      "thumb": "https://i1.ytimg.com/vi/4t5yyoCywNQ/hqdefault.jpg",
-      "published": "2026-12-10T07:15:00+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "title": "Not all cops are bad. A lot of the job is.",
       "href": "https://www.youtube.com/watch?v=x_FTgxqCoeI",
       "thumb": "https://i1.ytimg.com/vi/x_FTgxqCoeI/hqdefault.jpg",
       "published": "2026-12-10T00:56:28+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Bitcoin's origin story",
-      "href": "https://www.youtube.com/watch?v=YkQI4IZJ25U",
-      "thumb": "https://i2.ytimg.com/vi/YkQI4IZJ25U/hqdefault.jpg",
-      "published": "2026-12-09T17:13:34+00:00",
       "platform": "youtube"
     },
     {
@@ -160,6 +123,54 @@
   ],
   "offline": [
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
+      "latest": "2026-12-12T09:24:14+00:00",
+      "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
+      "latest": "2026-12-12T00:39:41Z",
+      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://twitch.tv/cabanacrypto",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
+      "latest": "2026-12-12T00:10:04.202903Z",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "twitch"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58Z",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "latest": "2026-12-11T23:38:10+00:00",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "platform": "youtube"
+    },
+    {
+      "name": "DJcRYPTOMATic",
+      "href": "https://twitch.tv/dj_cryptomatic",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "latest": "2026-12-11T22:22:14.616511Z",
+      "title": "[HEX-N-STEAK] :: [Country & Western music throwdown] :: [sad tissue box music] :: [happyhour-pregame] :: [ENG/GER/FR]",
+      "platform": "twitch"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/vDKhiCq4FCU/hqdefault.jpg",
@@ -181,14 +192,6 @@
       "thumb": "https://i4.ytimg.com/vi/CV4P4jAmYW8/hqdefault.jpg",
       "latest": "2026-12-11T12:16:17+00:00",
       "title": "Question Everything",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "latest": "2026-12-11T11:35:06Z",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
       "platform": "youtube"
     },
     {
@@ -328,14 +331,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i2.ytimg.com/vi/udZ3uwXmAP0/hqdefault.jpg",
-      "latest": "2026-11-08T13:36:09+00:00",
-      "title": "🔥 The PulseChain Campfire 🔥",
-      "platform": "youtube"
-    },
-    {
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
@@ -358,22 +353,6 @@
       "latest": "2026-10-12T09:34:43+00:00",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i2.ytimg.com/vi/E0NbWoUPfhc/hqdefault.jpg",
-      "latest": "2026-10-02T23:57:27+00:00",
-      "title": "Happy Hour Season 7 Premiere with Dollar Cost Crypto!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://twitch.tv/cabanacrypto",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
-      "latest": "2026-10-02T23:51:57.120029Z",
-      "title": "Happy Hour Season 7 Premiere with Dollar Cost Crypto!",
-      "platform": "twitch"
     },
     {
       "name": "DiscourseSyndicate",

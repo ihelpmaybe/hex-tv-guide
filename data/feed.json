@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:26:19.413Z",
+  "updated": "2026-12-12T20:50:51.541Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "PulseRayVision",
+      "title": "Army Vs Navy $HEX $PLSX $DRKR $CURB",
+      "href": "https://www.youtube.com/watch?v=nLjCNuVf9ZU",
+      "thumb": "https://i3.ytimg.com/vi/nLjCNuVf9ZU/hqdefault.jpg",
+      "viewers": "24",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
+    }
+  ],
   "upcoming": [
     {
       "name": "Coexistence Steven",
@@ -63,6 +73,15 @@
       "start": "2026-12-12T21:00:00+00:00",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "href": "https://www.youtube.com/watch?v=JzCLi6RBynE",
+      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
+      "start": "2026-12-12T22:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
     }
   ],
   "videos": [
@@ -132,14 +151,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i3.ytimg.com/vi/nLjCNuVf9ZU/hqdefault.jpg",
-      "latest": "2026-12-12T18:58:17+00:00",
-      "title": "Army Vs Navy $HEX $PLSX $DRKR $CURB",
-      "platform": "youtube"
-    },
     {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",

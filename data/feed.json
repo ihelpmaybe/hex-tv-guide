@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:15:22.889Z",
+  "updated": "2026-12-12T06:26:28.650Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -169,14 +169,6 @@
       "platform": "youtube"
     },
     {
-      "name": "DJcRYPTOMATic",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCVcevh0Nv4G5jJ4J35k62hQ/live",
-      "thumb": "",
-      "published": "2026-12-12T06:01:31.278Z",
-      "platform": "youtube"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "title": "",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
@@ -244,6 +236,14 @@
       "name": "HodlDog",
       "title": "",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
+      "thumb": "",
+      "published": "2026-12-12T06:01:31.278Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "KG",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "",
       "published": "2026-12-12T06:01:31.278Z",
       "platform": "youtube"
@@ -357,14 +357,6 @@
     {
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "",
-      "latest": "2026-12-12T06:01:31.278Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "DJcRYPTOMATic",
-      "href": "https://www.youtube.com/channel/UCVcevh0Nv4G5jJ4J35k62hQ/live",
       "thumb": "",
       "latest": "2026-12-12T06:01:31.278Z",
       "title": "",
@@ -633,6 +625,14 @@
       "latest": "2026-03-23T00:54:04.014409Z",
       "title": "Using V3 Liquidity",
       "platform": "twitch"
+    },
+    {
+      "name": "DJcRYPTOMATic",
+      "href": "https://www.youtube.com/channel/UCVcevh0Nv4G5jJ4J35k62hQ/live",
+      "thumb": "https://i2.ytimg.com/vi/M3W13QYDVTo/hqdefault.jpg",
+      "latest": "2024-12-03T01:07:48+00:00",
+      "title": "",
+      "platform": "youtube"
     },
     {
       "name": "Hexologist",

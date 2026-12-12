@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:28:27.269Z",
+  "updated": "2026-12-12T01:37:51.518Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -177,14 +177,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "title": "",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
@@ -244,6 +236,14 @@
       "name": "Hexy Bastard",
       "title": "",
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
+      "thumb": "",
+      "published": "2026-12-12T01:28:27.265Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "HodlDog",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
@@ -365,14 +365,6 @@
     {
       "name": "DJcRYPTOMATic",
       "href": "https://www.youtube.com/channel/UCVcevh0Nv4G5jJ4J35k62hQ/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "",
       "latest": "2026-12-12T01:28:27.265Z",
       "title": "",
@@ -563,14 +555,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Whitney Magic",
-      "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "",
@@ -619,6 +603,14 @@
       "platform": "twitch"
     },
     {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "latest": "2026-12-08T05:51:36+00:00",
+      "title": "TIME TO DEPLOY DRY POWDER",
+      "platform": "youtube"
+    },
+    {
       "name": "Mati Allin",
       "href": "https://twitch.tv/matiallin",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0df54d2-b7af-4d0f-94c0-57782da2c3b3-profile_image-150x150.png",
@@ -641,6 +633,14 @@
       "latest": "2026-03-23T00:54:04.014409Z",
       "title": "Using V3 Liquidity",
       "platform": "twitch"
+    },
+    {
+      "name": "Whitney Magic",
+      "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
+      "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
+      "latest": "2025-04-04T14:38:03+00:00",
+      "title": "Market Updates, Geopolitical Games + Crypto",
+      "platform": "youtube"
     },
     {
       "name": "Hexologist",

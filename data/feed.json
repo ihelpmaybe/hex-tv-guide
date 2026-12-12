@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:54:09.875Z",
+  "updated": "2026-12-12T04:56:27.797Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -70,6 +70,14 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
       "published": "2026-12-11T22:15:09+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
+      "published": "2026-12-11T21:21:37+00:00",
       "platform": "youtube"
     },
     {
@@ -206,14 +214,6 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
       "published": "2026-12-06T12:40:46+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hans Crypto",
-      "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
-      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
-      "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "published": "2026-12-05T19:29:22+00:00",
       "platform": "youtube"
     }
   ],

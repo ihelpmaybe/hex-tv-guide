@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:39:30.153Z",
+  "updated": "2026-12-12T23:51:03.590Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,26 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "PulseRayVision",
+      "title": "Army Vs Navy $HEX $PLSX $DRKR $CURB",
+      "href": "https://www.youtube.com/watch?v=nLjCNuVf9ZU",
+      "thumb": "https://i.ytimg.com/vi/nLjCNuVf9ZU/hqdefault.jpg",
+      "viewers": "86",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "href": "https://www.youtube.com/watch?v=JzCLi6RBynE",
+      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
+      "viewers": "76",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
+    }
+  ],
   "upcoming": [],
   "videos": [
     {
@@ -123,27 +142,11 @@
   ],
   "offline": [
     {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T20:29:54+00:00",
-      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
-    {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
       "latest": "2026-12-12T20:05:12+00:00",
       "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i3.ytimg.com/vi/nLjCNuVf9ZU/hqdefault.jpg",
-      "latest": "2026-12-12T18:58:17+00:00",
-      "title": "Army Vs Navy $HEX $PLSX $DRKR $CURB",
       "platform": "youtube"
     },
     {

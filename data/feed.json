@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:40:10.942Z",
+  "updated": "2026-12-12T01:42:42.019Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -65,14 +65,6 @@
       "platform": "youtube"
     },
     {
-      "name": "AwildSJ",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
       "name": "Cabana Crypto",
       "title": "",
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
@@ -108,14 +100,6 @@
       "name": "Crypto Cairo",
       "title": "",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Claz",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
@@ -241,9 +225,25 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
+      "name": "KvltDeDi",
       "title": "",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
+      "thumb": "",
+      "published": "2026-12-12T01:28:27.265Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "",
+      "published": "2026-12-12T01:28:27.265Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "Mati Allin",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
@@ -259,14 +259,6 @@
       "platform": "youtube"
     },
     {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "",
@@ -301,14 +293,6 @@
     {
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Claz",
-      "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "",
       "latest": "2026-12-12T01:28:27.265Z",
       "title": "",
@@ -429,14 +413,6 @@
     {
       "name": "KG",
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "",
       "latest": "2026-12-12T01:28:27.265Z",
       "title": "",
@@ -507,24 +483,8 @@
       "platform": "youtube"
     },
     {
-      "name": "Topgun Hexadian",
-      "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "Vibra Finance",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "WhalesOnly",
-      "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "",
       "latest": "2026-12-12T01:28:27.265Z",
       "title": "",
@@ -571,12 +531,28 @@
       "platform": "twitch"
     },
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/vDKhiCq4FCU/hqdefault.jpg",
+      "latest": "2026-12-11T18:21:53+00:00",
+      "title": "Crypto Markets & News! Inline CPI Print! Ethereum’s PQAI Cryptographic War Mode!",
+      "platform": "youtube"
+    },
+    {
       "name": "WhatTheHEX",
       "href": "https://twitch.tv/whatthehexofficial",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "latest": "2026-12-10T22:43:30.778829Z",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "platform": "twitch"
+    },
+    {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
+      "latest": "2026-12-10T17:57:21+00:00",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "platform": "youtube"
     },
     {
       "name": "CryptoCoffee",
@@ -627,12 +603,36 @@
       "platform": "twitch"
     },
     {
+      "name": "Crypto Claz",
+      "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
+      "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
+      "latest": "2026-08-15T11:02:55+00:00",
+      "title": "Is Crypto Really Dead?",
+      "platform": "youtube"
+    },
+    {
       "name": "Johnny Chaos",
       "href": "https://twitch.tv/chaosexperience",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/a3a51659-d9b9-4d79-b678-e303b75837f1-profile_image-150x150.png",
       "latest": "2026-03-23T00:54:04.014409Z",
       "title": "Using V3 Liquidity",
       "platform": "twitch"
+    },
+    {
+      "name": "WhalesOnly",
+      "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
+      "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
+      "latest": "2026-02-01T08:38:23+00:00",
+      "title": "An Introduction: The New Financial System That You Elected",
+      "platform": "youtube"
+    },
+    {
+      "name": "Topgun Hexadian",
+      "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
+      "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
+      "latest": "2025-08-01T11:17:36+00:00",
+      "title": "RH MA stream",
+      "platform": "youtube"
     },
     {
       "name": "Whitney Magic",

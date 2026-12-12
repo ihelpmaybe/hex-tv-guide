@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:01:31.283Z",
+  "updated": "2026-12-12T06:06:00.052Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -209,14 +209,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Hans Crypto",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
-      "thumb": "",
-      "published": "2026-12-12T06:01:31.278Z",
-      "platform": "youtube"
-    },
-    {
       "name": "Hex Asians",
       "title": "",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
@@ -244,6 +236,14 @@
       "name": "Hexy Bastard",
       "title": "",
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
+      "thumb": "",
+      "published": "2026-12-12T06:01:31.278Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "HodlDog",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "",
       "published": "2026-12-12T06:01:31.278Z",
       "platform": "youtube"
@@ -403,14 +403,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Hans Crypto",
-      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
-      "thumb": "",
-      "latest": "2026-12-12T06:01:31.278Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "",
@@ -485,14 +477,6 @@
     {
       "name": "Mati Allin",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
-      "thumb": "",
-      "latest": "2026-12-12T06:01:31.278Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "",
       "latest": "2026-12-12T06:01:31.278Z",
       "title": "",
@@ -603,6 +587,14 @@
       "platform": "twitch"
     },
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
+      "latest": "2026-12-11T21:21:37+00:00",
+      "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
+      "platform": "youtube"
+    },
+    {
       "name": "WhatTheHEX",
       "href": "https://twitch.tv/whatthehexofficial",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
@@ -617,6 +609,14 @@
       "latest": "2026-12-10T14:58:23.660519Z",
       "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
       "platform": "twitch"
+    },
+    {
+      "name": "Hans Crypto",
+      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
+      "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
+      "latest": "2026-12-05T19:29:22+00:00",
+      "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
+      "platform": "youtube"
     },
     {
       "name": "Mati Allin",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T13:08:16.619Z",
+  "updated": "2026-12-12T13:33:37.452Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -123,6 +123,14 @@
   ],
   "offline": [
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
+      "latest": "2026-12-12T13:13:33+00:00",
+      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
+      "platform": "youtube"
+    },
+    {
       "name": "Cabana Crypto",
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
@@ -136,14 +144,6 @@
       "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
       "latest": "2026-12-12T09:24:14+00:00",
       "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
-      "latest": "2026-12-12T00:39:41+00:00",
-      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
       "platform": "youtube"
     },
     {

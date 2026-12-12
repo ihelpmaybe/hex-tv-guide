@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T13:33:37.452Z",
+  "updated": "2026-12-12T14:16:47.614Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,19 +57,19 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "What We Learned From Retail Investors",
+      "href": "https://www.youtube.com/watch?v=kzgBcMiG8O0",
+      "thumb": "https://i4.ytimg.com/vi/kzgBcMiG8O0/hqdefault.jpg",
+      "published": "2026-12-12T14:00:00+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "PulseChain Can’t Have a Bank Run, here's why",
       "href": "https://www.youtube.com/watch?v=AdKAzGYto9Y",
       "thumb": "https://i2.ytimg.com/vi/AdKAzGYto9Y/hqdefault.jpg",
       "published": "2026-12-12T11:13:35+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "What I'm Really Thinking For 2027",
-      "href": "https://www.youtube.com/watch?v=LBHsTE0LnvE",
-      "thumb": "https://i1.ytimg.com/vi/LBHsTE0LnvE/hqdefault.jpg",
-      "published": "2026-12-12T11:00:16+00:00",
       "platform": "youtube"
     },
     {

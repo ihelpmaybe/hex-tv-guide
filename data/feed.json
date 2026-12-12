@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:16:47.614Z",
+  "updated": "2026-12-12T19:06:59.345Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "PulseRayVision",
+      "title": "Army Vs Navy $HEX $PLSX $DRKR $CURB",
+      "href": "https://www.youtube.com/watch?v=nLjCNuVf9ZU",
+      "thumb": "https://i3.ytimg.com/vi/nLjCNuVf9ZU/hqdefault.jpg",
+      "viewers": "0",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
+    }
+  ],
   "upcoming": [],
   "videos": [
     {
@@ -136,14 +146,6 @@
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
       "latest": "2026-12-12T12:33:18+00:00",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
-      "latest": "2026-12-12T09:24:14+00:00",
-      "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:56:27.797Z",
+  "updated": "2026-12-12T04:58:52.255Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -214,6 +214,14 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
       "published": "2026-12-06T12:40:46+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Hans Crypto",
+      "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
+      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
+      "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
+      "published": "2026-12-05T19:29:22+00:00",
       "platform": "youtube"
     }
   ],

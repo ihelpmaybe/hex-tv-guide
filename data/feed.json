@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:24:28.147Z",
+  "updated": "2026-12-12T12:50:24.714Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -123,6 +123,14 @@
   ],
   "offline": [
     {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
@@ -216,14 +224,6 @@
       "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
       "latest": "2026-12-10T20:55:08+00:00",
       "title": "🧃 The Most Hated Assets In The World",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-10T19:05:20+00:00",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {

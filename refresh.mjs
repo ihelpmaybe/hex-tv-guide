@@ -18,6 +18,8 @@ const LIVE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const UPCOMING_MS = 14 * 24 * 60 * 60 * 1000;
 const ON_AIR_MS = 12 * 60 * 60 * 1000;
 const RECALL_MS = 30 * 60 * 1000;
+/** Keep a prior LIVE card across silent scrape misses (no error). Longer than a typical host gap. */
+const STICKY_LIVE_MS = 90 * 60 * 1000;
 const POOL = 3;
 
 const TABS = [
@@ -310,18 +312,37 @@ function offlineCard(row, now) {
   return { missed: false, card: null };
 }
 
+function watchVideoId(href) {
+  if (!href || typeof href !== "string") return "";
+  try {
+    const url = new URL(href.trim());
+    if (url.hostname === "youtu.be") return url.pathname.replace(/^\//, "").slice(0, 11);
+    return url.searchParams.get("v") || "";
+  } catch {
+    return "";
+  }
+}
+
+function sameLiveChannel(row, item) {
+  if (!row || !item) return false;
+  const platform = row.platform || (row.login ? "twitch" : "youtube");
+  if (item.platform && item.platform !== platform) return false;
+  if (platform === "twitch") {
+    if (row.login && item.href === "https://twitch.tv/" + row.login) return true;
+    return item.name === row.name;
+  }
+  if (item.channel && row.href) return item.channel === row.href;
+  if (row.href && item.href && item.channel === row.href) return true;
+  return item.name === row.name;
+}
+
 function recall(row, previous, now) {
   if (!row?.error || !previous) return row;
   const age = now - new Date(previous.updated).getTime();
   if (!Number.isFinite(age) || age < 0 || age > RECALL_MS) return row;
   const platform = row.platform || (row.login ? "twitch" : "youtube");
-  const named = (item) => {
-    if (!item || item.platform !== platform) return false;
-    if (item.channel && row.href) return item.channel === row.href;
-    return item.name === row.name;
-  };
-  const live = (previous.live || []).find(named) || null;
-  const upcoming = platform === "youtube" ? (previous.upcoming || []).find(named) || null : null;
+  const live = (previous.live || []).find((item) => sameLiveChannel(row, item)) || null;
+  const upcoming = platform === "youtube" ? (previous.upcoming || []).find((item) => sameLiveChannel(row, item)) || null : null;
   const offline = (previous.offline || []).find((item) => {
     if (!item || item.platform !== platform) return false;
     if (row.login && item.href === "https://twitch.tv/" + row.login) return true;
@@ -356,6 +377,20 @@ function recall(row, previous, now) {
     live,
     upcoming,
   };
+}
+
+/**
+ * Silent scrape miss (success, but live=null) used to wipe the board.
+ * Hold the prior LIVE card until the sticky window ends or a recheck clears it.
+ */
+function stickLive(row, previous, now) {
+  if (!row || row.live || row.clearLive || !previous) return row;
+  if (row.error) return row;
+  const age = now - new Date(previous.updated).getTime();
+  if (!Number.isFinite(age) || age < 0 || age > STICKY_LIVE_MS) return row;
+  const prev = (previous.live || []).find((item) => sameLiveChannel(row, item));
+  if (!prev) return row;
+  return { ...row, live: { ...prev } };
 }
 
 function shownTime(video) {
@@ -783,6 +818,13 @@ async function main() {
     }),
   ]);
 
+  let previous = null;
+  try {
+    previous = JSON.parse(fs.readFileSync(path.join(outDir, "feed.json"), "utf8"));
+  } catch {
+    /* first build */
+  }
+
   // Pool pressure can miss a real /live. After the batch cools, re-check blanks.
   const blank = ytRows.filter((row) => row && row.id && !row.live && !row.error);
   if (blank.length) {
@@ -803,6 +845,49 @@ async function main() {
     if (fixed) console.log("rescued live after pool", fixed);
   }
 
+  // Channels that were LIVE last feed but came back blank — harder second look.
+  const priorLive = (previous?.live || []).filter((item) => item && item.platform !== "twitch");
+  if (priorLive.length) {
+    let restored = 0;
+    let cleared = 0;
+    for (const prev of priorLive) {
+      const idx = ytRows.findIndex((row) => row && sameLiveChannel(row, prev));
+      if (idx < 0) continue;
+      const ch = ytRows[idx];
+      if (!ch || ch.live || ch.error || !ch.id) continue;
+      const page = await channelLivePage(ch.id);
+      if (page?.state?.isLiveNow) {
+        const pulled = await pullYoutube(ch);
+        if (pulled?.live) {
+          ytRows[idx] = pulled;
+          restored += 1;
+          continue;
+        }
+      }
+      const vid = watchVideoId(prev.href);
+      const state = vid ? await youtubePlayer(vid) : null;
+      if (state?.isLiveNow) {
+        ytRows[idx] = {
+          ...ch,
+          live: {
+            ...prev,
+            title: state.title || prev.title,
+            viewers: state.views || prev.viewers || "",
+            thumb: prev.thumb || "https://i.ytimg.com/vi/" + vid + "/hqdefault.jpg",
+          },
+        };
+        restored += 1;
+        continue;
+      }
+      const endMs = Date.parse(state?.end || "");
+      if (state && state.isLiveNow === false && Number.isFinite(endMs) && endMs <= Date.now()) {
+        ytRows[idx] = { ...ch, clearLive: true };
+        cleared += 1;
+      }
+    }
+    if (restored || cleared) console.log("prior-live recheck restored=" + restored + " cleared=" + cleared);
+  }
+
   const live = [];
   const upcoming = [];
   const videos = [];
@@ -816,15 +901,9 @@ async function main() {
   let missed = 0;
   const now = Date.now();
   const cutoff = now - VIDEO_DAYS * 24 * 60 * 60 * 1000;
-  let previous = null;
-  try {
-    previous = JSON.parse(fs.readFileSync(path.join(outDir, "feed.json"), "utf8"));
-  } catch {
-    /* first build */
-  }
 
   for (const raw of ytRows) {
-    const row = recall(raw, previous, now);
+    const row = stickLive(recall(raw, previous, now), previous, now);
     const placed = offlineCard(row, now);
     if (placed.missed) missed += 1;
     if (row?.live) live.push(row.live);
@@ -845,7 +924,7 @@ async function main() {
   }
 
   for (const raw of twRows) {
-    const row = recall(raw, previous, now);
+    const row = stickLive(recall(raw, previous, now), previous, now);
     if (row.error) missed += 1;
     if (row.live) live.push(row.live);
     else {
@@ -971,6 +1050,8 @@ export {
   chooseBroadcasts,
   offlineCard,
   recall,
+  stickLive,
+  sameLiveChannel,
   readPlayer,
   readDataApiItem,
   dataApiVideos,

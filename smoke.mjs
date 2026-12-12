@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, readPlayer, readDataApiItem, sameBoard, playerUseful, airStamp } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, stickLive, readPlayer, readDataApiItem, sameBoard, playerUseful, airStamp } from "./refresh.mjs";
 import { simulationFailed } from "./sim.mjs";
 
 const require = createRequire(import.meta.url);
@@ -367,7 +367,7 @@ function grab(source, name, next) {
 }
 const ago = grab(app, "ago", "ahead");
 const aheadFn = grab(app, "ahead", "count");
-const quoteMoney = grab(app, "quoteMoney", "money");
+const quoteMoney = grab(app, "money", "card");
 const t0 = Date.parse("2026-11-30T21:00:00Z");
 check("a few seconds still reads as a minute", ago("2026-11-30T20:59:40Z", t0) === "1 min ago");
 check("one hour is singular", ago("2026-11-30T20:00:00Z", t0) === "1 hr ago");
@@ -410,6 +410,25 @@ const twitchKept = recall(
   t0
 );
 check("a twitch blip keeps the live card", twitchKept.live?.platform === "twitch" && twitchKept.error == null);
+const silentMiss = stickLive(
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: null, videos: [] },
+  previous,
+  t0
+);
+check("a silent miss keeps the prior live card", silentMiss.live?.href.endsWith("jgcQcV3DbFM"));
+check("sticky live is not filed offline", offlineCard(silentMiss, t0).card === null);
+const stickyCleared = stickLive(
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: null, clearLive: true, videos: [] },
+  previous,
+  t0
+);
+check("a confirmed end clears sticky live", stickyCleared.live == null);
+const stickyOld = stickLive(
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: null, videos: [] },
+  { ...previous, updated: "2026-11-30T18:00:00Z" },
+  t0
+);
+check("sticky live expires after the hold window", stickyOld.live == null);
 const fresh = videoPicks(
   [{ videoId: "new", href: "https://www.youtube.com/watch?v=new", published: "2026-11-30T21:00:01Z", title: "Just posted" }],
   new Set(),

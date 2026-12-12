@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:24:40.569Z",
+  "updated": "2026-12-12T05:27:35.481Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,19 +57,27 @@
   "upcoming": [],
   "videos": [
     {
-      "name": "YourFriendSommi",
-      "title": "☠️ US Fed Just Restarted Money Printing",
-      "href": "https://www.youtube.com/watch?v=rN0e-6HcrRQ",
-      "thumb": "https://i3.ytimg.com/vi/rN0e-6HcrRQ/hqdefault.jpg",
-      "published": "2026-12-12T05:00:30+00:00",
+      "name": "Coexistence Steven",
+      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
+      "published": "2026-12-12T00:39:41+00:00",
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "What's a decent PEPE bag to hold",
-      "href": "https://www.youtube.com/watch?v=477BweTEgQM",
-      "thumb": "https://i1.ytimg.com/vi/477BweTEgQM/hqdefault.jpg",
-      "published": "2026-12-12T02:30:33+00:00",
+      "name": "Crypto Seven",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "published": "2026-12-11T23:38:10+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
+      "published": "2026-12-11T20:25:21+00:00",
       "platform": "youtube"
     },
     {
@@ -97,11 +105,11 @@
       "platform": "youtube"
     },
     {
-      "name": "KG",
-      "title": "D/D/D High Level Gameplay Yu-Gi-Oh",
-      "href": "https://www.youtube.com/watch?v=ug9jdERp0Jg",
-      "thumb": "https://i2.ytimg.com/vi/ug9jdERp0Jg/hqdefault.jpg",
-      "published": "2026-12-11T08:01:09+00:00",
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
+      "published": "2026-12-11T11:02:34+00:00",
       "platform": "youtube"
     },
     {
@@ -113,27 +121,91 @@
       "platform": "youtube"
     },
     {
+      "name": "YourFriendSommi",
+      "title": "🧃 The Most Hated Assets In The World",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
+      "published": "2026-12-10T20:55:08+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "published": "2026-12-10T19:05:20+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "published": "2026-12-10T18:12:45+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "AwildSJ",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
+      "published": "2026-12-10T17:57:21+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DukeOfBooze",
+      "title": "How To Amplify Your Voice on X",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/8F-Tq30RTXs/hqdefault.jpg",
+      "published": "2026-12-10T13:17:18+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "Crypto market which way? | FOMC | Satoshi found!",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/EOftjLpDWtk/hqdefault.jpg",
+      "published": "2026-12-10T08:53:49+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "RHMax",
+      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "published": "2026-12-08T08:39:26+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Fat Sammy",
+      "title": "My Top Crypto Picks for 2027",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "published": "2026-12-08T08:10:33+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "TIME TO DEPLOY DRY POWDER",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "published": "2026-12-08T05:51:36+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
-      "title": "Not all cops are bad. A lot of the job is.",
-      "href": "https://www.youtube.com/watch?v=x_FTgxqCoeI",
-      "thumb": "https://i1.ytimg.com/vi/x_FTgxqCoeI/hqdefault.jpg",
-      "published": "2026-12-10T00:56:28+00:00",
+      "title": "DRT.458 - No plan",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "published": "2026-12-07T13:36:10+00:00",
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "Is Your Crypto Safe From Quantum Computers and AI Hacks?",
-      "href": "https://www.youtube.com/watch?v=CDnB_ZIx__Q",
-      "thumb": "https://i4.ytimg.com/vi/CDnB_ZIx__Q/hqdefault.jpg",
-      "published": "2026-12-09T12:36:45+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
-      "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
-      "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
-      "published": "2026-12-08T18:53:54+00:00",
+      "name": "Mati Allin",
+      "title": "Honest Money Live E10",
+      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
+      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
+      "published": "2026-12-07T07:27:23+00:00",
       "platform": "youtube"
     },
     {

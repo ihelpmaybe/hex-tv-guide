@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:29:25.965Z",
+  "updated": "2026-12-12T09:31:58.348Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -123,6 +123,14 @@
   ],
   "offline": [
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
+      "latest": "2026-12-12T09:24:14+00:00",
+      "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
@@ -161,14 +169,6 @@
       "latest": "2026-12-11T22:22:14.616511Z",
       "title": "[HEX-N-STEAK] :: [Country & Western music throwdown] :: [sad tissue box music] :: [happyhour-pregame] :: [ENG/GER/FR]",
       "platform": "twitch"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
-      "latest": "2026-12-11T21:21:37Z",
-      "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
-      "platform": "youtube"
     },
     {
       "name": "Kryptonite Show",

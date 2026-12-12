@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:56:16.958Z",
+  "updated": "2026-12-12T12:02:40.256Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -131,14 +131,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
-      "latest": "2026-12-12T00:39:41Z",
-      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
-      "platform": "youtube"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -161,6 +153,14 @@
       "latest": "2026-12-11T22:22:14.616511Z",
       "title": "[HEX-N-STEAK] :: [Country & Western music throwdown] :: [sad tissue box music] :: [happyhour-pregame] :: [ENG/GER/FR]",
       "platform": "twitch"
+    },
+    {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
+      "latest": "2026-12-11T22:15:09+00:00",
+      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
+      "platform": "youtube"
     },
     {
       "name": "Kryptonite Show",

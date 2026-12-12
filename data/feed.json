@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:31:32.024Z",
+  "updated": "2026-12-12T22:02:43.185Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,18 +53,36 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
+    {
+      "name": "Coexistence Steven",
+      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
+      "href": "https://www.youtube.com/watch?v=HL6uUnfNIEU",
+      "thumb": "https://i.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
+      "viewers": "173",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "Army Vs Navy $HEX $PLSX $DRKR $CURB",
+      "href": "https://www.youtube.com/watch?v=nLjCNuVf9ZU",
+      "thumb": "https://i3.ytimg.com/vi/nLjCNuVf9ZU/hqdefault.jpg",
+      "viewers": "41",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
+    },
     {
       "name": "Chrispyman",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "href": "https://www.youtube.com/watch?v=JzCLi6RBynE",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "start": "2026-12-12T22:00:00+00:00",
+      "viewers": "0",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
     }
   ],
+  "upcoming": [],
   "videos": [
     {
       "name": "YourFriendSommi",
@@ -132,22 +150,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "latest": "2026-12-12T20:05:12+00:00",
-      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i3.ytimg.com/vi/nLjCNuVf9ZU/hqdefault.jpg",
-      "latest": "2026-12-12T18:58:17+00:00",
-      "title": "Army Vs Navy $HEX $PLSX $DRKR $CURB",
-      "platform": "youtube"
-    },
     {
       "name": "Cabana Crypto",
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
@@ -314,14 +316,6 @@
       "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
       "latest": "2026-12-07T07:27:23+00:00",
       "title": "Honest Money Live E10",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
-      "latest": "2026-12-06T12:40:46+00:00",
-      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
       "platform": "youtube"
     },
     {

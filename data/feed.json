@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:49:47.277Z",
+  "updated": "2026-12-12T01:52:12.099Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -233,17 +233,17 @@
       "platform": "youtube"
     },
     {
-      "name": "RHMax",
+      "name": "Richard Heart",
       "title": "",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
     },
     {
-      "name": "Richard Heart",
+      "name": "SaintWolfVision",
       "title": "",
-      "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
@@ -427,14 +427,6 @@
       "platform": "youtube"
     },
     {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "Richard Heart",
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "",
@@ -529,6 +521,14 @@
       "latest": "2026-12-10T14:58:23.660519Z",
       "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
       "platform": "twitch"
+    },
+    {
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "latest": "2026-12-08T08:39:26+00:00",
+      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
+      "platform": "youtube"
     },
     {
       "name": "Dollar Cost Crypto",

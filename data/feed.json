@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:37:33.953Z",
+  "updated": "2026-12-12T04:41:57.647Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -110,6 +110,14 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
       "published": "2026-12-11T11:02:34+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "KG",
+      "title": "D/D/D High Level Gameplay Yu-Gi-Oh",
+      "href": "https://www.youtube.com/watch?v=ug9jdERp0Jg",
+      "thumb": "https://i2.ytimg.com/vi/ug9jdERp0Jg/hqdefault.jpg",
+      "published": "2026-12-11T08:01:09+00:00",
       "platform": "youtube"
     },
     {

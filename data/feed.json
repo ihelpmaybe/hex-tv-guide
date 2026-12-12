@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:55:34.863Z",
+  "updated": "2026-12-12T00:08:46.494Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,27 +59,9 @@
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "href": "https://www.youtube.com/watch?v=_fnuVJgg7JA",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "viewers": "96",
+      "viewers": "104",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
-      "href": "https://www.youtube.com/watch?v=qWDRQiYtvw8",
-      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
-      "viewers": "12",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live"
-    },
-    {
-      "name": "LightWonder",
-      "title": "Global Refund Canceled Event SMH",
-      "href": "https://www.youtube.com/watch?v=8A9jI5CKuyo",
-      "thumb": "https://i1.ytimg.com/vi/8A9jI5CKuyo/hqdefault.jpg",
-      "viewers": "8",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live"
     },
     {
       "name": "Cabana Crypto",
@@ -90,7 +72,17 @@
       "platform": "twitch"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "name": "Kryptonite Show",
+      "title": "Bitcoin & Alt-coin Markets! Oil Prices Drop! Inflation & Fed Future Pivot?!",
+      "href": "https://www.youtube.com/watch?v=grP1UwpfN5o",
+      "thumb": "https://i4.ytimg.com/vi/grP1UwpfN5o/hqdefault.jpg",
+      "start": "2026-12-12T00:45:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
+    }
+  ],
   "videos": [
     {
       "name": "YourFriendSommi",
@@ -167,6 +159,14 @@
       "platform": "youtube"
     },
     {
+      "name": "LightWonder",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i1.ytimg.com/vi/8A9jI5CKuyo/hqdefault.jpg",
+      "latest": "2026-12-11T23:31:11+00:00",
+      "title": "Global Refund Canceled Event SMH",
+      "platform": "youtube"
+    },
+    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
@@ -175,10 +175,18 @@
       "platform": "twitch"
     },
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
+      "latest": "2026-12-11T22:15:09+00:00",
+      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/TuElGRnVq1Q/hqdefault.jpg",
-      "latest": "2026-12-11T21:21:37+00:00",
+      "latest": "2026-12-11T20:25:21+00:00",
       "title": "Richard Heart Vs Professional Kidnappers $HEX $PLSX $DRKR $CURB",
       "platform": "youtube"
     },

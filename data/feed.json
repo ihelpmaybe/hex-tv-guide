@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:11:14.568Z",
+  "updated": "2026-12-12T02:14:38.947Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,14 +57,6 @@
   "upcoming": [],
   "videos": [
     {
-      "name": "YourFriendSommi",
-      "title": "This Is Beyond Ridiculous",
-      "href": "https://www.youtube.com/watch?v=cbTGMvJK_PM",
-      "thumb": "https://i4.ytimg.com/vi/cbTGMvJK_PM/hqdefault.jpg",
-      "published": "2026-12-12T02:00:29+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "ATX Crypto",
       "title": "",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
@@ -89,14 +81,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Cairo",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "title": "",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
@@ -113,25 +97,9 @@
       "platform": "youtube"
     },
     {
-      "name": "Defi Downunder",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
       "name": "DJcRYPTOMATic",
       "title": "",
       "href": "https://www.youtube.com/channel/UCVcevh0Nv4G5jJ4J35k62hQ/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
@@ -153,30 +121,6 @@
       "platform": "youtube"
     },
     {
-      "name": "KG",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "KvltDeDi",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "title": "",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -185,35 +129,19 @@
       "platform": "youtube"
     },
     {
-      "name": "Rags2Riches",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
+      "name": "KG",
+      "title": "D/D/D High Level Gameplay Yu-Gi-Oh",
+      "href": "https://www.youtube.com/watch?v=ug9jdERp0Jg",
+      "thumb": "https://i2.ytimg.com/vi/ug9jdERp0Jg/hqdefault.jpg",
+      "published": "2026-12-11T08:01:09+00:00",
       "platform": "youtube"
     },
     {
-      "name": "Richard Heart",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "Zeroknowledge Crypto",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCeL2MnDGWuz_6SNEDhDVBrA/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
+      "name": "YourFriendSommi",
+      "title": "🧃 The Most Hated Assets In The World",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
+      "published": "2026-12-10T20:55:08+00:00",
       "platform": "youtube"
     },
     {
@@ -225,11 +153,11 @@
       "platform": "youtube"
     },
     {
-      "name": "AwildSJ",
-      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "published": "2026-12-10T17:57:21+00:00",
+      "name": "DukeOfBooze",
+      "title": "How To Amplify Your Voice on X",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/8F-Tq30RTXs/hqdefault.jpg",
+      "published": "2026-12-10T13:17:18+00:00",
       "platform": "youtube"
     },
     {
@@ -246,6 +174,38 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "published": "2026-12-08T05:51:36+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.458 - No plan",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "published": "2026-12-07T13:36:10+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Mati Allin",
+      "title": "Honest Money Live E10",
+      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
+      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
+      "published": "2026-12-07T07:27:23+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX BOND DESK | ROAD TO REDEMPTION | ACTUATOR FINANCE",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/qD7XLSL62to/hqdefault.jpg",
+      "published": "2026-12-06T12:40:46+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "title": "Iroso Umbo",
+      "href": "https://www.youtube.com/watch?v=9EuqSIiJK1k",
+      "thumb": "https://i2.ytimg.com/vi/9EuqSIiJK1k/hqdefault.jpg",
+      "published": "2026-12-06T10:05:25+00:00",
       "platform": "youtube"
     }
   ],
@@ -275,14 +235,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Cairo",
-      "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "",
@@ -299,24 +251,8 @@
       "platform": "youtube"
     },
     {
-      "name": "Defi Downunder",
-      "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "DJcRYPTOMATic",
       "href": "https://www.youtube.com/channel/UCVcevh0Nv4G5jJ4J35k62hQ/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "",
       "latest": "2026-12-12T01:28:27.265Z",
       "title": "",
@@ -339,64 +275,8 @@
       "platform": "youtube"
     },
     {
-      "name": "KG",
-      "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "KvltDeDi",
-      "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "Rags2Riches",
-      "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "Richard Heart",
-      "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "Zeroknowledge Crypto",
-      "href": "https://www.youtube.com/channel/UCeL2MnDGWuz_6SNEDhDVBrA/live",
       "thumb": "",
       "latest": "2026-12-12T01:28:27.265Z",
       "title": "",
@@ -432,6 +312,22 @@
       "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
       "latest": "2026-12-11T14:28:00+00:00",
       "title": "Pulsechain holders, What is happening to Richard Heart?",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i4.ytimg.com/vi/CV4P4jAmYW8/hqdefault.jpg",
+      "latest": "2026-12-11T12:16:17+00:00",
+      "title": "Question Everything",
+      "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
+      "latest": "2026-12-11T11:02:34+00:00",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "platform": "youtube"
     },
     {
@@ -499,6 +395,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-08T08:10:33+00:00",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
@@ -563,6 +467,14 @@
       "platform": "youtube"
     },
     {
+      "name": "KG",
+      "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
+      "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
+      "latest": "2026-10-12T09:34:43+00:00",
+      "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
+      "platform": "youtube"
+    },
+    {
       "name": "DiscourseSyndicate",
       "href": "https://twitch.tv/discoursesyndicate",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/c22149af-8065-4119-8ea1-ba51ed57a69b-profile_image-150x150.png",
@@ -571,11 +483,27 @@
       "platform": "twitch"
     },
     {
+      "name": "Crypto Cairo",
+      "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
+      "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
+      "latest": "2026-08-26T11:51:30+00:00",
+      "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Claz",
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-15T11:02:55+00:00",
       "title": "Is Crypto Really Dead?",
+      "platform": "youtube"
+    },
+    {
+      "name": "Rags2Riches",
+      "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
+      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
+      "latest": "2026-06-04T14:36:00+00:00",
+      "title": "Degen Round Table - Brandon",
       "platform": "youtube"
     },
     {
@@ -600,6 +528,22 @@
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
       "latest": "2026-02-01T08:38:23+00:00",
       "title": "An Introduction: The New Financial System That You Elected",
+      "platform": "youtube"
+    },
+    {
+      "name": "Defi Downunder",
+      "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
+      "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
+      "latest": "2025-11-07T07:46:53+00:00",
+      "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
+      "platform": "youtube"
+    },
+    {
+      "name": "KvltDeDi",
+      "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
+      "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
+      "latest": "2025-08-16T10:46:27+00:00",
+      "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },
     {
@@ -641,6 +585,22 @@
       "latest": "2023-08-04T03:34:55.552878Z",
       "title": "Movie Review: THE HIGHEST OF STAKES",
       "platform": "twitch"
+    },
+    {
+      "name": "Richard Heart",
+      "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
+      "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
+      "latest": "2022-07-18T17:21:00+00:00",
+      "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
+      "platform": "youtube"
+    },
+    {
+      "name": "Zeroknowledge Crypto",
+      "href": "https://www.youtube.com/channel/UCeL2MnDGWuz_6SNEDhDVBrA/live",
+      "thumb": "https://i2.ytimg.com/vi/eyh9CFjHv_g/hqdefault.jpg",
+      "latest": "2022-02-22T11:00:54+00:00",
+      "title": "",
+      "platform": "youtube"
     },
     {
       "name": "Hexy Bastard",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:01:30.068Z",
+  "updated": "2026-12-12T21:06:53.804Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -62,18 +62,18 @@
       "viewers": "24",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
-    }
-  ],
-  "upcoming": [
+    },
     {
       "name": "Coexistence Steven",
       "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
       "href": "https://www.youtube.com/watch?v=HL6uUnfNIEU",
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "start": "2026-12-12T21:00:00+00:00",
+      "viewers": "10",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "name": "Chrispyman",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
@@ -151,14 +151,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i2.ytimg.com/vi/qWDRQiYtvw8/hqdefault.jpg",
-      "latest": "2026-12-12T13:13:33+00:00",
-      "title": "Security, Quantum Computing, Clover Token & Token Ecosystems with Clover",
-      "platform": "youtube"
-    },
     {
       "name": "Cabana Crypto",
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",

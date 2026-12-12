@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:35:41.592Z",
+  "updated": "2026-12-12T22:48:22.490Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "PulseRayVision",
+      "title": "Army Vs Navy $HEX $PLSX $DRKR $CURB",
+      "href": "https://www.youtube.com/watch?v=nLjCNuVf9ZU",
+      "thumb": "https://i3.ytimg.com/vi/nLjCNuVf9ZU/hqdefault.jpg",
+      "viewers": "69",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
+    }
+  ],
   "upcoming": [],
   "videos": [
     {
@@ -136,14 +146,6 @@
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
       "latest": "2026-12-12T20:05:12+00:00",
       "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i3.ytimg.com/vi/nLjCNuVf9ZU/hqdefault.jpg",
-      "latest": "2026-12-12T18:58:17+00:00",
-      "title": "Army Vs Navy $HEX $PLSX $DRKR $CURB",
       "platform": "youtube"
     },
     {

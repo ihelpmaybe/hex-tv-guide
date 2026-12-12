@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:44:33.644Z",
+  "updated": "2026-12-12T04:47:00.495Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,11 +57,11 @@
   "upcoming": [],
   "videos": [
     {
-      "name": "Crypto Seven",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "published": "2026-12-11T23:38:10+00:00",
+      "name": "YourFriendSommi",
+      "title": "This Is Beyond Ridiculous",
+      "href": "https://www.youtube.com/watch?v=cbTGMvJK_PM",
+      "thumb": "https://i4.ytimg.com/vi/cbTGMvJK_PM/hqdefault.jpg",
+      "published": "2026-12-12T02:00:29+00:00",
       "platform": "youtube"
     },
     {
@@ -89,6 +89,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Vibra Finance",
+      "title": "Pulsechain holders, What is happening to Richard Heart?",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
+      "published": "2026-12-11T14:28:00+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "LightWonder",
       "title": "Question Everything",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -110,14 +118,6 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
       "published": "2026-12-11T03:20:48+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "🧃 The Most Hated Assets In The World",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
-      "published": "2026-12-10T20:55:08+00:00",
       "platform": "youtube"
     },
     {
@@ -158,6 +158,14 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/EOftjLpDWtk/hqdefault.jpg",
       "published": "2026-12-10T08:53:49+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
+      "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
+      "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
+      "published": "2026-12-08T18:53:54+00:00",
       "platform": "youtube"
     },
     {

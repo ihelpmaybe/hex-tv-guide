@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:42:42.019Z",
+  "updated": "2026-12-12T01:47:22.495Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -201,14 +201,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Hexy Bastard",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
-      "thumb": "",
-      "published": "2026-12-12T01:28:27.265Z",
-      "platform": "youtube"
-    },
-    {
       "name": "HodlDog",
       "title": "",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
@@ -241,9 +233,17 @@
       "platform": "youtube"
     },
     {
-      "name": "Mati Allin",
+      "name": "PulseRayVision",
       "title": "",
-      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "",
+      "published": "2026-12-12T01:28:27.265Z",
+      "platform": "youtube"
+    },
+    {
+      "name": "Rags2Riches",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "",
       "published": "2026-12-12T01:28:27.265Z",
       "platform": "youtube"
@@ -395,14 +395,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Hexy Bastard",
-      "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "HodlDog",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "",
@@ -429,14 +421,6 @@
     {
       "name": "LightWonder",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "",
-      "latest": "2026-12-12T01:28:27.265Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "Mati Allin",
-      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "",
       "latest": "2026-12-12T01:28:27.265Z",
       "title": "",
@@ -571,6 +555,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Mati Allin",
+      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
+      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
+      "latest": "2026-12-07T07:27:23+00:00",
+      "title": "Honest Money Live E10",
+      "platform": "youtube"
+    },
+    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/hngus7SUesM/hqdefault.jpg",
@@ -649,6 +641,14 @@
       "latest": "2023-08-04T03:34:55.552878Z",
       "title": "Movie Review: THE HIGHEST OF STAKES",
       "platform": "twitch"
+    },
+    {
+      "name": "Hexy Bastard",
+      "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
+      "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
+      "latest": "2021-11-18T19:17:48+00:00",
+      "title": "The Hexy Bastard Show",
+      "platform": "youtube"
     }
   ]
 }

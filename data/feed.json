@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:06:00.052Z",
+  "updated": "2026-12-12T06:15:22.889Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -563,14 +563,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Zeroknowledge Crypto",
-      "href": "https://www.youtube.com/channel/UCeL2MnDGWuz_6SNEDhDVBrA/live",
-      "thumb": "",
-      "latest": "2026-12-12T06:01:31.278Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -649,6 +641,14 @@
       "latest": "2023-08-04T03:34:55.552878Z",
       "title": "Movie Review: THE HIGHEST OF STAKES",
       "platform": "twitch"
+    },
+    {
+      "name": "Zeroknowledge Crypto",
+      "href": "https://www.youtube.com/channel/UCeL2MnDGWuz_6SNEDhDVBrA/live",
+      "thumb": "https://i2.ytimg.com/vi/eyh9CFjHv_g/hqdefault.jpg",
+      "latest": "2022-02-22T11:00:54+00:00",
+      "title": "",
+      "platform": "youtube"
     }
   ]
 }

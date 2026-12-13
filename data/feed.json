@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:53:04.299Z",
+  "updated": "2026-12-13T06:55:59.288Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -56,14 +56,6 @@
   "live": [],
   "upcoming": [],
   "videos": [
-    {
-      "name": "Degen Roundtable",
-      "title": "Shout out to the cops watching this",
-      "href": "https://www.youtube.com/watch?v=ZEZ3_CgCj1I",
-      "thumb": "https://i3.ytimg.com/vi/ZEZ3_CgCj1I/hqdefault.jpg",
-      "published": "2026-12-13T05:37:51+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "PulseRayVision",
       "title": "ASMR by little diamond hands",
@@ -209,11 +201,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Mati Allin",
-      "title": "Honest Money Live E10",
-      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
-      "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
-      "published": "2026-12-07T07:27:23+00:00",
+      "name": "Degen Roundtable",
+      "title": "DRT.458 - No plan",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "published": "2026-12-07T13:36:10+00:00",
       "platform": "youtube"
     },
     {

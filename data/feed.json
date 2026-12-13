@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:21:46.246Z",
+  "updated": "2026-12-13T17:38:25.343Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -133,6 +133,24 @@
   ],
   "offline": [
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
+      "latest": "2026-12-13T12:47:46+00:00",
+      "latestKind": "end",
+      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
+      "latest": "2026-12-13T12:01:24+00:00",
+      "latestKind": "end",
+      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
@@ -142,21 +160,12 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "latest": "2026-12-13T00:19:59+00:00",
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
       "latestKind": "end",
-      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
-      "latestKind": "end",
-      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {
@@ -166,15 +175,6 @@
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
     },
     {
       "name": "Crypto Seven",
@@ -230,6 +230,15 @@
       "platform": "youtube"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
+      "latest": "2026-12-11T03:20:48+00:00",
+      "latestKind": "end",
+      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
+      "platform": "youtube"
+    },
+    {
       "name": "WhatTheHEX",
       "href": "https://twitch.tv/whatthehexofficial",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
@@ -247,12 +256,21 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
-      "latest": "2026-12-10T14:58:27+00:00",
+      "name": "DiscourseSyndicate",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "latest": "2026-12-10T18:12:45+00:00",
       "latestKind": "end",
-      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "platform": "youtube"
+    },
+    {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
+      "latest": "2026-12-10T17:57:21+00:00",
+      "latestKind": "end",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {
@@ -282,24 +300,6 @@
       "platform": "youtube"
     },
     {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25+00:00",
-      "latestKind": "end",
-      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25+00:00",
-      "latestKind": "end",
-      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
-      "platform": "youtube"
-    },
-    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
@@ -321,9 +321,18 @@
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:42:13+00:00",
+      "latest": "2026-12-08T05:51:36+00:00",
       "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
+      "latest": "2026-12-07T13:36:10+00:00",
+      "latestKind": "end",
+      "title": "DRT.458 - No plan",
       "platform": "youtube"
     },
     {
@@ -336,19 +345,10 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/9OihxTbh6Y8/hqdefault.jpg",
-      "latest": "2026-12-07T01:26:24+00:00",
-      "latestKind": "end",
-      "title": "DRT.458 - No plan",
-      "platform": "youtube"
-    },
-    {
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T19:29:22+00:00",
+      "latest": "2026-12-05T07:09:59+00:00",
       "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
@@ -400,7 +400,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -444,7 +444,7 @@
       "name": "WhalesOnly",
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
-      "latest": "2026-02-01T08:38:23+00:00",
+      "latest": "2026-01-31T20:32:33+00:00",
       "latestKind": "end",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
@@ -480,7 +480,7 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T17:31:51+00:00",
+      "latest": "2025-07-11T05:12:05+00:00",
       "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
@@ -498,7 +498,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -525,7 +525,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"

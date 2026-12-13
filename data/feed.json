@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:03:55.929Z",
+  "updated": "2026-12-13T22:14:50.704Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "pDAI won't Die HuDa Times Sunday Edition: pDAI Surges 75 Percent and the Power of Compounding",
       "href": "https://www.youtube.com/watch?v=h3QAOEJ5dWM",
       "thumb": "https://i1.ytimg.com/vi/h3QAOEJ5dWM/hqdefault.jpg",
-      "viewers": "0",
+      "viewers": "2",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
     }
@@ -143,24 +143,6 @@
   ],
   "offline": [
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "latest": "2026-12-13T12:47:46+00:00",
-      "latestKind": "end",
-      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
-      "latestKind": "end",
-      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
@@ -170,12 +152,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
+      "latest": "2026-12-13T00:19:59+00:00",
       "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
+      "latest": "2026-12-12T23:47:18+00:00",
+      "latestKind": "end",
+      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
     },
     {
@@ -187,12 +178,12 @@
       "platform": "twitch"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "latest": "2026-12-11T23:38:10+00:00",
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58+00:00",
       "latestKind": "end",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {
@@ -204,12 +195,21 @@
       "platform": "twitch"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
-      "latest": "2026-12-11T03:20:48+00:00",
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "latest": "2026-12-11T11:35:06+00:00",
       "latestKind": "end",
-      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
+      "latest": "2026-12-11T11:02:34+00:00",
+      "latestKind": "end",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "platform": "youtube"
     },
     {
@@ -248,30 +248,21 @@
       "platform": "twitch"
     },
     {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
-      "latest": "2026-12-10T22:43:24+00:00",
-      "latestKind": "end",
-      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
-      "platform": "youtube"
-    },
-    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
-      "latest": "2026-12-10T20:51:37+00:00",
+      "latest": "2026-12-10T20:55:08+00:00",
       "latestKind": "end",
       "title": "🧃 The Most Hated Assets In The World",
       "platform": "youtube"
     },
     {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T17:57:21+00:00",
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
+      "latest": "2026-12-10T14:58:27+00:00",
       "latestKind": "end",
-      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
     },
     {
@@ -283,21 +274,30 @@
       "platform": "twitch"
     },
     {
-      "name": "DiscourseSyndicate",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "name": "SaintWolfVision",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/EOftjLpDWtk/hqdefault.jpg",
+      "latest": "2026-12-10T08:53:49+00:00",
+      "latestKind": "end",
+      "title": "Crypto market which way? | FOMC | Satoshi found!",
+      "platform": "youtube"
+    },
+    {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
       "latest": "2026-12-10T04:00:25+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {
-      "name": "SaintWolfVision",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/EOftjLpDWtk/hqdefault.jpg",
-      "latest": "2026-12-09T20:45:59+00:00",
+      "name": "DiscourseSyndicate",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "latest": "2026-12-10T04:00:25+00:00",
       "latestKind": "end",
-      "title": "Crypto market which way? | FOMC | Satoshi found!",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {
@@ -401,7 +401,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-26T11:51:30+00:00",
+      "latest": "2026-08-25T23:43:12+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -419,7 +419,7 @@
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
-      "latest": "2026-06-04T01:40:50+00:00",
+      "latest": "2026-06-04T14:25:34+00:00",
       "latestKind": "end",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
@@ -428,7 +428,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -445,7 +445,7 @@
       "name": "WhalesOnly",
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
-      "latest": "2026-01-31T20:32:33+00:00",
+      "latest": "2026-02-01T08:38:23+00:00",
       "latestKind": "end",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
@@ -454,7 +454,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
+      "latest": "2025-11-07T07:34:56+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -472,7 +472,7 @@
       "name": "Topgun Hexadian",
       "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
       "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
-      "latest": "2025-07-31T23:10:48+00:00",
+      "latest": "2025-08-01T11:17:36+00:00",
       "latestKind": "end",
       "title": "RH MA stream",
       "platform": "youtube"
@@ -499,7 +499,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -526,7 +526,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -543,7 +543,7 @@
       "name": "Richard Heart",
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
-      "latest": "2022-07-18T17:15:45+00:00",
+      "latest": "2022-07-18T17:21:00+00:00",
       "latestKind": "end",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
@@ -582,10 +582,10 @@
       "title": "pDAI won't Die HuDa Times Sunday Edition: pDAI Surges 75 Percent and the Power of Compounding",
       "href": "https://www.youtube.com/watch?v=h3QAOEJ5dWM",
       "thumb": "https://i1.ytimg.com/vi/h3QAOEJ5dWM/hqdefault.jpg",
-      "viewers": "0",
+      "viewers": "2",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
     }
   ],
-  "lastLiveAt": "2026-12-13T22:03:55.929Z"
+  "lastLiveAt": "2026-12-13T22:14:50.704Z"
 }

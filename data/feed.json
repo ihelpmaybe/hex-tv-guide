@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:34:32.493Z",
+  "updated": "2026-12-13T07:43:17.178Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -499,14 +499,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Rags2Riches",
-      "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "",
-      "latest": "2026-12-13T07:34:32.490Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "",
@@ -633,6 +625,14 @@
       "latest": "2026-08-28T04:23:32.563105Z",
       "title": "🏴‍☠️ BURN IT ALL:  Man Down!",
       "platform": "twitch"
+    },
+    {
+      "name": "Rags2Riches",
+      "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
+      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
+      "latest": "2026-06-04T14:36:00+00:00",
+      "title": "Degen Round Table - Brandon",
+      "platform": "youtube"
     },
     {
       "name": "Johnny Chaos",

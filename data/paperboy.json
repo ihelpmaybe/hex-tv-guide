@@ -1,43 +1,51 @@
 {
-  "updated": "2026-12-12T07:05:22Z",
+  "updated": "2026-12-13T07:05:27Z",
   "source": "pulsepaperboy.com",
   "home": "https://pulsepaperboy.com/",
   "scraped": true,
   "items": [
     {
-      "t": "marketwatch — Retirement Plan Outage Enters Ninth Day, Locking 401(k) Savers Out of Accounts",
-      "u": "https://pulsepaperboy.com/news/marketwatch-reports-a-cybersecurity-incident-at-one-of-the-biggest-u-s-r"
+      "t": "editors — PulseChain Promoter's Token Roll Call Is a Catalog of Gems, With a Liquidity Plea Attached",
+      "u": "https://pulsepaperboy.com/news/editors-spotlight-pulsechain-promoter-s-token-roll-call-is-a-catal"
     },
     {
-      "t": "editors — PCOCK Flywheel Pitch: How Liberty Launchpad Aims to Tie Token Launches to Permanent Liquidity",
-      "u": "https://pulsepaperboy.com/news/editors-spotlight-pcock-flywheel-pitch-how-liberty-launchpad-aims-"
+      "t": "Stop relying on middlemen for your infrastructure. The PulseChain Lite RPC takes requirements to run an RPC from hundreds of GB to literally just 6~8 GB of…",
+      "u": "https://pulsepaperboy.com/news/stop-relying-on-middlemen-for-your-infrastructur"
     },
     {
-      "t": "pulseheartwin — PulseChain Backer Calls Network a \"Trojan Horse,\" Citing Ethereum State Copy and Sub-Cent Transfers",
-      "u": "https://pulsepaperboy.com/news/pulseheartwin-most-of-crypto-still-looks-at-pul"
+      "t": "sending — ZKX Wallet Adds Send Warnings for Poisoned and First-Time Addresses",
+      "u": "https://pulsepaperboy.com/news/sending-just-got-safer-on-zkx-wallet-we-ve-upgra"
     },
     {
-      "t": "PYUSD Heads to PulseChain as LibertySwap Touts 10% USDC Lending Yield",
+      "t": "breaking — pDAI on PulseChain Overtakes PLSX in Market Cap to Become Network's Highest-Value Token",
+      "u": "https://pulsepaperboy.com/news/breaking-dai-on-pulsechain-has-just-flipped-pls"
+    },
+    {
+      "t": "pulseheartwin — Crypto Fear & Greed Index Falls to 7, Extreme Fear, as PulseChain Community Notes It Has Faced Such Conditions Since October",
+      "u": "https://pulsepaperboy.com/news/pulseheartwin-crypto-fear-greed-index-this-morn"
+    },
+    {
+      "t": "peplord — This top-hatted man man has been hidden inside Bitcoin since 2017 and no one noticed. #PulseChain",
+      "u": "https://pulsepaperboy.com/news/peplord-this-top-hatted-man-man-has-been-hidden"
+    },
+    {
+      "t": "ZKX Wallet Adds Address Sorting and New-Recipient Alerts to Send Flow",
       "u": "https://pulsepaperboy.com/news/pulsechain-developments"
     },
     {
-      "t": "Richard Heart Detention Reaches Day 59 With No New Court Ruling",
+      "t": "Richard Heart Detention Reaches Day 60 Without New Court Ruling",
       "u": "https://pulsepaperboy.com/news/the-richard-heart-case"
     },
     {
-      "t": "PulseChain Bridge Flips to Net Inflow as HEX and PLSX Draw Core-Token Buying",
-      "u": "https://pulsepaperboy.com/news/on-chain-capital-flows"
-    },
-    {
-      "t": "MARKETS · @Inquisitio — Says PulseChain is the only green chain in a sea of red, with pDAI, HEX, PLSX and PLS all up; the figures are unverified.",
+      "t": "The Pulse Crowd",
       "u": "https://pulsepaperboy.com/news/the-pulse-crowd"
     },
     {
-      "t": "@LibertySwapFi's PYUSD bridge announcement adds another major stablecoin to the PulseChain ecosystem.",
+      "t": "Paperboy Radar",
       "u": "https://pulsepaperboy.com/news/paperboy-radar"
     },
     {
-      "t": "PulseChain Holds Green Against Red Market as Weekend Looms",
+      "t": "Cyber Breaches Dominate Week as Bitcoin Holds Near $46,000",
       "u": "https://pulsepaperboy.com/news/the-last-drop"
     }
   ]

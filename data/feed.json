@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:37:17.167Z",
+  "updated": "2026-12-13T00:50:01.384Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "Jail crime. Money civil.",
+      "href": "https://www.youtube.com/watch?v=LlHJX3cHhb4",
+      "thumb": "https://i1.ytimg.com/vi/LlHJX3cHhb4/hqdefault.jpg",
+      "published": "2026-12-13T00:23:41+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "🚨 PulseChain pDAI recovers Richard Heart Turkey FUD‼️",
       "href": "https://www.youtube.com/watch?v=QDxa2m8Zihw",
@@ -86,14 +94,6 @@
       "href": "https://www.youtube.com/watch?v=ug9jdERp0Jg",
       "thumb": "https://i2.ytimg.com/vi/ug9jdERp0Jg/hqdefault.jpg",
       "published": "2026-12-11T08:01:09+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "Not all cops are bad. A lot of the job is.",
-      "href": "https://www.youtube.com/watch?v=x_FTgxqCoeI",
-      "thumb": "https://i1.ytimg.com/vi/x_FTgxqCoeI/hqdefault.jpg",
-      "published": "2026-12-10T00:56:28+00:00",
       "platform": "youtube"
     },
     {

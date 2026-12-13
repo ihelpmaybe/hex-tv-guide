@@ -388,6 +388,20 @@ const startMeta = airStampMeta(
   Date.parse("2026-12-04T06:43:00Z")
 );
 check("air stamp meta marks start when end missing", startMeta?.kind === "start");
+const derivedEnd = airStampMeta(
+  {
+    isLiveNow: false,
+    start: "2026-12-13T10:00:00Z",
+    end: null,
+    durationSec: 3600,
+    isLiveContent: true,
+  },
+  Date.parse("2026-12-13T14:00:00Z")
+);
+check(
+  "air stamp derives end from start + duration",
+  derivedEnd?.kind === "end" && derivedEnd.when === "2026-12-13T11:00:00.000Z",
+);
 check(
   "shownKind end beats publish",
   shownKind({ aired: "2026-12-03T21:27:00Z", airedKind: "end", published: "2026-12-01T00:00:00Z" }) === "end"

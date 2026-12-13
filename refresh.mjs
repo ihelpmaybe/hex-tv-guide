@@ -497,8 +497,17 @@ function playerUseful(state) {
   return !!(state.start || state.end);
 }
 
+/** ISO-8601 duration (PT#H#M#S) → seconds. */
+function parseDurationSec(iso) {
+  if (!iso || typeof iso !== "string") return 0;
+  const m = iso.match(/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/i);
+  if (!m) return 0;
+  return Number(m[1] || 0) * 3600 + Number(m[2] || 0) * 60 + Number(m[3] || 0);
+}
+
 /**
  * Best clock for offline "ago". Prefer actual end (when the stream stopped).
+ * When YouTube withholds actualEndTime, derive end from start + duration.
  * Start-only is a weaker fallback — callers should keep probing for end.
  * Returns { when, kind: "end"|"start" } or null.
  */
@@ -507,6 +516,11 @@ function airStampMeta(state, now) {
   const endMs = state.end ? new Date(state.end).getTime() : NaN;
   const startMs = state.start ? new Date(state.start).getTime() : NaN;
   if (Number.isFinite(endMs) && endMs <= now) return { when: state.end, kind: "end" };
+  const dur = Number(state.durationSec) || 0;
+  if (Number.isFinite(startMs) && dur > 0) {
+    const derived = startMs + dur * 1000;
+    if (derived <= now) return { when: new Date(derived).toISOString(), kind: "end" };
+  }
   if (state.isLiveContent && Number.isFinite(startMs) && startMs <= now) {
     return { when: state.start, kind: "start" };
   }
@@ -530,6 +544,7 @@ function readPlayer(json) {
     isLiveNow: details?.isLiveNow === true || video.isLive === true,
     start: details?.startTimestamp || null,
     end: details?.endTimestamp || null,
+    durationSec: Number(video.lengthSeconds) || 0,
     views: video.viewCount || "",
     isLiveContent: video.isLiveContent === true || video.isLive === true,
     channelId: video.channelId || micro.externalChannelId || null,
@@ -552,6 +567,7 @@ function readDataApiItem(item) {
     isLiveNow,
     start,
     end,
+    durationSec: parseDurationSec(item.contentDetails?.duration),
     views: live.concurrentViewers ? String(live.concurrentViewers) : "",
     isLiveContent,
     channelId: sn.channelId || null,
@@ -570,7 +586,7 @@ async function dataApiVideos(videoIds) {
   const ids = [...new Set((videoIds || []).filter(Boolean))].slice(0, 50);
   if (!ids.length) return out;
   const url =
-    "https://www.googleapis.com/youtube/v3/videos?part=snippet,liveStreamingDetails&id=" +
+    "https://www.googleapis.com/youtube/v3/videos?part=snippet,liveStreamingDetails,contentDetails&id=" +
     encodeURIComponent(ids.join(","));
   try {
     const res = await fetch(url, {
@@ -1196,6 +1212,7 @@ export {
   playerUseful,
   airStamp,
   airStampMeta,
+  parseDurationSec,
   shownTime,
   shownKind,
 };

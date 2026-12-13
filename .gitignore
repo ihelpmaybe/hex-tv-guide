@@ -2,3 +2,13 @@
 lab/out/
 proof-audit-out.json
 _*.mjs
+
+# Retired lab residue
+lab/lab.css
+lab/lab.js
+lab/smoke.mjs
+lab/check-crawl-speed.mjs
+lab/phone-live.png
+lab/canaries.json
+lab/discover-live.mjs
+lab/loop.mjs

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:36:29.936Z",
+  "updated": "2026-12-13T02:48:22.323Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "PulseRayVision",
+      "title": "ASMR by little diamond hands",
+      "href": "https://www.youtube.com/watch?v=yfUS0-EXONs",
+      "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
+      "viewers": "5",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
+    }
+  ],
   "upcoming": [],
   "videos": [
     {
@@ -122,14 +132,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i3.ytimg.com/vi/nLjCNuVf9ZU/hqdefault.jpg",
-      "latest": "2026-12-13T00:49:25+00:00",
-      "title": "Army Vs Navy $HEX $PLSX $DRKR $CURB",
-      "platform": "youtube"
-    },
     {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",

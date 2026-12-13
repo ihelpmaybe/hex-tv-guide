@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:08:01.843Z",
+  "updated": "2026-12-13T05:20:10.629Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "Pay Attention To What's Missing",
+      "href": "https://www.youtube.com/watch?v=cwjCwZEXYCs",
+      "thumb": "https://i4.ytimg.com/vi/cwjCwZEXYCs/hqdefault.jpg",
+      "published": "2026-12-13T05:00:30+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "title": "What it takes to MAKE BIG MONEY in crypto",
       "href": "https://www.youtube.com/watch?v=nZH60eXYatY",
@@ -70,14 +78,6 @@
       "href": "https://www.youtube.com/watch?v=LlHJX3cHhb4",
       "thumb": "https://i1.ytimg.com/vi/LlHJX3cHhb4/hqdefault.jpg",
       "published": "2026-12-13T00:23:41+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "🚨 PulseChain pDAI recovers Richard Heart Turkey FUD‼️",
-      "href": "https://www.youtube.com/watch?v=QDxa2m8Zihw",
-      "thumb": "https://i2.ytimg.com/vi/QDxa2m8Zihw/hqdefault.jpg",
-      "published": "2026-12-12T23:26:57+00:00",
       "platform": "youtube"
     },
     {
@@ -126,7 +126,7 @@
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
-      "latest": "2026-12-13T03:16:00+00:00",
+      "latest": "2026-12-13T02:28:58+00:00",
       "title": "ASMR by little diamond hands",
       "platform": "youtube"
     },

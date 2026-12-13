@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T16:26:10.602Z",
+  "updated": "2026-12-13T16:43:46.043Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,19 +67,19 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "Justice is a sword. Nobody will swing it for you.",
+      "href": "https://www.youtube.com/watch?v=ywLj8c1_eDQ",
+      "thumb": "https://i2.ytimg.com/vi/ywLj8c1_eDQ/hqdefault.jpg",
+      "published": "2026-12-13T16:29:53+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "🧀 How We Prepare For The Next Cycle",
       "href": "https://www.youtube.com/watch?v=XQ0vcUkFNts",
       "thumb": "https://i1.ytimg.com/vi/XQ0vcUkFNts/hqdefault.jpg",
       "published": "2026-12-13T14:00:16+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "Shout out to the cops watching this",
-      "href": "https://www.youtube.com/watch?v=ZEZ3_CgCj1I",
-      "thumb": "https://i3.ytimg.com/vi/ZEZ3_CgCj1I/hqdefault.jpg",
-      "published": "2026-12-13T05:37:51+00:00",
       "platform": "youtube"
     },
     {
@@ -133,19 +133,10 @@
   ],
   "offline": [
     {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
-      "latest": "2026-12-13T02:28:58+00:00",
-      "latestKind": "end",
-      "title": "ASMR by little diamond hands",
-      "platform": "youtube"
-    },
-    {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "latest": "2026-12-13T00:19:59+00:00",
+      "latest": "2026-12-13T12:47:46+00:00",
       "latestKind": "end",
       "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
       "platform": "youtube"
@@ -154,9 +145,18 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "platform": "youtube"
+    },
+    {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
+      "latest": "2026-12-13T02:28:58+00:00",
+      "latestKind": "end",
+      "title": "ASMR by little diamond hands",
       "platform": "youtube"
     },
     {
@@ -175,6 +175,15 @@
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "latest": "2026-12-11T23:38:10+00:00",
+      "latestKind": "end",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "platform": "youtube"
     },
     {
       "name": "DJcRYPTOMATic",
@@ -212,21 +221,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "latest": "2026-12-11T11:35:06+00:00",
-      "latestKind": "end",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "WhatTheHEX",
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
       "latest": "2026-12-11T11:02:34+00:00",
       "latestKind": "end",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
+      "latest": "2026-12-11T03:20:48+00:00",
+      "latestKind": "end",
+      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
     },
     {
@@ -266,15 +275,6 @@
     },
     {
       "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
-      "latest": "2026-12-10T14:58:27+00:00",
-      "latestKind": "end",
-      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "latest": "2026-12-10T14:58:23.660519Z",
@@ -294,7 +294,7 @@
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/EOftjLpDWtk/hqdefault.jpg",
-      "latest": "2026-12-09T20:45:59+00:00",
+      "latest": "2026-12-10T08:53:49+00:00",
       "latestKind": "end",
       "title": "Crypto market which way? | FOMC | Satoshi found!",
       "platform": "youtube"
@@ -462,7 +462,7 @@
       "name": "KvltDeDi",
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
-      "latest": "2025-08-15T22:38:07+00:00",
+      "latest": "2025-08-16T10:46:27+00:00",
       "latestKind": "end",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
@@ -471,7 +471,7 @@
       "name": "Topgun Hexadian",
       "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
       "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
-      "latest": "2025-07-31T23:10:48+00:00",
+      "latest": "2025-08-01T11:17:36+00:00",
       "latestKind": "end",
       "title": "RH MA stream",
       "platform": "youtube"
@@ -498,7 +498,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

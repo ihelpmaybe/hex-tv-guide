@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:42:07.423Z",
+  "updated": "2026-12-13T06:45:13.647Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -62,6 +62,14 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
       "published": "2026-12-13T02:28:58+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "What it takes to MAKE BIG MONEY in crypto",
+      "href": "https://www.youtube.com/watch?v=nZH60eXYatY",
+      "thumb": "https://i3.ytimg.com/vi/nZH60eXYatY/hqdefault.jpg",
+      "published": "2026-12-13T02:00:33+00:00",
       "platform": "youtube"
     },
     {
@@ -190,14 +198,6 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "published": "2026-12-08T08:10:33+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "TIME TO DEPLOY DRY POWDER",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "published": "2026-12-08T05:51:36+00:00",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:45:43.152Z",
+  "updated": "2026-12-13T07:48:01.968Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -68,14 +68,6 @@
       "name": "AwildSJ",
       "title": "",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "",
-      "published": "2026-12-13T07:34:32.490Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "",
       "published": "2026-12-13T07:34:32.490Z",
       "platform": "youtube"
@@ -247,6 +239,14 @@
       "thumb": "",
       "published": "2026-12-13T07:34:32.490Z",
       "platform": "youtube"
+    },
+    {
+      "name": "HodlDog",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
+      "thumb": "",
+      "published": "2026-12-13T07:34:32.490Z",
+      "platform": "youtube"
     }
   ],
   "offline": [
@@ -261,14 +261,6 @@
     {
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "",
-      "latest": "2026-12-13T07:34:32.490Z",
-      "title": "",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "",
       "latest": "2026-12-13T07:34:32.490Z",
       "title": "",
@@ -568,6 +560,14 @@
       "thumb": "",
       "latest": "2026-12-13T07:34:32.490Z",
       "title": "",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {

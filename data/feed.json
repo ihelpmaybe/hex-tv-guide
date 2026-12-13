@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T12:04:39.858Z",
+  "updated": "2026-12-13T12:15:50.361Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -123,6 +123,14 @@
   ],
   "offline": [
     {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
+      "latest": "2026-12-13T12:01:24+00:00",
+      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
@@ -134,16 +142,8 @@
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "latest": "2026-12-13T00:19:59+00:00",
+      "latest": "2026-12-12T20:05:12+00:00",
       "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
-      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
     },
     {

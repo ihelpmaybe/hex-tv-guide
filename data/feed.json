@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T12:52:47.787Z",
+  "updated": "2026-12-13T13:02:14.890Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -123,6 +123,14 @@
   ],
   "offline": [
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
+      "latest": "2026-12-13T12:47:46+00:00",
+      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
+      "platform": "youtube"
+    },
+    {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
@@ -136,14 +144,6 @@
       "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
       "latest": "2026-12-13T02:28:58+00:00",
       "title": "ASMR by little diamond hands",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "latest": "2026-12-12T20:05:12+00:00",
-      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
       "platform": "youtube"
     },
     {

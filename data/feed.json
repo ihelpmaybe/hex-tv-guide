@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:43:45.593Z",
+  "updated": "2026-12-13T16:01:31.910Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -300,6 +300,15 @@
       "platform": "youtube"
     },
     {
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "latest": "2026-12-08T08:39:26+00:00",
+      "latestKind": "published",
+      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
+      "platform": "youtube"
+    },
+    {
       "name": "Fat Sammy",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
@@ -315,15 +324,6 @@
       "latest": "2026-12-08T05:51:36+00:00",
       "latestKind": "published",
       "title": "TIME TO DEPLOY DRY POWDER",
-      "platform": "youtube"
-    },
-    {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-07T20:37:41+00:00",
-      "latestKind": "end",
-      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
     {
@@ -357,8 +357,8 @@
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/hngus7SUesM/hqdefault.jpg",
-      "latest": "2026-11-19T04:01:59+00:00",
-      "latestKind": "published",
+      "latest": "2026-11-18T15:42:21+00:00",
+      "latestKind": "end",
       "title": "The Last Hexasian Livestream before GTA VI",
       "platform": "youtube"
     },
@@ -462,8 +462,8 @@
       "name": "KvltDeDi",
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
-      "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "end",
+      "latest": "2025-08-16T10:46:27+00:00",
+      "latestKind": "published",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },

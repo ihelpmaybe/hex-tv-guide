@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:38:39.010Z",
+  "updated": "2026-12-13T21:56:15.374Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -186,6 +186,15 @@
       "platform": "twitch"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "latest": "2026-12-11T23:38:10+00:00",
+      "latestKind": "end",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
@@ -218,15 +227,6 @@
       "latest": "2026-12-11T12:16:17+00:00",
       "latestKind": "end",
       "title": "Question Everything",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "latest": "2026-12-11T11:35:06+00:00",
-      "latestKind": "end",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
       "platform": "youtube"
     },
     {

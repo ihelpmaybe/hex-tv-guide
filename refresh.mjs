@@ -533,6 +533,8 @@ function airStamp(state, now) {
 }
 
 const YOUTUBE_API_KEY = String(process.env.YOUTUBE_API_KEY || "").trim();
+/** Once Data API returns quota/forbidden, skip further calls this process (avoid burning the day). */
+let dataApiBlocked = false;
 
 function readPlayer(json) {
   if (!json || typeof json !== "object") return null;
@@ -582,7 +584,7 @@ function readDataApiItem(item) {
  */
 async function dataApiVideos(videoIds) {
   const out = new Map();
-  if (!YOUTUBE_API_KEY) return out;
+  if (!YOUTUBE_API_KEY || dataApiBlocked) return out;
   const ids = [...new Set((videoIds || []).filter(Boolean))].slice(0, 50);
   if (!ids.length) return out;
   // YouTube Data API expects the key as a query param (header-only → 403).
@@ -606,6 +608,10 @@ async function dataApiVideos(videoIds) {
         /* ignore */
       }
       console.error("dataApi videos.list HTTP " + res.status + detail);
+      if (res.status === 403 || /quota/i.test(detail)) {
+        dataApiBlocked = true;
+        console.error("dataApi blocked for this run — falling back to innertube/watch page");
+      }
       return out;
     }
     const json = await res.json();
@@ -847,7 +853,7 @@ async function pullYoutube(ch) {
   for (const item of items) {
     rememberAir(item.video?.videoId, airStampMeta(item.state, now));
   }
-  // Batch-stamp recent live uploads (UULV) so offline "ago" is not stuck on RSS announce.
+  // Batch-stamp recent live uploads (UULV) so offline "ago" is not stuck on channel RSS announce.
   const streamProbe = (streams || []).slice(0, 12);
   const extraIds = streamProbe.map((v) => v.videoId).filter((id) => id && !aired.has(id));
   if (extraIds.length) {
@@ -856,6 +862,12 @@ async function pullYoutube(ch) {
       const state = extraMap.get(id) || (await youtubePlayer(id));
       rememberAir(id, airStampMeta(state, now));
     }
+  }
+  // UULV publish time is near stream end when YouTube withholds liveStreamingDetails.
+  // Prefer that over the channel RSS announce clock (often days early).
+  for (const video of streamProbe) {
+    if (!video?.videoId || aired.has(video.videoId) || !video.published) continue;
+    rememberAir(video.videoId, { when: video.published, kind: "end" });
   }
   const stamp = (video) => {
     if (!video) return video;

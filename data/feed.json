@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:09:55.596Z",
+  "updated": "2026-12-13T02:22:53.768Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "Dollar Cost Crypto",
+      "title": "What it takes to MAKE BIG MONEY in crypto",
+      "href": "https://www.youtube.com/watch?v=nZH60eXYatY",
+      "thumb": "https://i3.ytimg.com/vi/nZH60eXYatY/hqdefault.jpg",
+      "published": "2026-12-13T02:00:33+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "title": "Jail crime. Money civil.",
       "href": "https://www.youtube.com/watch?v=LlHJX3cHhb4",
@@ -78,14 +86,6 @@
       "href": "https://www.youtube.com/watch?v=AdKAzGYto9Y",
       "thumb": "https://i2.ytimg.com/vi/AdKAzGYto9Y/hqdefault.jpg",
       "published": "2026-12-12T11:13:35+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "What's a decent PEPE bag to hold",
-      "href": "https://www.youtube.com/watch?v=477BweTEgQM",
-      "thumb": "https://i1.ytimg.com/vi/477BweTEgQM/hqdefault.jpg",
-      "published": "2026-12-12T02:30:33+00:00",
       "platform": "youtube"
     },
     {
@@ -142,7 +142,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-12T20:29:54+00:00",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
     },

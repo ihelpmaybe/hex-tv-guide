@@ -63,8 +63,12 @@ async function loadSheetChannels() {
     if (seen.has(key)) continue;
     seen.add(key);
     if (item.platform === "youtube") {
-      const match = String(item.href).match(/\/channel\/(UC[\w-]{20,})/);
-      youtube.push({ id: match ? match[1] : "", name: item.name, href: item.href, limit: 1 });
+      youtube.push({
+        id: youtubeIdFromHref(item.href),
+        name: item.name,
+        href: item.href,
+        limit: 1,
+      });
     } else if (item.platform === "twitch") {
       const match = String(item.href).match(/twitch\.tv\/([A-Za-z0-9_]+)/i);
       if (!match) continue;
@@ -291,6 +295,7 @@ function offlineCard(row, now) {
         href: channelHref(row),
         thumb: ended?.thumb || newest?.thumb || "",
         latest: shownTime(source),
+        latestKind: shownKind(source),
         title: ended?.title || "",
         platform: "youtube",
       },
@@ -304,6 +309,7 @@ function offlineCard(row, now) {
         href: channelHref(row),
         thumb: ended.thumb || "",
         latest: shownTime(ended),
+        latestKind: shownKind(ended),
         title: ended.title || "",
         platform: "youtube",
       },
@@ -338,10 +344,12 @@ function sameLiveChannel(row, item) {
 
 function recall(row, previous, now) {
   if (!row?.error || !previous) return row;
-  const age = now - new Date(previous.updated).getTime();
+  const mem = liveMemory(previous);
+  const ageAt = mem.at || previous.updated;
+  const age = now - new Date(ageAt).getTime();
   if (!Number.isFinite(age) || age < 0 || age > RECALL_MS) return row;
   const platform = row.platform || (row.login ? "twitch" : "youtube");
-  const live = (previous.live || []).find((item) => sameLiveChannel(row, item)) || null;
+  const live = mem.items.find((item) => sameLiveChannel(row, item)) || null;
   const upcoming = platform === "youtube" ? (previous.upcoming || []).find((item) => sameLiveChannel(row, item)) || null : null;
   const offline = (previous.offline || []).find((item) => {
     if (!item || item.platform !== platform) return false;
@@ -380,25 +388,89 @@ function recall(row, previous, now) {
 }
 
 /**
+ * Prefer the last published live[] when present; otherwise fall back to
+ * lastLive memory so one empty publish does not kill sticky/prior-live forever.
+ */
+function liveMemory(previous) {
+  if (!previous) return { items: [], at: "" };
+  const live = previous.live || [];
+  if (live.length) return { items: live, at: previous.updated || "" };
+  const last = previous.lastLive || [];
+  if (last.length) return { items: last, at: previous.lastLiveAt || previous.updated || "" };
+  return { items: [], at: "" };
+}
+
+/**
  * Silent scrape miss (success, but live=null) used to wipe the board.
  * Hold the prior LIVE card until the sticky window ends or a recheck clears it.
  */
 function stickLive(row, previous, now) {
   if (!row || row.live || row.clearLive || !previous) return row;
   if (row.error) return row;
-  const age = now - new Date(previous.updated).getTime();
+  const mem = liveMemory(previous);
+  if (!mem.items.length) return row;
+  const age = now - new Date(mem.at).getTime();
   if (!Number.isFinite(age) || age < 0 || age > STICKY_LIVE_MS) return row;
-  const prev = (previous.live || []).find((item) => sameLiveChannel(row, item));
+  const prev = mem.items.find((item) => sameLiveChannel(row, item));
   if (!prev) return row;
   return { ...row, live: { ...prev } };
+}
+
+/** Extract UC… from a channel URL, or "" when the sheet used @handle /c/user. */
+function youtubeIdFromHref(href) {
+  const match = String(href || "").match(/\/channel\/(UC[\w-]{20,})/);
+  return match ? match[1] : "";
+}
+
+/**
+ * Resolve @handle /c/user URLs to a UC channel id via redirect + page HTML.
+ * Sheet paste often uses handles; pullYoutube needs the id.
+ */
+async function resolveYoutubeChannelId(href) {
+  const known = youtubeIdFromHref(href);
+  if (known) return known;
+  if (!href) return "";
+  try {
+    const res = await fetch(href, {
+      headers: { "User-Agent": "Mozilla/5.0", "Accept-Language": "en" },
+      redirect: "follow",
+    });
+    if (!res.ok) return "";
+    const fromUrl = youtubeIdFromHref(res.url || "");
+    if (fromUrl) return fromUrl;
+    const html = await res.text();
+    const browse = html.match(/"browseId"\s*:\s*"(UC[\w-]{20,})"/);
+    if (browse) return browse[1];
+    const channelId = html.match(/"channelId"\s*:\s*"(UC[\w-]{20,})"/);
+    if (channelId) return channelId[1];
+    const path = html.match(/\/channel\/(UC[\w-]{20,})/);
+    if (path) return path[1];
+  } catch {
+    /* leave blank — channel stays unprobed */
+  }
+  return "";
 }
 
 function shownTime(video) {
   if (!video) return null;
   const aired = video.aired ? new Date(video.aired).getTime() : NaN;
   const published = video.published ? new Date(video.published).getTime() : NaN;
-  if (Number.isFinite(aired) && (!Number.isFinite(published) || aired >= published)) return video.aired;
+  // Real air/end always beats RSS announce time (often days early for scheduled lives).
+  if (Number.isFinite(aired)) {
+    if (video.airedKind === "end") return video.aired;
+    if (!Number.isFinite(published) || aired >= published) return video.aired;
+    // Start stamp older than a later RSS publish — still prefer air start over announce.
+    if (video.airedKind === "start") return video.aired;
+  }
   return video.published || null;
+}
+
+function shownKind(video) {
+  if (!video) return "published";
+  if (video.aired && shownTime(video) === video.aired) {
+    return video.airedKind === "end" ? "end" : "start";
+  }
+  return "published";
 }
 
 /** Prefer actual air/end over RSS announce time when picking the last show. */
@@ -425,13 +497,25 @@ function playerUseful(state) {
   return !!(state.start || state.end);
 }
 
-function airStamp(state, now) {
-  if (!state) return null;
+/**
+ * Best clock for offline "ago". Prefer actual end (when the stream stopped).
+ * Start-only is a weaker fallback — callers should keep probing for end.
+ * Returns { when, kind: "end"|"start" } or null.
+ */
+function airStampMeta(state, now) {
+  if (!state || state.isLiveNow) return null;
   const endMs = state.end ? new Date(state.end).getTime() : NaN;
   const startMs = state.start ? new Date(state.start).getTime() : NaN;
-  if (Number.isFinite(endMs) && endMs <= now && !state.isLiveNow) return state.end;
-  if (state.isLiveContent && Number.isFinite(startMs) && startMs <= now) return state.start;
+  if (Number.isFinite(endMs) && endMs <= now) return { when: state.end, kind: "end" };
+  if (state.isLiveContent && Number.isFinite(startMs) && startMs <= now) {
+    return { when: state.start, kind: "start" };
+  }
   return null;
+}
+
+function airStamp(state, now) {
+  const meta = airStampMeta(state, now);
+  return meta ? meta.when : null;
 }
 
 const YOUTUBE_API_KEY = String(process.env.YOUTUBE_API_KEY || "").trim();
@@ -726,25 +810,52 @@ async function pullYoutube(ch) {
       }
     }
   }
+  // videoId → { when, kind }
   const aired = new Map();
-  for (const item of items) {
-    const when = airStamp(item.state, now);
-    if (when && item.video?.videoId) aired.set(item.video.videoId, when);
+  function rememberAir(videoId, meta) {
+    if (!videoId || !meta?.when) return;
+    const prev = aired.get(videoId);
+    // Never downgrade an end stamp to start-only.
+    if (prev?.kind === "end" && meta.kind !== "end") return;
+    aired.set(videoId, meta);
   }
-  const stamp = (video) => (video && aired.has(video.videoId) ? { ...video, aired: aired.get(video.videoId) } : video);
+  for (const item of items) {
+    rememberAir(item.video?.videoId, airStampMeta(item.state, now));
+  }
+  // Batch-stamp recent live uploads (UULV) so offline "ago" is not stuck on RSS announce.
+  const streamProbe = (streams || []).slice(0, 12);
+  const extraIds = streamProbe.map((v) => v.videoId).filter((id) => id && !aired.has(id));
+  if (extraIds.length) {
+    const extraMap = await dataApiVideos(extraIds);
+    for (const id of extraIds) {
+      const state = extraMap.get(id) || (await youtubePlayer(id));
+      rememberAir(id, airStampMeta(state, now));
+    }
+  }
+  const stamp = (video) => {
+    if (!video) return video;
+    const meta = aired.get(video.videoId);
+    if (!meta) return video;
+    return { ...video, aired: meta.when, airedKind: meta.kind };
+  };
   let merged = streams.map(stamp);
   for (const video of chosen.caught) {
     if (!merged.some((item) => item.videoId === video.videoId)) merged.push(stamp(video));
   }
-  // Scheduled livestreams often keep the RSS announce day as published. Offline
-  // "ago" must use actual start/end — re-probe the last show if that stamp missed.
+  // Offline "ago" must prefer actual END. Re-probe the last show until we get end,
+  // or exhaust player/watch-page (RSS announce alone is last resort).
   const past = pastStream(merged, chosen.live, chosen.upcoming, now);
-  if (past?.videoId && !past.aired) {
-    const state = await youtubePlayer(past.videoId);
-    const when = airStamp(state, now);
-    if (when) {
-      aired.set(past.videoId, when);
-      merged = merged.map((video) => (video.videoId === past.videoId ? { ...video, aired: when } : video));
+  if (past?.videoId) {
+    const have = aired.get(past.videoId);
+    if (!have || have.kind !== "end") {
+      const state = await youtubePlayer(past.videoId);
+      rememberAir(past.videoId, airStampMeta(state, now));
+      const after = aired.get(past.videoId);
+      if (!after || after.kind !== "end") {
+        const page = await watchPageTimes(past.videoId);
+        rememberAir(past.videoId, airStampMeta(page, now));
+      }
+      merged = merged.map((video) => (video.videoId === past.videoId ? stamp(video) : video));
     }
   }
   return { ...ch, name, videos: videos.map(stamp), streams: merged, live: chosen.live, upcoming: chosen.upcoming, error: null };
@@ -810,6 +921,20 @@ async function main() {
   const { youtube, twitch, telegram, tiktok, featured } = await loadSheetChannels();
   console.log(`channels youtube=${youtube.length} twitch=${twitch.length} featured=${featured.length}`);
 
+  // Sheet often pastes @handle links — resolve to UC… before any probe.
+  let resolvedHandles = 0;
+  for (const ch of youtube) {
+    if (ch.id) continue;
+    const id = await resolveYoutubeChannelId(ch.href);
+    if (id) {
+      ch.id = id;
+      resolvedHandles += 1;
+    }
+  }
+  if (resolvedHandles) console.log("resolved youtube handles", resolvedHandles);
+  const unresolved = youtube.filter((ch) => !ch.id).length;
+  if (unresolved) console.log("youtube without channel id (skipped probes)", unresolved);
+
   const [ytRows, twRows] = await Promise.all([
     mapPool(youtube, POOL, pullYoutube),
     pullTwitch(twitch).catch((err) => {
@@ -845,8 +970,8 @@ async function main() {
     if (fixed) console.log("rescued live after pool", fixed);
   }
 
-  // Channels that were LIVE last feed but came back blank — harder second look.
-  const priorLive = (previous?.live || []).filter((item) => item && item.platform !== "twitch");
+  // Channels that were LIVE last feed (or in lastLive memory) but came back blank — harder second look.
+  const priorLive = liveMemory(previous).items.filter((item) => item && item.platform !== "twitch");
   if (priorLive.length) {
     let restored = 0;
     let cleared = 0;
@@ -944,8 +1069,9 @@ async function main() {
   videos.sort((a, b) => byTimeDesc(a.published, b.published));
   offline.sort((a, b) => byTimeDesc(a.latest, b.latest));
 
+  const feedUpdated = new Date().toISOString();
   const feed = {
-    updated: new Date().toISOString(),
+    updated: feedUpdated,
     videoDays: VIDEO_DAYS,
     missed,
     youtube: youtube.length,
@@ -1018,6 +1144,11 @@ async function main() {
     upcoming,
     videos: videos.slice(0, VIDEO_CAP),
     offline,
+    // Survive one empty live publish so sticky / prior-live recheck still have memory.
+    lastLive: live.length ? live : previous?.lastLive || previous?.live || [],
+    lastLiveAt: live.length
+      ? feedUpdated
+      : previous?.lastLiveAt || (previous?.live?.length ? previous.updated : null),
   };
 
   if (previous && sameBoard(previous, feed)) {
@@ -1051,6 +1182,9 @@ export {
   offlineCard,
   recall,
   stickLive,
+  liveMemory,
+  youtubeIdFromHref,
+  resolveYoutubeChannelId,
   sameLiveChannel,
   readPlayer,
   readDataApiItem,
@@ -1061,5 +1195,7 @@ export {
   youtubePlayer,
   playerUseful,
   airStamp,
+  airStampMeta,
   shownTime,
+  shownKind,
 };

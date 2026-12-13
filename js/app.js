@@ -65,7 +65,30 @@ const GUIDE_COUNT_URL =
   "https://script.google.com/macros/s/AKfycbwSS6alY-CPq0jURZY6ktjB2PLqn9rfG3qwEbwdtU8GX1Ld5nk1FXBhZ2-JltZvA0KKJQ/exec";
 let offlineOpen = false;
 let lastGoodFeed = null;
+/** Last painted LIVE/UPCOMING/OFFLINE lane fingerprint (clock can move the board without feed JSON changing). */
+let lastPaintedBoardSig = "";
 let refreshBusy = false;
+/** Only the latest loadFeed response may paint (blocks poll/visibility races). */
+let feedLoadGen = 0;
+
+const Board = window.IHMBGuideBoard || null;
+function splitBoard(feed, now) {
+  if (Board && typeof Board.splitBoard === "function") return Board.splitBoard(feed, now);
+  // Fallback if board.js failed to load — keep the page usable.
+  return {
+    live: [...((feed && feed.live) || [])],
+    upcoming: [...((feed && feed.upcoming) || [])],
+    offline: [...((feed && feed.offline) || [])],
+  };
+}
+function paintedBoardSig(board) {
+  if (Board && typeof Board.paintedBoardSig === "function") return Board.paintedBoardSig(board);
+  return JSON.stringify({
+    live: (board.live || []).map((r) => r.href),
+    upcoming: (board.upcoming || []).map((r) => r.href + "|" + r.start),
+    offline: (board.offline || []).map((r) => r.href),
+  });
+}
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -134,6 +157,16 @@ function ago(iso, now = Date.now()) {
   if (months < 24) return months === 1 ? "1mo ago" : months + "mo ago";
   const years = Math.floor(days / 365);
   return years === 1 ? "1y ago" : years + "y ago";
+}
+
+/** Offline meta: say ended/started when we know — clearer than a bare "N hrs ago". */
+function offlineAgo(item, now = Date.now()) {
+  if (!item || !item.latest) return "";
+  const body = ago(item.latest, now);
+  if (!body || body === "offline") return body;
+  if (item.latestKind === "end") return "ended " + body;
+  if (item.latestKind === "start") return "started " + body;
+  return body;
 }
 
 function ahead(iso, now = Date.now()) {
@@ -220,7 +253,8 @@ function card(raw, kind) {
   }
   let meta = "";
   if (kind === "live") meta = count(item.viewers);
-  else if (kind === "offline" && item.latest) meta = ago(item.latest);
+  else if (kind === "offline" && item.latest) meta = offlineAgo(item);
+  else if (kind === "video" && item.published) meta = ago(item.published);
   else if (kind === "upcoming") meta = ahead(item.start);
   else if (item.badge) meta = String(item.badge);
   else if (platform === "community") meta = "Telegram";
@@ -310,49 +344,88 @@ function syncGuideBars(feed) {
   }
 }
 
-function splitBoard(feed, now) {
-  const onAirMs = 12 * 60 * 60 * 1000;
-  const live = [...(feed.live || [])];
-  const seen = new Set(live.map((row) => row.href));
-  const upcoming = [];
-  for (const item of feed.upcoming || []) {
-    const start = new Date(item.start).getTime();
-    const due = Number.isFinite(start) && start <= now && now - start <= onAirMs;
-    if (due && !seen.has(item.href)) {
-      live.push(item);
-      seen.add(item.href);
-    } else if (!Number.isFinite(start) || start > now) upcoming.push(item);
-  }
-  const onAirChannels = new Set(live.map((row) => row.channel).filter(Boolean));
-  const onAirNames = new Set(live.filter((row) => row.platform !== "twitch" && !row.channel).map((row) => row.name));
-  const offline = (feed.offline || []).filter((row) => {
-    if (row.platform === "twitch") return true;
-    if (row.href && onAirChannels.has(row.href)) return false;
-    return !onAirNames.has(row.name);
-  });
-  return { live, upcoming, offline };
-}
-
 function feedBoardSig(feed) {
   if (!feed) return "";
   const { updated, ...rest } = feed;
   return JSON.stringify(rest);
 }
 
-/** Soft refresh: keep card DOM (and its crawls) when only the clock moved. */
-function refreshUpcomingTimers(upcoming) {
-  const box = document.getElementById("upcoming");
-  if (!box) return;
-  const cards = [...box.querySelectorAll("a.row")];
-  upcoming.forEach((item, i) => {
-    const card = cards[i];
-    if (!card) return;
-    const meta = card.querySelector(".meta");
-    if (meta) meta.textContent = ahead(item.start) || "";
-    card.classList.remove("imminent", "imminent-hot");
-    const urgency = upcomingUrgencyClass(item.start).trim();
-    if (urgency) card.classList.add(...urgency.split(/\s+/));
-  });
+function setCardMeta(card, text) {
+  if (!card) return;
+  let meta = card.querySelector(".meta");
+  if (!text) {
+    if (meta) meta.remove();
+    return;
+  }
+  if (!meta) {
+    meta = el("span", "meta", text);
+    card.append(meta);
+  } else {
+    meta.textContent = text;
+  }
+}
+
+/** Soft refresh: keep card DOM; refresh countdown / viewers / ago text in place. */
+function refreshLaneMetas(live, upcoming, offline, videos) {
+  const upBox = document.getElementById("upcoming");
+  if (upBox) {
+    const cards = [...upBox.querySelectorAll("a.row")];
+    upcoming.forEach((item, i) => {
+      const card = cards[i];
+      if (!card) return;
+      setCardMeta(card, ahead(item.start) || "");
+      card.classList.remove("imminent", "imminent-hot");
+      const urgency = upcomingUrgencyClass(item.start).trim();
+      if (urgency) card.classList.add(...urgency.split(/\s+/));
+    });
+  }
+  const liveBox = document.getElementById("live");
+  if (liveBox) {
+    const cards = [...liveBox.querySelectorAll("a.row")];
+    live.forEach((item, i) => {
+      const card = cards[i];
+      if (!card) return;
+      setCardMeta(card, count(item.viewers) || "");
+    });
+  }
+  const offBox = document.getElementById("offline");
+  if (offBox) {
+    const cards = [...offBox.querySelectorAll("a.row")];
+    offline.forEach((item, i) => {
+      const card = cards[i];
+      if (!card) return;
+      setCardMeta(card, item.latest ? offlineAgo(item) : "");
+    });
+  }
+  const vidBox = document.getElementById("videos");
+  if (vidBox) {
+    const cards = [...vidBox.querySelectorAll("a.row")];
+    (videos || []).forEach((item, i) => {
+      const card = cards[i];
+      if (!card) return;
+      setCardMeta(card, item.published ? ago(item.published) : "");
+    });
+  }
+}
+
+function setFeedStatus(msg) {
+  let node = document.getElementById("feed-status");
+  if (!node) {
+    const chrome = document.getElementById("lt-guide-bars");
+    if (!chrome) return;
+    node = document.createElement("p");
+    node.id = "feed-status";
+    node.className = "feed-status";
+    node.setAttribute("role", "status");
+    chrome.appendChild(node);
+  }
+  if (!msg) {
+    node.hidden = true;
+    node.textContent = "";
+    return;
+  }
+  node.hidden = false;
+  node.textContent = msg;
 }
 
 function render(feed) {
@@ -368,9 +441,12 @@ function render(feed) {
   const tiktok = feed.tiktok || [];
   const telegram = feed.telegram || [];
 
-  const unchanged = lastGoodFeed && feedBoardSig(lastGoodFeed) === feedBoardSig(feed);
-  if (unchanged) {
-    refreshUpcomingTimers(upcoming);
+  const boardSig = paintedBoardSig(board);
+  const feedUnchanged = lastGoodFeed && feedBoardSig(lastGoodFeed) === feedBoardSig(feed);
+  const lanesUnchanged = boardSig === lastPaintedBoardSig;
+  // Soft path only when feed JSON and clock-driven lanes are both unchanged.
+  if (feedUnchanged && lanesUnchanged) {
+    refreshLaneMetas(live, upcoming, offline, videos);
     syncGuideBars(feed);
     lastGoodFeed = feed;
     return;
@@ -456,6 +532,8 @@ function render(feed) {
   paint();
 
   lastGoodFeed = feed;
+  lastPaintedBoardSig = boardSig;
+  setFeedStatus("");
   syncGuideBars(feed);
 }
 
@@ -469,15 +547,23 @@ function setRefreshBusy(busy) {
 }
 
 async function loadFeed(manual) {
+  const gen = ++feedLoadGen;
   if (manual) setRefreshBusy(true);
   try {
     const res = await fetch("data/feed.json?ts=" + Date.now(), { cache: "no-store" });
-    if (!res.ok) return;
-    render(await res.json());
+    if (gen !== feedLoadGen) return;
+    if (!res.ok) {
+      setFeedStatus("Couldn't refresh — showing the last good list");
+      return;
+    }
+    const data = await res.json();
+    if (gen !== feedLoadGen) return;
+    render(data);
   } catch {
-    /* keep last good board */
+    if (gen !== feedLoadGen) return;
+    setFeedStatus("Couldn't refresh — showing the last good list");
   } finally {
-    if (manual) {
+    if (manual && gen === feedLoadGen) {
       setRefreshBusy(false);
       if (window.IHMBGuideBars && typeof window.IHMBGuideBars.refreshChrome === "function") {
         window.IHMBGuideBars.refreshChrome().catch(() => {});

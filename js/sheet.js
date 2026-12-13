@@ -231,6 +231,8 @@ function featuredLink(raw) {
     return null;
   }
   if (url.protocol !== "https:" && url.protocol !== "http:") return null;
+  // Guide face only paints https — upgrade bare http so sheet pastes stay clickable.
+  if (url.protocol === "http:") url.protocol = "https:";
   return {
     name: url.hostname.replace(/^www\./, ""),
     href: url.href,
@@ -406,41 +408,7 @@ function feedFromTabs(responses, now, allows) {
   };
 }
 
-function loadSheet(onOk, onErr) {
-  let settled = false;
-  let pending = TAB_NAMES.length;
-  const responses = [];
-  function finish(fn) {
-    if (settled) return;
-    settled = true;
-    clearTimeout(timer);
-    fn();
-  }
-  const timer = setTimeout(() => finish(onErr), 12000);
-  TAB_NAMES.forEach((name, index) => {
-    const cb = "handleSheet" + index;
-    window[cb] = function handleTab(response) {
-      responses[index] = response;
-      pending -= 1;
-      if (pending > 0) return;
-      try {
-        finish(() => onOk(feedFromTabs(responses, Date.now())));
-      } catch {
-        finish(onErr);
-      }
-    };
-    const script = document.createElement("script");
-    script.src =
-      "https://docs.google.com/spreadsheets/d/" +
-      SHEET_ID +
-      "/gviz/tq?tqx=out:json%3BresponseHandler:" +
-      cb +
-      "&sheet=" +
-      encodeURIComponent(name);
-    script.onerror = () => finish(onErr);
-    document.head.appendChild(script);
-  });
-}
+/* Removed unused browser JSONP sheet loader (leaked window.handleSheetN). Refresh uses Node gviz. */
 
 if (typeof module !== "undefined" && module.exports) {
   module.exports = { classifyRows, youtubeChannel, twitchChannel, telegramLink, tiktokLink, xLink, featuredLink, parseWhen, feedFromTabs, mergeBuckets, wallToInstant, SHEET_TZ };

@@ -82,6 +82,14 @@ body {
   margin: -12px -16px 12px;
 }
 
+.feed-status {
+  margin: 0;
+  padding: 6px 12px 8px;
+  color: #f0c674;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
 .mast {
   display: flex;
   align-items: flex-end;

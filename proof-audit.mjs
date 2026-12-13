@@ -4,7 +4,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pullYoutube, channelLivePage } from "./refresh.mjs";
+import { pullYoutube, channelLivePage, resolveYoutubeChannelId, youtubeIdFromHref } from "./refresh.mjs";
 
 const require = createRequire(import.meta.url);
 const { feedFromTabs } = require("./js/sheet.js");
@@ -45,9 +45,12 @@ async function loadYoutubeChannels() {
   const seen = new Set();
   for (const item of [...(feed.offline || []), ...(feed.live || []), ...(feed.upcoming || [])]) {
     if (item.platform !== "youtube") continue;
-    const match = String(item.href).match(/\/channel\/(UC[\w-]{20,})/);
-    if (!match) continue;
-    const id = match[1];
+    let id = youtubeIdFromHref(item.href);
+    if (!id) id = await resolveYoutubeChannelId(item.href);
+    if (!id) {
+      console.log("skip unresolved youtube row", item.name, item.href);
+      continue;
+    }
     if (seen.has(id)) continue;
     seen.add(id);
     youtube.push({ id, name: item.name, href: item.href });

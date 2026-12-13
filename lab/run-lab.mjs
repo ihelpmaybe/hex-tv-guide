@@ -6,7 +6,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { pullYoutube, channelLivePage } from "../refresh.mjs";
+import { pullYoutube, channelLivePage, stickLive, recall, youtubePlayer, sameLiveChannel, liveMemory } from "../refresh.mjs";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const outDir = path.join(root, "out");
@@ -127,6 +127,71 @@ if (blank.length) {
   if (fixed) console.log("LAB rescued live after pool", fixed);
 }
 
+let previous = null;
+try {
+  previous = JSON.parse(fs.readFileSync(path.join(outDir, "feed.json"), "utf8"));
+} catch {
+  /* first lab run */
+}
+
+const priorLive = liveMemory(previous).items.filter((item) => item && item.platform !== "twitch");
+if (priorLive.length) {
+  let restored = 0;
+  let cleared = 0;
+  for (const prev of priorLive) {
+    const idx = ytRows.findIndex((row) => row && sameLiveChannel(row, prev));
+    if (idx < 0) continue;
+    const ch = ytRows[idx];
+    if (!ch || ch.live || ch.error || !ch.id) continue;
+    const page = await channelLivePage(ch.id);
+    if (page?.state?.isLiveNow) {
+      const pulled = await pullYoutube(ch);
+      if (pulled?.live) {
+        ytRows[idx] = {
+          ...pulled,
+          expectLive: ch.expectLive,
+          expectUpcoming: ch.expectUpcoming,
+          expectOff: ch.expectOff,
+        };
+        restored += 1;
+        continue;
+      }
+    }
+    const vid = String(prev.href || "").match(/[?&]v=([A-Za-z0-9_-]{11})/);
+    const state = vid ? await youtubePlayer(vid[1]) : null;
+    if (state?.isLiveNow) {
+      ytRows[idx] = {
+        ...ch,
+        live: {
+          ...prev,
+          title: state.title || prev.title,
+          viewers: state.views || prev.viewers || "",
+        },
+      };
+      restored += 1;
+      continue;
+    }
+    const endMs = Date.parse(state?.end || "");
+    if (state && state.isLiveNow === false && Number.isFinite(endMs) && endMs <= Date.now()) {
+      ytRows[idx] = { ...ch, clearLive: true };
+      cleared += 1;
+    }
+  }
+  if (restored || cleared) console.log("LAB prior-live recheck restored=" + restored + " cleared=" + cleared);
+}
+
+const stickNow = Date.now();
+ytRows = ytRows.map((row) => {
+  if (!row) return row;
+  const held = stickLive(recall(row, previous, stickNow), previous, stickNow);
+  return {
+    ...held,
+    expectLive: row.expectLive,
+    expectUpcoming: row.expectUpcoming,
+    expectOff: row.expectOff,
+  };
+});
+
 function packRows(rows) {
   const live = [];
   const upcoming = [];
@@ -148,7 +213,8 @@ function packRows(rows) {
         expectUpcoming: row.expectUpcoming,
       });
     }
-    if (!row?.live) {
+    // Upcoming-only must not also appear as offline (was double-listing SOON).
+    if (!row?.live && !row?.upcoming) {
       offline.push({
         name: row.name,
         href: row.href,
@@ -193,13 +259,22 @@ if (hitExpect < minLive) {
 }
 
 const { live, upcoming, offline } = packed;
+const expectLiveTotal = expectLive.length;
+const feedUpdated = new Date().toISOString();
 const feed = {
   lab: true,
-  updated: new Date().toISOString(),
+  updated: feedUpdated,
   source: "lab/canaries.json",
+  expectLiveMin: minLive,
+  expectLiveHits: hitExpect,
+  expectLiveTotal,
   live,
   upcoming,
   offline,
+  lastLive: live.length ? live : previous?.lastLive || previous?.live || [],
+  lastLiveAt: live.length
+    ? feedUpdated
+    : previous?.lastLiveAt || (previous?.live?.length ? previous.updated : null),
 };
 
 fs.mkdirSync(outDir, { recursive: true });

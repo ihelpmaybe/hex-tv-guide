@@ -3,12 +3,13 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, stickLive, readPlayer, readDataApiItem, sameBoard, playerUseful, airStamp } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, stickLive, liveMemory, youtubeIdFromHref, readPlayer, readDataApiItem, sameBoard, playerUseful, airStamp, airStampMeta, shownKind } from "./refresh.mjs";
 import { simulationFailed } from "./sim.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.dirname(fileURLToPath(import.meta.url));
 const { youtubeChannel, twitchChannel, telegramLink, tiktokLink, xLink, featuredLink, classifyRows, feedFromTabs } = require("./js/sheet.js");
+const { splitBoard, channelKey, paintedBoardSig } = require("./js/board.js");
 
 let failed = 0;
 function check(name, cond) {
@@ -60,6 +61,7 @@ const xPicks = classifyRows(xRows, ["x"]);
 check("x row", xPicks.x.length === 1 && xPicks.x[0].name === "Richard Heart");
 check("featured watch", featuredLink("https://www.youtube.com/watch?v=abc")?.platform === "featured");
 check("featured bare clip", featuredLink("twitch.tv/dj_cryptomatic/clip/abc")?.href.startsWith("https://twitch.tv/"));
+check("featured http upgrades to https", featuredLink("http://example.com/clip")?.href === "https://example.com/clip");
 check("reject featured script", !featuredLink("javascript:alert(1)"));
 const featuredRows = [
   row([null, "Featured link", "Title"]),
@@ -95,17 +97,27 @@ check("second tab cannot add a youtube channel", named.youtube === 1 && named.tw
 
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const app = fs.readFileSync(path.join(root, "js/app.js"), "utf8");
+const kitJs = fs.readFileSync(path.join(root, "kit/guide-bars.js"), "utf8");
+const kitCss = fs.readFileSync(path.join(root, "kit/guide-bars.css"), "utf8");
 check("no local forms warehouse", !html.includes("docs.google.com/forms"));
 check("no twitter unblock form", !html.includes("Request Twitter unblock"));
-check("price starts on the pair", app.includes("0xf1f4ee610b2babb05c635f726ef8b0c568c8dc65"));
-check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => app.includes('label: "' + name + '"')));
-check("page reads the feed", html.includes('src="data/feed.js?v=4"') && html.includes('src="js/app.js?v=36"') && html.includes('id="status-ticker"') && html.includes('brand-mark'));
+check("price starts on the pair", kitJs.includes("0xA1077a294dDE1B09bB078844df40758a5D0f9a27"));
+check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => kitJs.includes('label: "' + name + '"')));
+check(
+  "page reads the feed",
+  html.includes('src="data/feed.js?v=4"') &&
+    html.includes('src="js/board.js?v=1"') &&
+    html.includes('src="js/app.js?v=40"') &&
+    html.includes('id="lt-guide-bars"') &&
+    html.includes("brand-mark"),
+);
+check("one board law module", fs.existsSync(path.join(root, "js/board.js")) && app.includes("IHMBGuideBoard") && app.includes("feedLoadGen"));
 check(
   "idle tab pauses polls",
   app.includes("tabVisible") &&
     app.includes("visibilitychange") &&
-    app.includes("PRICE_MS") &&
-    app.includes("softRefresh"),
+    app.includes("softRefresh") &&
+    kitJs.includes("PRICE_MS"),
 );
 check("section count headings", app.includes("setHeadingCount") && app.includes('setHeadingCount("live-section"'));
 check("offline first page size", app.includes("const FIRST_OFFLINE = 12"));
@@ -121,18 +133,35 @@ check("stable document title", !app.includes("document.title ="));
 check("hides empty secondary lanes", app.includes("setSectionVisible") && app.includes('setSectionVisible("featured-section"'));
 check(
   "three ticker rows",
-  html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') &&
-    html.indexOf('class="price-ticker"') < html.indexOf('id="status-ticker"') &&
+  html.indexOf('id="lt-live-bar"') < html.indexOf('class="price-ticker"') &&
+    html.indexOf('class="price-ticker"') < html.indexOf('id="lt-news-ticker"') &&
     html.includes('id="refresh-feed"') &&
-    html.includes("Community livestreams") &&
     html.includes("brand-mark"),
 );
-check("soft refresh keeps last board", app.includes("lastGoodFeed") && app.includes("Couldn't refresh — showing the last good list"));
-check("channel ticker keeps offline crawl while live", app.includes("liveItems.concat(offlineItems)"));
-const tickerFn = app.slice(app.indexOf("function paintTicker"), app.indexOf("function splitBoard"));
-check("show ticker uses live then offline", tickerFn.includes("board.offline") && tickerFn.includes("board.live") && !tickerFn.includes("feed.videos"));
-check("ticker sits at the top", html.indexOf('id="ticker"') > 0 && html.indexOf('id="ticker"') < html.indexOf('class="price-ticker"') && html.indexOf("<h1") < html.indexOf('id="price-track"'));
-check("prices stay beside brand", html.includes('id="price-track"') && html.indexOf('id="price-track"') < html.indexOf('id="status-track"') && app.includes("getElementById(\"price-track\")"));
+check(
+  "soft refresh keeps last board",
+  app.includes("lastGoodFeed") &&
+    app.includes("Couldn't refresh — showing the last good list") &&
+    app.includes("paintedBoardSig") &&
+    app.includes("lastPaintedBoardSig") &&
+    app.includes("refreshLaneMetas") &&
+    app.includes('kind === "video"'),
+);
+check("loadFeed generation guard", app.includes("feedLoadGen") && app.includes("gen !== feedLoadGen"));
+check("host paints guide bars", app.includes("syncGuideBars") && app.includes("IHMBGuideBars.setFeed") && html.includes("feedFromHost: true"));
+check("show ticker uses live then offline", kitJs.includes("setFeed") && app.includes("board.live") && app.includes("board.offline"));
+check(
+  "ticker sits at the top",
+  html.indexOf('id="lt-live-bar"') > 0 &&
+    html.indexOf('id="lt-live-bar"') < html.indexOf('class="price-ticker"') &&
+    html.indexOf("<h1") < html.indexOf('id="lt-price-track"'),
+);
+check(
+  "prices stay beside brand",
+  html.includes('id="lt-price-track"') &&
+    html.indexOf('id="lt-price-track"') < html.indexOf('id="lt-news-track"') &&
+    html.includes("brand-mark"),
+);
 const headings = [...html.matchAll(/<h2>([^<]+)<\/h2>/g)].map((match) => match[1]);
 check(
   "section order",
@@ -141,7 +170,7 @@ check(
 check("robots and sitemap on disk", fs.existsSync(path.join(root, "robots.txt")) && fs.existsSync(path.join(root, "sitemap.xml")) && fs.existsSync(path.join(root, "og.png")));
 check("remote-aware contract", fs.existsSync(path.join(root, "remote-aware.json")));
 check("reddit block lists four subs", app.includes("r/Pulsechain") && app.includes("r/HEXcrypto") && app.includes("r/pulseX") && app.includes("r/PulsechainAltcoins"));
-check("shared footer chats cache", html.includes("footer.js?v=4") && html.includes("footer.css?v=3"));
+check("shared footer chats cache", html.includes("footer.js?v=14") && html.includes("footer.css?v=14"));
 const now = Date.parse("2026-11-29T12:00:00Z");
 const stream = { videoId: "s1", href: "https://www.youtube.com/watch?v=s1", published: "2026-11-29T10:00:00Z", title: "Past stream" };
 const upload = { videoId: "v1", href: "https://www.youtube.com/watch?v=v1", published: "2026-11-28T10:00:00Z", title: "Real video" };
@@ -224,8 +253,7 @@ const dataDone = readDataApiItem({
   liveStreamingDetails: { actualStartTime: "2026-11-30T10:00:00Z", actualEndTime: "2026-11-30T12:00:00Z" },
 });
 check("dataApi ended maps to offline", broadcastState(dataDone, clock) === "offline");
-const splitSrc = app.slice(app.indexOf("function splitBoard"), app.indexOf("function render"));
-const splitBoard = new Function(splitSrc + "\nreturn splitBoard;")();
+// splitBoard comes from js/board.js (one board law) — not sliced out of app.js.
 const open = splitBoard({
   live: [],
   upcoming: [
@@ -350,6 +378,21 @@ check(
   "air stamp prefers the real end",
   airStamp({ isLiveNow: false, start: "2026-12-03T20:07:07Z", end: "2026-12-03T21:27:00Z", isLiveContent: true }, Date.parse("2026-12-04T06:43:00Z")) === "2026-12-03T21:27:00Z"
 );
+const endMeta = airStampMeta(
+  { isLiveNow: false, start: "2026-12-03T20:07:07Z", end: "2026-12-03T21:27:00Z", isLiveContent: true },
+  Date.parse("2026-12-04T06:43:00Z")
+);
+check("air stamp meta marks end", endMeta?.kind === "end" && endMeta.when === "2026-12-03T21:27:00Z");
+const startMeta = airStampMeta(
+  { isLiveNow: false, start: "2026-12-03T20:07:07Z", end: null, isLiveContent: true },
+  Date.parse("2026-12-04T06:43:00Z")
+);
+check("air stamp meta marks start when end missing", startMeta?.kind === "start");
+check(
+  "shownKind end beats publish",
+  shownKind({ aired: "2026-12-03T21:27:00Z", airedKind: "end", published: "2026-12-01T00:00:00Z" }) === "end"
+);
+check("offline ago labels ended/started", app.includes("offlineAgo") && app.includes('latestKind === "end"') && app.includes("ended "));
 const quiet = offlineCard({
   name: "Hexologist",
   id: "UChex",
@@ -367,7 +410,7 @@ function grab(source, name, next) {
 }
 const ago = grab(app, "ago", "ahead");
 const aheadFn = grab(app, "ahead", "count");
-const quoteMoney = grab(app, "money", "card");
+const quoteMoney = grab(kitJs, "quoteMoney", "tabVisible");
 const t0 = Date.parse("2026-11-30T21:00:00Z");
 check("a few seconds still reads as a minute", ago("2026-11-30T20:59:40Z", t0) === "1 min ago");
 check("one hour is singular", ago("2026-11-30T20:00:00Z", t0) === "1 hr ago");
@@ -384,10 +427,65 @@ check("a show days away names the day", thursday.length > 0 && !thursday.include
 check("a tiny price keeps eight places", quoteMoney("0.00000447") === "0.00000447");
 check("a sub-cent price keeps six places", quoteMoney("0.000918") === "0.000918");
 check("a missing price is blank", quoteMoney("nope") === "");
-check("the crawl follows the board", app.includes("paintTicker(board)"));
+check("the crawl follows the board", app.includes("syncGuideBars(feed)") && kitJs.includes("setFeed"));
+check("youtube id from channel href", youtubeIdFromHref("https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live") === "UCFO_al51LpPRg5kxVfFYB1w");
+check("youtube id missing on handle href", youtubeIdFromHref("https://www.youtube.com/@RHMax/live") === "");
+const boardNow = Date.parse("2026-11-30T21:00:00Z");
+const liveCard = {
+  name: "RHMax",
+  platform: "youtube",
+  href: "https://www.youtube.com/watch?v=jgcQcV3DbFM",
+  channel: "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+  viewers: 12,
+};
+const offTwin = {
+  name: "RHMax",
+  platform: "youtube",
+  href: "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+  latest: "2026-11-29T02:36:39Z",
+};
+const offOther = {
+  name: "RHMax",
+  platform: "youtube",
+  href: "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
+  latest: "2026-11-29T02:36:39Z",
+};
+const splitDedup = splitBoard({ live: [liveCard], upcoming: [], offline: [offTwin, offOther] }, boardNow);
+check("splitBoard drops offline twin of live channel", splitDedup.live.length === 1 && splitDedup.offline.length === 1 && splitDedup.offline[0].href.includes("UCta3"));
+check(
+  "channelKey matches live channel to offline href",
+  channelKey(liveCard) === channelKey(offTwin) &&
+    channelKey(liveCard) === "yt:ucfo_al51lpprg5kxvffyb1w" &&
+    channelKey(offOther) !== channelKey(liveCard),
+);
+const dueUp = {
+  name: "SoonShow",
+  href: "https://www.youtube.com/watch?v=due12345678",
+  start: "2026-11-30T20:30:00Z",
+  platform: "youtube",
+};
+const splitDue = splitBoard({ live: [], upcoming: [dueUp], offline: [] }, boardNow);
+check("splitBoard promotes due upcoming into live", splitDue.live.length === 1 && splitDue.upcoming.length === 0);
+const farUp = {
+  name: "FarShow",
+  href: "https://www.youtube.com/watch?v=far123456789",
+  start: "2026-12-02T20:00:00Z",
+  platform: "youtube",
+};
+const splitFar = splitBoard({ live: [], upcoming: [farUp], offline: [] }, boardNow);
+check("splitBoard keeps far upcoming on the board", splitFar.upcoming.length === 1 && splitFar.live.length === 0);
+check("paintedBoardSig changes when live moves", paintedBoardSig(splitDue) !== paintedBoardSig(splitFar));
+check("guide-bars SOON has no 12h cap", !kitJs.includes("row._start - now <= UPCOMING_WINDOW_MS") && kitJs.includes("Same law as Guide UPCOMING"));
+check("pages-proof fails closed on inconclusive", fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("player inconclusive") && fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("cannot prove ownership"));
+check("actions freshness uses feed.updated", fs.readFileSync(path.join(root, ".github/workflows/refresh.yml"), "utf8").includes("feed.updated"));
+check(
+  "dead loadSheet removed",
+  !fs.readFileSync(path.join(root, "js/sheet.js"), "utf8").includes("window[cb]") &&
+    !fs.readFileSync(path.join(root, "js/sheet.js"), "utf8").includes("responseHandler"),
+);
 const previous = {
   updated: "2026-11-30T20:40:00Z",
-  live: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM", title: "PulseChain is unstoppable" }],
+  live: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM", title: "PulseChain is unstoppable", channel: "https://www.youtube.com/channel/UCrhmax/live" }],
   upcoming: [],
   offline: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", latest: "2026-11-29T02:36:39Z", title: "Old" }],
 };
@@ -429,6 +527,21 @@ const stickyOld = stickLive(
   t0
 );
 check("sticky live expires after the hold window", stickyOld.live == null);
+const emptyAfterMiss = {
+  updated: "2026-11-30T20:55:00Z",
+  live: [],
+  lastLive: previous.live,
+  lastLiveAt: previous.updated,
+  upcoming: [],
+  offline: previous.offline,
+};
+check("live memory survives an empty publish", liveMemory(emptyAfterMiss).items[0]?.href.endsWith("jgcQcV3DbFM"));
+const stickyFromMemory = stickLive(
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: null, videos: [] },
+  emptyAfterMiss,
+  t0
+);
+check("sticky live uses lastLive after empty publish", stickyFromMemory.live?.href.endsWith("jgcQcV3DbFM"));
 const fresh = videoPicks(
   [{ videoId: "new", href: "https://www.youtube.com/watch?v=new", published: "2026-11-30T21:00:01Z", title: "Just posted" }],
   new Set(),
@@ -461,14 +574,17 @@ check(
     css.includes(".row.community") &&
     css.includes(".row.reddit .name::before"),
 );
-check("title uses HEX gradient", /h1\s*\{[^}]*background:\s*linear-gradient/.test(css) && css.includes("color: transparent"));
+check(
+  "title uses HEX gradient",
+  /h1\s*\{[^}]*background:\s*linear-gradient/.test(kitCss) && kitCss.includes("color: transparent"),
+);
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=36"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=40"'));
 check(
   "tickers skip rebuild when unchanged",
-  app.includes("track.dataset.sig") &&
+  kitJs.includes("track.dataset.sig") &&
     app.includes("feedBoardSig") &&
-    app.includes("titleDelay") &&
+    app.includes("paintedBoardSig") &&
     css.includes("padding-right: 2.5rem"),
 );
 check(
@@ -486,7 +602,7 @@ check(
     !html.includes('class="lane-btn"'),
 );
 check("live hero sits on top", html.indexOf('id="live-section"') < html.indexOf('class="board-chrome"') && html.includes('class="live-hero"'));
-check("price ticks show direction", app.includes('priceChange?.h24') && app.includes('"px " + dir') && css.includes(".tick .px.up") && css.includes(".tick .px.down"));
+check("price ticks show direction", kitJs.includes("priceChange?.h24") && kitJs.includes('"px " + dir') && kitCss.includes(".tick .px.up") && kitCss.includes(".tick .px.down"));
 check("title tickers when long", app.includes("armTitleTickers") && app.includes("is-ticker") && css.includes("title-crawl"));
 check("live row badge", css.includes('.row.live .name::before') && css.includes('content: "LIVE · "'));
 check("live cards heartbeat", css.includes("live-heartbeat") && css.includes(".row.live") && css.includes("upcoming-pulse"));
@@ -503,8 +619,17 @@ check(
   "twitch lastBroadcast fallback",
   refreshSrc.includes("lastBroadcast") && refreshSrc.includes("useLast") && refreshSrc.includes("last?.startedAt"),
 );
+check(
+  "refresh probes for stream end stamps",
+  refreshSrc.includes("airStampMeta") && refreshSrc.includes('kind !== "end"') && refreshSrc.includes("watchPageTimes"),
+);
+check("sticky memory fields written", refreshSrc.includes("lastLive:") && refreshSrc.includes("lastLiveAt:") && refreshSrc.includes("resolveYoutubeChannelId"));
 check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));
-check("ticker symbol colors", ["#ffdb01", "#fe01fa", "#00eaff", "#00f878", "#fd8917", "#148bf6"].every((color) => css.includes(color)));
+check(
+  "ticker symbol colors",
+  ["#ffdb01", "#fe01fa", "#00eaff"].every((color) => kitCss.includes(color)) &&
+    kitCss.includes(".tick .px.up"),
+);
 check(
   "logos exist",
   fs.existsSync(path.join(root, "assets/hextelegramlogo.webp")) &&

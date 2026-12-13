@@ -1,10 +1,13 @@
 // Break the guide on purpose. Run: node sim.mjs
 import fs from "fs";
 import path from "path";
+import { createRequire } from "module";
 import { fileURLToPath } from "url";
 import { broadcastState, chooseBroadcasts, offlineCard, recall, watchList, pastStream, videoPicks } from "./refresh.mjs";
 
+const require = createRequire(import.meta.url);
 const root = path.dirname(fileURLToPath(import.meta.url));
+const { splitBoard } = require("./js/board.js");
 const app = fs.readFileSync(path.join(root, "js/app.js"), "utf8");
 const hour = 60 * 60 * 1000;
 const day = 24 * hour;
@@ -23,7 +26,6 @@ function grab(name, next) {
   return new Function(body + "\nreturn " + name + ";")();
 }
 
-const splitBoard = grab("splitBoard", "render");
 const ago = grab("ago", "ahead");
 const ahead = grab("ahead", "count");
 
@@ -103,11 +105,11 @@ check("the show that has started beats a countdown flag", beaten.live?.href.ends
 
 // Same display name, two channels. Only the one on air leaves Offline.
 const twins = splitBoard({
-  live: [{ name: "Alex", platform: "youtube", href: "https://www.youtube.com/watch?v=aaa", channel: "https://www.youtube.com/channel/UCaaa/live" }],
+  live: [{ name: "Alex", platform: "youtube", href: "https://www.youtube.com/watch?v=aaa", channel: "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa/live" }],
   upcoming: [],
   offline: [
-    { name: "Alex", platform: "youtube", href: "https://www.youtube.com/channel/UCaaa/live", title: "A" },
-    { name: "Alex", platform: "youtube", href: "https://www.youtube.com/channel/UCbbb/live", title: "B" },
+    { name: "Alex", platform: "youtube", href: "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa/live", title: "A" },
+    { name: "Alex", platform: "youtube", href: "https://www.youtube.com/channel/UCbbbbbbbbbbbbbbbbbbbbbb/live", title: "B" },
   ],
 }, during);
 check("a shared name does not hide the other channel", twins.offline.length === 1 && twins.offline[0].href.includes("UCbbb"));
@@ -115,10 +117,10 @@ check("the channel that is on air is off the crawl", twins.offline.every((row) =
 
 // A blip must not borrow the other Alex's live card.
 const borrowed = recall(
-  { name: "Alex", platform: "youtube", href: "https://www.youtube.com/channel/UCbbb/live", error: "rss 500", videos: null },
+  { name: "Alex", platform: "youtube", href: "https://www.youtube.com/channel/UCbbbbbbbbbbbbbbbbbbbbbb/live", error: "rss 500", videos: null },
   {
     updated: iso(during - 5 * 60 * 1000),
-    live: [{ name: "Alex", platform: "youtube", href: "https://www.youtube.com/watch?v=aaa", channel: "https://www.youtube.com/channel/UCaaa/live" }],
+    live: [{ name: "Alex", platform: "youtube", href: "https://www.youtube.com/watch?v=aaa", channel: "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa/live" }],
     upcoming: [],
     offline: [],
   },

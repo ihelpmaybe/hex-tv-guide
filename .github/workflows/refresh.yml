@@ -26,11 +26,13 @@ jobs:
             exit 0
           fi
           now=$(date +%s)
-          then=$(git log -1 --format=%ct -- data/feed.json || echo 0)
-          age=$((now - then))
+          # Board truth = feed.updated inside the JSON (not git commit age).
+          updated=$(node -e "try{const f=require('./data/feed.json'); const t=Date.parse(f.updated||''); console.log(Number.isFinite(t)?Math.floor(t/1000):0)}catch{console.log(0)}")
+          age=$((now - updated))
+          echo "feed_updated_epoch=$updated"
           echo "feed_age_sec=$age"
           # ~90 minutes. Normal host updates are far fresher than this.
-          if [ "$age" -lt 5400 ]; then
+          if [ "$updated" -gt 0 ] && [ "$age" -lt 5400 ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"

@@ -61,11 +61,18 @@ for (const card of live) {
     failed += 1;
   }
   const meta = await playerMeta(vid[1]);
+  // Fail closed: inconclusive player must not green-pass a LIVE card.
   if (!meta) {
-    console.log("warn", card.name, "player inconclusive for", vid[1]);
+    console.error("FAIL", card.name, "player inconclusive for", vid[1], "(cannot prove ownership or live)");
+    failed += 1;
     continue;
   }
-  if (meta.channelId && meta.channelId !== ch[1]) {
+  if (!meta.channelId) {
+    console.error("FAIL", card.name, "player withheld channelId for", vid[1], "(cannot prove ownership)");
+    failed += 1;
+    continue;
+  }
+  if (meta.channelId !== ch[1]) {
     console.error(
       "FAIL",
       card.name,

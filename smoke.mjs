@@ -637,6 +637,10 @@ check(
   "refresh probes for stream end stamps",
   refreshSrc.includes("airStampMeta") && refreshSrc.includes('kind !== "end"') && refreshSrc.includes("watchPageTimes"),
 );
+check(
+  "dataApi puts key in query string",
+  refreshSrc.includes('&key="') && refreshSrc.includes("encodeURIComponent(YOUTUBE_API_KEY)"),
+);
 check("sticky memory fields written", refreshSrc.includes("lastLive:") && refreshSrc.includes("lastLiveAt:") && refreshSrc.includes("resolveYoutubeChannelId"));
 check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));
 check(

@@ -585,18 +585,27 @@ async function dataApiVideos(videoIds) {
   if (!YOUTUBE_API_KEY) return out;
   const ids = [...new Set((videoIds || []).filter(Boolean))].slice(0, 50);
   if (!ids.length) return out;
+  // YouTube Data API expects the key as a query param (header-only → 403).
   const url =
     "https://www.googleapis.com/youtube/v3/videos?part=snippet,liveStreamingDetails,contentDetails&id=" +
-    encodeURIComponent(ids.join(","));
+    encodeURIComponent(ids.join(",")) +
+    "&key=" +
+    encodeURIComponent(YOUTUBE_API_KEY);
   try {
     const res = await fetch(url, {
       headers: {
         "User-Agent": "hex-tv-guide-refresh",
-        "x-goog-api-key": YOUTUBE_API_KEY,
       },
     });
     if (!res.ok) {
-      console.error("dataApi videos.list HTTP " + res.status);
+      let detail = "";
+      try {
+        const errBody = await res.json();
+        detail = errBody?.error?.message ? " " + errBody.error.message : "";
+      } catch {
+        /* ignore */
+      }
+      console.error("dataApi videos.list HTTP " + res.status + detail);
       return out;
     }
     const json = await res.json();

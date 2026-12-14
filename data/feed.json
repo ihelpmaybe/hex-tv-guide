@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:10:20.846Z",
+  "updated": "2026-12-14T07:12:50.141Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -139,6 +139,14 @@
       "platform": "youtube"
     },
     {
+      "name": "KG",
+      "title": "D/D/D High Level Gameplay Yu-Gi-Oh",
+      "href": "https://www.youtube.com/watch?v=ug9jdERp0Jg",
+      "thumb": "https://i2.ytimg.com/vi/ug9jdERp0Jg/hqdefault.jpg",
+      "published": "2026-12-11T08:01:09+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
@@ -168,6 +176,14 @@
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
       "published": "2026-12-10T17:57:21+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "published": "2026-12-10T04:00:25+00:00",
       "platform": "youtube"
     },
     {
@@ -208,14 +224,6 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/og99rfnbBkc/hqdefault.jpg",
       "published": "2026-12-06T19:15:25+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hans Crypto",
-      "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
-      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
-      "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "published": "2026-12-05T07:09:59+00:00",
       "platform": "youtube"
     }
   ],
@@ -374,7 +382,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
       "latest": "2026-12-10T04:00:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
@@ -428,7 +436,7 @@
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T07:09:59+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -463,7 +471,7 @@
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
       "latest": "2026-10-12T09:28:38+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
     },
@@ -665,5 +673,5 @@
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
     }
   ],
-  "lastLiveAt": "2026-12-14T07:10:20.846Z"
+  "lastLiveAt": "2026-12-14T07:12:50.141Z"
 }

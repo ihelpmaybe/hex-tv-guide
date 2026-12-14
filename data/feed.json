@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:24:46.662Z",
+  "updated": "2026-12-14T14:42:40.608Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,33 +53,32 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "CryptoCoffee",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
-      "href": "https://www.youtube.com/watch?v=e97GOFN1Q-A",
-      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
-      "start": "2026-12-14T14:15:18+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live"
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
+      "viewers": 1,
+      "platform": "twitch"
     }
   ],
+  "upcoming": [],
   "videos": [
+    {
+      "name": "Degen Roundtable",
+      "title": "I burned your house down. Here's my invoice.",
+      "href": "https://www.youtube.com/watch?v=bTWIEI-5nrQ",
+      "thumb": "https://i3.ytimg.com/vi/bTWIEI-5nrQ/hqdefault.jpg",
+      "published": "2026-12-14T14:26:08+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "YourFriendSommi",
       "title": "Is Crypto's Biggest Comeback Ahead?",
       "href": "https://www.youtube.com/watch?v=I5xD2sGXXf8",
       "thumb": "https://i2.ytimg.com/vi/I5xD2sGXXf8/hqdefault.jpg",
       "published": "2026-12-14T14:00:36+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "\"My truck is my life\"",
-      "href": "https://www.youtube.com/watch?v=910HB-Gg3jk",
-      "thumb": "https://i2.ytimg.com/vi/910HB-Gg3jk/hqdefault.jpg",
-      "published": "2026-12-13T20:23:11+00:00",
       "platform": "youtube"
     },
     {
@@ -133,12 +132,12 @@
   ],
   "offline": [
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
-      "latest": "2026-12-14T01:24:14+00:00",
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
+      "latest": "2026-12-14T13:45:35+00:00",
       "latestKind": "end",
-      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
     },
     {
@@ -169,6 +168,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
+      "latest": "2026-12-13T15:00:57+00:00",
+      "latestKind": "end",
+      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
@@ -188,6 +196,15 @@
     },
     {
       "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
@@ -195,12 +212,12 @@
       "platform": "twitch"
     },
     {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58Z",
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "latest": "2026-12-11T23:38:10+00:00",
       "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
       "platform": "youtube"
     },
     {
@@ -230,15 +247,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "latest": "2026-12-11T11:35:06+00:00",
-      "latestKind": "end",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "WhatTheHEX",
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
@@ -265,21 +273,22 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
-      "latest": "2026-12-10T14:58:27+00:00",
+      "name": "DiscourseSyndicate",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "latest": "2026-12-10T18:12:45+00:00",
       "latestKind": "end",
-      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://twitch.tv/cryptocoffee369",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "latest": "2026-12-10T14:58:23.660519Z",
-      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
-      "platform": "twitch"
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
+      "latest": "2026-12-10T17:57:21+00:00",
+      "latestKind": "end",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "platform": "youtube"
     },
     {
       "name": "SaintWolfVision",
@@ -288,24 +297,6 @@
       "latest": "2026-12-10T08:53:49+00:00",
       "latestKind": "end",
       "title": "Crypto market which way? | FOMC | Satoshi found!",
-      "platform": "youtube"
-    },
-    {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25Z",
-      "latestKind": "end",
-      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25+00:00",
-      "latestKind": "end",
-      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {
@@ -330,7 +321,7 @@
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:42:13+00:00",
+      "latest": "2026-12-08T05:51:36+00:00",
       "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
@@ -400,7 +391,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -453,7 +444,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -498,7 +489,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -577,14 +568,13 @@
   ],
   "lastLive": [
     {
-      "name": "Kryptonite Show",
-      "title": "Bitcoin & Alt-coin Markets! Oil Prices Drop! PPI, CPE & Fed Future Pivot?!",
-      "href": "https://www.youtube.com/watch?v=65RQmHfMtjQ",
-      "thumb": "https://i3.ytimg.com/vi/65RQmHfMtjQ/hqdefault.jpg",
-      "viewers": "10",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
+      "name": "CryptoCoffee",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
+      "viewers": 1,
+      "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-14T07:59:41.006Z"
+  "lastLiveAt": "2026-12-14T14:42:40.608Z"
 }

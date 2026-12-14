@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:16:31.136Z",
+  "updated": "2026-12-14T06:18:51.461Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,14 +66,6 @@
   ],
   "upcoming": [],
   "videos": [
-    {
-      "name": "YourFriendSommi",
-      "title": "☠️ NO MORE EXCUSES",
-      "href": "https://www.youtube.com/watch?v=ZD172PRJGDI",
-      "thumb": "https://i3.ytimg.com/vi/ZD172PRJGDI/hqdefault.jpg",
-      "published": "2026-12-14T05:00:30+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "Degen Roundtable",
       "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
@@ -160,6 +152,14 @@
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i4.ytimg.com/vi/CV4P4jAmYW8/hqdefault.jpg",
       "published": "2026-12-11T00:12:03+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "🧃 The Most Hated Assets In The World",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
+      "published": "2026-12-10T20:51:37+00:00",
       "platform": "youtube"
     },
     {
@@ -356,7 +356,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i4.ytimg.com/vi/wYjWi9ePIjU/hqdefault.jpg",
       "latest": "2026-12-10T20:51:37+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🧃 The Most Hated Assets In The World",
       "platform": "youtube"
     },
@@ -673,5 +673,5 @@
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
     }
   ],
-  "lastLiveAt": "2026-12-14T06:16:31.136Z"
+  "lastLiveAt": "2026-12-14T06:18:51.461Z"
 }

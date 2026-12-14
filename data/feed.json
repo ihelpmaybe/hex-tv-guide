@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:15:21.584Z",
+  "updated": "2026-12-14T07:17:58.036Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -176,6 +176,14 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
       "published": "2026-12-10T04:00:25+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "Crypto market which way? | FOMC | Satoshi found!",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/EOftjLpDWtk/hqdefault.jpg",
+      "published": "2026-12-09T20:45:59+00:00",
       "platform": "youtube"
     },
     {
@@ -383,7 +391,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/EOftjLpDWtk/hqdefault.jpg",
       "latest": "2026-12-09T20:45:59+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Crypto market which way? | FOMC | Satoshi found!",
       "platform": "youtube"
     },
@@ -621,8 +629,8 @@
       "name": "Richard Heart",
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
-      "latest": "2022-07-18T17:21:00+00:00",
-      "latestKind": "published",
+      "latest": "2022-07-18T17:15:45+00:00",
+      "latestKind": "end",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
     },
@@ -649,7 +657,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }
@@ -665,5 +673,5 @@
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
     }
   ],
-  "lastLiveAt": "2026-12-14T07:15:21.584Z"
+  "lastLiveAt": "2026-12-14T07:17:58.036Z"
 }

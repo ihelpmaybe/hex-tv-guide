@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:27:39.743Z",
+  "updated": "2026-12-14T18:46:22.213Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -94,10 +94,10 @@
   "videos": [
     {
       "name": "Degen Roundtable",
-      "title": "I burned your house down. Here's my invoice.",
-      "href": "https://www.youtube.com/watch?v=bTWIEI-5nrQ",
-      "thumb": "https://i3.ytimg.com/vi/bTWIEI-5nrQ/hqdefault.jpg",
-      "published": "2026-12-14T14:26:08+00:00",
+      "title": "Mama Dog keeps getting me tickets",
+      "href": "https://www.youtube.com/watch?v=sT9Z08ponWk",
+      "thumb": "https://i4.ytimg.com/vi/sT9Z08ponWk/hqdefault.jpg",
+      "published": "2026-12-14T18:29:05+00:00",
       "platform": "youtube"
     },
     {
@@ -168,21 +168,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
+      "latest": "2026-12-14T16:14:09+00:00",
+      "latestKind": "end",
+      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
       "latest": "2026-12-14T13:45:35+00:00",
       "latestKind": "end",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
-      "latest": "2026-12-14T01:24:14+00:00",
-      "latestKind": "end",
-      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
       "platform": "youtube"
     },
     {
@@ -198,7 +198,7 @@
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "latest": "2026-12-13T00:19:59+00:00",
+      "latest": "2026-12-13T12:47:46+00:00",
       "latestKind": "end",
       "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
       "platform": "youtube"
@@ -207,7 +207,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -224,7 +224,7 @@
       "name": "Cabana Crypto",
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58+00:00",
+      "latest": "2026-12-12T00:09:58Z",
       "latestKind": "end",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
@@ -418,7 +418,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -489,7 +489,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -603,5 +603,5 @@
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
   ],
-  "lastLiveAt": "2026-12-14T18:27:39.743Z"
+  "lastLiveAt": "2026-12-14T18:46:22.213Z"
 }

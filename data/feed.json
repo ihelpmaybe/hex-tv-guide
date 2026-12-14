@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:38:46.361Z",
+  "updated": "2026-12-14T00:57:47.986Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -231,15 +231,6 @@
       "platform": "youtube"
     },
     {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
-      "latest": "2026-12-11T11:02:34+00:00",
-      "latestKind": "end",
-      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
@@ -255,6 +246,15 @@
       "latest": "2026-12-10T22:43:30.778829Z",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "platform": "twitch"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
+      "latest": "2026-12-10T22:43:24+00:00",
+      "latestKind": "end",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "platform": "youtube"
     },
     {
       "name": "YourFriendSommi",
@@ -384,7 +384,7 @@
       "name": "KG",
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
-      "latest": "2026-10-12T09:34:43+00:00",
+      "latest": "2026-10-12T09:28:38+00:00",
       "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
@@ -587,5 +587,5 @@
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
     }
   ],
-  "lastLiveAt": "2026-12-14T00:38:46.361Z"
+  "lastLiveAt": "2026-12-14T00:57:47.986Z"
 }

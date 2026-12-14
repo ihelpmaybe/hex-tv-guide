@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:27:41.241Z",
+  "updated": "2026-12-14T07:29:57.057Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -88,14 +88,6 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
       "published": "2026-12-13T12:47:46+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "published": "2026-12-13T12:01:24+00:00",
       "platform": "youtube"
     },
     {
@@ -256,21 +248,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
-      "latestKind": "published",
-      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
       "latest": "2026-12-13T03:16:00+00:00",
       "latestKind": "published",
       "title": "ASMR by little diamond hands",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
+      "latest": "2026-12-12T23:47:18+00:00",
+      "latestKind": "end",
+      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
     },
     {
@@ -673,5 +665,5 @@
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
     }
   ],
-  "lastLiveAt": "2026-12-14T07:27:41.241Z"
+  "lastLiveAt": "2026-12-14T07:29:57.057Z"
 }

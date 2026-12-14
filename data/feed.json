@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:27:50.879Z",
+  "updated": "2026-12-14T03:45:55.503Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -133,15 +133,6 @@
   ],
   "offline": [
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
-      "latest": "2026-12-14T01:24:14+00:00",
-      "latestKind": "end",
-      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/h3QAOEJ5dWM/hqdefault.jpg",
@@ -157,6 +148,15 @@
       "latest": "2026-12-13T17:53:41+00:00",
       "latestKind": "end",
       "title": "ASMR by little diamond hands",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
+      "latest": "2026-12-13T15:00:57+00:00",
+      "latestKind": "end",
+      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
       "platform": "youtube"
     },
     {
@@ -239,6 +239,15 @@
       "platform": "youtube"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
+      "latest": "2026-12-11T03:20:48+00:00",
+      "latestKind": "end",
+      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
+      "platform": "youtube"
+    },
+    {
       "name": "WhatTheHEX",
       "href": "https://twitch.tv/whatthehexofficial",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
@@ -265,12 +274,12 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i1.ytimg.com/vi/t7vB7nJvvdY/hqdefault.jpg",
-      "latest": "2026-12-10T14:58:27+00:00",
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
+      "latest": "2026-12-10T17:57:21+00:00",
       "latestKind": "end",
-      "title": "Can they take down crypto? LIVE AMA (PulseChain Bitcoin HEX Ethereum)",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {
@@ -288,15 +297,6 @@
       "latest": "2026-12-10T08:53:49+00:00",
       "latestKind": "end",
       "title": "Crypto market which way? | FOMC | Satoshi found!",
-      "platform": "youtube"
-    },
-    {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25+00:00",
-      "latestKind": "end",
-      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {
@@ -444,7 +444,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -577,5 +577,5 @@
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
     }
   ],
-  "lastLiveAt": "2026-12-14T03:27:50.879Z"
+  "lastLiveAt": "2026-12-14T03:45:55.503Z"
 }

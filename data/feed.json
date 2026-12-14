@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T02:09:17.754Z",
+  "updated": "2026-12-14T02:17:07.625Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,15 +53,34 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Kryptonite Show",
+      "title": "Bitcoin & Alt-coin Markets! Oil Prices Drop! PPI, CPE & Fed Future Pivot?!",
+      "href": "https://www.youtube.com/watch?v=65RQmHfMtjQ",
+      "thumb": "https://i3.ytimg.com/vi/65RQmHfMtjQ/hqdefault.jpg",
+      "viewers": "10",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
+      "href": "https://www.youtube.com/watch?v=oo0YgZwbhz4",
+      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
+      "viewers": "2",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live"
+    }
+  ],
   "upcoming": [],
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "🧃 Bullish Minting Has Arrived ($1.2B)",
-      "href": "https://www.youtube.com/watch?v=w1yBLsV6xFg",
-      "thumb": "https://i4.ytimg.com/vi/w1yBLsV6xFg/hqdefault.jpg",
-      "published": "2026-12-13T20:46:35+00:00",
+      "title": "One Chart Explains Everything",
+      "href": "https://www.youtube.com/watch?v=3vHtyWg3Sdc",
+      "thumb": "https://i4.ytimg.com/vi/3vHtyWg3Sdc/hqdefault.jpg",
+      "published": "2026-12-14T02:00:38+00:00",
       "platform": "youtube"
     },
     {
@@ -122,24 +141,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/65RQmHfMtjQ/hqdefault.jpg",
-      "latest": "2026-12-14T02:03:21+00:00",
-      "latestKind": "end",
-      "title": "Bitcoin & Alt-coin Markets! Oil Prices Drop! PPI, CPE & Fed Future Pivot?!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
-      "latest": "2026-12-14T01:24:14+00:00",
-      "latestKind": "end",
-      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
-      "platform": "youtube"
-    },
     {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
@@ -585,5 +586,5 @@
       "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live"
     }
   ],
-  "lastLiveAt": "2026-12-14T01:52:57.093Z"
+  "lastLiveAt": "2026-12-14T02:17:07.625Z"
 }

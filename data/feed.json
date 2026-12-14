@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:45:44.443Z",
+  "updated": "2026-12-14T18:01:42.943Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,25 +55,33 @@
   "featured": [],
   "live": [
     {
+      "name": "SaintWolfVision",
+      "title": "Pulsechiain NEWS | DXY ETH and BTC",
+      "href": "https://www.youtube.com/watch?v=MFd1B3CCgmE",
+      "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
+      "viewers": "25",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "viewers": 1,
       "platform": "twitch"
-    }
-  ],
-  "upcoming": [
+    },
     {
-      "name": "SaintWolfVision",
-      "title": "Pulsechiain NEWS | DXY ETH and BTC",
-      "href": "https://www.youtube.com/watch?v=MFd1B3CCgmE",
-      "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
-      "start": "2026-12-14T17:45:00+00:00",
+      "name": "PulseRayVision",
+      "title": "Steeler Vs Jaguars $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "href": "https://www.youtube.com/watch?v=qT83p5i4l3Q",
+      "thumb": "https://i2.ytimg.com/vi/qT83p5i4l3Q/hqdefault.jpg",
+      "viewers": "0",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live"
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
   ],
+  "upcoming": [],
   "videos": [
     {
       "name": "Degen Roundtable",
@@ -187,15 +195,6 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/yfUS0-EXONs/hqdefault.jpg",
-      "latest": "2026-12-13T17:53:41+00:00",
-      "latestKind": "end",
-      "title": "ASMR by little diamond hands",
-      "platform": "youtube"
-    },
-    {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
@@ -248,21 +247,21 @@
       "platform": "twitch"
     },
     {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
-      "latest": "2026-12-11T14:28:00+00:00",
-      "latestKind": "end",
-      "title": "Pulsechain holders, What is happening to Richard Heart?",
-      "platform": "youtube"
-    },
-    {
       "name": "WhatTheHEX",
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
       "latest": "2026-12-11T11:02:34+00:00",
       "latestKind": "end",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "platform": "youtube"
+    },
+    {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
+      "latest": "2026-12-11T01:42:42+00:00",
+      "latestKind": "end",
+      "title": "Pulsechain holders, What is happening to Richard Heart?",
       "platform": "youtube"
     },
     {
@@ -298,15 +297,6 @@
       "latest": "2026-12-10T17:57:21+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/EOftjLpDWtk/hqdefault.jpg",
-      "latest": "2026-12-10T08:53:49+00:00",
-      "latestKind": "end",
-      "title": "Crypto market which way? | FOMC | Satoshi found!",
       "platform": "youtube"
     },
     {
@@ -428,7 +418,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -445,7 +435,7 @@
       "name": "WhalesOnly",
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
-      "latest": "2026-02-01T08:38:23+00:00",
+      "latest": "2026-01-31T20:32:33+00:00",
       "latestKind": "end",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
@@ -578,13 +568,31 @@
   ],
   "lastLive": [
     {
+      "name": "SaintWolfVision",
+      "title": "Pulsechiain NEWS | DXY ETH and BTC",
+      "href": "https://www.youtube.com/watch?v=MFd1B3CCgmE",
+      "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
+      "viewers": "25",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "viewers": 1,
       "platform": "twitch"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "Steeler Vs Jaguars $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "href": "https://www.youtube.com/watch?v=qT83p5i4l3Q",
+      "thumb": "https://i2.ytimg.com/vi/qT83p5i4l3Q/hqdefault.jpg",
+      "viewers": "0",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live"
     }
   ],
-  "lastLiveAt": "2026-12-14T17:45:44.443Z"
+  "lastLiveAt": "2026-12-14T18:01:42.943Z"
 }

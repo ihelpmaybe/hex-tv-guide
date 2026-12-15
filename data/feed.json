@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:13:51.791Z",
+  "updated": "2026-12-15T06:16:19.232Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -65,6 +65,14 @@
   ],
   "upcoming": [],
   "videos": [
+    {
+      "name": "Kryptonite Show",
+      "title": "Strategy & Strive Buy 599 Bitcoin! Bitmine Buys 7,578 ETH & 10m Shares!",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/Zf4vXjnC6v4/hqdefault.jpg",
+      "published": "2026-12-15T01:48:54+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "YourFriendSommi",
       "title": "Why Everybody Is Scared Of 2027",
@@ -170,14 +178,6 @@
       "platform": "youtube"
     },
     {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
-      "published": "2026-12-10T22:43:24+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "DiscourseSyndicate",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
@@ -232,7 +232,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/Zf4vXjnC6v4/hqdefault.jpg",
       "latest": "2026-12-15T01:48:54+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Strategy & Strive Buy 599 Bitcoin! Bitmine Buys 7,578 ETH & 10m Shares!",
       "platform": "youtube"
     },
@@ -382,7 +382,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
       "latest": "2026-12-10T22:43:24+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "platform": "youtube"
     },
@@ -672,5 +672,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T06:13:51.791Z"
+  "lastLiveAt": "2026-12-15T06:16:19.232Z"
 }

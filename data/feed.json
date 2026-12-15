@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T02:48:12.674Z",
+  "updated": "2026-12-15T03:03:05.280Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -198,7 +198,7 @@
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
-      "latest": "2026-12-14T13:45:35+00:00",
+      "latest": "2026-12-14T15:13:33+00:00",
       "latestKind": "end",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
@@ -391,7 +391,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-26T11:51:30+00:00",
+      "latest": "2026-08-25T23:43:12+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -576,5 +576,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T02:48:12.674Z"
+  "lastLiveAt": "2026-12-15T03:03:05.280Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:28:04.803Z",
+  "updated": "2026-12-15T10:30:41.603Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -63,17 +63,7 @@
       "platform": "twitch"
     }
   ],
-  "upcoming": [
-    {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
-      "href": "https://www.youtube.com/watch?v=mstIbGd8mwU",
-      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
-      "start": "2026-12-17T20:00:00Z",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live"
-    }
-  ],
+  "upcoming": [],
   "videos": [
     {
       "name": "CryptoCoffee",
@@ -586,5 +576,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T10:28:04.803Z"
+  "lastLiveAt": "2026-12-15T10:30:41.603Z"
 }

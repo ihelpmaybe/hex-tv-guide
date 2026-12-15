@@ -8,9 +8,6 @@
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (root) root.IHMBGuideBoard = api;
 })(typeof globalThis !== "undefined" ? globalThis : typeof window !== "undefined" ? window : this, function () {
-  /** Promote due upcoming → live when start is within this window. */
-  const ON_AIR_MS = 12 * 60 * 60 * 1000;
-
   function youtubeUc(value) {
     const m = String(value || "").match(/\/channel\/(UC[\w-]{20,})/i);
     return m ? m[1] : "";
@@ -65,8 +62,10 @@
 
   /**
    * Split feed.live / upcoming / offline into the painted board.
-   * - Due upcoming (started ≤ now, within ON_AIR_MS) promote into live.
-   * - Offline drops any channel already on air (by channelKey, not fragile string equality).
+   * LIVE comes only from the server feed — never promote due upcoming by clock
+   * (that painted false LIVE when a show was late or cancelled).
+   * Overdue upcoming rows drop until refresh confirms live or removes them.
+   * Offline drops any channel already on air (by channelKey, not fragile string equality).
    */
   function splitBoard(feed, now) {
     const t = Number.isFinite(now) ? now : Date.now();
@@ -81,15 +80,10 @@
     for (const item of (feed && feed.upcoming) || []) {
       const start = new Date(item.start).getTime();
       const key = channelKey(item);
-      const due = Number.isFinite(start) && start <= t && t - start <= ON_AIR_MS;
       const already = (key && seen.has(key)) || (item.href && seen.has("href:" + item.href));
-      if (due && !already) {
-        live.push(item);
-        if (key) seen.add(key);
-        if (item.href) seen.add("href:" + item.href);
-      } else if (!Number.isFinite(start) || start > t) {
-        upcoming.push(item);
-      }
+      if (already) continue;
+      // Still scheduled in the future only — no clock-based LIVE promotion.
+      if (!Number.isFinite(start) || start > t) upcoming.push(item);
     }
     const onAir = new Set();
     for (const row of live) {
@@ -108,7 +102,6 @@
   }
 
   return {
-    ON_AIR_MS,
     channelKey,
     youtubeUc,
     paintedBoardSig,

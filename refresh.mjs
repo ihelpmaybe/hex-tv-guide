@@ -401,19 +401,20 @@ function liveMemory(previous) {
 }
 
 /**
- * Silent scrape miss (success, but live=null) used to wipe the board.
- * Hold the prior LIVE card until the sticky window ends or a recheck clears it.
+ * Hold a prior LIVE card across a failed probe (row.error), not a clean offline.
+ * Successful live=null must not sticky — that republished false LIVE forever
+ * (Twitch CryptoCoffee; same trap on YouTube silent "success").
  */
 function stickLive(row, previous, now) {
   if (!row || row.live || row.clearLive || !previous) return row;
-  if (row.error) return row;
+  if (!row.error) return row;
   const mem = liveMemory(previous);
   if (!mem.items.length) return row;
   const age = now - new Date(mem.at).getTime();
   if (!Number.isFinite(age) || age < 0 || age > STICKY_LIVE_MS) return row;
   const prev = mem.items.find((item) => sameLiveChannel(row, item));
   if (!prev) return row;
-  return { ...row, live: { ...prev } };
+  return { ...row, live: { ...prev }, error: null };
 }
 
 /** Extract UC… from a channel URL, or "" when the sheet used @handle /c/user. */

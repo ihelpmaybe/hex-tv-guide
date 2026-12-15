@@ -106,7 +106,7 @@ check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => 
 check(
   "page reads the feed",
   html.includes('src="data/feed.js?v=4"') &&
-    html.includes('src="js/board.js?v=1"') &&
+    html.includes('src="js/board.js?v=2"') &&
     html.includes('src="js/app.js?v=40"') &&
     html.includes('id="lt-guide-bars"') &&
     html.includes("brand-mark"),
@@ -266,9 +266,10 @@ const open = splitBoard({
     { name: "WhatTheHEX", platform: "twitch", href: "https://twitch.tv/whatthehexofficial" },
   ],
 }, clock);
-check("a due show moves to live on the open page", open.live.length === 1 && open.live[0].name === "RHMax");
+check("a due show does not become live without the server feed", open.live.length === 0);
 check("a future show stays upcoming", open.upcoming.length === 1 && open.upcoming[0].name === "WhatTheHEX");
-check("the live channel leaves the offline list", open.offline.length === 2 && open.offline.every((row) => row.name !== "RHMax"));
+check("overdue upcoming drops until refresh confirms", open.upcoming.every((row) => row.name !== "RHMax"));
+check("offline still lists channels when nothing is live", open.offline.length === 3);
 check("twitch offline row stays", open.offline.some((row) => row.platform === "twitch"));
 const waiting = splitBoard({
   live: [{ name: "Dollar Cost Crypto", platform: "youtube" }],
@@ -479,7 +480,7 @@ const dueUp = {
   platform: "youtube",
 };
 const splitDue = splitBoard({ live: [], upcoming: [dueUp], offline: [] }, boardNow);
-check("splitBoard promotes due upcoming into live", splitDue.live.length === 1 && splitDue.upcoming.length === 0);
+check("splitBoard does not promote due upcoming into live", splitDue.live.length === 0 && splitDue.upcoming.length === 0);
 const farUp = {
   name: "FarShow",
   href: "https://www.youtube.com/watch?v=far123456789",
@@ -522,15 +523,21 @@ const twitchKept = recall(
   t0
 );
 check("a twitch blip keeps the live card", twitchKept.live?.platform === "twitch" && twitchKept.error == null);
-const silentMiss = stickLive(
+const cleanOffline = stickLive(
   { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: null, videos: [] },
   previous,
   t0
 );
-check("a silent miss keeps the prior live card", silentMiss.live?.href.endsWith("jgcQcV3DbFM"));
-check("sticky live is not filed offline", offlineCard(silentMiss, t0).card === null);
+check("a clean offline does not sticky the prior live card", cleanOffline.live == null);
+const probeFail = stickLive(
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: "innertube 500", videos: [] },
+  previous,
+  t0
+);
+check("a failed probe keeps the prior live card", probeFail.live?.href.endsWith("jgcQcV3DbFM") && probeFail.error == null);
+check("sticky live is not filed offline", offlineCard(probeFail, t0).card === null);
 const stickyCleared = stickLive(
-  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: null, clearLive: true, videos: [] },
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: "innertube 500", clearLive: true, videos: [] },
   previous,
   t0
 );
@@ -546,14 +553,20 @@ const twitchConfirmedOff = stickLive(
   t0
 );
 check("confirmed twitch offline clears sticky live", twitchConfirmedOff.live == null);
-const twitchSilentMiss = stickLive(
+const twitchCleanOff = stickLive(
   { name: "CryptoCoffee", login: "cryptocoffee369", live: null, error: null },
   twitchOfflinePrev,
   t0
 );
-check("twitch without clearLive still sticky on silent miss", twitchSilentMiss.live?.href === "https://twitch.tv/cryptocoffee369");
+check("clean twitch offline does not sticky", twitchCleanOff.live == null);
+const twitchProbeFail = stickLive(
+  { name: "CryptoCoffee", login: "cryptocoffee369", live: null, error: "twitch 500" },
+  twitchOfflinePrev,
+  t0
+);
+check("twitch probe failure keeps the prior live card", twitchProbeFail.live?.href === "https://twitch.tv/cryptocoffee369");
 const stickyOld = stickLive(
-  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: null, videos: [] },
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: "innertube 500", videos: [] },
   { ...previous, updated: "2026-11-30T18:00:00Z" },
   t0
 );
@@ -568,7 +581,7 @@ const emptyAfterMiss = {
 };
 check("live memory survives an empty publish", liveMemory(emptyAfterMiss).items[0]?.href.endsWith("jgcQcV3DbFM"));
 const stickyFromMemory = stickLive(
-  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: null, videos: [] },
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: "innertube 500", videos: [] },
   emptyAfterMiss,
   t0
 );

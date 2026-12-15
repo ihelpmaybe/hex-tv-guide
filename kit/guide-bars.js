@@ -193,8 +193,8 @@
         row: { ...row, href: safeHttpsUrl(row.href) },
       }));
 
-    // Same law as Guide UPCOMING: any future start (no 12h cap). Host splitBoard
-    // already owns due→live promotion; this chrome must not invent a second window.
+    // Same law as Guide UPCOMING: any future start (no 12h cap). LIVE is server-only;
+    // this chrome must not invent due→live promotion.
     const soonItems = (src.upcoming || [])
       .map((row) => ({ ...row, _start: Date.parse(row.start || "") }))
       .filter(

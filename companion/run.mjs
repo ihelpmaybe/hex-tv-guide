@@ -47,6 +47,7 @@ const REPORT_MED_CODES = new Set([
   "TWITCH_CHECK_FAILED",
   "TELEGRAM_MISS",
   "TELEGRAM_ORPHAN",
+  "TELEGRAM_NO_SUBS",
 ]);
 
 const DEFAULT_TG_STATE_CANDIDATES = [
@@ -122,48 +123,91 @@ function fixHint(finding) {
       return "Telegram still remembers a LIVE key the board dropped — next notify should prune.";
     case "TELEGRAM_FALSE_ALERT":
       return "Subscribers were told LIVE but player/GQL says offline — scrub board + alerted.";
+    case "TELEGRAM_NO_SUBS":
+      return "Nobody to message — open the Guide bot and /start, or set TELEGRAM_CHAT_ID.";
     default:
       return "Re-run companion on Pages after the next refresh and compare feed.json.";
   }
 }
 
-/** Read alerted keys from state JSON directly (guide checkout may ship an older telegram-live). */
-function readAlertedFromFile(file) {
+/** Read telegram-state.json (alerted + chats). Guide checkout may ship an older telegram-live. */
+function readTelegramStateFile(file) {
   try {
     const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
-    if (!Array.isArray(parsed.alerted)) return null;
-    return parsed.alerted.filter((entry) => entry && typeof entry.key === "string" && entry.key);
+    const alerted = Array.isArray(parsed.alerted)
+      ? parsed.alerted.filter((entry) => entry && typeof entry.key === "string" && entry.key)
+      : null;
+    const chats = Array.isArray(parsed.chats) ? parsed.chats : [];
+    return { alerted, chats, file };
   } catch {
     return null;
   }
 }
 
-/** Prefer Pi telegram-state.json; fall back to feed.alerted (when published). */
-function loadAlertedList(feed) {
+/**
+ * Local/Pi: merge state.alerted ∪ feed.alerted.
+ * Pages: skip state — board lag vs host state caused false TELEGRAM_ORPHAN.
+ */
+function loadTelegramAudit(feed) {
   const fileEnv = {
     ...readEnvFile("/home/aipi/.config/hex-tv-guide/youtube.env"),
     ...readEnvFile(path.join(root, "youtube.env")),
   };
+  const chatId = String(
+    process.env.TELEGRAM_CHAT_ID || fileEnv.TELEGRAM_CHAT_ID || "",
+  ).trim();
   const fromEnv = String(
     process.env.TELEGRAM_STATE_FILE || fileEnv.TELEGRAM_STATE_FILE || "",
   ).trim();
   const candidates = [fromEnv, ...DEFAULT_TG_STATE_CANDIDATES].filter(Boolean);
-  for (const file of candidates) {
-    if (!fs.existsSync(file)) continue;
-    const alerted = readAlertedFromFile(file);
-    if (Array.isArray(alerted)) {
-      return { source: file, alerted };
+
+  let state = null;
+  if (!usePages) {
+    for (const file of candidates) {
+      if (!fs.existsSync(file)) continue;
+      state = readTelegramStateFile(file);
+      if (state) break;
     }
   }
-  if (Array.isArray(feed?.alerted)) {
-    return { source: "feed.alerted", alerted: feed.alerted };
+
+  const merged = new Map();
+  if (state && Array.isArray(state.alerted)) {
+    for (const entry of state.alerted) merged.set(entry.key, entry);
   }
-  return { source: "", alerted: null };
+  if (Array.isArray(feed?.alerted)) {
+    for (const entry of feed.alerted) {
+      if (entry && typeof entry.key === "string" && entry.key && !merged.has(entry.key)) {
+        merged.set(entry.key, entry);
+      }
+    }
+  }
+
+  const hasState = Boolean(state);
+  const hasFeedAlerted = Array.isArray(feed?.alerted);
+  if (!hasState && !hasFeedAlerted) {
+    return { alerted: null, chats: [], chatId, source: "", stateFile: "" };
+  }
+
+  const sources = [];
+  if (state) sources.push(state.file);
+  if (hasFeedAlerted) sources.push("feed.alerted");
+  return {
+    alerted: [...merged.values()],
+    chats: state ? state.chats : [],
+    chatId,
+    source: sources.join("+") || "",
+    stateFile: state ? state.file : "",
+  };
 }
 
 function formatFindingLine(f) {
-  const who = f.name || f.login || "unknown";
-  const detail = [f.videoId && "video " + f.videoId, f.liveVideoId && "liveVideo " + f.liveVideoId, f.login && "login " + f.login]
+  const who = f.name || f.login || f.key || "unknown";
+  const detail = [
+    f.key && f.key !== who && "key " + f.key,
+    f.videoId && "video " + f.videoId,
+    f.liveVideoId && "liveVideo " + f.liveVideoId,
+    f.login && "login " + f.login,
+  ]
     .filter(Boolean)
     .join(", ");
   return (
@@ -396,8 +440,8 @@ if (!Number.isFinite(updatedMs)) {
   });
 }
 
-// Guide Telegram bot: announced keys vs board LIVE
-const tgAlert = loadAlertedList(feed);
+// Guide Telegram bot: announced keys vs board LIVE (local feed only — not Pages)
+const tgAlert = loadTelegramAudit(feed);
 const alertedKeys = new Set(
   (tgAlert.alerted || []).map((e) => e && e.key).filter(Boolean),
 );
@@ -406,23 +450,38 @@ for (const row of live) {
   const key = liveKey(row);
   if (key) liveKeys.set(key, row);
 }
-if (Array.isArray(tgAlert.alerted)) {
+const subCount = (tgAlert.chats || []).length + (tgAlert.chatId ? 1 : 0);
+if (usePages) {
+  console.log("telegram audit=skip on --pages (avoid state vs Pages lag)");
+} else if (Array.isArray(tgAlert.alerted)) {
   console.log(
     "telegram alerted=" +
       alertedKeys.size +
       " source=" +
       (tgAlert.source || "?") +
       " liveKeys=" +
-      liveKeys.size,
+      liveKeys.size +
+      " subs=" +
+      subCount,
   );
-  for (const [key, row] of liveKeys) {
-    if (alertedKeys.has(key)) continue;
-    add("med", "TELEGRAM_MISS", "board LIVE never announced by Guide bot", {
-      name: row.name,
-      key,
-      href: row.href,
-      login: row.login || "",
+  if (liveKeys.size > 0 && subCount === 0) {
+    add("med", "TELEGRAM_NO_SUBS", "Guide bot has nobody to notify (no /start chats, no TELEGRAM_CHAT_ID)", {
+      name: "Guide bot",
+      live: liveKeys.size,
+      stateFile: tgAlert.stateFile || "",
     });
+  }
+  // Per-row MISS only when someone could have been messaged.
+  if (subCount > 0) {
+    for (const [key, row] of liveKeys) {
+      if (alertedKeys.has(key)) continue;
+      add("med", "TELEGRAM_MISS", "board LIVE never announced by Guide bot", {
+        name: row.name,
+        key,
+        href: row.href,
+        login: row.login || "",
+      });
+    }
   }
   for (const key of alertedKeys) {
     if (liveKeys.has(key)) continue;
@@ -626,8 +685,13 @@ const report = {
   hard,
   alerts,
   telegram: Array.isArray(tgAlert.alerted)
-    ? { source: tgAlert.source, alerted: tgAlert.alerted.length }
-    : { source: "", alerted: null },
+    ? {
+        source: tgAlert.source,
+        alerted: tgAlert.alerted.length,
+        subs: subCount,
+        pagesSkipped: usePages,
+      }
+    : { source: "", alerted: null, pagesSkipped: usePages },
   probe: doProbe,
 };
 

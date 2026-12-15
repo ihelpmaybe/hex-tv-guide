@@ -317,7 +317,14 @@ export async function notifyLiveFeed(feed, env = process.env, fetchImpl = global
     } else if (plan.baseline) {
       console.log("telegram baseline " + alerted.length);
     } else if (plan.send.length) {
-      console.log("telegram waiting subscribers=" + state.chats.length + " new=" + plan.send.length);
+      console.log(
+        "telegram waiting recipients=" +
+          recipients.length +
+          " chats=" +
+          state.chats.length +
+          " new=" +
+          plan.send.length,
+      );
     }
     state.alerted = alerted;
     saveSubscriberState(file, state);

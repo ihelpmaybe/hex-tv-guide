@@ -1017,7 +1017,9 @@ check(
   fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TELEGRAM_MISS") &&
     fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TELEGRAM_ORPHAN") &&
     fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TELEGRAM_FALSE_ALERT") &&
-    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("readAlertedFromFile"),
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TELEGRAM_NO_SUBS") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("readTelegramStateFile") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("avoid state vs Pages lag"),
 );
 check(
   "companion fails loud when REPORT_API_KEY missing",

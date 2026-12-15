@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:07:11.591Z",
+  "updated": "2026-12-15T06:09:28.962Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -224,14 +224,6 @@
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "published": "2026-12-07T20:01:57+00:00",
       "platform": "youtube"
-    },
-    {
-      "name": "Hans Crypto",
-      "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
-      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
-      "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "published": "2026-12-05T19:29:22+00:00",
-      "platform": "youtube"
     }
   ],
   "offline": [
@@ -443,8 +435,8 @@
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T19:29:22+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-05T07:09:59+00:00",
+      "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -680,5 +672,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T06:07:11.591Z"
+  "lastLiveAt": "2026-12-15T06:09:28.962Z"
 }

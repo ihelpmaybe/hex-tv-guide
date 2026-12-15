@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T22:09:53.325Z",
+  "updated": "2026-12-15T22:43:18.585Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,16 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "DJcRYPTOMATic",
-      "title": "[HEX-N-SOUL] :: [Rollerskating Jam] :: [80s Soul,Funk,Disco Classics] :: [RnB, HipHop & NewJack Swing] :: [ENG/GER/FR]",
-      "href": "https://twitch.tv/dj_cryptomatic",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 85,
-      "platform": "twitch"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -141,6 +132,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "DJcRYPTOMATic",
+      "href": "https://twitch.tv/dj_cryptomatic",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "title": "[HEX-N-SOUL] :: [Rollerskating Jam] :: [80s Soul,Funk,Disco Classics] :: [RnB, HipHop & NewJack Swing] :: [ENG/GER/FR]",
+      "latest": "2026-12-15T22:09:53.325Z",
+      "platform": "twitch"
+    },
     {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",

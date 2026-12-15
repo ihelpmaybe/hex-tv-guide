@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:08:16.180Z",
+  "updated": "2026-12-15T11:10:54.662Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,19 +76,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "⚠️PREPARE for the FAKE CYBER ATTACK",
+      "href": "https://www.youtube.com/watch?v=DhmUtkhDtQQ",
+      "thumb": "https://i1.ytimg.com/vi/DhmUtkhDtQQ/hqdefault.jpg",
+      "published": "2026-12-15T11:00:25+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "\"unregistered firearms\" turned into 4 legal shotguns and 2 airsoft pistols 😭",
       "href": "https://www.youtube.com/watch?v=ozgBT_iV1qw",
       "thumb": "https://i4.ytimg.com/vi/ozgBT_iV1qw/hqdefault.jpg",
       "published": "2026-12-15T09:00:17+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "☠️ The Worst Is Over",
-      "href": "https://www.youtube.com/watch?v=try6C_YNeuU",
-      "thumb": "https://i1.ytimg.com/vi/try6C_YNeuU/hqdefault.jpg",
-      "published": "2026-12-15T08:00:14+00:00",
       "platform": "youtube"
     },
     {
@@ -586,5 +586,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T11:08:16.180Z"
+  "lastLiveAt": "2026-12-15T11:10:54.662Z"
 }

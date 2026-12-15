@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:33:06.233Z",
+  "updated": "2026-12-15T12:50:11.189Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -142,15 +142,6 @@
   ],
   "offline": [
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i4.ytimg.com/vi/WNCFYF8qM_4/hqdefault.jpg",
-      "latest": "2026-12-15T11:11:25+00:00",
-      "latestKind": "end",
-      "title": "2027 WILL BE FANTASTIC FOR CRYPTO AND ALTCOINS LIKE SOLANA, HEX AND PULSECHAIN!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/qT83p5i4l3Q/hqdefault.jpg",
@@ -267,6 +258,15 @@
       "platform": "twitch"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
+      "latest": "2026-12-11T23:38:10+00:00",
+      "latestKind": "end",
+      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
@@ -313,7 +313,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T17:57:21+00:00",
+      "latest": "2026-12-10T04:00:25Z",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -586,5 +586,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T12:33:06.233Z"
+  "lastLiveAt": "2026-12-15T12:50:11.189Z"
 }

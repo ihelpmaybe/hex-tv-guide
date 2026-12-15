@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, stickLive, liveMemory, youtubeIdFromHref, readPlayer, readDataApiItem, sameBoard, playerUseful, airStamp, airStampMeta, shownKind } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, stickLive, liveMemory, youtubeIdFromHref, readPlayer, readDataApiItem, sameBoard, playerUseful, airStamp, airStampMeta, shownKind, pruneLastLiveMemory, reconcileDataApiLive, proveLiveOwned, mergeWebAndroid, channelHref, pickChannelIdFromHtml } from "./refresh.mjs";
 import { simulationFailed } from "./sim.mjs";
 
 const require = createRequire(import.meta.url);
@@ -106,8 +106,9 @@ check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => 
 check(
   "page reads the feed",
   !html.includes("data/feed.js") &&
-    html.includes('src="js/board.js?v=3"') &&
-    html.includes('src="js/app.js?v=41"') &&
+    html.includes('src="js/board.js?v=7"') &&
+    html.includes('src="js/app.js?v=46"') &&
+    app.includes("Loading the board") &&
     app.includes('fetch("data/feed.json?ts="') &&
     !app.includes("render(window.HEX_TV)") &&
     html.includes('id="lt-guide-bars"') &&
@@ -195,12 +196,34 @@ const androidLive = readPlayer({
   videoDetails: { videoId: "XYZXbvBIdQo", isLive: true, isLiveContent: true, viewCount: "20" },
   playabilityStatus: { status: "OK" },
 });
-check("a bare live flag counts as on air", androidLive.isLiveNow === true && stillLive(androidLive, Date.parse("2026-12-01T01:00:00Z")));
+check("bare isLive without details is not live", androidLive.isLiveNow === false && !stillLive(androidLive, Date.parse("2026-12-01T01:00:00Z")));
+const detailsLive = readPlayer({
+  videoDetails: { videoId: "XYZXbvBIdQo", isLive: true, isLiveContent: true, viewCount: "20", channelId: "UCaaaaaaaaaaaaaaaaaaaaaa" },
+  microformat: {
+    playerMicroformatRenderer: {
+      liveBroadcastDetails: { isLiveNow: true, startTimestamp: "2026-12-01T00:00:00Z" },
+    },
+  },
+});
+check("details isLiveNow still counts as on air", detailsLive.isLiveNow === true && stillLive(detailsLive, Date.parse("2026-12-01T01:00:00Z")));
 const endedVod = readPlayer({
   videoDetails: { videoId: "jgcQcV3DbFM", isLive: false, isLiveContent: true },
   microformat: { playerMicroformatRenderer: { liveBroadcastDetails: { isLiveNow: false, startTimestamp: "2026-11-30T19:32:17Z", endTimestamp: "2026-11-30T20:16:42Z" } } },
 });
 check("a finished stream is not read as live", endedVod.isLiveNow === false && !stillLive(endedVod, Date.parse("2026-12-01T01:00:00Z")));
+const vodWithStaleLiveFlag = readPlayer({
+  videoDetails: { videoId: "jgcQcV3DbFM", isLive: true, isLiveContent: true },
+  microformat: {
+    playerMicroformatRenderer: {
+      liveBroadcastDetails: {
+        isLiveNow: false,
+        startTimestamp: "2026-11-30T19:32:17Z",
+        endTimestamp: "2026-11-30T20:16:42Z",
+      },
+    },
+  },
+});
+check("details isLiveNow wins over bare video.isLive", vodWithStaleLiveFlag.isLiveNow === false);
 const hour = 60 * 60 * 1000;
 const clock = Date.parse("2026-11-30T21:00:00Z");
 const rhmax = {
@@ -228,7 +251,7 @@ const cases = [
   ["finished show stays offline without the live flag", broadcastState({ ...rhmax, end: "2026-11-30T20:16:42Z" }, clock) === "offline"],
   ["twelve hours on air without live flag is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: new Date(clock - 12 * hour).toISOString() }, clock) === "offline"],
   ["bad start is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: "not-a-date" }, clock) === "offline"],
-  ["early live flag wins", broadcastState({ isLiveContent: true, isLiveNow: true, start: "2026-11-30T22:00:00Z" }, clock) === "live"],
+  ["future start with live bit is upcoming", broadcastState({ isLiveContent: true, isLiveNow: true, start: "2026-11-30T22:00:00Z" }, clock) === "upcoming"],
   ["planned end ahead without live flag is offline", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z" }, Date.parse("2026-11-30T21:41:00Z")) === "offline"],
   ["live flag with planned end ahead is live", broadcastState({ isLiveContent: true, isLiveNow: true, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z" }, Date.parse("2026-11-30T21:41:00Z")) === "live"],
   ["the same show is offline once that end passes", broadcastState({ isLiveContent: true, isLiveNow: false, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z" }, Date.parse("2026-11-30T22:10:00Z")) === "offline"],
@@ -238,7 +261,7 @@ for (const [name, cond] of cases) check(name, cond);
 const dataLive = readDataApiItem({
   id: "abc",
   snippet: { title: "On air", channelId: "UCaaaaaaaaaaaaaaaaaaaaaa", liveBroadcastContent: "live" },
-  liveStreamingDetails: { actualStartTime: "2026-12-03T01:00:00Z", concurrentViewers: "42" },
+  liveStreamingDetails: { actualStartTime: "2026-11-30T10:00:00Z", concurrentViewers: "42" },
 });
 check("dataApi live item isLiveNow", dataLive?.isLiveNow === true && dataLive.channelId.startsWith("UC") && dataLive.views === "42");
 check("dataApi live maps to broadcast live", broadcastState(dataLive, clock) === "live");
@@ -255,6 +278,71 @@ const dataDone = readDataApiItem({
   liveStreamingDetails: { actualStartTime: "2026-11-30T10:00:00Z", actualEndTime: "2026-11-30T12:00:00Z" },
 });
 check("dataApi ended maps to offline", broadcastState(dataDone, clock) === "offline");
+const dataVodNoEnd = readDataApiItem({
+  id: "vod",
+  snippet: { title: "Old stream", channelId: "UCaaaaaaaaaaaaaaaaaaaaaa", liveBroadcastContent: "none" },
+  liveStreamingDetails: { actualStartTime: "2026-11-30T10:00:00Z" },
+});
+check("dataApi start without end is not live", dataVodNoEnd?.isLiveNow === false);
+const dataStaleLabel = readDataApiItem({
+  id: "stale",
+  snippet: { title: "Label lied", channelId: "UCaaaaaaaaaaaaaaaaaaaaaa", liveBroadcastContent: "live" },
+  liveStreamingDetails: {
+    actualStartTime: "2026-11-30T10:00:00Z",
+    actualEndTime: "2026-11-30T12:00:00Z",
+  },
+});
+check("dataApi stale live label with end is not live", dataStaleLabel?.isLiveNow === false);
+check("dataApi stale live maps offline", broadcastState(dataStaleLabel, clock) === "offline");
+const bareLiveEnded = readPlayer({
+  videoDetails: {
+    videoId: "endedvodvod",
+    isLive: true,
+    isLiveContent: true,
+    channelId: "UCaaaaaaaaaaaaaaaaaaaaaa",
+    lengthSeconds: "3600",
+  },
+  microformat: {
+    playerMicroformatRenderer: {
+      liveBroadcastDetails: {
+        isLiveNow: true,
+        startTimestamp: "2026-11-30T10:00:00Z",
+        endTimestamp: "2026-11-30T12:00:00Z",
+      },
+    },
+  },
+});
+check("readPlayer ended stamp beats isLiveNow", bareLiveEnded?.isLiveNow === false);
+const strayUpload = chooseBroadcasts(
+  "Clip",
+  [
+    {
+      video: { videoId: "clipclipcli", title: "Upload", href: "https://www.youtube.com/watch?v=clipclipcli", thumb: "", published: "2026-11-30T20:00:00Z" },
+      state: { isLiveContent: false, isLiveNow: true, start: "2026-11-30T20:00:00Z", end: null, views: "1" },
+    },
+  ],
+  clock,
+  channel
+);
+check("chooseBroadcasts rejects stray isLiveNow on upload", strayUpload.live == null);
+const staleDataLive = {
+  isLiveNow: true,
+  isLiveContent: true,
+  start: "2026-11-30T10:00:00Z",
+  end: null,
+  source: "dataApi",
+};
+const tubeEnded = {
+  isLiveNow: false,
+  isLiveContent: true,
+  start: "2026-11-30T10:00:00Z",
+  end: "2026-11-30T12:00:00Z",
+  source: "innertube",
+};
+const reconciled = reconcileDataApiLive(staleDataLive, tubeEnded);
+check("reconcile drops stale Data API live when innertube ended", reconciled?.isLiveNow === false && reconciled.end === tubeEnded.end);
+check("reconcile keeps Data API live when innertube also live", reconcileDataApiLive(staleDataLive, { ...tubeEnded, isLiveNow: true, end: null })?.isLiveNow === true);
+check("reconcile damps Data API live when innertube missing", reconcileDataApiLive(staleDataLive, null)?.isLiveNow === false);
 // splitBoard comes from js/board.js (one board law) — not sliced out of app.js.
 const open = splitBoard({
   live: [],
@@ -509,7 +597,7 @@ check("paintedBoardSig changes when live moves", paintedBoardSig(splitDue) !== p
 check("guide-bars SOON has no 12h cap", !kitJs.includes("row._start - now <= UPCOMING_WINDOW_MS") && kitJs.includes("Same law as Guide UPCOMING"));
 check(
   "guide loads local kit chrome",
-  html.includes('href="kit/guide-bars.css?v=12"') && html.includes('src="kit/guide-bars.js?v=12"'),
+  html.includes('href="kit/guide-bars.css?v=12"') && html.includes('src="kit/guide-bars.js?v=13"'),
 );
 check("pages-proof fails closed on inconclusive", fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("player inconclusive") && fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("cannot prove ownership"));
 check("actions freshness uses feed.updated", fs.readFileSync(path.join(root, ".github/workflows/refresh.yml"), "utf8").includes("feed.updated"));
@@ -530,6 +618,36 @@ const recalled = recall(
   t0
 );
 check("a blip does not take a live channel off the air", recalled.live?.href.endsWith("jgcQcV3DbFM") && recalled.error == null);
+const recallCleared = recall(
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", error: "rss 500", clearLive: true },
+  previous,
+  t0
+);
+check("recall honors clearLive and does not resurrect", recallCleared.live == null && recallCleared.clearLive === true);
+const stickClearsLive = stickLive(
+  {
+    name: "RHMax",
+    platform: "youtube",
+    href: "https://www.youtube.com/channel/UCrhmax/live",
+    live: { name: "RHMax", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM" },
+    clearLive: true,
+    error: "rss 500",
+  },
+  previous,
+  t0
+);
+check("stickLive clearLive drops an already-stuffed live card", stickClearsLive.live == null);
+const recallStaleUp = recall(
+  { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", error: "rss 500" },
+  {
+    updated: "2026-11-30T20:50:00Z",
+    live: [],
+    upcoming: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=old", start: "2026-11-30T19:00:00Z" }],
+    offline: [],
+  },
+  t0
+);
+check("recall drops overdue upcoming", recallStaleUp.upcoming == null);
 check("the recalled live channel is not filed offline", offlineCard(recalled, t0).card === null);
 const forgotten = recall(
   { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", error: "rss 500" },
@@ -542,7 +660,7 @@ const twitchKept = recall(
   { updated: "2026-11-30T20:50:00Z", live: [{ name: "DJcRYPTOMATic", platform: "twitch", href: "https://twitch.tv/dj_cryptomatic", title: "On" }], offline: [] },
   t0
 );
-check("a twitch blip keeps the live card", twitchKept.live?.platform === "twitch" && twitchKept.error == null);
+check("a twitch blip does not recall live", twitchKept.live == null && twitchKept.error == null);
 const cleanOffline = stickLive(
   { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: null, videos: [] },
   previous,
@@ -584,7 +702,7 @@ const twitchProbeFail = stickLive(
   twitchOfflinePrev,
   t0
 );
-check("twitch probe failure keeps the prior live card", twitchProbeFail.live?.href === "https://twitch.tv/cryptocoffee369");
+check("twitch probe failure does not sticky", twitchProbeFail.live == null);
 const stickyOld = stickLive(
   { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: "innertube 500", videos: [] },
   { ...previous, updated: "2026-11-30T18:00:00Z" },
@@ -606,6 +724,30 @@ const stickyFromMemory = stickLive(
   t0
 );
 check("sticky live uses lastLive after empty publish", stickyFromMemory.live?.href.endsWith("jgcQcV3DbFM"));
+const prunedYt = pruneLastLiveMemory(
+  previous,
+  [],
+  [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, clearLive: true, error: null }],
+  []
+);
+check("lastLive prunes clearLive youtube", !prunedYt.some((item) => item.name === "RHMax"));
+const prunedTw = pruneLastLiveMemory(
+  {
+    live: [{ name: "CryptoCoffee", platform: "twitch", href: "https://twitch.tv/cryptocoffee369" }],
+    lastLive: [{ name: "CryptoCoffee", platform: "twitch", href: "https://twitch.tv/cryptocoffee369" }],
+  },
+  [],
+  [],
+  [{ login: "cryptocoffee369", live: null, clearLive: true }]
+);
+check("lastLive prunes clearLive twitch", prunedTw.length === 0);
+const keepBlip = pruneLastLiveMemory(
+  previous,
+  [],
+  [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: "rss 500" }],
+  []
+);
+check("lastLive keeps errored youtube for sticky", keepBlip.some((item) => item.href && item.href.endsWith("jgcQcV3DbFM")));
 const fresh = videoPicks(
   [{ videoId: "new", href: "https://www.youtube.com/watch?v=new", published: "2026-11-30T21:00:01Z", title: "Just posted" }],
   new Set(),
@@ -643,7 +785,20 @@ check(
   /h1\s*\{[^}]*background:\s*linear-gradient/.test(kitCss) && kitCss.includes("color: transparent"),
 );
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=41"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=44"'));
+check("soft refresh updates twitch offline metas", app.includes('getElementById("twitch")') && app.includes("twitchOff.forEach"));
+const liveDup = splitBoard(
+  {
+    live: [
+      { name: "A", platform: "twitch", href: "https://twitch.tv/same_login" },
+      { name: "A2", platform: "twitch", href: "https://twitch.tv/same_login" },
+    ],
+    upcoming: [],
+    offline: [],
+  },
+  clock
+);
+check("splitBoard dedupes live by channel key", liveDup.live.length === 1);
 check(
   "tickers skip rebuild when unchanged",
   kitJs.includes("track.dataset.sig") &&
@@ -679,6 +834,7 @@ check(
     css.includes('.row.upcoming.imminent'),
 );
 const refreshSrc = fs.readFileSync(path.join(root, "refresh.mjs"), "utf8");
+const liveMemSrc = fs.readFileSync(path.join(root, "live-memory.mjs"), "utf8");
 check(
   "twitch lastBroadcast fallback",
   refreshSrc.includes("lastBroadcast") && refreshSrc.includes("useLast") && refreshSrc.includes("last?.startedAt"),
@@ -692,6 +848,18 @@ check(
   refreshSrc.includes('&key="') && refreshSrc.includes("encodeURIComponent(YOUTUBE_API_KEY)"),
 );
 check(
+  "claimed live is re-checked before publish",
+  refreshSrc.includes("Stale RSS/innertube LIVE can win") && refreshSrc.includes("watchVideoId(chosen.live.href)"),
+);
+check(
+  "pullYoutube hard-gates LIVE with a final player prove",
+  refreshSrc.includes("Hard gate: every LIVE card must pass one last player prove"),
+);
+check(
+  "youtube sheet rows dedupe by channel id",
+  refreshSrc.includes("deduped youtube channels") && refreshSrc.includes("youtubeUnique"),
+);
+check(
   "twitch confirmed offline sets clearLive",
   refreshSrc.includes("clearLive: !stream"),
 );
@@ -701,15 +869,142 @@ check(
 );
 check(
   "prior-live restore requires channel ownership",
-  refreshSrc.includes("state.channelId !== ch.id"),
+  refreshSrc.includes("proveLiveOwned(proved, ch.id)") || refreshSrc.includes("proveLiveOwned(confirm, ch.id)"),
 );
 check(
   "android live cannot override a past web end",
-  refreshSrc.includes("web.isLiveNow === false") && refreshSrc.includes("webEnd <= Date.now()"),
+  refreshSrc.includes("function mergeWebAndroid") && refreshSrc.includes("past WEB end wins"),
 );
 check(
   "channel live page requires player live confirm",
   refreshSrc.includes("HTML LIVE hints alone are not enough"),
+);
+check(
+  "waiting room OFFLINE never promotes even if player lies",
+  refreshSrc.includes("Waiting rooms carry LIVE_STREAM_OFFLINE") && refreshSrc.includes("if (htmlOffline) continue"),
+);
+check(
+  "twitch never stickies across probe errors",
+  liveMemSrc.includes("Never sticky across errors") && liveMemSrc.includes('platform === "twitch") return row'),
+);
+check(
+  "sameLiveChannel refuses YouTube display-name matches",
+  liveMemSrc.includes("never display-name alone"),
+);
+check(
+  "failed fetch drops stale LIVE",
+  app.includes("paintAfterFailedFetch") && app.includes("FEED_STALE_MS"),
+);
+check(
+  "board fallback still drops overdue upcoming",
+  app.includes("board.js failed") && app.includes("start > t"),
+);
+check(
+  "live show not re-listed under videos or featured",
+  app.includes("hidesUnderLive") && app.includes("Do not re-list an on-air show"),
+);
+check(
+  "lastLive prune helper exported",
+  liveMemSrc.includes("export function pruneLastLiveMemory") &&
+    refreshSrc.includes("pruneLastLiveMemory(previous, live, ytRows, twRows)"),
+);
+check(
+  "Data API LIVE claims get innertube cross-check",
+  refreshSrc.includes("reconcileDataApiLive") && refreshSrc.includes("LIVE claims get an Innertube cross-check"),
+);
+check(
+  "bare video.isLive without details is inconclusive",
+  refreshSrc.includes("bare video.isLive is inconclusive"),
+);
+check(
+  "Twitch Helix parked until credentials",
+  refreshSrc.includes("Helix/official Twitch API parked"),
+);
+check(
+  "live-memory module owns sticky/recall",
+  fs.existsSync(path.join(root, "live-memory.mjs")) && refreshSrc.includes('from "./live-memory.mjs"'),
+);
+check(
+  "proveLiveOwned fail-closed without UC",
+  proveLiveOwned({ isLiveNow: true, channelId: "UCaaaaaaaaaaaaaaaaaaaaaa" }, "") === false,
+);
+check(
+  "proveLiveOwned requires matching channelId",
+  proveLiveOwned({ isLiveNow: true, channelId: "UCaaaaaaaaaaaaaaaaaaaaaa" }, "UCaaaaaaaaaaaaaaaaaaaaaa") === true &&
+    proveLiveOwned({ isLiveNow: true, channelId: "UCbbbbbbbbbbbbbbbbbbbbbb" }, "UCaaaaaaaaaaaaaaaaaaaaaa") === false,
+);
+check(
+  "proveLiveOwned rejects live without channelId",
+  proveLiveOwned({ isLiveNow: true, channelId: null }, "UCaaaaaaaaaaaaaaaaaaaaaa") === false,
+);
+check(
+  "proveLiveOwned rejects future scheduled start",
+  proveLiveOwned(
+    {
+      isLiveNow: true,
+      channelId: "UCaaaaaaaaaaaaaaaaaaaaaa",
+      start: "2099-01-01T00:00:00Z",
+    },
+    "UCaaaaaaaaaaaaaaaaaaaaaa",
+    Date.parse("2026-11-30T21:00:00Z")
+  ) === false,
+);
+check(
+  "pickChannelId prefers redirect UC",
+  pickChannelIdFromHtml(
+    "https://www.youtube.com/@Someone/live",
+    '"channelId":"UCwrongwrongwrongwrongwr"',
+    "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa"
+  ) === "UCaaaaaaaaaaaaaaaaaaaaaa",
+);
+check(
+  "pickChannelId prefers UC near @handle",
+  pickChannelIdFromHtml(
+    "https://www.youtube.com/@Creator/live",
+    'noise "channelId":"UCbbbbbbbbbbbbbbbbbbbbbb" more @Creator "channelId":"UCaaaaaaaaaaaaaaaaaaaaaa" tail',
+    "https://www.youtube.com/@Creator"
+  ) === "UCaaaaaaaaaaaaaaaaaaaaaa",
+);
+check(
+  "prior-live does not restore from stale watch URL",
+  refreshSrc.includes("Do not restore from a stale prior watch URL"),
+);
+check(
+  "channelLivePage reconciles Data API LIVE claims",
+  refreshSrc.includes("never sole-source LIVE from batch Data API"),
+);
+check(
+  "cache bust board+app after LIVE harden",
+  html.includes("board.js?v=7") && html.includes("app.js?v=46"),
+);
+check(
+  "channelHref prefers UC over handle",
+  channelHref({ id: "UCaaaaaaaaaaaaaaaaaaaaaa", href: "https://www.youtube.com/@x/live" }) ===
+    "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa/live",
+);
+check(
+  "mergeWebAndroid damps android-only live",
+  mergeWebAndroid(null, { isLiveNow: true, isLiveContent: true })?.isLiveNow === false,
+);
+check(
+  "mergeWebAndroid past web end wins",
+  mergeWebAndroid(
+    { isLiveNow: false, end: "2026-11-30T12:00:00Z", isLiveContent: true },
+    { isLiveNow: true, isLiveContent: true },
+    Date.parse("2026-11-30T13:00:00Z")
+  )?.isLiveNow === false,
+);
+check(
+  "failed-fetch LIVE window is three minutes",
+  app.includes("FEED_STALE_MS = 3 * 60 * 1000"),
+);
+check(
+  "ticker drops offline twins of LIVE/SOON",
+  kitJs.includes("priorityKeys") && kitJs.includes("IHMBGuideBoard"),
+);
+check(
+  "videos/featured hide by channel identity",
+  app.includes("hidesUnderLive") && app.includes("onAirKeys"),
 );
 check(
   "paintClock ages the board without a feed fetch",

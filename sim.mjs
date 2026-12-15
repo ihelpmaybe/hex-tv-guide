@@ -3,7 +3,22 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { broadcastState, chooseBroadcasts, offlineCard, recall, watchList, pastStream, videoPicks } from "./refresh.mjs";
+import {
+  broadcastState,
+  chooseBroadcasts,
+  offlineCard,
+  recall,
+  stickLive,
+  watchList,
+  pastStream,
+  videoPicks,
+  reconcileDataApiLive,
+  readPlayer,
+  proveLiveOwned,
+  mergeWebAndroid,
+  channelHref,
+  pickChannelIdFromHtml,
+} from "./refresh.mjs";
 
 const require = createRequire(import.meta.url);
 const root = path.dirname(fileURLToPath(import.meta.url));
@@ -68,8 +83,12 @@ function dayOf(name, channel, show, announce, start, end) {
       offline: [{ name, platform: "youtube", href: channel, title: "Previous", latest: iso(announce) }],
     }, now);
     const crawled = board.offline.filter((row) => row.platform !== "twitch").map((row) => row.href);
-    if (board.live.length) check(name + " leaves the crawl while live", !crawled.includes(channel));
-    else check(name + " returns to the crawl when offline", crawled.includes(channel));
+    // LIVE or SOON owns the channel — offline twin stays off the crawl.
+    if (board.live.length || board.upcoming.length) {
+      check(name + " leaves the crawl while live or soon", !crawled.includes(channel));
+    } else {
+      check(name + " returns to the crawl when offline", crawled.includes(channel));
+    }
     const names = new Set();
     for (const row of [...board.live, ...board.upcoming]) {
       check(name + " is not listed twice", !names.has(row.href));
@@ -198,7 +217,11 @@ for (let i = 0; i < 4000; i++) {
     end: end == null ? null : iso(end),
   }), now);
   const ended = end != null && end <= now;
-  if (flagged) check("random live flag wins even after end", got === "live");
+  if (flagged && start > now) {
+    if (content !== false && start - now < 14 * day && (end == null || end > start)) {
+      check("random future live bit is upcoming", got === "upcoming");
+    } else check("random future live bit outside window offline", got === "offline");
+  } else if (flagged) check("random live flag wins even after end", got === "live");
   else if (ended) check("random ended show is offline", got === "offline");
   else if (content && start > now && start - now < 14 * day && (end == null || end > start)) check("random future show is upcoming", got === "upcoming");
   else check("random leftover show is offline", got === "offline");
@@ -248,11 +271,443 @@ const quiet = offlineCard({
 }, during);
 check("a quiet channel still has one offline card", quiet.card?.name === "Quiet" && quiet.missed === false);
 
+// --- Footgun battery: board + sticky/recall (the lies that pissed off strangers) ---
+const footNow = Date.parse("2026-12-15T14:00:00Z");
+const priorLiveFeed = {
+  updated: iso(footNow - 5 * 60 * 1000),
+  live: [
+    {
+      name: "Ghost",
+      platform: "twitch",
+      href: "https://twitch.tv/ghost_stream",
+      title: "Still on?",
+      viewers: 1,
+    },
+  ],
+  upcoming: [],
+  offline: [],
+  lastLive: [],
+};
+
+const clearedTwitch = stickLive(
+  {
+    name: "Ghost",
+    login: "ghost_stream",
+    live: {
+      name: "Ghost",
+      platform: "twitch",
+      href: "https://twitch.tv/ghost_stream",
+    },
+    clearLive: true,
+    error: "twitch 500",
+  },
+  priorLiveFeed,
+  footNow
+);
+check("footgun clearLive kills stuffed twitch live", clearedTwitch.live == null);
+
+const recallBlocked = recall(
+  {
+    name: "Ghost",
+    login: "ghost_stream",
+    live: null,
+    clearLive: true,
+    error: "twitch 500",
+  },
+  priorLiveFeed,
+  footNow
+);
+check("footgun recall will not resurrect clearLive", recallBlocked.live == null);
+
+const dueButNotLive = splitBoard(
+  {
+    live: [],
+    upcoming: [
+      {
+        name: "LateShow",
+        platform: "youtube",
+        href: "https://www.youtube.com/watch?v=lateshow123",
+        start: iso(footNow - hour),
+      },
+    ],
+    offline: [],
+  },
+  footNow
+);
+check("footgun overdue upcoming is not LIVE", dueButNotLive.live.length === 0);
+check("footgun overdue upcoming leaves SOON", dueButNotLive.upcoming.length === 0);
+
+const twinLive = splitBoard(
+  {
+    live: [
+      { name: "Same", platform: "twitch", href: "https://twitch.tv/same_login", id: "" },
+      { name: "Same2", platform: "twitch", href: "https://twitch.tv/same_login", id: "" },
+    ],
+    upcoming: [],
+    offline: [
+      { name: "Same", platform: "twitch", href: "https://twitch.tv/same_login" },
+    ],
+  },
+  footNow
+);
+check("footgun dedupes twin twitch LIVE", twinLive.live.length === 1);
+check("footgun drops offline twin of live twitch", twinLive.offline.length === 0);
+
+const ucLive = {
+  name: "Creator",
+  platform: "youtube",
+  id: "UCaaaaaaaaaaaaaaaaaaaaaa",
+  href: "https://www.youtube.com/watch?v=abcabcabcab",
+  channel: "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa/live",
+};
+const handleOffline = {
+  name: "Creator",
+  platform: "youtube",
+  href: "https://www.youtube.com/@Creator/live",
+};
+// When live carries UC id, offline @ twin must still leave if keys collide via id on live only —
+// @ offline key is yt:@creator; live is yt:uc… — different keys. Footgun: document current law.
+const handleTwin = splitBoard(
+  { live: [ucLive], upcoming: [], offline: [handleOffline] },
+  footNow
+);
+check(
+  "footgun UC-live drops @ offline same display name",
+  handleTwin.live.length === 1 && handleTwin.offline.length === 0
+);
+
+// Upload with stray isLiveNow must not become LIVE.
+const strayFlag = chooseBroadcasts(
+  "Upload",
+  [
+    {
+      video: video("upload11111", "Not a stream"),
+      state: state({ isLiveContent: false, isLiveNow: true, start: iso(footNow - hour) }),
+    },
+  ],
+  footNow,
+  "https://www.youtube.com/channel/UCuploaduploaduploaduplo/live"
+);
+check("footgun stray isLiveNow on upload is not LIVE", strayFlag.live == null);
+
+// Name-collision sticky: @handle row must not steal another UC's LIVE by display name.
+const nameThief = stickLive(
+  {
+    name: "SharedName",
+    platform: "youtube",
+    href: "https://www.youtube.com/@SharedName/live",
+    live: null,
+    error: "rss 500",
+    videos: [],
+  },
+  {
+    updated: iso(footNow - 5 * 60 * 1000),
+    live: [
+      {
+        name: "SharedName",
+        platform: "youtube",
+        href: "https://www.youtube.com/watch?v=stolensteal",
+        channel: "https://www.youtube.com/channel/UCstolenstolenstolenstol/live",
+      },
+    ],
+    upcoming: [],
+    offline: [],
+  },
+  footNow
+);
+check("footgun name collision does not sticky wrong UC", nameThief.live == null);
+
+const nameRecall = recall(
+  {
+    name: "SharedName",
+    platform: "youtube",
+    href: "https://www.youtube.com/@SharedName/live",
+    error: "rss 500",
+    videos: null,
+  },
+  {
+    updated: iso(footNow - 5 * 60 * 1000),
+    live: [
+      {
+        name: "SharedName",
+        platform: "youtube",
+        href: "https://www.youtube.com/watch?v=stolensteal",
+        channel: "https://www.youtube.com/channel/UCstolenstolenstolenstol/live",
+      },
+    ],
+    upcoming: [],
+    offline: [],
+  },
+  footNow
+);
+check("footgun name collision does not recall wrong UC", nameRecall.live == null);
+
+// Twitch error must not sticky (assembly has no second prove).
+const twitchNoStick = stickLive(
+  {
+    name: "Coffee",
+    login: "cryptocoffee369",
+    live: null,
+    error: "twitch 500",
+  },
+  {
+    updated: iso(footNow - 5 * 60 * 1000),
+    live: [
+      {
+        name: "Coffee",
+        platform: "twitch",
+        href: "https://twitch.tv/cryptocoffee369",
+        title: "Gone",
+      },
+    ],
+    upcoming: [],
+    offline: [],
+  },
+  footNow
+);
+check("footgun twitch error never stickies LIVE", twitchNoStick.live == null);
+
+// Exact T0 start with empty live — not LIVE, not SOON.
+const atExactStart = splitBoard(
+  {
+    live: [],
+    upcoming: [
+      {
+        name: "OnTheDot",
+        platform: "youtube",
+        href: "https://www.youtube.com/watch?v=onthedot111",
+        start: iso(footNow),
+      },
+    ],
+    offline: [],
+  },
+  footNow
+);
+check("footgun start===now is not LIVE", atExactStart.live.length === 0);
+check("footgun start===now drops from SOON", atExactStart.upcoming.length === 0);
+
+// LIVE with UC id drops offline /channel/UC twin even when live.href is a watch URL.
+const watchOnlyLive = splitBoard(
+  {
+    live: [
+      {
+        name: "Creator",
+        platform: "youtube",
+        id: "UCaaaaaaaaaaaaaaaaaaaaaa",
+        href: "https://www.youtube.com/watch?v=abcabcabcab",
+      },
+    ],
+    upcoming: [],
+    offline: [
+      {
+        name: "Creator",
+        platform: "youtube",
+        href: "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa/live",
+      },
+    ],
+  },
+  footNow
+);
+check("footgun watch+id LIVE drops UC offline twin", watchOnlyLive.live.length === 1 && watchOnlyLive.offline.length === 0);
+
+// Twitch LIVE by login drops offline that only has display-name identity.
+const twNameTwin = splitBoard(
+  {
+    live: [{ name: "Coffee Show", platform: "twitch", href: "https://twitch.tv/cryptocoffee369" }],
+    upcoming: [],
+    offline: [{ name: "Coffee Show", platform: "twitch", href: "" }],
+  },
+  footNow
+);
+check("footgun twitch login LIVE drops tw-name offline", twNameTwin.offline.length === 0);
+
+check(
+  "footgun reconcile kills stale Data API live",
+  reconcileDataApiLive(
+    { isLiveNow: true, end: null, source: "dataApi" },
+    { isLiveNow: false, end: iso(footNow - hour), source: "innertube" }
+  )?.isLiveNow === false
+);
+check(
+  "footgun bare isLive without details is offline",
+  readPlayer({
+    videoDetails: { videoId: "barebarebare", isLive: true, isLiveContent: true },
+  })?.isLiveNow === false
+);
+check(
+  "footgun proveLiveOwned rejects missing UC",
+  proveLiveOwned({ isLiveNow: true, channelId: "UCaaaaaaaaaaaaaaaaaaaaaa" }, "") === false
+);
+check(
+  "footgun proveLiveOwned rejects wrong UC",
+  proveLiveOwned({ isLiveNow: true, channelId: "UCbbbbbbbbbbbbbbbbbbbbbb" }, "UCaaaaaaaaaaaaaaaaaaaaaa") === false
+);
+check(
+  "footgun channelHref prefers UC id over @ href",
+  channelHref({
+    id: "UCaaaaaaaaaaaaaaaaaaaaaa",
+    href: "https://www.youtube.com/@Creator/live",
+  }) === "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa/live"
+);
+const androidOnly = mergeWebAndroid(null, {
+  isLiveNow: true,
+  isLiveContent: true,
+  end: null,
+});
+check("footgun mergeWebAndroid damps android-only LIVE", androidOnly?.isLiveNow === false);
+const webEnded = mergeWebAndroid(
+  {
+    isLiveNow: false,
+    isLiveContent: true,
+    end: iso(footNow - hour),
+  },
+  { isLiveNow: true, isLiveContent: true, end: null },
+  footNow
+);
+check("footgun mergeWebAndroid past web end beats android LIVE", webEnded?.isLiveNow === false);
+check(
+  "footgun future start with live bit is upcoming",
+  broadcastState(state({ isLiveNow: true, start: iso(footNow + hour), end: null }), footNow) === "upcoming"
+);
+check(
+  "footgun reconcile damps Data API when tube missing",
+  reconcileDataApiLive({ isLiveNow: true, end: null, source: "dataApi" }, null)?.isLiveNow === false
+);
+check(
+  "footgun proveLiveOwned rejects future start",
+  proveLiveOwned(
+    { isLiveNow: true, channelId: "UCaaaaaaaaaaaaaaaaaaaaaa", start: iso(footNow + hour) },
+    "UCaaaaaaaaaaaaaaaaaaaaaa",
+    footNow
+  ) === false
+);
+check(
+  "footgun pickChannelId uses handle window",
+  pickChannelIdFromHtml(
+    "https://www.youtube.com/@Creator/live",
+    '@Creator "browseId":"UCaaaaaaaaaaaaaaaaaaaaaa"',
+    "https://www.youtube.com/@Creator"
+  ) === "UCaaaaaaaaaaaaaaaaaaaaaa"
+);
+
+const soonAndOff = splitBoard(
+  {
+    live: [],
+    upcoming: [
+      {
+        name: "SoonShow",
+        platform: "youtube",
+        id: "UCcccccccccccccccccccccc",
+        href: "https://www.youtube.com/watch?v=soonsoonsoo",
+        start: iso(footNow + hour),
+      },
+    ],
+    offline: [
+      {
+        name: "SoonShow",
+        platform: "youtube",
+        href: "https://www.youtube.com/channel/UCcccccccccccccccccccccc/live",
+      },
+    ],
+  },
+  footNow
+);
+check("footgun upcoming drops offline same UC", soonAndOff.upcoming.length === 1 && soonAndOff.offline.length === 0);
+
+// Monte Carlo board: random live+offline mixes must never paint the same channelKey twice on air.
+// Also stress YouTube UC id keys never collide with a twin offline on the same UC.
+seed = 424242;
+for (let i = 0; i < 2000; i++) {
+  const n = 1 + Math.floor(rnd() * 5);
+  const liveRows = [];
+  const offlineRows = [];
+  for (let j = 0; j < n; j++) {
+    const login = "user" + Math.floor(rnd() * 8);
+    const row = {
+      name: login,
+      platform: "twitch",
+      href: "https://twitch.tv/" + login,
+    };
+    if (rnd() < 0.4) liveRows.push(row);
+    else offlineRows.push(row);
+  }
+  const board = splitBoard({ live: liveRows, upcoming: [], offline: offlineRows }, footNow);
+  const keys = new Set();
+  for (const row of board.live) {
+    const k = (row.href || "").toLowerCase();
+    if (keys.has(k)) check("monte carlo duplicate live href", false);
+    keys.add(k);
+  }
+  for (const row of board.offline) {
+    if (keys.has((row.href || "").toLowerCase())) {
+      check("monte carlo live+offline same twitch", false);
+    }
+  }
+}
+
+// YouTube UC monte carlo — live+id must never leave the same UC in offline.
+seed = 31337;
+for (let i = 0; i < 1500; i++) {
+  const n = 1 + Math.floor(rnd() * 4);
+  const liveRows = [];
+  const offlineRows = [];
+  for (let j = 0; j < n; j++) {
+    const uc = "UC" + String(10000000000000000000 + Math.floor(rnd() * 8)).padStart(22, "0").slice(0, 22);
+    if (rnd() < 0.45) {
+      liveRows.push({
+        name: "ch" + j,
+        platform: "youtube",
+        id: uc,
+        href: "https://www.youtube.com/watch?v=" + ("abcdefghijk".slice(0, 11)),
+      });
+    }
+    offlineRows.push({
+      name: "ch" + j,
+      platform: "youtube",
+      href: "https://www.youtube.com/channel/" + uc + "/live",
+    });
+  }
+  const board = splitBoard({ live: liveRows, upcoming: [], offline: offlineRows }, footNow);
+  const onAir = new Set(board.live.map((r) => (r.id || "").toLowerCase()).filter(Boolean));
+  for (const row of board.offline) {
+    const uc = String(row.href || "").match(/\/channel\/(UC[\w-]{20,})/i)?.[1]?.toLowerCase();
+    if (uc && onAir.has(uc)) check("monte carlo youtube live+offline same UC", false);
+  }
+}
+
+// Extra random broadcastState stress
+seed = 777777;
+for (let i = 0; i < 8000; i++) {
+  const now = Date.parse("2026-11-01T00:00:00Z") + Math.floor(rnd() * span);
+  const start = now + Math.floor((rnd() - 0.5) * 30 * day);
+  const end = rnd() < 0.4 ? null : start + Math.floor(rnd() * 12 * hour);
+  const flagged = rnd() < 0.25;
+  const content = rnd() < 0.85;
+  const got = broadcastState(
+    state({
+      isLiveContent: content,
+      isLiveNow: flagged,
+      start: iso(start),
+      end: end == null ? null : iso(end),
+    }),
+    now
+  );
+  if (flagged && start > now) {
+    if (content !== false && start - now < 14 * day && (end == null || end > start)) {
+      check("stress future live bit is upcoming", got === "upcoming");
+    } else check("stress future live bit outside window offline", got === "offline");
+  } else if (flagged) check("stress live flag is live", got === "live");
+  else if (end != null && end <= now) check("stress ended is offline", got === "offline");
+  else if (content && start > now && start - now < 14 * day && (end == null || end > start)) {
+    check("stress future is upcoming", got === "upcoming");
+  } else check("stress leftover offline", got === "offline");
+}
+
 if (failed) {
   console.error(failed + " simulation failed");
   if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) process.exit(1);
 } else if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  console.log("simulation passed (4000 random clocks, 2 show days, 20 channels)");
+  console.log("simulation passed (12000+ clocks, footguns, board monte carlo)");
 }
 
 export function simulationFailed() {

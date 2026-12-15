@@ -9,12 +9,13 @@ License: MIT. Not financial advice.
 ## Run locally
 
 ```bash
-# any static server from the repo root, e.g.
+# preferred (blocks /lab/):
+node serve-local.mjs
+# or any static server from the repo root:
 npx --yes serve .
-# or: python -m http.server 8080
 ```
 
-Open the local URL. No build step. No wallet.
+Open the local URL (serve-local defaults to port 8767). No build step. No wallet.
 
 ## Add someone
 

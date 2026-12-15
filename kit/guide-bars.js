@@ -209,8 +209,30 @@
         row: { ...row, href: safeHttpsUrl(row.href) },
       }));
 
+    const Board = typeof window !== "undefined" ? window.IHMBGuideBoard : null;
+    const priority = liveItems.concat(soonItems);
+    const priorityKeys = new Set();
+    for (const item of priority) {
+      const row = item.row;
+      if (!row) continue;
+      if (row.href) priorityKeys.add("href:" + row.href);
+      if (Board && typeof Board.channelKey === "function") {
+        const k = Board.channelKey(row);
+        if (k) priorityKeys.add(k);
+      }
+      if (row.name) priorityKeys.add("name:" + String(row.name).trim().toLowerCase());
+    }
     const offlineItems = (src.offline || [])
-      .filter((row) => row.platform !== "twitch" && safeHttpsUrl(row.href))
+      .filter((row) => {
+        if (row.platform === "twitch" || !safeHttpsUrl(row.href)) return false;
+        if (priorityKeys.has("href:" + row.href)) return false;
+        if (Board && typeof Board.channelKey === "function") {
+          const k = Board.channelKey(row);
+          if (k && priorityKeys.has(k)) return false;
+        }
+        if (row.name && priorityKeys.has("name:" + String(row.name).trim().toLowerCase())) return false;
+        return true;
+      })
       .map((row) => ({
         mark: "",
         row: { ...row, href: safeHttpsUrl(row.href) },
@@ -218,7 +240,6 @@
 
     // LIVE + SOON take precedence. When both active and offline exist, alternate
     // (active, offline, active, offline…) so people on air stay every other tick.
-    const priority = liveItems.concat(soonItems);
     let items;
     if (priority.length && offlineItems.length) {
       items = [];

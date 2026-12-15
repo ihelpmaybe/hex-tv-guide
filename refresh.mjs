@@ -5,6 +5,16 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
+import {
+  RECALL_MS,
+  STICKY_LIVE_MS,
+  sameLiveChannel,
+  liveMemory,
+  recall,
+  stickLive,
+  pruneLastLiveMemory,
+  proveLiveOwned,
+} from "./live-memory.mjs";
 
 const require = createRequire(import.meta.url);
 const { feedFromTabs } = require("./js/sheet.js");
@@ -17,9 +27,6 @@ const VIDEO_CAP = 24;
 const LIVE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const UPCOMING_MS = 14 * 24 * 60 * 60 * 1000;
 const ON_AIR_MS = 12 * 60 * 60 * 1000;
-const RECALL_MS = 30 * 60 * 1000;
-/** Keep a prior LIVE card across silent scrape misses (no error). Longer than a typical host gap. */
-const STICKY_LIVE_MS = 90 * 60 * 1000;
 const POOL = 3;
 
 const TABS = [
@@ -173,12 +180,17 @@ function broadcastState(state, now) {
   if (!state) return "offline";
   const startMs = state.start ? new Date(state.start).getTime() : NaN;
   const endMs = state.end ? new Date(state.end).getTime() : NaN;
+  const endOk = !Number.isFinite(endMs) || endMs > startMs;
+  // Future start + live bit = premiere / waiting room → SOON, not LIVE.
+  if (state.isLiveNow && Number.isFinite(startMs) && startMs > now) {
+    if (state.isLiveContent !== false && startMs - now < UPCOMING_MS && endOk) return "upcoming";
+    return "offline";
+  }
   // Trust isLiveNow over a past end (premature/scheduled end stamps on co-streams).
   if (state.isLiveNow) return "live";
   if (Number.isFinite(endMs) && endMs <= now) return "offline";
   // Do NOT treat "started within 12h" as live without isLiveNow — that promoted
   // waiting rooms and ended VODs. Live without the flag comes from channelLivePage.
-  const endOk = !Number.isFinite(endMs) || endMs > startMs;
   if (state.isLiveContent && Number.isFinite(startMs) && startMs > now && startMs - now < UPCOMING_MS && endOk) {
     return "upcoming";
   }
@@ -229,6 +241,8 @@ function chooseBroadcasts(name, items, now, channel) {
     if (!state || !video) continue;
     if (state.isLiveContent) caught.push(video);
     const kind = broadcastState(state, now);
+    // Stray isLiveNow on a normal upload (isLiveContent explicitly false) is not LIVE.
+    if (kind === "live" && state.isLiveContent === false) continue;
     if (kind === "live") {
       const startMs = new Date(state.start).getTime();
       const startedAlready = Number.isFinite(startMs) && startMs <= now;
@@ -267,7 +281,11 @@ function chooseBroadcasts(name, items, now, channel) {
 }
 
 function channelHref(row) {
-  return row?.href || (row?.id ? `https://www.youtube.com/channel/${row.id}/live` : "https://www.youtube.com");
+  // Prefer UC when known so offline cards share channelKey with LIVE (not @ vs UC twins).
+  if (row?.id && /^UC[\w-]{20,}$/i.test(row.id)) {
+    return `https://www.youtube.com/channel/${row.id}/live`;
+  }
+  return row?.href || "https://www.youtube.com";
 }
 
 function offlineCard(row, now) {
@@ -329,98 +347,38 @@ function watchVideoId(href) {
   }
 }
 
-function sameLiveChannel(row, item) {
-  if (!row || !item) return false;
-  const platform = row.platform || (row.login ? "twitch" : "youtube");
-  if (item.platform && item.platform !== platform) return false;
-  if (platform === "twitch") {
-    if (row.login && item.href === "https://twitch.tv/" + row.login) return true;
-    return item.name === row.name;
-  }
-  if (item.channel && row.href) return item.channel === row.href;
-  if (row.href && item.href && item.channel === row.href) return true;
-  return item.name === row.name;
-}
-
-function recall(row, previous, now) {
-  if (!row?.error || !previous) return row;
-  const mem = liveMemory(previous);
-  const ageAt = mem.at || previous.updated;
-  const age = now - new Date(ageAt).getTime();
-  if (!Number.isFinite(age) || age < 0 || age > RECALL_MS) return row;
-  const platform = row.platform || (row.login ? "twitch" : "youtube");
-  const live = mem.items.find((item) => sameLiveChannel(row, item)) || null;
-  const upcoming = platform === "youtube" ? (previous.upcoming || []).find((item) => sameLiveChannel(row, item)) || null : null;
-  const offline = (previous.offline || []).find((item) => {
-    if (!item || item.platform !== platform) return false;
-    if (row.login && item.href === "https://twitch.tv/" + row.login) return true;
-    if (row.href && item.href) return item.href === row.href;
-    return !row.href && item.name === row.name;
-  }) || null;
-  if (!live && !upcoming && !offline) return row;
-  if (platform === "twitch") {
-    return {
-      ...row,
-      error: null,
-      live,
-      latest: offline?.latest || null,
-      latestTitle: offline?.title || "",
-      thumb: offline?.thumb || live?.thumb || row.thumb || "",
-    };
-  }
-  const title = offline?.title || live?.title || upcoming?.title || "";
-  const thumb = offline?.thumb || live?.thumb || upcoming?.thumb || "";
-  const published = offline?.latest || null;
-  return {
-    ...row,
-    error: null,
-    videos: [{
-      videoId: "",
-      title,
-      thumb,
-      href: live?.href || upcoming?.href || row.href,
-      published: published || new Date(now).toISOString(),
-    }],
-    streams: published ? [{ videoId: "kept", title, thumb, href: row.href, published }] : [],
-    live,
-    upcoming,
-  };
-}
-
-/**
- * Prefer the last published live[] when present; otherwise fall back to
- * lastLive memory so one empty publish does not kill sticky/prior-live forever.
- */
-function liveMemory(previous) {
-  if (!previous) return { items: [], at: "" };
-  const live = previous.live || [];
-  if (live.length) return { items: live, at: previous.updated || "" };
-  const last = previous.lastLive || [];
-  if (last.length) return { items: last, at: previous.lastLiveAt || previous.updated || "" };
-  return { items: [], at: "" };
-}
-
-/**
- * Hold a prior LIVE card across a failed probe (row.error), not a clean offline.
- * Successful live=null must not sticky — that republished false LIVE forever
- * (Twitch CryptoCoffee; same trap on YouTube silent "success").
- */
-function stickLive(row, previous, now) {
-  if (!row || row.live || row.clearLive || !previous) return row;
-  if (!row.error) return row;
-  const mem = liveMemory(previous);
-  if (!mem.items.length) return row;
-  const age = now - new Date(mem.at).getTime();
-  if (!Number.isFinite(age) || age < 0 || age > STICKY_LIVE_MS) return row;
-  const prev = mem.items.find((item) => sameLiveChannel(row, item));
-  if (!prev) return row;
-  return { ...row, live: { ...prev }, error: null };
-}
-
 /** Extract UC… from a channel URL, or "" when the sheet used @handle /c/user. */
 function youtubeIdFromHref(href) {
   const match = String(href || "").match(/\/channel\/(UC[\w-]{20,})/);
   return match ? match[1] : "";
+}
+
+/**
+ * Pick UC from redirect URL + HTML. Prefer canonical /channel/UC redirect, then a
+ * channelId/browseId near the pasted @handle (avoids first-random UC on the page).
+ */
+function pickChannelIdFromHtml(href, html, finalUrl) {
+  const fromUrl = youtubeIdFromHref(finalUrl || "");
+  if (fromUrl) return fromUrl;
+  const handle = String(href || "").match(/\/@([\w.-]+)/)?.[1];
+  if (handle && html) {
+    const needle = "@" + handle.toLowerCase();
+    const lower = html.toLowerCase();
+    const idx = lower.indexOf(needle);
+    if (idx >= 0) {
+      // Prefer channel id after the handle (page chrome often lists other UCs first).
+      const after = html.slice(idx, idx + 480);
+      const near = after.match(/"(?:browseId|channelId)"\s*:\s*"(UC[\w-]{20,})"/);
+      if (near) return near[1];
+    }
+  }
+  if (!html) return "";
+  const browse = html.match(/"browseId"\s*:\s*"(UC[\w-]{20,})"/);
+  if (browse) return browse[1];
+  const channelId = html.match(/"channelId"\s*:\s*"(UC[\w-]{20,})"/);
+  if (channelId) return channelId[1];
+  const path = html.match(/\/channel\/(UC[\w-]{20,})/);
+  return path ? path[1] : "";
 }
 
 /**
@@ -437,15 +395,8 @@ async function resolveYoutubeChannelId(href) {
       redirect: "follow",
     });
     if (!res.ok) return "";
-    const fromUrl = youtubeIdFromHref(res.url || "");
-    if (fromUrl) return fromUrl;
     const html = await res.text();
-    const browse = html.match(/"browseId"\s*:\s*"(UC[\w-]{20,})"/);
-    if (browse) return browse[1];
-    const channelId = html.match(/"channelId"\s*:\s*"(UC[\w-]{20,})"/);
-    if (channelId) return channelId[1];
-    const path = html.match(/\/channel\/(UC[\w-]{20,})/);
-    if (path) return path[1];
+    return pickChannelIdFromHtml(href, html, res.url || "");
   } catch {
     /* leave blank — channel stays unprobed */
   }
@@ -543,10 +494,22 @@ function readPlayer(json) {
   const micro = json.microformat?.playerMicroformatRenderer || {};
   const video = json.videoDetails || {};
   if (!video.videoId && !details) return null;
+  const start = details?.startTimestamp || null;
+  const end = details?.endTimestamp || null;
+  const endMs = end ? Date.parse(end) : NaN;
+  const ended = Number.isFinite(endMs) && endMs <= Date.now();
+  let isLiveNow;
+  if (details) {
+    // Ended stamp wins over a stale isLiveNow bit.
+    isLiveNow = details.isLiveNow === true && !ended;
+  } else {
+    // No liveBroadcastDetails → bare video.isLive is inconclusive (premieres / VOD junk).
+    isLiveNow = false;
+  }
   return {
-    isLiveNow: details?.isLiveNow === true || video.isLive === true,
-    start: details?.startTimestamp || null,
-    end: details?.endTimestamp || null,
+    isLiveNow,
+    start,
+    end,
     durationSec: Number(video.lengthSeconds) || 0,
     views: video.viewCount || "",
     isLiveContent: video.isLiveContent === true || video.isLive === true,
@@ -564,7 +527,11 @@ function readDataApiItem(item) {
   const broadcast = String(sn.liveBroadcastContent || "none");
   const start = live.actualStartTime || live.scheduledStartTime || null;
   const end = live.actualEndTime || null;
-  const isLiveNow = broadcast === "live" || (!!live.actualStartTime && !live.actualEndTime);
+  const endMs = end ? Date.parse(end) : NaN;
+  const ended = Number.isFinite(endMs) && endMs <= Date.now();
+  // Stale "live" label after actualEndTime must not publish LIVE.
+  // Do not infer LIVE from start-without-end (YouTube often omits actualEndTime on VODs).
+  const isLiveNow = broadcast === "live" && !ended;
   const isLiveContent = isLiveNow || broadcast === "upcoming" || !!live.scheduledStartTime || !!live.actualStartTime;
   return {
     isLiveNow,
@@ -643,6 +610,23 @@ async function postPlayer(videoId, clientName, clientVersion, key) {
   return res.json();
 }
 
+/**
+ * Merge WEB + ANDROID player reads. ANDROID-alone LIVE is never enough;
+ * a past WEB end wins over ANDROID isLiveNow.
+ */
+function mergeWebAndroid(web, android, now = Date.now()) {
+  if (android?.isLiveNow) {
+    if (!web) return { ...android, isLiveNow: false, isLiveContent: true };
+    const webEnd = Date.parse(web.end || "");
+    if (web.isLiveNow === false && Number.isFinite(webEnd) && webEnd <= now) return web;
+    if (web.isLiveNow === true) {
+      return { ...web, ...android, isLiveNow: true, isLiveContent: true };
+    }
+    return web;
+  }
+  return web || android || null;
+}
+
 async function innertubePlayer(videoId) {
   for (let attempt = 0; attempt < 2; attempt++) {
     const web = readPlayer(await postPlayer(videoId, "WEB", "2.20251130.01.00", ""));
@@ -653,15 +637,8 @@ async function innertubePlayer(videoId) {
       "20.10.38",
       "AIzaSyA8eiZmM1FaDVjRy-df2KTyQ_vz_yYM39w"
     ));
-    // Do not let ANDROID isLiveNow override a WEB past end (false LIVE after streams end).
-    if (android?.isLiveNow) {
-      const webEnd = Date.parse(web?.end || "");
-      if (web && web.isLiveNow === false && Number.isFinite(webEnd) && webEnd <= Date.now()) {
-        return web;
-      }
-      return { ...web, ...android, isLiveNow: true, isLiveContent: true };
-    }
-    if (web || android) return web || android;
+    const merged = mergeWebAndroid(web, android);
+    if (merged) return merged;
     if (attempt === 0) await new Promise((r) => setTimeout(r, 500));
   }
   return null;
@@ -694,13 +671,46 @@ async function watchPageTimes(videoId) {
   }
 }
 
-/** Prefer Data API; fall back to Innertube, then watch-page timestamps. */
+/**
+ * When Data API says LIVE, require Innertube confirm. Tube missing or "not live"
+ * → fail closed (stale liveBroadcastContent must not sole-source every prove gate).
+ */
+function reconcileDataApiLive(dataHit, tube) {
+  if (!dataHit) return tube || null;
+  if (!dataHit.isLiveNow) return dataHit;
+  if (!tube) {
+    return {
+      ...dataHit,
+      isLiveNow: false,
+      isLiveContent: true,
+      source: "dataApi-unconfirmed",
+    };
+  }
+  if (tube.isLiveNow === false) {
+    return {
+      ...dataHit,
+      isLiveNow: false,
+      end: tube.end || dataHit.end,
+      start: tube.start || dataHit.start,
+      isLiveContent: true,
+      source: "dataApi+innertube",
+    };
+  }
+  return dataHit;
+}
+
+/** Prefer Data API; LIVE claims get an Innertube cross-check; then watch-page timestamps. */
 async function youtubePlayer(videoId) {
   if (!videoId) return null;
+  let dataHit = null;
   if (YOUTUBE_API_KEY) {
     const map = await dataApiVideos([videoId]);
-    const hit = map.get(videoId);
-    if (playerUseful(hit)) return hit;
+    dataHit = map.get(videoId) || null;
+  }
+  if (dataHit && playerUseful(dataHit)) {
+    if (!dataHit.isLiveNow) return dataHit;
+    const tube = await innertubePlayer(videoId);
+    return reconcileDataApiLive(dataHit, tube);
   }
   const tube = await innertubePlayer(videoId);
   if (playerUseful(tube)) return tube;
@@ -735,9 +745,6 @@ async function channelLivePage(channelId) {
   }
   if (!ids.length) return null;
   const htmlOffline = /LIVE_STREAM_OFFLINE/.test(html);
-  const htmlStyleLive = /"style"\s*:\s*"LIVE"/.test(html);
-  const htmlIsLive = /"isLive"\s*:\s*true/.test(html);
-  const htmlLive = htmlStyleLive || (htmlIsLive && !htmlOffline);
   const titleTag = html.match(/<title>([^<]+)<\/title>/i);
   const pageTitle = titleTag
     ? decode(titleTag[1]).replace(/\s*-\s*YouTube\s*$/i, "").trim()
@@ -747,14 +754,21 @@ async function channelLivePage(channelId) {
   const candidates = ids.slice(0, 16);
   const apiMap = await dataApiVideos(candidates);
   for (const videoId of candidates) {
-    const state = apiMap.get(videoId) || (await innertubePlayer(videoId));
+    const dataHit = apiMap.get(videoId) || null;
+    let state;
+    if (dataHit?.isLiveNow) {
+      // Same law as youtubePlayer — never sole-source LIVE from batch Data API.
+      state = reconcileDataApiLive(dataHit, await innertubePlayer(videoId));
+    } else {
+      state = dataHit || (await innertubePlayer(videoId));
+    }
     if (!state) continue;
     // Hard ownership — never hang another channel's live on this card.
     if (state.channelId && state.channelId !== channelId) continue;
     if (!state.channelId && !trustedIds.has(videoId)) continue;
     const playerLive = state.isLiveNow === true;
-    // Waiting rooms always carry LIVE_STREAM_OFFLINE — never promote those.
-    if (htmlOffline && !playerLive) continue;
+    // Waiting rooms carry LIVE_STREAM_OFFLINE — never promote, even if a player bit lies.
+    if (htmlOffline) continue;
     // HTML LIVE hints alone are not enough — player (or Data API) must confirm on air.
     if (!playerLive) continue;
     const title = (state.title || pageTitle || "Live").trim();
@@ -796,15 +810,17 @@ async function pullYoutube(ch) {
     if (state) items.push({ video, state });
   }
   let chosen = chooseBroadcasts(name, items, now, ch.href || "");
+  // Stale RSS/innertube LIVE can win — re-check the claimed video only (one player hit).
+  if (chosen.live) {
+    const vid = watchVideoId(chosen.live.href);
+    const state = vid ? await youtubePlayer(vid) : null;
+    if (!state?.isLiveNow) chosen = { ...chosen, live: null };
+  }
   if (!chosen.live) {
     const page = await channelLivePage(ch.id);
     if (page?.state?.isLiveNow) {
-      const state = {
-        ...page.state,
-        isLiveNow: true,
-        isLiveContent: true,
-        end: null,
-      };
+      // Keep player state as returned — do not force live/clear end (that hid ended shows).
+      const state = { ...page.state, isLiveContent: true };
       if (!seenIds.has(page.videoId)) {
         seenIds.add(page.videoId);
         items.push({
@@ -832,20 +848,27 @@ async function pullYoutube(ch) {
         }
       }
       chosen = chooseBroadcasts(name, items, now, ch.href || "");
-      // Belt: page already proved on-air — never drop it if chooseBroadcasts hesitates.
-      if (!chosen.live) {
-        chosen = {
-          ...chosen,
-          live: {
-            name,
-            title: page.title,
-            href: page.href,
-            thumb: page.thumb,
-            viewers: state.views || "",
-            platform: "youtube",
-            channel: ch.href || "",
-          },
-        };
+      // Always re-confirm /live-derived LIVE with the player (chooseBroadcasts can agree on a forced state).
+      if (chosen.live || page?.videoId) {
+        const confirmId = watchVideoId(chosen.live?.href) || page.videoId;
+        const confirm = confirmId ? await youtubePlayer(confirmId) : null;
+        if (proveLiveOwned(confirm, ch.id)) {
+          chosen = {
+            ...chosen,
+            live: {
+              name,
+              title: page.title || confirm.title || chosen.live?.title || "",
+              href: page.href || chosen.live?.href,
+              thumb: page.thumb || chosen.live?.thumb,
+              viewers: confirm.views || state.views || "",
+              platform: "youtube",
+              channel: ch.href || "",
+              id: ch.id || "",
+            },
+          };
+        } else {
+          chosen = { ...chosen, live: null };
+        }
       }
     }
   }
@@ -903,10 +926,27 @@ async function pullYoutube(ch) {
       merged = merged.map((video) => (video.videoId === past.videoId ? stamp(video) : video));
     }
   }
-  return { ...ch, name, videos: videos.map(stamp), streams: merged, live: chosen.live, upcoming: chosen.upcoming, error: null };
+  // Hard gate: every LIVE card must pass one last player prove with channel ownership.
+  let liveOut = null;
+  if (chosen.live) {
+    const vid = watchVideoId(chosen.live.href);
+    const proved = vid ? await youtubePlayer(vid) : null;
+    // No sheet UC or missing player channelId → fail closed (never publish).
+    if (proveLiveOwned(proved, ch.id)) {
+      liveOut = {
+        ...chosen.live,
+        id: ch.id || chosen.live.id || "",
+        channel: chosen.live.channel || ch.href || "",
+        title: chosen.live.title || proved.title || "",
+        viewers: proved.views || chosen.live.viewers || "",
+      };
+    }
+  }
+  return { ...ch, name, videos: videos.map(stamp), streams: merged, live: liveOut, upcoming: chosen.upcoming, error: null };
 }
 
 async function pullTwitch(list) {
+  // Helix/official Twitch API parked until credentials exist — GQL stream is the on-air signal.
   if (!list.length) return [];
   const res = await fetch("https://gql.twitch.tv/gql", {
     method: "POST",
@@ -984,8 +1024,21 @@ async function main() {
   const unresolved = youtube.filter((ch) => !ch.id).length;
   if (unresolved) console.log("youtube without channel id (skipped probes)", unresolved);
 
+  // One probe per UC… — sheet often lists @handle and /channel/UC for the same creator.
+  const seenYt = new Set();
+  const youtubeUnique = [];
+  for (const ch of youtube) {
+    const key = ch.id ? "id:" + ch.id.toLowerCase() : "href:" + String(ch.href || "").toLowerCase();
+    if (seenYt.has(key)) continue;
+    seenYt.add(key);
+    youtubeUnique.push(ch);
+  }
+  if (youtubeUnique.length !== youtube.length) {
+    console.log("deduped youtube channels", youtube.length, "→", youtubeUnique.length);
+  }
+
   const [ytRows, twRows] = await Promise.all([
-    mapPool(youtube, POOL, pullYoutube),
+    mapPool(youtubeUnique, POOL, pullYoutube),
     pullTwitch(twitch).catch((err) => {
       console.error("twitch batch failed", err.message);
       // clearLive: do not recall/sticky prior LIVE across a total GQL outage (false board).
@@ -1036,7 +1089,7 @@ async function main() {
       const idx = ytRows.findIndex((row) => row && sameLiveChannel(row, prev));
       if (idx < 0) continue;
       const ch = ytRows[idx];
-      if (!ch || ch.live || ch.error || !ch.id) continue;
+      if (!ch || ch.live || !ch.id) continue;
       const page = await channelLivePage(ch.id);
       if (page?.state?.isLiveNow) {
         const pulled = await pullYoutube(ch);
@@ -1046,36 +1099,9 @@ async function main() {
           continue;
         }
       }
-      const vid = watchVideoId(prev.href);
-      const state = vid ? await youtubePlayer(vid) : null;
-      if (state?.isLiveNow) {
-        // Never graft another channel's broadcast onto this card.
-        if (state.channelId && state.channelId !== ch.id) {
-          ytRows[idx] = { ...ch, clearLive: true };
-          cleared += 1;
-          continue;
-        }
-        ytRows[idx] = {
-          ...ch,
-          live: {
-            ...prev,
-            title: state.title || prev.title,
-            viewers: state.views || prev.viewers || "",
-            thumb: prev.thumb || "https://i.ytimg.com/vi/" + vid + "/hqdefault.jpg",
-          },
-        };
-        restored += 1;
-        continue;
-      }
-      const endMs = Date.parse(state?.end || "");
-      if (state && state.isLiveNow === false && Number.isFinite(endMs) && endMs <= Date.now()) {
-        ytRows[idx] = { ...ch, clearLive: true };
-        cleared += 1;
-      } else if (!ch.live && !ch.error) {
-        // Successful blank pull — drop from sticky memory even without an end stamp.
-        ytRows[idx] = { ...ch, clearLive: true };
-        cleared += 1;
-      }
+      // Do not restore from a stale prior watch URL — only a fresh /live win counts.
+      ytRows[idx] = { ...ch, clearLive: true };
+      cleared += 1;
     }
     if (restored || cleared) console.log("prior-live recheck restored=" + restored + " cleared=" + cleared);
   }
@@ -1095,7 +1121,28 @@ async function main() {
   const cutoff = now - VIDEO_DAYS * 24 * 60 * 60 * 1000;
 
   for (const raw of ytRows) {
-    const row = stickLive(recall(raw, previous, now), previous, now);
+    let row = stickLive(recall(raw, previous, now), previous, now);
+    // Recall/sticky can republish LIVE without pullYoutube's hard gate — prove or drop.
+    if (row?.live) {
+      const vid = watchVideoId(row.live.href);
+      const proved = vid ? await youtubePlayer(vid) : null;
+      const expectId = row.id || "";
+      // No UC id / ownership → do not publish from sticky/recall.
+      if (!proveLiveOwned(proved, expectId)) {
+        row = { ...row, live: null, clearLive: true, error: null };
+      } else {
+        row = {
+          ...row,
+          live: {
+            ...row.live,
+            title: row.live.title || proved.title || "",
+            viewers: proved.views || row.live.viewers || "",
+            id: expectId || row.live.id || "",
+          },
+          error: null,
+        };
+      }
+    }
     const placed = offlineCard(row, now);
     if (placed.missed) missed += 1;
     if (row?.live) live.push(row.live);
@@ -1130,6 +1177,30 @@ async function main() {
       });
     }
   }
+
+  // Sheet can list the same creator twice (@handle + UC…) — one LIVE card only.
+  const liveSeen = new Set();
+  const liveUnique = [];
+  for (const row of live) {
+    const id = row.id && /^UC[\w-]{20,}$/i.test(row.id) ? row.id.toLowerCase() : "";
+    const uc = String(row.channel || row.href || "").match(/\/channel\/(UC[\w-]{20,})/i);
+    const handle = String(row.channel || row.href || "").match(/\/(@[\w.-]+)/);
+    const tw = String(row.href || "").match(/twitch\.tv\/([A-Za-z0-9_]+)/i);
+    const key = id
+      ? "yt:" + id
+      : uc
+        ? "yt:" + uc[1].toLowerCase()
+        : handle
+          ? "yt:" + handle[1].toLowerCase()
+          : tw
+            ? "tw:" + tw[1].toLowerCase()
+            : "href:" + String(row.href || row.name || "").toLowerCase();
+    if (liveSeen.has(key)) continue;
+    liveSeen.add(key);
+    liveUnique.push(row);
+  }
+  live.length = 0;
+  live.push(...liveUnique);
 
   live.sort((a, b) => Number(b.viewers || 0) - Number(a.viewers || 0));
   upcoming.sort((a, b) => new Date(a.start).getTime() - new Date(b.start).getTime());
@@ -1213,18 +1284,7 @@ async function main() {
     offline,
     // Survive one empty live publish so sticky / prior-live recheck still have memory.
     // Drop channels we just confirmed offline so a later blip cannot resurrect them.
-    lastLive: live.length
-      ? live
-      : (previous?.lastLive || previous?.live || []).filter((item) => {
-          if (!item) return false;
-          if (item.platform === "twitch") {
-            const login = String(item.href || "").match(/twitch\.tv\/([A-Za-z0-9_]+)/i)?.[1]?.toLowerCase();
-            return !login || !twRows.some((row) => row?.clearLive && !row.live && row.login === login);
-          }
-          const yt = ytRows.find((row) => row && sameLiveChannel(row, item));
-          if (yt && (yt.clearLive || (!yt.live && !yt.error))) return false;
-          return true;
-        }),
+    lastLive: pruneLastLiveMemory(previous, live, ytRows, twRows),
     lastLiveAt: live.length
       ? feedUpdated
       : previous?.lastLiveAt || (previous?.live?.length ? previous.updated : null),
@@ -1278,4 +1338,12 @@ export {
   parseDurationSec,
   shownTime,
   shownKind,
+  pruneLastLiveMemory,
+  reconcileDataApiLive,
+  proveLiveOwned,
+  RECALL_MS,
+  STICKY_LIVE_MS,
+  mergeWebAndroid,
+  channelHref,
+  pickChannelIdFromHtml,
 };

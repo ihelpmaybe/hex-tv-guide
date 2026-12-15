@@ -1,5 +1,7 @@
 const FIRST_OFFLINE = 12;
 const FEED_MS = 60 * 1000;
+/** After this age, a failed poll must not keep painting LIVE from lastGoodFeed. */
+const FEED_STALE_MS = 3 * 60 * 1000;
 /** Community subs — same set as hub socials Reddit group. */
 const REDDIT = [
   {
@@ -74,12 +76,32 @@ let feedLoadGen = 0;
 const Board = window.IHMBGuideBoard || null;
 function splitBoard(feed, now) {
   if (Board && typeof Board.splitBoard === "function") return Board.splitBoard(feed, now);
-  // Fallback if board.js failed to load — keep the page usable.
-  return {
-    live: [...((feed && feed.live) || [])],
-    upcoming: [...((feed && feed.upcoming) || [])],
-    offline: [...((feed && feed.offline) || [])],
-  };
+  // Fallback if board.js failed — no clock→LIVE; drop offline twins of live/soon by href + id.
+  const t = Number.isFinite(now) ? now : Date.now();
+  const live = [...((feed && feed.live) || [])].filter(Boolean);
+  const busy = new Set();
+  for (const r of live) {
+    if (r.href) busy.add("href:" + r.href);
+    if (r.id) busy.add("id:" + String(r.id).toLowerCase());
+  }
+  const upcoming = ((feed && feed.upcoming) || []).filter((item) => {
+    if (!item) return false;
+    if (item.href && busy.has("href:" + item.href)) return false;
+    const start = new Date(item.start).getTime();
+    if (!(Number.isFinite(start) && start > t)) return false;
+    if (item.href) busy.add("href:" + item.href);
+    if (item.id) busy.add("id:" + String(item.id).toLowerCase());
+    return true;
+  });
+  const offline = ((feed && feed.offline) || []).filter((row) => {
+    if (!row) return false;
+    if (row.href && busy.has("href:" + row.href)) return false;
+    const uc = String(row.href || "").match(/\/channel\/(UC[\w-]{20,})/i);
+    if (uc && busy.has("id:" + uc[1].toLowerCase())) return false;
+    if (row.id && busy.has("id:" + String(row.id).toLowerCase())) return false;
+    return true;
+  });
+  return { live, upcoming, offline };
 }
 function paintedBoardSig(board) {
   if (Board && typeof Board.paintedBoardSig === "function") return Board.paintedBoardSig(board);
@@ -355,6 +377,8 @@ function setCardMeta(card, text) {
   let meta = card.querySelector(".meta");
   if (!text) {
     if (meta) meta.remove();
+    const base = String(card.getAttribute("data-aria-base") || card.getAttribute("aria-label") || "").replace(/\s+·\s+.*$/, "");
+    if (base) card.setAttribute("aria-label", base);
     return;
   }
   if (!meta) {
@@ -363,6 +387,12 @@ function setCardMeta(card, text) {
   } else {
     meta.textContent = text;
   }
+  if (!card.getAttribute("data-aria-base")) {
+    const cur = String(card.getAttribute("aria-label") || "");
+    card.setAttribute("data-aria-base", cur.replace(/\s+·\s+.*$/, "") || cur);
+  }
+  const base = card.getAttribute("data-aria-base") || "";
+  card.setAttribute("aria-label", base ? base + " · " + text : text);
 }
 
 /** Soft refresh: keep card DOM; refresh countdown / viewers / ago text in place. */
@@ -406,6 +436,16 @@ function refreshLaneMetas(live, upcoming, offline, videos) {
       setCardMeta(card, item.published ? ago(item.published) : "");
     });
   }
+  const twitchBox = document.getElementById("twitch");
+  if (twitchBox) {
+    const cards = [...twitchBox.querySelectorAll("a.row")];
+    const twitchOff = offline.filter((row) => row.platform === "twitch");
+    twitchOff.forEach((item, i) => {
+      const card = cards[i];
+      if (!card) return;
+      setCardMeta(card, item.latest ? offlineAgo(item) : "");
+    });
+  }
 }
 
 function setFeedStatus(msg) {
@@ -432,12 +472,33 @@ function render(feed) {
   const board = splitBoard(feed, Date.now());
   const live = board.live;
   const upcoming = board.upcoming;
-  const videos = feed.videos || [];
+  const onAirKeys = new Set();
+  for (const row of live) {
+    if (row && row.href) onAirKeys.add("href:" + row.href);
+    if (Board && typeof Board.channelKey === "function") {
+      const k = Board.channelKey(row);
+      if (k) onAirKeys.add(k);
+    }
+    if (row && row.id) onAirKeys.add("yt:" + String(row.id).toLowerCase());
+  }
+  function hidesUnderLive(row) {
+    if (!row) return false;
+    if (row.href && onAirKeys.has("href:" + row.href)) return true;
+    if (Board && typeof Board.channelKey === "function") {
+      const k = Board.channelKey(row);
+      if (k && onAirKeys.has(k)) return true;
+    }
+    const uc = String(row.href || row.channel || "").match(/\/channel\/(UC[\w-]{20,})/i);
+    if (uc && onAirKeys.has("yt:" + uc[1].toLowerCase())) return true;
+    return false;
+  }
+  // Do not re-list an on-air show under VIDEOS / FEATURED (href or channel identity).
+  const videos = (feed.videos || []).filter((row) => !hidesUnderLive(row));
   const offlineAll = board.offline;
   const twitchOff = offlineAll.filter((row) => row.platform === "twitch");
   const offline = offlineAll.filter((row) => row.platform !== "twitch");
 
-  const featured = feed.featured || [];
+  const featured = (feed.featured || []).filter((row) => !hidesUnderLive(row));
   const tiktok = feed.tiktok || [];
   const telegram = feed.telegram || [];
 
@@ -543,6 +604,19 @@ function setRefreshBusy(busy) {
   label.textContent = busy ? "Refreshing…" : "Refresh";
 }
 
+function feedAgeMs(feed) {
+  const t = Date.parse((feed && feed.updated) || "");
+  return Number.isFinite(t) ? Date.now() - t : Infinity;
+}
+
+/** Failed fetch: drop LIVE if the snapshot is stale (cannot clear live without a new feed). */
+function paintAfterFailedFetch() {
+  if (!lastGoodFeed) return;
+  if (feedAgeMs(lastGoodFeed) <= FEED_STALE_MS) return;
+  if (!(lastGoodFeed.live || []).length) return;
+  render({ ...lastGoodFeed, live: [] });
+}
+
 async function loadFeed(manual) {
   const gen = ++feedLoadGen;
   if (manual) setRefreshBusy(true);
@@ -551,6 +625,7 @@ async function loadFeed(manual) {
     if (gen !== feedLoadGen) return;
     if (!res.ok) {
       setFeedStatus("Couldn't refresh — showing the last good list");
+      paintAfterFailedFetch();
       return;
     }
     const data = await res.json();
@@ -559,6 +634,7 @@ async function loadFeed(manual) {
   } catch {
     if (gen !== feedLoadGen) return;
     setFeedStatus("Couldn't refresh — showing the last good list");
+    paintAfterFailedFetch();
   } finally {
     if (manual && gen === feedLoadGen) {
       setRefreshBusy(false);
@@ -584,6 +660,7 @@ function countVisit() {
 
 countVisit();
 // Do not paint bundled feed.js first — it can show stale LIVE until feed.json wins.
+setFeedStatus("Loading the board…");
 const refreshBtn = document.getElementById("refresh-feed");
 if (refreshBtn) {
   refreshBtn.addEventListener("click", () => {

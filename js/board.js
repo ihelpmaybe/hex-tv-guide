@@ -31,9 +31,9 @@
   function channelKey(row) {
     if (!row) return "";
     const uc =
+      (row.id && /^UC[\w-]{20,}$/i.test(row.id) ? row.id : "") ||
       youtubeUc(row.channel) ||
-      youtubeUc(row.href) ||
-      (row.id && /^UC[\w-]{20,}$/i.test(row.id) ? row.id : "");
+      youtubeUc(row.href);
     if (uc) return "yt:" + uc.toLowerCase();
     const handle = youtubeHandle(row.channel) || youtubeHandle(row.href);
     if (handle) return "yt:" + handle;
@@ -69,12 +69,16 @@
    */
   function splitBoard(feed, now) {
     const t = Number.isFinite(now) ? now : Date.now();
-    const live = [...((feed && feed.live) || [])];
+    const live = [];
     const seen = new Set();
-    for (const row of live) {
+    for (const row of (feed && feed.live) || []) {
+      if (!row) continue;
       const key = channelKey(row);
+      const hrefKey = row.href ? "href:" + String(row.href) : "";
+      if ((key && seen.has(key)) || (hrefKey && seen.has(hrefKey))) continue;
+      live.push(row);
       if (key) seen.add(key);
-      if (row && row.href) seen.add("href:" + String(row.href));
+      if (hrefKey) seen.add(hrefKey);
     }
     const upcoming = [];
     for (const item of (feed && feed.upcoming) || []) {
@@ -83,19 +87,50 @@
       const already = (key && seen.has(key)) || (item.href && seen.has("href:" + item.href));
       if (already) continue;
       // Future start only — drop overdue and unparseable starts (no clock→LIVE).
-      if (Number.isFinite(start) && start > t) upcoming.push(item);
+      if (Number.isFinite(start) && start > t) {
+        upcoming.push(item);
+        if (key) seen.add(key);
+        if (item.href) seen.add("href:" + String(item.href));
+      }
     }
-    const onAir = new Set();
-    for (const row of live) {
+    // Identities busy on LIVE or SOON — offline must not double them.
+    const busy = new Set(seen);
+    const liveNamesWithUc = new Set();
+    function markBusy(row) {
+      if (!row) return;
       const key = channelKey(row);
-      if (key) onAir.add(key);
+      if (key) busy.add(key);
+      const login = twitchLogin(row);
+      if (login) {
+        busy.add("tw:" + login);
+        if (row.name) busy.add("tw-name:" + String(row.name).trim().toLowerCase());
+      }
+      const uc =
+        (row.id && /^UC[\w-]{20,}$/i.test(row.id) ? row.id : "") ||
+        youtubeUc(row.channel) ||
+        youtubeUc(row.href);
+      if (uc) {
+        busy.add("yt:" + uc.toLowerCase());
+        if (row.name) liveNamesWithUc.add(String(row.name).trim().toLowerCase());
+      }
+      const handle = youtubeHandle(row.channel) || youtubeHandle(row.href);
+      if (handle) busy.add("yt:" + handle);
     }
+    for (const row of live) markBusy(row);
+    for (const row of upcoming) markBusy(row);
     const offline = ((feed && feed.offline) || []).filter((row) => {
       if (!row) return false;
       const key = channelKey(row);
-      // Same identity only — never hide a different UC/@ behind a shared display name.
-      // Twitch uses the same rule (was bypassed and duplicated live+offline cards).
-      if (key && onAir.has(key)) return false;
+      if (key && busy.has(key)) return false;
+      const login = twitchLogin(row);
+      if (login && busy.has("tw:" + login)) return false;
+      if (row.platform === "twitch" && row.name) {
+        if (busy.has("tw-name:" + String(row.name).trim().toLowerCase())) return false;
+      }
+      // LIVE/SOON with UC + offline @handle same display name → one creator, drop offline.
+      const handle = youtubeHandle(row.href) || youtubeHandle(row.channel);
+      const nm = row.name ? String(row.name).trim().toLowerCase() : "";
+      if (handle && nm && liveNamesWithUc.has(nm)) return false;
       return true;
     });
     return { live, upcoming, offline };

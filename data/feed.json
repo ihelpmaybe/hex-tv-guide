@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:31:01.514Z",
+  "updated": "2026-12-15T21:47:04.473Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "[HEX-N-SOUL] :: [Rollerskating Jam] :: [80s Soul,Funk,Disco Classics] :: [RnB, HipHop & NewJack Swing] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 77,
+      "viewers": 81,
       "platform": "twitch"
     }
   ],
@@ -151,46 +151,37 @@
       "platform": "youtube"
     },
     {
+      "name": "LightWonder",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i1.ytimg.com/vi/0T0ueMdaIkY/hqdefault.jpg",
+      "latest": "2026-12-15T06:28:19+00:00",
+      "latestKind": "end",
+      "title": "Global Reset Disrespect",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
+      "latest": "2026-12-15T03:15:27+00:00",
+      "latestKind": "end",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/Zf4vXjnC6v4/hqdefault.jpg",
-      "latest": "2026-12-15T18:26:46+00:00",
+      "latest": "2026-12-15T01:48:54+00:00",
       "latestKind": "end",
       "title": "Strategy & Strive Buy 599 Bitcoin! Bitmine Buys 7,578 ETH & 10m Shares!",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "https://i3.ytimg.com/vi/6P-SOWs4QA0/hqdefault.jpg",
-      "latest": "2026-12-15T13:50:35+00:00",
-      "latestKind": "end",
-      "title": "Pulsechain Pain",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/qT83p5i4l3Q/hqdefault.jpg",
-      "latest": "2026-12-15T07:43:12+00:00",
-      "latestKind": "end",
-      "title": "Steeler Vs Jaguars $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
-      "latest": "2026-12-15T06:48:33+00:00",
-      "latestKind": "end",
-      "title": "Pulsechiain NEWS | DXY ETH and BTC",
       "platform": "youtube"
     },
     {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
-      "latest": "2026-12-15T01:00:03+00:00",
+      "latest": "2026-12-15T00:56:23+00:00",
       "latestKind": "end",
       "title": "Why Everybody Is Scared Of 2027",
       "platform": "youtube"
@@ -205,30 +196,39 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://twitch.tv/cryptocoffee369",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "latest": "2026-12-14T15:13:36.341727Z",
-      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
-      "platform": "twitch"
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i2.ytimg.com/vi/qT83p5i4l3Q/hqdefault.jpg",
+      "latest": "2026-12-14T19:27:59+00:00",
+      "latestKind": "end",
+      "title": "Steeler Vs Jaguars $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
-      "latest": "2026-12-14T15:13:33+00:00",
+      "name": "SaintWolfVision",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
+      "latest": "2026-12-14T18:43:45+00:00",
       "latestKind": "end",
-      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
+      "title": "Pulsechiain NEWS | DXY ETH and BTC",
       "platform": "youtube"
     },
     {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
-      "latest": "2026-12-14T01:24:14+00:00",
+      "latest": "2026-12-14T16:14:09+00:00",
       "latestKind": "end",
       "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
       "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
+      "latest": "2026-12-14T15:13:36.341727Z",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
+      "platform": "twitch"
     },
     {
       "name": "Coexistence Steven",
@@ -243,7 +243,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -266,19 +266,10 @@
       "platform": "twitch"
     },
     {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
-      "latest": "2026-12-11T14:28:00+00:00",
-      "latestKind": "end",
-      "title": "Pulsechain holders, What is happening to Richard Heart?",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "latest": "2026-12-11T11:35:06+00:00",
+      "latest": "2026-12-11T23:38:10+00:00",
       "latestKind": "end",
       "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
       "platform": "youtube"
@@ -293,6 +284,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
+      "latest": "2026-12-11T01:42:42+00:00",
+      "latestKind": "end",
+      "title": "Pulsechain holders, What is happening to Richard Heart?",
+      "platform": "youtube"
+    },
+    {
       "name": "WhatTheHEX",
       "href": "https://twitch.tv/whatthehexofficial",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
@@ -301,19 +301,19 @@
       "platform": "twitch"
     },
     {
-      "name": "DiscourseSyndicate",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
-      "latest": "2026-12-10T18:12:45+00:00",
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
+      "latest": "2026-12-10T17:57:21+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T17:57:21+00:00",
+      "name": "DiscourseSyndicate",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "latest": "2026-12-10T04:00:25+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -384,7 +384,7 @@
       "name": "KG",
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
-      "latest": "2026-10-12T09:34:43+00:00",
+      "latest": "2026-10-12T09:28:38+00:00",
       "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
@@ -401,7 +401,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -472,7 +472,7 @@
       "name": "Topgun Hexadian",
       "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
       "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
-      "latest": "2025-08-01T11:17:36+00:00",
+      "latest": "2025-07-31T23:10:48+00:00",
       "latestKind": "end",
       "title": "RH MA stream",
       "platform": "youtube"
@@ -499,7 +499,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -526,7 +526,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -582,9 +582,9 @@
       "title": "[HEX-N-SOUL] :: [Rollerskating Jam] :: [80s Soul,Funk,Disco Classics] :: [RnB, HipHop & NewJack Swing] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 77,
+      "viewers": 81,
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T21:31:01.514Z"
+  "lastLiveAt": "2026-12-15T21:47:04.473Z"
 }

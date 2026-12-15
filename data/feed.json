@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:02:26.418Z",
+  "updated": "2026-12-15T07:04:50.767Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,19 +66,19 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "🦃 More Richard Heart Updates (Turkey Round 2)",
+      "href": "https://www.youtube.com/watch?v=K0LtXQBvPEk",
+      "thumb": "https://i4.ytimg.com/vi/K0LtXQBvPEk/hqdefault.jpg",
+      "published": "2026-12-15T06:11:35+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "title": "Strategy & Strive Buy 599 Bitcoin! Bitmine Buys 7,578 ETH & 10m Shares!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/Zf4vXjnC6v4/hqdefault.jpg",
       "published": "2026-12-15T01:48:54+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "Why Everybody Is Scared Of 2027",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
-      "published": "2026-12-15T01:00:03+00:00",
       "platform": "youtube"
     },
     {
@@ -103,14 +103,6 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/qT83p5i4l3Q/hqdefault.jpg",
       "published": "2026-12-14T19:27:59+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Biggest mistake you can make in crypto",
-      "href": "https://www.youtube.com/watch?v=TVF-n8qahBk",
-      "thumb": "https://i1.ytimg.com/vi/TVF-n8qahBk/hqdefault.jpg",
-      "published": "2026-12-14T19:12:20+00:00",
       "platform": "youtube"
     },
     {
@@ -218,6 +210,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Dollar Cost Crypto",
+      "title": "TIME TO DEPLOY DRY POWDER",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "published": "2026-12-08T05:42:13+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "RHMax",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
@@ -248,8 +248,8 @@
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
-      "latest": "2026-12-15T01:00:03+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-15T00:56:23+00:00",
+      "latestKind": "end",
       "title": "Why Everybody Is Scared Of 2027",
       "platform": "youtube"
     },
@@ -426,7 +426,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:42:13+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -558,7 +558,7 @@
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
       "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },
@@ -665,7 +665,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }
@@ -680,5 +680,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T07:02:26.418Z"
+  "lastLiveAt": "2026-12-15T07:04:50.767Z"
 }

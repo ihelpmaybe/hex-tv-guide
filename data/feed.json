@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:31:40.298Z",
+  "updated": "2026-12-15T03:49:30.537Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,19 +66,19 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "🎩 NEW Richard Heart Turkey Update",
+      "href": "https://www.youtube.com/watch?v=2AhExxFC8hk",
+      "thumb": "https://i3.ytimg.com/vi/2AhExxFC8hk/hqdefault.jpg",
+      "published": "2026-12-15T03:41:01+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "title": "HEX’s Paper Wealth Became a SCAMMER Honeypot #shorts",
       "href": "https://www.youtube.com/watch?v=IKyEZHsQ6CY",
       "thumb": "https://i2.ytimg.com/vi/IKyEZHsQ6CY/hqdefault.jpg",
       "published": "2026-12-14T21:12:58+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "🧃 Worst December In 13 Years",
-      "href": "https://www.youtube.com/watch?v=FIIyOYSxEMw",
-      "thumb": "https://i3.ytimg.com/vi/FIIyOYSxEMw/hqdefault.jpg",
-      "published": "2026-12-14T20:47:15+00:00",
       "platform": "youtube"
     },
     {
@@ -225,7 +225,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -303,7 +303,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25+00:00",
+      "latest": "2026-12-10T17:57:21+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -418,7 +418,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -576,5 +576,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T03:31:40.298Z"
+  "lastLiveAt": "2026-12-15T03:49:30.537Z"
 }

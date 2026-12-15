@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T09:07:20.734Z",
+  "updated": "2026-12-15T09:10:16.503Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,6 +66,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "CryptoCoffee",
+      "title": "\"unregistered firearms\" turned into 4 legal shotguns and 2 airsoft pistols 😭",
+      "href": "https://www.youtube.com/watch?v=ozgBT_iV1qw",
+      "thumb": "https://i4.ytimg.com/vi/ozgBT_iV1qw/hqdefault.jpg",
+      "published": "2026-12-15T09:00:17+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "☠️ The Worst Is Over",
       "href": "https://www.youtube.com/watch?v=try6C_YNeuU",
@@ -95,14 +103,6 @@
       "href": "https://www.youtube.com/watch?v=TVF-n8qahBk",
       "thumb": "https://i1.ytimg.com/vi/TVF-n8qahBk/hqdefault.jpg",
       "published": "2026-12-14T19:12:20+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "PulseChain Can’t Have a Bank Run, here's why",
-      "href": "https://www.youtube.com/watch?v=AdKAzGYto9Y",
-      "thumb": "https://i2.ytimg.com/vi/AdKAzGYto9Y/hqdefault.jpg",
-      "published": "2026-12-12T11:13:35+00:00",
       "platform": "youtube"
     },
     {
@@ -576,5 +576,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T09:07:20.734Z"
+  "lastLiveAt": "2026-12-15T09:10:16.503Z"
 }

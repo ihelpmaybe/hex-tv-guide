@@ -76,12 +76,14 @@ export function applyUpdates(state, updates) {
     if (!CHAT_RE.test(id)) continue;
     const cmd = String(msg.text || "").trim().split(/\s/)[0].split("@")[0].toLowerCase();
     if (cmd === "/start") {
+      if (chats.has(id)) continue;
       chats.set(id, { id });
       replies.push({
         id,
         text: "You'll get a message when someone on HEX TV Guide goes live. Send /stop to turn that off.",
       });
     } else if (cmd === "/stop") {
+      if (!chats.has(id)) continue;
       chats.delete(id);
       replies.push({ id, text: "Alerts off. Send /start to turn them back on." });
     }
@@ -231,86 +233,100 @@ export function loadSubscriberState(file) {
       seen.add(id);
       chats.push({ id });
     }
-    return { offset: Number(parsed.offset) || 0, chats };
+    const alerted = Array.isArray(parsed.alerted)
+      ? parsed.alerted.filter((entry) => entry && typeof entry.key === "string" && entry.key)
+      : null;
+    return { offset: Number(parsed.offset) || 0, chats, alerted };
   } catch {
-    return { offset: 0, chats: [] };
+    return { offset: 0, chats: [], alerted: null };
   }
 }
 
 export function saveSubscriberState(file, state) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
+  const alerted = Array.isArray(state.alerted)
+    ? state.alerted.filter((entry) => entry && typeof entry.key === "string" && entry.key).slice(0, 200)
+    : [];
   const tmp = file + ".tmp";
-  fs.writeFileSync(tmp, JSON.stringify({ offset: Number(state.offset) || 0, chats: state.chats || [] }) + "\n");
+  fs.writeFileSync(
+    tmp,
+    JSON.stringify({ offset: Number(state.offset) || 0, chats: state.chats || [], alerted }) + "\n",
+  );
   fs.renameSync(tmp, file);
+  try {
+    fs.chmodSync(file, 0o600);
+  } catch {
+    /* windows hosts ignore the unix mode */
+  }
 }
 
 function dropBlocked(state, blocked) {
   if (!blocked?.length) return state;
   const gone = new Set(blocked.map((id) => String(id)));
-  return { offset: state.offset, chats: state.chats.filter((chat) => !gone.has(String(chat.id))) };
+  return { ...state, chats: state.chats.filter((chat) => !gone.has(String(chat.id))) };
 }
 
-/** Mutates feed.alerts and feed.alerted. Never throws. Does not call YouTube. */
-export async function attachTelegram(feed, previous, env = process.env, fetchImpl = globalThis.fetch) {
+async function syncSubscribers(state, env, fetchImpl) {
+  const kept = state.alerted;
+  if (!telegramReady(env) || typeof fetchImpl !== "function") return state;
+  const token = String(env.TELEGRAM_BOT_TOKEN).trim();
+  const pulled = await telegramApi(token, "getUpdates", {
+    offset: state.offset || undefined,
+    timeout: 0,
+    allowed_updates: ["message"],
+  }, fetchImpl);
+  if (!pulled.ok) {
+    console.error("telegram subscribers failed", pulled.description);
+    return state;
+  }
+  const applied = applyUpdates(state, pulled.result || []);
+  let next = { offset: applied.offset, chats: applied.chats, alerted: kept };
+  const blocked = [];
+  for (const reply of applied.replies) {
+    const sent = await telegramApi(token, "sendMessage", {
+      chat_id: reply.id,
+      text: reply.text,
+      disable_web_page_preview: true,
+    }, fetchImpl);
+    if (sent.blocked) blocked.push(reply.id);
+  }
+  next = dropBlocked(next, blocked);
+  if (applied.replies.length) console.log("telegram subscribers " + next.chats.length);
+  return next;
+}
+
+/** Pi entry. Reads who is live, messages subscribers, remembers who was already announced. Never throws. */
+export async function notifyLiveFeed(feed, env = process.env, fetchImpl = globalThis.fetch) {
+  const file = stateFileFrom(env);
   try {
-    const alertHref =
-      telegramChannelUrl(env?.TELEGRAM_CHANNEL) ||
-      telegramChannelUrl(previous?.alerts) ||
-      telegramChannelUrl(GUIDE_BOT_URL);
-    if (alertHref) feed.alerts = alertHref;
-    else delete feed.alerts;
-
-    const file = stateFileFrom(env);
     let state = loadSubscriberState(file);
-    if (telegramReady(env) && typeof fetchImpl === "function") {
-      try {
-        const pulled = await telegramApi(String(env.TELEGRAM_BOT_TOKEN).trim(), "getUpdates", {
-          offset: state.offset || undefined,
-          timeout: 0,
-          allowed_updates: ["message"],
-        }, fetchImpl);
-        if (pulled.ok) {
-          const applied = applyUpdates(state, pulled.result || []);
-          state = { offset: applied.offset, chats: applied.chats };
-          const blocked = [];
-          for (const reply of applied.replies) {
-            const sent = await telegramApi(String(env.TELEGRAM_BOT_TOKEN).trim(), "sendMessage", {
-              chat_id: reply.id,
-              text: reply.text,
-              disable_web_page_preview: true,
-            }, fetchImpl);
-            if (sent.blocked) blocked.push(reply.id);
-          }
-          state = dropBlocked(state, blocked);
-          saveSubscriberState(file, state);
-          if (applied.replies.length) console.log("telegram subscribers " + state.chats.length);
-        } else {
-          console.error("telegram subscribers failed", pulled.description);
-        }
-      } catch (err) {
-        console.error("telegram subscribers failed", redact(err, env?.TELEGRAM_BOT_TOKEN));
-      }
+    try {
+      state = await syncSubscribers(state, env, fetchImpl);
+    } catch (err) {
+      console.error("telegram subscribers failed", redact(err, env?.TELEGRAM_BOT_TOKEN));
     }
-
-    const plan = planAlerts(previous, feed.live, feed.updated);
+    const previous = Array.isArray(state.alerted) ? { alerted: state.alerted } : null;
+    const plan = planAlerts(previous, feed?.live, feed?.updated);
     const alerted = plan.alerted.slice();
     const recipients = recipientIds(env, state.chats);
     if (!plan.baseline && plan.send.length && telegramReady(env) && recipients.length) {
       const result = await pushLiveAlerts(plan.send, env, fetchImpl, recipients);
-      for (const key of result.sentKeys) alerted.push({ key, at: feed.updated });
+      for (const key of result.sentKeys) alerted.push({ key, at: feed?.updated || new Date().toISOString() });
       state = dropBlocked(state, result.blocked);
-      saveSubscriberState(file, state);
       console.log("telegram new=" + plan.send.length + " sent=" + result.sent + " subscribers=" + state.chats.length);
     } else if (plan.baseline) {
       console.log("telegram baseline " + alerted.length);
     } else if (plan.send.length) {
       console.log("telegram waiting subscribers=" + state.chats.length + " new=" + plan.send.length);
     }
-    feed.alerted = alerted;
+    state.alerted = alerted;
+    saveSubscriberState(file, state);
   } catch (err) {
     console.error("telegram alerts failed", redact(err, env?.TELEGRAM_BOT_TOKEN));
-    if (!Array.isArray(feed.alerted)) {
-      feed.alerted = Array.isArray(previous?.alerted) ? previous.alerted : [];
-    }
   }
+}
+
+/** Refresh must not also message Telegram. The host runner is the only sender. */
+export async function attachTelegram() {
+  return;
 }

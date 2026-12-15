@@ -1196,6 +1196,11 @@ const started = applyUpdates({ offset: 0, chats: [] }, [
   { update_id: 5, message: { chat: { id: -100999, type: "supergroup" }, text: "/start" } },
 ]);
 check("start subscribes a private chat", started.chats.length === 1 && started.chats[0].id === "424242" && started.replies.length === 1);
+const extraStart = applyUpdates(started, [
+  { update_id: 8, message: { chat: { id: 424242, type: "private" }, text: "/start" } },
+  { update_id: 9, message: { chat: { id: 424242, type: "private" }, text: "/start" } },
+]);
+check("extra starts stay quiet", extraStart.replies.length === 0 && extraStart.chats.length === 1);
 check("start ack offset", started.offset === 6);
 const stopped = applyUpdates(started, [
   { update_id: 6, message: { chat: { id: 424242, type: "private" }, text: "/stop@HEX_TV_GUIDE_BOT" } },

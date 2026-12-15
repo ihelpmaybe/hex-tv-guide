@@ -6,10 +6,12 @@
  *   node companion/run.mjs --pages      # public Pages feed
  *   node companion/run.mjs --feed PATH
  *   node companion/run.mjs --probe      # also hit /live for overdue UPCOMING gaps
- *   node companion/run.mjs --pages --report   # Pi: audit Pages + POST hard fails to bug bot
+ *   node companion/run.mjs --pages --report   # Pi: audit Pages + POST alerts to bug bot
  *
  * Writes companion/out/latest.json. Exit 1 when hard fails exist.
- * --report → POST hard findings to Pulse bug-report relay (:8799) with 2h dedupe.
+ * --report → POST high + selected med findings to Pulse bug-report (:8799), 2h dedupe.
+ * Missing REPORT_API_KEY with --report → exit 2 (fail loud).
+ * Also diffs Guide Telegram bot announce state (alerted) vs board LIVE.
  * Reuses js/board.js + live-memory proveLiveOwned. Does not run full-sheet refresh.
  */
 import fs from "fs";
@@ -17,6 +19,7 @@ import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
 import { proveLiveOwned } from "../live-memory.mjs";
+import { liveKey } from "../telegram-live.mjs";
 
 const require = createRequire(import.meta.url);
 const { splitBoard, channelKey } = require("../js/board.js");
@@ -36,6 +39,20 @@ const feedArg = (() => {
 })();
 const REPORT_COOLDOWN_MS = 2 * 60 * 60 * 1000;
 const DEFAULT_BUG_URL = "http://127.0.0.1:8799/api/report";
+/** Med findings that still need operator eyes (not every med). */
+const REPORT_MED_CODES = new Set([
+  "FEED_STALE",
+  "LIVE_FUTURE_START",
+  "TRANSITION_GAP",
+  "TWITCH_CHECK_FAILED",
+  "TELEGRAM_MISS",
+  "TELEGRAM_ORPHAN",
+]);
+
+const DEFAULT_TG_STATE_CANDIDATES = [
+  "/home/aipi/.config/hex-tv-guide/telegram-state.json",
+  path.join(root, "data", "telegram-state.json"),
+];
 
 function readEnvFile(filePath) {
   try {
@@ -74,9 +91,103 @@ function findingFingerprint(hardFindings) {
     .join("|");
 }
 
-async function reportHardFindings(hardFindings, meta) {
-  if (!hardFindings.length) return { skipped: true, reason: "clean" };
-  const fp = findingFingerprint(hardFindings);
+function fixHint(finding) {
+  switch (finding.code) {
+    case "FALSE_LIVE":
+      return "Refresh should drop LIVE after player prove fails — check sticky/carry.";
+    case "LIVE_STALE_HREF":
+      return "Board points at an old watch URL; /live has a newer id — re-prove and rewrite LIVE.";
+    case "WRONG_OWNER":
+      return "LIVE video is another channel’s — ownership gate should have blocked publish.";
+    case "LIVE_NO_ID":
+    case "LIVE_NO_OWNER":
+      return "LIVE card needs UC channel id before paint.";
+    case "LIVE_NO_VIDEO":
+      return "LIVE href missing ?v= — do not publish bare channel cards as LIVE.";
+    case "LIVE_INCONCLUSIVE":
+      return "Player inconclusive — fail closed until a clear live prove.";
+    case "TRANSITION_MISS":
+      return "SOON start passed and channel is live — refresh missed the LIVE promote.";
+    case "TRANSITION_GAP":
+      return "SOON start passed with no LIVE — confirm ended vs missed detect.";
+    case "TWITCH_FALSE_LIVE":
+      return "Twitch GQL says offline — do not carry unproven Twitch LIVE.";
+    case "LIVE_DUP":
+      return "Duplicate LIVE identity — dedupe by UC / login before publish.";
+    case "FEED_NO_UPDATED":
+      return "feed.updated missing — always write a fresh stamp.";
+    case "TELEGRAM_MISS":
+      return "Board LIVE was never announced — check telegram-run after refresh / subscribers.";
+    case "TELEGRAM_ORPHAN":
+      return "Telegram still remembers a LIVE key the board dropped — next notify should prune.";
+    case "TELEGRAM_FALSE_ALERT":
+      return "Subscribers were told LIVE but player/GQL says offline — scrub board + alerted.";
+    default:
+      return "Re-run companion on Pages after the next refresh and compare feed.json.";
+  }
+}
+
+/** Read alerted keys from state JSON directly (guide checkout may ship an older telegram-live). */
+function readAlertedFromFile(file) {
+  try {
+    const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
+    if (!Array.isArray(parsed.alerted)) return null;
+    return parsed.alerted.filter((entry) => entry && typeof entry.key === "string" && entry.key);
+  } catch {
+    return null;
+  }
+}
+
+/** Prefer Pi telegram-state.json; fall back to feed.alerted (when published). */
+function loadAlertedList(feed) {
+  const fileEnv = {
+    ...readEnvFile("/home/aipi/.config/hex-tv-guide/youtube.env"),
+    ...readEnvFile(path.join(root, "youtube.env")),
+  };
+  const fromEnv = String(
+    process.env.TELEGRAM_STATE_FILE || fileEnv.TELEGRAM_STATE_FILE || "",
+  ).trim();
+  const candidates = [fromEnv, ...DEFAULT_TG_STATE_CANDIDATES].filter(Boolean);
+  for (const file of candidates) {
+    if (!fs.existsSync(file)) continue;
+    const alerted = readAlertedFromFile(file);
+    if (Array.isArray(alerted)) {
+      return { source: file, alerted };
+    }
+  }
+  if (Array.isArray(feed?.alerted)) {
+    return { source: "feed.alerted", alerted: feed.alerted };
+  }
+  return { source: "", alerted: null };
+}
+
+function formatFindingLine(f) {
+  const who = f.name || f.login || "unknown";
+  const detail = [f.videoId && "video " + f.videoId, f.liveVideoId && "liveVideo " + f.liveVideoId, f.login && "login " + f.login]
+    .filter(Boolean)
+    .join(", ");
+  return (
+    "• " +
+    f.code +
+    " — " +
+    who +
+    (detail ? " (" + detail + ")" : "") +
+    "\n  what: " +
+    f.message +
+    "\n  fix: " +
+    fixHint(f)
+  );
+}
+
+function reportableFindings(findings) {
+  return findings.filter(
+    (f) => f.severity === "high" || REPORT_MED_CODES.has(f.code),
+  );
+}
+
+async function reportAlertFindings(alertFindings, meta) {
+  if (!alertFindings.length) return { skipped: true, reason: "clean" };
+  const fp = findingFingerprint(alertFindings);
   const stampPath = path.join(outDir, "last-bug-report.json");
   try {
     const prior = JSON.parse(fs.readFileSync(stampPath, "utf8"));
@@ -88,25 +199,33 @@ async function reportHardFindings(hardFindings, meta) {
     /* first report */
   }
   const { url, key } = bugReportConfig();
-  if (!key) return { skipped: true, reason: "no REPORT_API_KEY" };
-  const lines = hardFindings.map((f) => {
-    const bits = [f.code, f.message];
-    if (f.name) bits.push("name=" + f.name);
-    if (f.videoId) bits.push("video=" + f.videoId);
-    if (f.login) bits.push("login=" + f.login);
-    if (f.liveVideoId) bits.push("liveVideo=" + f.liveVideoId);
-    return "- " + bits.join(" · ");
-  });
+  if (!key) {
+    console.error("COMPANION REPORT BLOCKED: REPORT_API_KEY missing");
+    return { skipped: true, reason: "no REPORT_API_KEY", fatal: true };
+  }
+  const hardN = alertFindings.filter((f) => f.severity === "high").length;
+  const medN = alertFindings.length - hardN;
   const message =
-    "HEX TV Guide companion audit (hard fails)\n" +
-    "source=" +
-    (meta.source || "?") +
-    "\nfeedUpdated=" +
+    "HEX TV Guide companion — alert\n" +
+    "when: " +
     (meta.feedUpdated || "?") +
-    "\nageMin=" +
-    (meta.ageMin == null ? "?" : meta.ageMin) +
+    " (age " +
+    (meta.ageMin == null ? "?" : meta.ageMin + "m") +
+    ")\n" +
+    "source: " +
+    (meta.source || "?") +
     "\n" +
-    lines.join("\n");
+    "counts: hard=" +
+    hardN +
+    " med=" +
+    medN +
+    "\n\n" +
+    alertFindings.map(formatFindingLine).join("\n\n");
+  const category = alertFindings.some((f) => /FALSE_LIVE|WRONG_OWNER|LIVE_STALE/.test(f.code))
+    ? "false_live"
+    : alertFindings.some((f) => /TRANSITION|MISS|LIVE_FUTURE/.test(f.code))
+      ? "missing_show"
+      : "companion_audit";
   const res = await fetch(url, {
     method: "POST",
     headers: {
@@ -118,11 +237,7 @@ async function reportHardFindings(hardFindings, meta) {
       message,
       url: "https://ihelpmaybe.github.io/hex-tv-guide/",
       source: "guide-companion",
-      category: hardFindings.some((f) => /FALSE_LIVE|WRONG_OWNER|LIVE_STALE/.test(f.code))
-        ? "wrong_schedule"
-        : hardFindings.some((f) => /TRANSITION|MISS/.test(f.code))
-          ? "missing_show"
-          : "dead_link",
+      category,
     }),
   });
   const body = await res.text();
@@ -281,6 +396,55 @@ if (!Number.isFinite(updatedMs)) {
   });
 }
 
+// Guide Telegram bot: announced keys vs board LIVE
+const tgAlert = loadAlertedList(feed);
+const alertedKeys = new Set(
+  (tgAlert.alerted || []).map((e) => e && e.key).filter(Boolean),
+);
+const liveKeys = new Map();
+for (const row of live) {
+  const key = liveKey(row);
+  if (key) liveKeys.set(key, row);
+}
+if (Array.isArray(tgAlert.alerted)) {
+  console.log(
+    "telegram alerted=" +
+      alertedKeys.size +
+      " source=" +
+      (tgAlert.source || "?") +
+      " liveKeys=" +
+      liveKeys.size,
+  );
+  for (const [key, row] of liveKeys) {
+    if (alertedKeys.has(key)) continue;
+    add("med", "TELEGRAM_MISS", "board LIVE never announced by Guide bot", {
+      name: row.name,
+      key,
+      href: row.href,
+      login: row.login || "",
+    });
+  }
+  for (const key of alertedKeys) {
+    if (liveKeys.has(key)) continue;
+    add("med", "TELEGRAM_ORPHAN", "Guide bot still remembers LIVE key not on board", {
+      key,
+    });
+  }
+} else {
+  console.log("telegram alerted=skip (no state / feed.alerted)");
+}
+
+function noteTelegramFalseAlert(row, extra = {}) {
+  const key = liveKey(row);
+  if (!key || !alertedKeys.has(key)) return;
+  add("high", "TELEGRAM_FALSE_ALERT", "Guide bot announced LIVE but truth says not live", {
+    name: row.name,
+    key,
+    href: row.href,
+    ...extra,
+  });
+}
+
 // Duplicate LIVE identities
 const seenKeys = new Set();
 for (const row of live) {
@@ -369,6 +533,7 @@ for (const row of live) {
           status: meta.status,
           probe,
         });
+        noteTelegramFalseAlert(row, { videoId: vid });
       } else {
         add("high", "FALSE_LIVE", "feed LIVE but player isLiveNow=false", {
           name,
@@ -377,6 +542,7 @@ for (const row of live) {
           status: meta.status,
           probe,
         });
+        noteTelegramFalseAlert(row, { videoId: vid });
       }
     } else if (meta.channelId && meta.channelId !== uc) {
       add("high", "WRONG_OWNER", "LIVE video owned by another channel", {
@@ -404,6 +570,7 @@ for (const row of live) {
       videoId: vid,
       title: meta.title || row.title,
     });
+    noteTelegramFalseAlert(row, { videoId: vid });
   } else {
     console.log("ok live", name, vid, meta.title || row.title || "");
   }
@@ -428,6 +595,7 @@ try {
         login,
         href: row.href,
       });
+      noteTelegramFalseAlert(row, { login });
     } else {
       console.log("ok twitch", row.name, login, stream.title || "");
     }
@@ -439,6 +607,7 @@ try {
 }
 
 const hard = findings.filter((f) => f.severity === "high");
+const alerts = reportableFindings(findings);
 const report = {
   at: new Date().toISOString(),
   source,
@@ -450,8 +619,15 @@ const report = {
     offline: (board.offline || []).length,
     findings: findings.length,
     hard: hard.length,
+    alerts: alerts.length,
+    telegramAlerted: alertedKeys.size,
   },
   findings,
+  hard,
+  alerts,
+  telegram: Array.isArray(tgAlert.alerted)
+    ? { source: tgAlert.source, alerted: tgAlert.alerted.length }
+    : { source: "", alerted: null },
   probe: doProbe,
 };
 
@@ -467,6 +643,8 @@ console.log(
     findings.length +
     " hard=" +
     hard.length +
+    " alerts=" +
+    alerts.length +
     " wrote companion/out/latest.json",
 );
 for (const f of findings) {
@@ -474,12 +652,16 @@ for (const f of findings) {
 }
 
 if (doReport) {
-  const sent = await reportHardFindings(hard, {
+  const sent = await reportAlertFindings(alerts, {
     source,
     feedUpdated: feed.updated || null,
     ageMin: report.ageMin,
   });
   console.log("bug-report", JSON.stringify(sent));
+  if (sent && sent.fatal) {
+    console.error("COMPANION REPORT MISCONFIGURED");
+    process.exit(2);
+  }
 }
 
 if (hard.length) {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:11:36.108Z",
+  "updated": "2026-12-15T06:13:51.791Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -65,14 +65,6 @@
   ],
   "upcoming": [],
   "videos": [
-    {
-      "name": "Kryptonite Show",
-      "title": "Strategy & Strive Buy 599 Bitcoin! Bitmine Buys 7,578 ETH & 10m Shares!",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/Zf4vXjnC6v4/hqdefault.jpg",
-      "published": "2026-12-15T01:48:54+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "YourFriendSommi",
       "title": "Why Everybody Is Scared Of 2027",
@@ -240,7 +232,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/Zf4vXjnC6v4/hqdefault.jpg",
       "latest": "2026-12-15T01:48:54+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Strategy & Strive Buy 599 Bitcoin! Bitmine Buys 7,578 ETH & 10m Shares!",
       "platform": "youtube"
     },
@@ -680,5 +672,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T06:11:36.108Z"
+  "lastLiveAt": "2026-12-15T06:13:51.791Z"
 }

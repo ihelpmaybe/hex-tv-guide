@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:53:15.334Z",
+  "updated": "2026-12-15T04:55:31.389Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -106,14 +106,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "\"Good thing I'm not driving then, is it?\"",
-      "href": "https://www.youtube.com/watch?v=0Ae_hFmI9-E",
-      "thumb": "https://i1.ytimg.com/vi/0Ae_hFmI9-E/hqdefault.jpg",
-      "published": "2026-12-14T20:22:45+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "title": "Steeler Vs Jaguars $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -127,6 +119,14 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
       "published": "2026-12-14T17:34:34+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
+      "published": "2026-12-14T16:14:09+00:00",
       "platform": "youtube"
     },
     {
@@ -303,7 +303,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
       "latest": "2026-12-14T16:14:09+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
       "platform": "youtube"
     },
@@ -680,5 +680,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T04:53:15.334Z"
+  "lastLiveAt": "2026-12-15T04:55:31.389Z"
 }

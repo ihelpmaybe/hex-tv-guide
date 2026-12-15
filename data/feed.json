@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:16:19.232Z",
+  "updated": "2026-12-15T06:18:41.444Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -175,6 +175,14 @@
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
       "published": "2026-12-11T14:28:00+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
+      "published": "2026-12-10T22:43:24+00:00",
       "platform": "youtube"
     },
     {
@@ -382,7 +390,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
       "latest": "2026-12-10T22:43:24+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "platform": "youtube"
     },
@@ -672,5 +680,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T06:16:19.232Z"
+  "lastLiveAt": "2026-12-15T06:18:41.444Z"
 }

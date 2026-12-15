@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:44:11.592Z",
+  "updated": "2026-12-15T00:01:28.826Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -54,6 +54,15 @@
   ],
   "featured": [],
   "live": [
+    {
+      "name": "YourFriendSommi",
+      "title": "Why Everybody Is Scared Of 2027",
+      "href": "https://www.youtube.com/watch?v=EDA1JrufvSA",
+      "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
+      "viewers": "325",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
+    },
     {
       "name": "CryptoCoffee",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
@@ -138,15 +147,6 @@
       "latest": "2026-12-14T23:15:14+00:00",
       "latestKind": "end",
       "title": "Pulsechain Pain",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
-      "latest": "2026-12-14T23:06:56+00:00",
-      "latestKind": "end",
-      "title": "Why Everybody Is Scared Of 2027",
       "platform": "youtube"
     },
     {
@@ -471,7 +471,7 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T05:12:05+00:00",
+      "latest": "2025-07-11T17:31:51+00:00",
       "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
@@ -568,6 +568,15 @@
   ],
   "lastLive": [
     {
+      "name": "YourFriendSommi",
+      "title": "Why Everybody Is Scared Of 2027",
+      "href": "https://www.youtube.com/watch?v=EDA1JrufvSA",
+      "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
+      "viewers": "325",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "href": "https://twitch.tv/cryptocoffee369",
@@ -576,5 +585,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-14T23:44:11.592Z"
+  "lastLiveAt": "2026-12-15T00:01:28.826Z"
 }

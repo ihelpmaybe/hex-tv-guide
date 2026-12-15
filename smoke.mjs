@@ -105,9 +105,11 @@ check("price starts on the pair", kitJs.includes("0xA1077a294dDE1B09bB078844df40
 check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => kitJs.includes('label: "' + name + '"')));
 check(
   "page reads the feed",
-  html.includes('src="data/feed.js?v=4"') &&
-    html.includes('src="js/board.js?v=2"') &&
-    html.includes('src="js/app.js?v=40"') &&
+  !html.includes("data/feed.js") &&
+    html.includes('src="js/board.js?v=3"') &&
+    html.includes('src="js/app.js?v=41"') &&
+    app.includes('fetch("data/feed.json?ts="') &&
+    !app.includes("render(window.HEX_TV)") &&
     html.includes('id="lt-guide-bars"') &&
     html.includes("brand-mark"),
 );
@@ -271,6 +273,20 @@ check("a future show stays upcoming", open.upcoming.length === 1 && open.upcomin
 check("overdue upcoming drops until refresh confirms", open.upcoming.every((row) => row.name !== "RHMax"));
 check("offline still lists channels when nothing is live", open.offline.length === 3);
 check("twitch offline row stays", open.offline.some((row) => row.platform === "twitch"));
+const twLiveDedup = splitBoard(
+  {
+    live: [{ name: "CryptoCoffee", platform: "twitch", href: "https://twitch.tv/cryptocoffee369" }],
+    upcoming: [],
+    offline: [{ name: "CryptoCoffee", platform: "twitch", href: "https://twitch.tv/cryptocoffee369" }],
+  },
+  clock
+);
+check("live twitch drops offline twin", twLiveDedup.offline.length === 0 && twLiveDedup.live.length === 1);
+const badStartUp = splitBoard(
+  { live: [], upcoming: [{ name: "Broken", href: "https://www.youtube.com/watch?v=badstart12", start: "not-a-date" }], offline: [] },
+  clock
+);
+check("unparseable upcoming start is dropped", badStartUp.upcoming.length === 0);
 const waiting = splitBoard({
   live: [{ name: "Dollar Cost Crypto", platform: "youtube" }],
   upcoming: [{ name: "RHMax", platform: "youtube", start: "2026-11-30T22:00:00Z" }],
@@ -491,6 +507,10 @@ const splitFar = splitBoard({ live: [], upcoming: [farUp], offline: [] }, boardN
 check("splitBoard keeps far upcoming on the board", splitFar.upcoming.length === 1 && splitFar.live.length === 0);
 check("paintedBoardSig changes when live moves", paintedBoardSig(splitDue) !== paintedBoardSig(splitFar));
 check("guide-bars SOON has no 12h cap", !kitJs.includes("row._start - now <= UPCOMING_WINDOW_MS") && kitJs.includes("Same law as Guide UPCOMING"));
+check(
+  "guide loads local kit chrome",
+  html.includes('href="kit/guide-bars.css?v=12"') && html.includes('src="kit/guide-bars.js?v=12"'),
+);
 check("pages-proof fails closed on inconclusive", fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("player inconclusive") && fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("cannot prove ownership"));
 check("actions freshness uses feed.updated", fs.readFileSync(path.join(root, ".github/workflows/refresh.yml"), "utf8").includes("feed.updated"));
 check(
@@ -623,7 +643,7 @@ check(
   /h1\s*\{[^}]*background:\s*linear-gradient/.test(kitCss) && kitCss.includes("color: transparent"),
 );
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=40"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=41"'));
 check(
   "tickers skip rebuild when unchanged",
   kitJs.includes("track.dataset.sig") &&
@@ -673,7 +693,27 @@ check(
 );
 check(
   "twitch confirmed offline sets clearLive",
-  refreshSrc.includes("clearLive: !stream") && refreshSrc.includes("platform !== \"twitch\""),
+  refreshSrc.includes("clearLive: !stream"),
+);
+check(
+  "twitch batch failure clears sticky memory",
+  refreshSrc.includes("twitch batch failed") && refreshSrc.includes("clearLive: true"),
+);
+check(
+  "prior-live restore requires channel ownership",
+  refreshSrc.includes("state.channelId !== ch.id"),
+);
+check(
+  "android live cannot override a past web end",
+  refreshSrc.includes("web.isLiveNow === false") && refreshSrc.includes("webEnd <= Date.now()"),
+);
+check(
+  "channel live page requires player live confirm",
+  refreshSrc.includes("HTML LIVE hints alone are not enough"),
+);
+check(
+  "paintClock ages the board without a feed fetch",
+  app.includes("function paintClock") && app.includes("setInterval(paintClock"),
 );
 check("sticky memory fields written", refreshSrc.includes("lastLive:") && refreshSrc.includes("lastLiveAt:") && refreshSrc.includes("resolveYoutubeChannelId"));
 check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));

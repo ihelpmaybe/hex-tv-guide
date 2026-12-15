@@ -653,7 +653,14 @@ async function innertubePlayer(videoId) {
       "20.10.38",
       "AIzaSyA8eiZmM1FaDVjRy-df2KTyQ_vz_yYM39w"
     ));
-    if (android?.isLiveNow) return { ...web, ...android, isLiveNow: true, isLiveContent: true };
+    // Do not let ANDROID isLiveNow override a WEB past end (false LIVE after streams end).
+    if (android?.isLiveNow) {
+      const webEnd = Date.parse(web?.end || "");
+      if (web && web.isLiveNow === false && Number.isFinite(webEnd) && webEnd <= Date.now()) {
+        return web;
+      }
+      return { ...web, ...android, isLiveNow: true, isLiveContent: true };
+    }
     if (web || android) return web || android;
     if (attempt === 0) await new Promise((r) => setTimeout(r, 500));
   }
@@ -748,8 +755,8 @@ async function channelLivePage(channelId) {
     const playerLive = state.isLiveNow === true;
     // Waiting rooms always carry LIVE_STREAM_OFFLINE — never promote those.
     if (htmlOffline && !playerLive) continue;
-    if (!playerLive && !htmlLive) continue;
-    if (!playerLive && state.isLiveContent === false) continue;
+    // HTML LIVE hints alone are not enough — player (or Data API) must confirm on air.
+    if (!playerLive) continue;
     const title = (state.title || pageTitle || "Live").trim();
     return {
       videoId,
@@ -981,7 +988,15 @@ async function main() {
     mapPool(youtube, POOL, pullYoutube),
     pullTwitch(twitch).catch((err) => {
       console.error("twitch batch failed", err.message);
-      return twitch.map((t) => ({ ...t, live: null, latest: null, thumb: "", error: err.message }));
+      // clearLive: do not recall/sticky prior LIVE across a total GQL outage (false board).
+      return twitch.map((t) => ({
+        ...t,
+        live: null,
+        latest: null,
+        thumb: "",
+        error: err.message,
+        clearLive: true,
+      }));
     }),
   ]);
 
@@ -1034,6 +1049,12 @@ async function main() {
       const vid = watchVideoId(prev.href);
       const state = vid ? await youtubePlayer(vid) : null;
       if (state?.isLiveNow) {
+        // Never graft another channel's broadcast onto this card.
+        if (state.channelId && state.channelId !== ch.id) {
+          ytRows[idx] = { ...ch, clearLive: true };
+          cleared += 1;
+          continue;
+        }
         ytRows[idx] = {
           ...ch,
           live: {
@@ -1048,6 +1069,10 @@ async function main() {
       }
       const endMs = Date.parse(state?.end || "");
       if (state && state.isLiveNow === false && Number.isFinite(endMs) && endMs <= Date.now()) {
+        ytRows[idx] = { ...ch, clearLive: true };
+        cleared += 1;
+      } else if (!ch.live && !ch.error) {
+        // Successful blank pull — drop from sticky memory even without an end stamp.
         ytRows[idx] = { ...ch, clearLive: true };
         cleared += 1;
       }
@@ -1187,13 +1212,18 @@ async function main() {
     videos: videos.slice(0, VIDEO_CAP),
     offline,
     // Survive one empty live publish so sticky / prior-live recheck still have memory.
-    // Drop Twitch logins we just confirmed offline so a later API blip cannot resurrect them.
+    // Drop channels we just confirmed offline so a later blip cannot resurrect them.
     lastLive: live.length
       ? live
       : (previous?.lastLive || previous?.live || []).filter((item) => {
-          if (!item || item.platform !== "twitch") return true;
-          const login = String(item.href || "").match(/twitch\.tv\/([A-Za-z0-9_]+)/i)?.[1]?.toLowerCase();
-          return !login || !twRows.some((row) => row?.clearLive && !row.live && row.login === login);
+          if (!item) return false;
+          if (item.platform === "twitch") {
+            const login = String(item.href || "").match(/twitch\.tv\/([A-Za-z0-9_]+)/i)?.[1]?.toLowerCase();
+            return !login || !twRows.some((row) => row?.clearLive && !row.live && row.login === login);
+          }
+          const yt = ytRows.find((row) => row && sameLiveChannel(row, item));
+          if (yt && (yt.clearLive || (!yt.live && !yt.error))) return false;
+          return true;
         }),
     lastLiveAt: live.length
       ? feedUpdated

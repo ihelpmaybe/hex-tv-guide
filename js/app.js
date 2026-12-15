@@ -464,15 +464,12 @@ function render(feed) {
         : "Nobody live right now.";
     }
   }
-  const twitchLive = live.filter((row) => row.platform === "twitch");
+  // Live Twitch stays in the LIVE hero only — TWITCH lane is offline directory (no duplicate cards).
   const twitchBox = document.getElementById("twitch");
-  twitchBox.replaceChildren(
-    ...twitchLive.map((row) => card(row, "live")),
-    ...twitchOff.map((row) => card(row, "offline")),
-  );
+  twitchBox.replaceChildren(...twitchOff.map((row) => card(row, "offline")));
   requestAnimationFrame(() => armTitleTickers(twitchBox));
   const twitchNote = twitchBox.previousElementSibling;
-  if (twitchNote && twitchNote.classList.contains("note")) twitchNote.hidden = twitchLive.length + twitchOff.length > 0;
+  if (twitchNote && twitchNote.classList.contains("note")) twitchNote.hidden = twitchOff.length > 0;
   fill("upcoming", upcoming, "upcoming");
   fill("videos", videos, "video");
 
@@ -488,7 +485,7 @@ function render(feed) {
 
   setSectionVisible("featured-section", featured.length > 0);
   setSectionVisible("video-section", videos.length > 0);
-  setSectionVisible("twitch-section", twitchLive.length + twitchOff.length > 0);
+  setSectionVisible("twitch-section", twitchOff.length > 0);
   setSectionVisible("tiktok-section", tiktok.length > 0);
   setSectionVisible("community", communityRows.length > 0);
   setSectionVisible("reddit-section", reddit.length > 0);
@@ -498,7 +495,7 @@ function render(feed) {
   setHeadingCount("offline-section", "OFFLINE", offline.length);
   setHeadingCount("featured-section", "FEATURED", featured.length);
   setHeadingCount("video-section", "VIDEOS", videos.length);
-  setHeadingCount("twitch-section", "TWITCH", twitchLive.length + twitchOff.length);
+  setHeadingCount("twitch-section", "TWITCH", twitchOff.length);
   setHeadingCount("tiktok-section", "TIKTOK", tiktok.length);
   setHeadingCount("community", "COMMUNITY", communityRows.length);
   setHeadingCount("reddit-section", "REDDIT", reddit.length);
@@ -586,11 +583,7 @@ function countVisit() {
 }
 
 countVisit();
-try {
-  if (window.HEX_TV) render(window.HEX_TV);
-} catch {
-  /* board stays empty until feed.json loads */
-}
+// Do not paint bundled feed.js first — it can show stale LIVE until feed.json wins.
 const refreshBtn = document.getElementById("refresh-feed");
 if (refreshBtn) {
   refreshBtn.addEventListener("click", () => {
@@ -604,6 +597,12 @@ function tabVisible() {
   return document.visibilityState !== "hidden";
 }
 
+/** Drop overdue upcoming / refresh ago text even when feed.json fetch is slow or failing. */
+function paintClock() {
+  if (refreshBusy || !tabVisible() || !lastGoodFeed) return;
+  render(lastGoodFeed);
+}
+
 function softRefresh() {
   if (refreshBusy || !tabVisible()) return;
   loadFeed().catch(() => {});
@@ -611,8 +610,10 @@ function softRefresh() {
 
 // Pause polling while the tab is hidden; catch up when he comes back.
 setInterval(softRefresh, FEED_MS);
+setInterval(paintClock, FEED_MS);
 document.addEventListener("visibilitychange", () => {
   if (!tabVisible()) return;
+  paintClock();
   softRefresh();
 });
 

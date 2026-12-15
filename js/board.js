@@ -82,8 +82,8 @@
       const key = channelKey(item);
       const already = (key && seen.has(key)) || (item.href && seen.has("href:" + item.href));
       if (already) continue;
-      // Still scheduled in the future only — no clock-based LIVE promotion.
-      if (!Number.isFinite(start) || start > t) upcoming.push(item);
+      // Future start only — drop overdue and unparseable starts (no clock→LIVE).
+      if (Number.isFinite(start) && start > t) upcoming.push(item);
     }
     const onAir = new Set();
     for (const row of live) {
@@ -92,9 +92,9 @@
     }
     const offline = ((feed && feed.offline) || []).filter((row) => {
       if (!row) return false;
-      if (row.platform === "twitch") return true;
       const key = channelKey(row);
       // Same identity only — never hide a different UC/@ behind a shared display name.
+      // Twitch uses the same rule (was bypassed and duplicated live+offline cards).
       if (key && onAir.has(key)) return false;
       return true;
     });

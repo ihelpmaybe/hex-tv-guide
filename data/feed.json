@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:17:47.298Z",
+  "updated": "2026-12-15T08:20:26.830Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,10 +67,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "🦃 More Richard Heart Updates (Turkey Round 2)",
-      "href": "https://www.youtube.com/watch?v=K0LtXQBvPEk",
-      "thumb": "https://i4.ytimg.com/vi/K0LtXQBvPEk/hqdefault.jpg",
-      "published": "2026-12-15T06:11:35+00:00",
+      "title": "☠️ The Worst Is Over",
+      "href": "https://www.youtube.com/watch?v=try6C_YNeuU",
+      "thumb": "https://i1.ytimg.com/vi/try6C_YNeuU/hqdefault.jpg",
+      "published": "2026-12-15T08:00:14+00:00",
       "platform": "youtube"
     },
     {
@@ -576,5 +576,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T08:17:47.298Z"
+  "lastLiveAt": "2026-12-15T08:20:26.830Z"
 }

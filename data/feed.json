@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:56:33.481Z",
+  "updated": "2026-12-15T07:00:01.757Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -151,14 +151,6 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
       "published": "2026-12-13T12:01:24+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "published": "2026-12-12T12:33:18+00:00",
       "platform": "youtube"
     },
     {
@@ -339,7 +331,7 @@
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
       "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
@@ -496,7 +488,7 @@
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
       "latest": "2026-08-26T11:51:30+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
     },
@@ -594,7 +586,7 @@
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
       "latest": "2025-03-27T08:56:43+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
     },
@@ -680,5 +672,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T06:56:33.481Z"
+  "lastLiveAt": "2026-12-15T07:00:01.757Z"
 }

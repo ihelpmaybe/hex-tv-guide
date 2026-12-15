@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:43:17.429Z",
+  "updated": "2026-12-15T04:45:31.166Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -567,7 +567,7 @@
       "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
       "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
       "latest": "2025-08-01T11:17:36+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "RH MA stream",
       "platform": "youtube"
     },
@@ -680,5 +680,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T04:43:17.429Z"
+  "lastLiveAt": "2026-12-15T04:45:31.166Z"
 }

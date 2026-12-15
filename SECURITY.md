@@ -16,6 +16,7 @@ HEX TV Guide is a **static, read-only** livestream board. It shows community cha
 - Channel `href` / thumbnail URLs are forced to `https:` in the client before paint.
 - Featured / sheet rows can still point at third-party sites — treat links like any community directory.
 - `YOUTUBE_API_KEY` (if set) lives only in GitHub Actions secrets for refresh; it is never committed.
+- `TELEGRAM_BOT_TOKEN` lives only in the host env file. Subscriber chat ids live only in the host state file. Neither is committed. The public bot link may be written into `data/feed.json` as `alerts`.
 
 ## Do not put in this repo
 

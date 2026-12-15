@@ -681,6 +681,25 @@ button:hover { opacity: 0.75; }
   }
 }
 
+.board-chrome .alerts-link {
+  color: #b7f0c2;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  padding: 4px 0;
+}
+
+.board-chrome .alerts-link:hover {
+  text-decoration: underline;
+}
+
+.board-chrome .alerts-link[hidden] {
+  display: none;
+}
+
 @media (max-width: 720px) {
   .brand-mark {
     width: 28px;

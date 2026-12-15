@@ -4,6 +4,7 @@ import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
 import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, stickLive, liveMemory, youtubeIdFromHref, readPlayer, readDataApiItem, sameBoard, playerUseful, airStamp, airStampMeta, shownKind, pruneLastLiveMemory, reconcileDataApiLive, proveLiveOwned, mergeWebAndroid, channelHref, pickChannelIdFromHtml } from "./refresh.mjs";
+import { planAlerts, liveKey, formatLiveAlert, telegramChannelUrl, telegramReady, applyUpdates } from "./telegram-live.mjs";
 import { simulationFailed } from "./sim.mjs";
 
 const require = createRequire(import.meta.url);
@@ -106,8 +107,8 @@ check("price ticker quotes", ["$PLS", "$HEX", "$PLSX", "$PRVX"].every((name) => 
 check(
   "page reads the feed",
   !html.includes("data/feed.js") &&
-    html.includes('src="js/board.js?v=7"') &&
-    html.includes('src="js/app.js?v=46"') &&
+    html.includes('src="js/board.js?v=9"') &&
+    html.includes('src="js/app.js?v=48"') &&
     app.includes("Loading the board") &&
     app.includes('fetch("data/feed.json?ts="') &&
     !app.includes("render(window.HEX_TV)") &&
@@ -358,7 +359,16 @@ const open = splitBoard({
 }, clock);
 check("a due show does not become live without the server feed", open.live.length === 0);
 check("a future show stays upcoming", open.upcoming.length === 1 && open.upcoming[0].name === "WhatTheHEX");
-check("overdue upcoming drops until refresh confirms", open.upcoming.every((row) => row.name !== "RHMax"));
+check("overdue upcoming past due-hold drops until refresh confirms", open.upcoming.every((row) => row.name !== "RHMax"));
+const dueHold = splitBoard(
+  {
+    live: [],
+    upcoming: [{ name: "DueShow", platform: "youtube", href: "https://www.youtube.com/watch?v=dueshow123", start: "2026-11-30T20:45:00Z" }],
+    offline: [],
+  },
+  clock,
+);
+check("just-overdue upcoming stays as due for thirty minutes", dueHold.upcoming.length === 1 && dueHold.upcoming[0].due === true && dueHold.live.length === 0);
 check("offline still lists channels when nothing is live", open.offline.length === 3);
 check("twitch offline row stays", open.offline.some((row) => row.platform === "twitch"));
 const twLiveDedup = splitBoard(
@@ -376,7 +386,7 @@ const badStartUp = splitBoard(
 );
 check("unparseable upcoming start is dropped", badStartUp.upcoming.length === 0);
 const waiting = splitBoard({
-  live: [{ name: "Dollar Cost Crypto", platform: "youtube" }],
+  live: [{ name: "Dollar Cost Crypto", platform: "youtube", id: "UCevYAWbTTlITi1mvFp_i-fA", href: "https://www.youtube.com/watch?v=livecard001" }],
   upcoming: [{ name: "RHMax", platform: "youtube", start: "2026-11-30T22:00:00Z" }],
   offline: [],
 }, clock);
@@ -388,7 +398,7 @@ const stale = splitBoard({
 }, clock);
 check("a show that started over twelve hours ago stays offline", stale.live.length === 0 && stale.upcoming.length === 0 && stale.offline.length === 1);
 const already = splitBoard({
-  live: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM" }],
+  live: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM", channel: "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live", id: "UCr0gzahZCqgenTvVjr2Kmmg" }],
   upcoming: [{ name: "RHMax", platform: "youtube", href: "https://www.youtube.com/watch?v=jgcQcV3DbFM", start: "2026-11-30T19:15:00Z" }],
   offline: [],
 }, clock);
@@ -580,7 +590,7 @@ check(
 const dueUp = {
   name: "SoonShow",
   href: "https://www.youtube.com/watch?v=due12345678",
-  start: "2026-11-30T20:30:00Z",
+  start: "2026-11-30T20:29:00Z",
   platform: "youtube",
 };
 const splitDue = splitBoard({ live: [], upcoming: [dueUp], offline: [] }, boardNow);
@@ -597,7 +607,7 @@ check("paintedBoardSig changes when live moves", paintedBoardSig(splitDue) !== p
 check("guide-bars SOON has no 12h cap", !kitJs.includes("row._start - now <= UPCOMING_WINDOW_MS") && kitJs.includes("Same law as Guide UPCOMING"));
 check(
   "guide loads local kit chrome",
-  html.includes('href="kit/guide-bars.css?v=12"') && html.includes('src="kit/guide-bars.js?v=13"'),
+  html.includes('href="kit/guide-bars.css?v=12"') && html.includes('src="kit/guide-bars.js?v=14"'),
 );
 check("pages-proof fails closed on inconclusive", fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("player inconclusive") && fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("cannot prove ownership"));
 check("actions freshness uses feed.updated", fs.readFileSync(path.join(root, ".github/workflows/refresh.yml"), "utf8").includes("feed.updated"));
@@ -785,7 +795,7 @@ check(
   /h1\s*\{[^}]*background:\s*linear-gradient/.test(kitCss) && kitCss.includes("color: transparent"),
 );
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=44"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=45"'));
 check("soft refresh updates twitch offline metas", app.includes('getElementById("twitch")') && app.includes("twitchOff.forEach"));
 const liveDup = splitBoard(
   {
@@ -864,8 +874,67 @@ check(
   refreshSrc.includes("clearLive: !stream"),
 );
 check(
-  "twitch batch failure clears sticky memory",
-  refreshSrc.includes("twitch batch failed") && refreshSrc.includes("clearLive: true"),
+  "twitch batch failure carries offline without LIVE",
+  refreshSrc.includes("twitch batch failed") &&
+    refreshSrc.includes("carryTwitchFromPrevious") &&
+    refreshSrc.includes("do not republish LIVE"),
+);
+check(
+  "twitch batch requires one result per login",
+  refreshSrc.includes("twitch bad batch shape"),
+);
+check(
+  "RSS LIVE ownership fail still tries channel /live",
+  refreshSrc.includes("triedLivePage") && refreshSrc.includes("Ownership failed on an RSS pick"),
+);
+check(
+  "youtube all-error carries prior YouTube LIVE",
+  refreshSrc.includes("carryYoutubeLiveFromPrevious"),
+);
+check(
+  "unchanged feed still touches updated",
+  refreshSrc.includes("unchanged (touched updated)"),
+);
+check(
+  "feed.json and feed.js write atomically",
+  refreshSrc.includes(".tmp") && refreshSrc.includes("renameSync"),
+);
+check(
+  "guide publishes subscriber RSS",
+  refreshSrc.includes("buildGuideRss") &&
+    refreshSrc.includes("feed.rss") &&
+    html.includes('type="application/rss+xml"') &&
+    html.includes("data/feed.rss") &&
+    html.includes(">RSS</a>"),
+);
+check(
+  "unresolved youtube handle is missed",
+  refreshSrc.includes('error: "no channel id"'),
+);
+check(
+  "gone twitch logins leave the board",
+  refreshSrc.includes("row.gone") && refreshSrc.includes("Deleted / unknown Twitch login"),
+);
+check(
+  "client freshness uses lastGoodAt on blip",
+  app.includes("lastGoodAt") && app.includes("sinceGood"),
+);
+check(
+  "soft metas use full offlineAll for twitch ago",
+  app.includes("refreshLaneMetas(live, upcoming, offlineAll, videos)"),
+);
+check(
+  "board fallback dedupes LIVE cards",
+  app.includes("board.js failed") && app.includes("seenLive"),
+);
+check(
+  "channelKey never uses display name",
+  !fs.readFileSync(path.join(root, "js/board.js"), "utf8").includes('return "name:"') &&
+    !fs.readFileSync(path.join(root, "js/board.js"), "utf8").includes("tw-name:"),
+);
+check(
+  "ticker does not hide offline by display name",
+  !kitJs.includes('priorityKeys.add("name:"'),
 );
 check(
   "prior-live restore requires channel ownership",
@@ -896,8 +965,12 @@ check(
   app.includes("paintAfterFailedFetch") && app.includes("FEED_STALE_MS"),
 );
 check(
-  "board fallback still drops overdue upcoming",
-  app.includes("board.js failed") && app.includes("start > t"),
+  "board fallback keeps short due-hold on upcoming",
+  app.includes("board.js failed") && app.includes("30 * 60 * 1000"),
+);
+check(
+  "board drops YouTube LIVE without channel identity",
+  fs.readFileSync(path.join(root, "js/board.js"), "utf8").includes("YouTube LIVE without UC"),
 );
 check(
   "live show not re-listed under videos or featured",
@@ -923,6 +996,19 @@ check(
 check(
   "live-memory module owns sticky/recall",
   fs.existsSync(path.join(root, "live-memory.mjs")) && refreshSrc.includes('from "./live-memory.mjs"'),
+);
+check(
+  "companion auditor ships beside the guide",
+  fs.existsSync(path.join(root, "companion/run.mjs")) &&
+    fs.existsSync(path.join(root, "companion/face.html")) &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TRANSITION_GAP") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("FALSE_LIVE"),
+);
+check(
+  "companion can report hard fails to bug bot",
+  fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("--report") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("/api/report") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("guide-companion"),
 );
 check(
   "proveLiveOwned fail-closed without UC",
@@ -975,7 +1061,7 @@ check(
 );
 check(
   "cache bust board+app after LIVE harden",
-  html.includes("board.js?v=7") && html.includes("app.js?v=46"),
+  html.includes("board.js?v=9") && html.includes("app.js?v=48"),
 );
 check(
   "channelHref prefers UC over handle",
@@ -1050,6 +1136,56 @@ const ytNames = new Set(
     .map((item) => item.name)
 );
 check("every youtube channel is on the board", ytNames.size === feed.youtube);
+
+const ytLive = {
+  name: "DukeOfBooze",
+  title: "Still standing",
+  href: "https://www.youtube.com/watch?v=W3NwqX35eSA",
+  platform: "youtube",
+  id: "UCgqH8z79XD8dlaywz7r5Jlg",
+  channel: "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+};
+const ytNext = { ...ytLive, href: "https://www.youtube.com/watch?v=abcdefghijk", title: "New show" };
+const twLive = { name: "Ace", title: "HEX", href: "https://twitch.tv/ace_hex", platform: "twitch" };
+check("live key uses video id", liveKey(ytLive).endsWith(":W3NwqX35eSA"));
+check("twitch live key is the login", liveKey(twLive) === "tw:ace_hex");
+check("telegram baseline does not send", planAlerts({ live: [ytLive] }, [ytLive], "2026-12-15T00:00:00.000Z").send.length === 0);
+check(
+  "telegram baseline records current live",
+  planAlerts(null, [ytLive], "2026-12-15T00:00:00.000Z").alerted.length === 1,
+);
+const seeded = planAlerts(null, [ytLive], "2026-12-15T00:00:00.000Z");
+const again = planAlerts({ alerted: seeded.alerted }, [ytLive], "2026-12-15T01:00:00.000Z");
+check("same show does not alert again", again.send.length === 0 && again.baseline === false);
+const switched = planAlerts({ alerted: seeded.alerted }, [ytNext], "2026-12-15T02:00:00.000Z");
+check("new youtube video alerts", switched.send.length === 1 && liveKey(switched.send[0]).endsWith(":abcdefghijk"));
+check("went offline then live alerts", planAlerts({ alerted: [] }, [twLive], "2026-12-15T03:00:00.000Z").send.length === 1);
+check("alert text is the show link", formatLiveAlert(ytLive).includes("https://www.youtube.com/watch?v=W3NwqX35eSA"));
+check("alert text drops non-watch links", !formatLiveAlert({ ...ytLive, href: "javascript:alert(1)" }).includes("javascript:"));
+check("channel url", telegramChannelUrl("https://t.me/HexTvLive/") === "https://t.me/HexTvLive");
+check("channel url rejects other hosts", telegramChannelUrl("https://example.com/HexTvLive") === "");
+check("telegram token required", telegramReady({ TELEGRAM_BOT_TOKEN: "", TELEGRAM_CHAT_ID: "@HexTvLive" }) === false);
+check(
+  "telegram env shape",
+  telegramReady({
+    TELEGRAM_BOT_TOKEN: "123456789:AAHzzzzzzzzzzzzzzzzzzzzzzz",
+    TELEGRAM_CHAT_ID: "@HexTvLive",
+  }) === true,
+);
+const started = applyUpdates({ offset: 0, chats: [] }, [
+  { update_id: 4, message: { chat: { id: 424242, type: "private" }, text: "/start" } },
+  { update_id: 5, message: { chat: { id: -100999, type: "supergroup" }, text: "/start" } },
+]);
+check("start subscribes a private chat", started.chats.length === 1 && started.chats[0].id === "424242" && started.replies.length === 1);
+check("start ack offset", started.offset === 6);
+const stopped = applyUpdates(started, [
+  { update_id: 6, message: { chat: { id: 424242, type: "private" }, text: "/stop@HEX_TV_GUIDE_BOT" } },
+]);
+check("stop unsubscribes", stopped.chats.length === 0 && stopped.replies[0].text.includes("Alerts off"));
+check(
+  "guide links the telegram channel",
+  html.includes('id="live-alerts"') && app.includes("syncLiveAlerts") && refreshSrc.includes("attachTelegram"),
+);
 
 failed += simulationFailed();
 

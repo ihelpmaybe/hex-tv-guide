@@ -67,6 +67,8 @@ const GUIDE_COUNT_URL =
   "https://script.google.com/macros/s/AKfycbwSS6alY-CPq0jURZY6ktjB2PLqn9rfG3qwEbwdtU8GX1Ld5nk1FXBhZ2-JltZvA0KKJQ/exec";
 let offlineOpen = false;
 let lastGoodFeed = null;
+/** Wall clock when we last successfully applied a feed (client-side freshness for blip handling). */
+let lastGoodAt = 0;
 /** Last painted LIVE/UPCOMING/OFFLINE lane fingerprint (clock can move the board without feed JSON changing). */
 let lastPaintedBoardSig = "";
 let refreshBusy = false;
@@ -76,19 +78,39 @@ let feedLoadGen = 0;
 const Board = window.IHMBGuideBoard || null;
 function splitBoard(feed, now) {
   if (Board && typeof Board.splitBoard === "function") return Board.splitBoard(feed, now);
-  // Fallback if board.js failed — no clock→LIVE; drop offline twins of live/soon by href + id.
+  // Fallback if board.js failed — no clock→LIVE; dedupe LIVE; drop offline twins by href + id.
   const t = Number.isFinite(now) ? now : Date.now();
-  const live = [...((feed && feed.live) || [])].filter(Boolean);
+  const live = [];
   const busy = new Set();
-  for (const r of live) {
-    if (r.href) busy.add("href:" + r.href);
-    if (r.id) busy.add("id:" + String(r.id).toLowerCase());
+  const seenLive = new Set();
+  for (const r of (feed && feed.live) || []) {
+    if (!r) continue;
+    const idKey = r.id && /^UC[\w-]{20,}$/i.test(r.id) ? "id:" + String(r.id).toLowerCase() : "";
+    const hrefKey = r.href ? "href:" + String(r.href) : "";
+    const uc = String(r.channel || r.href || "").match(/\/channel\/(UC[\w-]{20,})/i);
+    const ucKey = uc ? "id:" + uc[1].toLowerCase() : "";
+    const handle = String(r.channel || r.href || "").match(/\/(@[\w.-]+)/);
+    const tw = String(r.href || "").match(/twitch\.tv\/([A-Za-z0-9_]+)/i);
+    const twKey = tw ? "tw:" + tw[1].toLowerCase() : "";
+    if (r.platform !== "twitch" && !idKey && !ucKey && !handle) continue;
+    const dedupeKey = idKey || ucKey || twKey || hrefKey;
+    if (dedupeKey && seenLive.has(dedupeKey)) continue;
+    if (hrefKey && seenLive.has(hrefKey)) continue;
+    live.push(r);
+    if (dedupeKey) seenLive.add(dedupeKey);
+    if (hrefKey) seenLive.add(hrefKey);
+    if (hrefKey) busy.add(hrefKey);
+    if (idKey) busy.add(idKey);
+    if (ucKey) busy.add(ucKey);
+    if (twKey) busy.add(twKey);
   }
   const upcoming = ((feed && feed.upcoming) || []).filter((item) => {
     if (!item) return false;
     if (item.href && busy.has("href:" + item.href)) return false;
     const start = new Date(item.start).getTime();
-    if (!(Number.isFinite(start) && start > t)) return false;
+    if (!Number.isFinite(start)) return false;
+    // Match board.js: future SOON, or overdue within 30m as due (never clock→LIVE).
+    if (!(start > t || t - start <= 30 * 60 * 1000)) return false;
     if (item.href) busy.add("href:" + item.href);
     if (item.id) busy.add("id:" + String(item.id).toLowerCase());
     return true;
@@ -96,9 +118,11 @@ function splitBoard(feed, now) {
   const offline = ((feed && feed.offline) || []).filter((row) => {
     if (!row) return false;
     if (row.href && busy.has("href:" + row.href)) return false;
-    const uc = String(row.href || "").match(/\/channel\/(UC[\w-]{20,})/i);
+    const uc = String(row.href || row.channel || "").match(/\/channel\/(UC[\w-]{20,})/i);
     if (uc && busy.has("id:" + uc[1].toLowerCase())) return false;
     if (row.id && busy.has("id:" + String(row.id).toLowerCase())) return false;
+    const tw = String(row.href || "").match(/twitch\.tv\/([A-Za-z0-9_]+)/i);
+    if (tw && busy.has("tw:" + tw[1].toLowerCase())) return false;
     return true;
   });
   return { live, upcoming, offline };
@@ -396,7 +420,9 @@ function setCardMeta(card, text) {
 }
 
 /** Soft refresh: keep card DOM; refresh countdown / viewers / ago text in place. */
-function refreshLaneMetas(live, upcoming, offline, videos) {
+function refreshLaneMetas(live, upcoming, offlineAll, videos) {
+  const ytOffline = (offlineAll || []).filter((row) => row.platform !== "twitch");
+  const twitchOff = (offlineAll || []).filter((row) => row.platform === "twitch");
   const upBox = document.getElementById("upcoming");
   if (upBox) {
     const cards = [...upBox.querySelectorAll("a.row")];
@@ -421,7 +447,7 @@ function refreshLaneMetas(live, upcoming, offline, videos) {
   const offBox = document.getElementById("offline");
   if (offBox) {
     const cards = [...offBox.querySelectorAll("a.row")];
-    offline.forEach((item, i) => {
+    ytOffline.forEach((item, i) => {
       const card = cards[i];
       if (!card) return;
       setCardMeta(card, item.latest ? offlineAgo(item) : "");
@@ -439,7 +465,6 @@ function refreshLaneMetas(live, upcoming, offline, videos) {
   const twitchBox = document.getElementById("twitch");
   if (twitchBox) {
     const cards = [...twitchBox.querySelectorAll("a.row")];
-    const twitchOff = offline.filter((row) => row.platform === "twitch");
     twitchOff.forEach((item, i) => {
       const card = cards[i];
       if (!card) return;
@@ -468,7 +493,36 @@ function setFeedStatus(msg) {
   node.textContent = msg;
 }
 
+function alertsHref(feed) {
+  const href = safeHttpsUrl(feed && feed.alerts);
+  if (!href) return "";
+  try {
+    const url = new URL(href);
+    if (url.username || url.password || url.port || url.search || url.hash) return "";
+    const host = url.hostname.toLowerCase();
+    if (host !== "t.me" && host !== "telegram.me") return "";
+    if (!/^\/[A-Za-z0-9_]{5,32}\/?$/.test(url.pathname)) return "";
+    return "https://t.me" + url.pathname.replace(/\/$/, "");
+  } catch {
+    return "";
+  }
+}
+
+function syncLiveAlerts(feed) {
+  const link = document.getElementById("live-alerts");
+  if (!link) return;
+  const href = alertsHref(feed);
+  if (!href) {
+    link.hidden = true;
+    link.removeAttribute("href");
+    return;
+  }
+  link.href = href;
+  link.hidden = false;
+}
+
 function render(feed) {
+  syncLiveAlerts(feed);
   const board = splitBoard(feed, Date.now());
   const live = board.live;
   const upcoming = board.upcoming;
@@ -507,7 +561,7 @@ function render(feed) {
   const lanesUnchanged = boardSig === lastPaintedBoardSig;
   // Soft path only when feed JSON and clock-driven lanes are both unchanged.
   if (feedUnchanged && lanesUnchanged) {
-    refreshLaneMetas(live, upcoming, offline, videos);
+    refreshLaneMetas(live, upcoming, offlineAll, videos);
     syncGuideBars(feed);
     lastGoodFeed = feed;
     return;
@@ -609,10 +663,14 @@ function feedAgeMs(feed) {
   return Number.isFinite(t) ? Date.now() - t : Infinity;
 }
 
-/** Failed fetch: drop LIVE if the snapshot is stale (cannot clear live without a new feed). */
+/**
+ * Failed fetch: drop LIVE only if this tab has not successfully applied a feed recently.
+ * Prefer client lastGoodAt over frozen feed.updated (unchanged writes used to skip touching updated).
+ */
 function paintAfterFailedFetch() {
   if (!lastGoodFeed) return;
-  if (feedAgeMs(lastGoodFeed) <= FEED_STALE_MS) return;
+  const sinceGood = lastGoodAt ? Date.now() - lastGoodAt : feedAgeMs(lastGoodFeed);
+  if (sinceGood <= FEED_STALE_MS) return;
   if (!(lastGoodFeed.live || []).length) return;
   render({ ...lastGoodFeed, live: [] });
 }
@@ -630,6 +688,7 @@ async function loadFeed(manual) {
     }
     const data = await res.json();
     if (gen !== feedLoadGen) return;
+    lastGoodAt = Date.now();
     render(data);
   } catch {
     if (gen !== feedLoadGen) return;

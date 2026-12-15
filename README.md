@@ -25,6 +25,12 @@ Channel name plus a YouTube or Twitch channel link is enough. Nobody types a sta
 
 An always-on host runs `refresh.mjs` and commits `data/feed.json` / `data/feed.js`. GitHub Actions is a rare fallback: it checks every two hours and only refreshes if that feed is older than about 90 minutes. There is no separate app server for visitors.
 
+## Live alerts
+
+Open [t.me/HEX_TV_GUIDE_BOT](https://t.me/HEX_TV_GUIDE_BOT) and press Start. The same refresh that updates the board messages everyone who did that when someone goes live. Send /stop in the bot to turn it off.
+
+The bot token stays in the host env file (`TELEGRAM_BOT_TOKEN`). The subscriber list stays in `TELEGRAM_STATE_FILE` outside this repo. See `youtube.env.example`. The first refresh records who is already live and stays quiet. The next show that starts is the first alert.
+
 ## Prices, visits, footer
 
 - **HEX / PLS / PLSX / PRVX crawl** opens the matching PulseChain market on DexScreener (public API). If DexScreener is down, the board still works and the price strip says unavailable.

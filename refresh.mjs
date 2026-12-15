@@ -15,6 +15,7 @@ import {
   pruneLastLiveMemory,
   proveLiveOwned,
 } from "./live-memory.mjs";
+import { attachTelegram } from "./telegram-live.mjs";
 
 const require = createRequire(import.meta.url);
 const { feedFromTabs } = require("./js/sheet.js");
@@ -209,6 +210,85 @@ function sameBoard(a, b) {
     return JSON.stringify(copy);
   };
   return body(a) === body(b);
+}
+
+const GUIDE_PUBLIC = "https://ihelpmaybe.github.io/hex-tv-guide/";
+
+function xmlEscape(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
+function rssRfc822(iso) {
+  const t = Date.parse(iso || "");
+  if (!Number.isFinite(t)) return new Date().toUTCString();
+  return new Date(t).toUTCString();
+}
+
+/** Public subscriber RSS — LIVE, SOON, then recent videos. Written with each feed publish. */
+function buildGuideRss(feed) {
+  const updated = feed?.updated || new Date().toISOString();
+  const items = [];
+  for (const row of feed?.live || []) {
+    if (!row?.href) continue;
+    const title = row.title ? `[LIVE] ${row.name} — ${row.title}` : `[LIVE] ${row.name}`;
+    items.push({
+      title,
+      link: row.href,
+      guid: "live:" + (row.id || row.href),
+      pubDate: updated,
+      description: row.platform === "twitch" ? "Live on Twitch" : "Live on YouTube",
+    });
+  }
+  for (const row of feed?.upcoming || []) {
+    if (!row?.href) continue;
+    const title = row.title ? `[SOON] ${row.name} — ${row.title}` : `[SOON] ${row.name}`;
+    items.push({
+      title,
+      link: row.href,
+      guid: "soon:" + row.href + "|" + (row.start || ""),
+      pubDate: row.start || updated,
+      description: row.start ? "Starts " + row.start : "Upcoming",
+    });
+  }
+  for (const row of (feed?.videos || []).slice(0, 25)) {
+    if (!row?.href) continue;
+    const title = row.title ? `${row.name} — ${row.title}` : String(row.name || "Video");
+    items.push({
+      title,
+      link: row.href,
+      guid: "video:" + row.href,
+      pubDate: row.published || updated,
+      description: "Recent upload",
+    });
+  }
+  const body = items
+    .map(
+      (item) => `    <item>
+      <title>${xmlEscape(item.title)}</title>
+      <link>${xmlEscape(item.link)}</link>
+      <guid isPermaLink="false">${xmlEscape(item.guid)}</guid>
+      <pubDate>${xmlEscape(rssRfc822(item.pubDate))}</pubDate>
+      <description>${xmlEscape(item.description)}</description>
+    </item>`,
+    )
+    .join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>HEX TV Guide</title>
+    <link>${GUIDE_PUBLIC}</link>
+    <description>Who is live and what is next on HEX and PulseChain streams. Not financial advice.</description>
+    <language>en-us</language>
+    <lastBuildDate>${xmlEscape(rssRfc822(updated))}</lastBuildDate>
+${body}
+  </channel>
+</rss>
+`;
 }
 
 function watchList(videos, streams, now) {
@@ -790,7 +870,10 @@ async function channelLivePage(channelId) {
 }
 
 async function pullYoutube(ch) {
-  if (!ch.id) return { ...ch, videos: [], streams: [], live: null, upcoming: null, error: null };
+  // Unresolved @handle /c/user — mark missed, never a quiet fake offline.
+  if (!ch.id) {
+    return { ...ch, videos: null, streams: [], live: null, upcoming: null, error: "no channel id" };
+  }
   const [feed, liveFeed] = await Promise.all([
     youtubeRss(`https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(ch.id)}`),
     youtubeRss(`https://www.youtube.com/feeds/videos.xml?playlist_id=${encodeURIComponent("UULV" + ch.id.slice(2))}`),
@@ -810,13 +893,16 @@ async function pullYoutube(ch) {
     if (state) items.push({ video, state });
   }
   let chosen = chooseBroadcasts(name, items, now, ch.href || "");
+  let triedLivePage = false;
   // Stale RSS/innertube LIVE can win — re-check the claimed video only (one player hit).
   if (chosen.live) {
     const vid = watchVideoId(chosen.live.href);
     const state = vid ? await youtubePlayer(vid) : null;
-    if (!state?.isLiveNow) chosen = { ...chosen, live: null };
+    // Drop early if not live OR not owned — otherwise we skip /live and miss the real stream.
+    if (!proveLiveOwned(state, ch.id)) chosen = { ...chosen, live: null };
   }
   if (!chosen.live) {
+    triedLivePage = true;
     const page = await channelLivePage(ch.id);
     if (page?.state?.isLiveNow) {
       // Keep player state as returned — do not force live/clear end (that hid ended shows).
@@ -942,6 +1028,25 @@ async function pullYoutube(ch) {
       };
     }
   }
+  // Ownership failed on an RSS pick can skip /live — try once so a real stream is not missed.
+  if (!liveOut && !triedLivePage) {
+    const page = await channelLivePage(ch.id);
+    if (page?.videoId) {
+      const confirm = await youtubePlayer(page.videoId);
+      if (proveLiveOwned(confirm, ch.id)) {
+        liveOut = {
+          name,
+          title: page.title || confirm.title || "",
+          href: page.href,
+          thumb: page.thumb,
+          viewers: confirm.views || "",
+          platform: "youtube",
+          channel: ch.href || "",
+          id: ch.id || "",
+        };
+      }
+    }
+  }
   return { ...ch, name, videos: videos.map(stamp), streams: merged, live: liveOut, upcoming: chosen.upcoming, error: null };
 }
 
@@ -964,7 +1069,13 @@ async function pullTwitch(list) {
   });
   if (!res.ok) throw new Error(`twitch ${res.status}`);
   const body = await res.json();
-  const rows = Array.isArray(body) ? body : [body];
+  // One result per login — a single error object must not mark every row gone.
+  if (!Array.isArray(body) || body.length !== list.length) {
+    throw new Error(
+      `twitch bad batch shape got=${Array.isArray(body) ? body.length : typeof body} want=${list.length}`,
+    );
+  }
+  const rows = body;
   return list.map((t, i) => {
     const user = rows[i]?.data?.user || null;
     const vod = user?.videos?.edges?.[0]?.node || null;
@@ -1037,27 +1148,79 @@ async function main() {
     console.log("deduped youtube channels", youtube.length, "→", youtubeUnique.length);
   }
 
-  const [ytRows, twRows] = await Promise.all([
-    mapPool(youtubeUnique, POOL, pullYoutube),
-    pullTwitch(twitch).catch((err) => {
-      console.error("twitch batch failed", err.message);
-      // clearLive: do not recall/sticky prior LIVE across a total GQL outage (false board).
-      return twitch.map((t) => ({
-        ...t,
-        live: null,
-        latest: null,
-        thumb: "",
-        error: err.message,
-        clearLive: true,
-      }));
-    }),
-  ]);
-
+  // Need prior board before pulls so a Twitch (or YouTube) outage cannot wipe the other side.
   let previous = null;
   try {
     previous = JSON.parse(fs.readFileSync(path.join(outDir, "feed.json"), "utf8"));
   } catch {
     /* first build */
+  }
+
+  function twitchLoginKey(row) {
+    if (row?.login) return String(row.login).toLowerCase();
+    const m = String(row?.href || "").match(/twitch\.tv\/([A-Za-z0-9_]+)/i);
+    return m ? m[1].toLowerCase() : "";
+  }
+
+  /**
+   * When Twitch GQL batch fails, keep offline directory meta — do not republish LIVE.
+   * Carried LIVE with no second prove is false-LIVE; blank LIVE during an outage is safer.
+   */
+  function carryTwitchFromPrevious(list, prev, errMsg) {
+    return list.map((t) => {
+      const login = String(t.login || "").toLowerCase();
+      const prevLive = (prev?.live || []).find(
+        (item) => item && item.platform === "twitch" && twitchLoginKey(item) === login
+      );
+      const prevOff = (prev?.offline || []).find(
+        (item) => item && item.platform === "twitch" && twitchLoginKey(item) === login
+      );
+      return {
+        ...t,
+        name: (prevLive || prevOff)?.name || t.name,
+        live: null,
+        clearLive: true,
+        latest: prevOff?.latest || null,
+        latestTitle: prevOff?.title || prevLive?.title || "",
+        thumb: prevOff?.thumb || prevLive?.thumb || t.thumb || "",
+        error: errMsg || "twitch batch failed",
+        carried: true,
+      };
+    });
+  }
+
+  /** When every YouTube probe errors, keep prior YouTube LIVE rows for re-prove — do not wipe Twitch. */
+  function carryYoutubeLiveFromPrevious(rows, prev) {
+    if (!prev?.live?.length) return rows;
+    return rows.map((row) => {
+      if (!row?.error || row.live) return row;
+      const prevLive = (prev.live || []).find(
+        (item) => item && item.platform !== "twitch" && sameLiveChannel(row, item)
+      );
+      if (!prevLive) return row;
+      return { ...row, live: { ...prevLive } };
+    });
+  }
+
+  const [ytRowsRaw, twRowsRaw] = await Promise.all([
+    mapPool(youtubeUnique, POOL, pullYoutube),
+    pullTwitch(twitch).catch((err) => {
+      console.error("twitch batch failed", err.message);
+      return { __twitchBatchFailed: true, err: err.message };
+    }),
+  ]);
+
+  let ytRows = ytRowsRaw;
+  let twRows;
+  if (twRowsRaw && twRowsRaw.__twitchBatchFailed) {
+    console.log("twitch batch failed — carrying prior Twitch board");
+    twRows = carryTwitchFromPrevious(twitch, previous, twRowsRaw.err || "twitch batch failed");
+  } else {
+    twRows = twRowsRaw;
+  }
+  if (ytRows.length && ytRows.every((row) => row && row.error)) {
+    console.log("youtube all errored — carrying prior YouTube LIVE for assembly re-prove");
+    ytRows = carryYoutubeLiveFromPrevious(ytRows, previous);
   }
 
   // Pool pressure can miss a real /live. After the batch cools, re-check blanks.
@@ -1165,6 +1328,11 @@ async function main() {
   for (const raw of twRows) {
     const row = stickLive(recall(raw, previous, now), previous, now);
     if (row.error) missed += 1;
+    // Deleted / unknown Twitch login — do not leave a dead offline card on the board.
+    if (row.gone) {
+      missed += 1;
+      continue;
+    }
     if (row.live) live.push(row.live);
     else {
       offline.push({
@@ -1290,14 +1458,28 @@ async function main() {
       : previous?.lastLiveAt || (previous?.live?.length ? previous.updated : null),
   };
 
+  await attachTelegram(feed, previous);
+
+  // Always write — even when body is unchanged — so `updated` stays fresh.
+  // Skipping the write froze `updated` and let a brief client fetch blip strip LIVE.
   if (previous && sameBoard(previous, feed)) {
-    console.log("unchanged");
-  } else {
-    fs.mkdirSync(outDir, { recursive: true });
-    const json = JSON.stringify(feed).replace(/</g, "\\u003c");
-    fs.writeFileSync(path.join(outDir, "feed.json"), JSON.stringify(feed, null, 2));
-    fs.writeFileSync(path.join(outDir, "feed.js"), `window.HEX_TV = ${json};\n`);
+    console.log("unchanged (touched updated)");
   }
+  fs.mkdirSync(outDir, { recursive: true });
+  const json = JSON.stringify(feed).replace(/</g, "\\u003c");
+  const feedJsonPath = path.join(outDir, "feed.json");
+  const feedJsPath = path.join(outDir, "feed.js");
+  const feedRssPath = path.join(outDir, "feed.rss");
+  // Atomic writes — temp then rename so a crash cannot leave feed.json ≠ feed.js / feed.rss.
+  const tmpJson = feedJsonPath + ".tmp";
+  const tmpJs = feedJsPath + ".tmp";
+  const tmpRss = feedRssPath + ".tmp";
+  fs.writeFileSync(tmpJson, JSON.stringify(feed, null, 2));
+  fs.writeFileSync(tmpJs, `window.HEX_TV = ${json};\n`);
+  fs.writeFileSync(tmpRss, buildGuideRss(feed));
+  fs.renameSync(tmpJson, feedJsonPath);
+  fs.renameSync(tmpJs, feedJsPath);
+  fs.renameSync(tmpRss, feedRssPath);
   console.log(
     `live=${feed.live.length} upcoming=${feed.upcoming.length} videos=${feed.videos.length} offline=${feed.offline.length} featured=${feed.featured.length} missed=${missed}`
   );
@@ -1346,4 +1528,5 @@ export {
   mergeWebAndroid,
   channelHref,
   pickChannelIdFromHtml,
+  buildGuideRss,
 };

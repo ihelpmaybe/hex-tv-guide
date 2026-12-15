@@ -3,6 +3,18 @@ lab/out/
 proof-audit-out.json
 _*.mjs
 
+# Local secrets / scrape residue — never ship
+youtube.env
+.curl-*
+.compare-feed.mjs
+data/youtube-api-quota.test.lock
+data/*.tmp
+data/telegram-state.json
+
+# Companion audit outs (keep runner + face)
+companion/out/
+!companion/out/.gitkeep
+
 # Retired lab residue
 lab/lab.css
 lab/lab.js

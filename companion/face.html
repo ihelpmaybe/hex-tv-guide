@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>HEX TV Guide · Companion</title>
+  <style>html,body{background:#000;color:#ddd;margin:0}</style>
+  <link rel="stylesheet" href="face.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="brand">HEX TV Guide</p>
+      <h1>Companion audit</h1>
+      <p class="sub">Local debugger — catch LIVE / SOON lies before strangers do.</p>
+    </div>
+    <div class="actions">
+      <button type="button" id="reload" class="btn">Reload report</button>
+      <p class="hint">Run <code>node companion/run.mjs</code> in the product folder, then reload.</p>
+    </div>
+  </header>
+  <main id="main">
+    <section class="status" id="status" aria-live="polite">Loading last report…</section>
+    <section class="grid" id="summary" hidden></section>
+    <section>
+      <h2>Findings</h2>
+      <div id="findings" class="findings"></div>
+    </section>
+  </main>
+  <script src="face.js" defer></script>
+</body>
+</html>

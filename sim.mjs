@@ -98,8 +98,11 @@ function dayOf(name, channel, show, announce, start, end) {
 }
 
 const denver = Date.parse("2026-11-30T19:00:00Z");
-dayOf("RHMax", "https://www.youtube.com/channel/UCrhmax/live", "jgcQcV3DbFM", denver - day, Date.parse("2026-11-30T19:32:17Z"), Date.parse("2026-11-30T20:16:42Z"));
-dayOf("SaintWolfVision", "https://www.youtube.com/channel/UCwolf/live", "8u8jVJhyJz8", denver - 2 * hour, Date.parse("2026-11-30T20:42:41Z"), Date.parse("2026-11-30T22:09:41Z"));
+// Full-length UC… ids (20+ after UC) so channelKey matches LIVE.channel to offline href.
+const rhmaxUc = "https://www.youtube.com/channel/UCrhmaxaaaaaaaaaaaaaaaaaa/live";
+const wolfUc = "https://www.youtube.com/channel/UCwolfaaaaaaaaaaaaaaaaaa/live";
+dayOf("RHMax", rhmaxUc, "jgcQcV3DbFM", denver - day, Date.parse("2026-11-30T19:32:17Z"), Date.parse("2026-11-30T20:16:42Z"));
+dayOf("SaintWolfVision", wolfUc, "8u8jVJhyJz8", denver - 2 * hour, Date.parse("2026-11-30T20:42:41Z"), Date.parse("2026-11-30T22:09:41Z"));
 
 // Live flag beats a premature end stamp (birthday co-stream failure mode).
 const moonEnd = Date.parse("2026-11-30T06:42:05Z");
@@ -119,7 +122,7 @@ const during = Date.parse("2026-11-30T21:00:00Z");
 const beaten = chooseBroadcasts("RHMax", [
   { video: video("real", "On air"), state: state({ isLiveNow: true, start: iso(during - 2 * hour) }) },
   { video: video("early", "Countdown"), state: state({ isLiveNow: true, start: iso(during + hour) }) },
-], during, "https://www.youtube.com/channel/UCrhmax/live");
+], during, rhmaxUc);
 check("the show that has started beats a countdown flag", beaten.live?.href.endsWith("real"));
 
 // Same display name, two channels. Only the one on air leaves Offline.
@@ -165,7 +168,7 @@ for (let step = 0; step < 48; step++) {
   for (let i = 0; i < 20; i++) {
     const start = during + (i - 10) * 3 * hour;
     const end = start + 2 * hour;
-    const channel = "https://www.youtube.com/channel/UC" + String(i).padStart(2, "0") + "channelidxxxx/live";
+    const channel = "https://www.youtube.com/channel/UC" + String(i).padStart(2, "0") + "channelidxxxxxxxxxx/live";
     const onAir = now >= start && now < end;
     const picked = chooseBroadcasts("Twin", [
       { video: video("v" + i, "Show"), state: state({ isLiveNow: onAir, start: iso(start), end: iso(end) }) },
@@ -335,7 +338,23 @@ const dueButNotLive = splitBoard(
   footNow
 );
 check("footgun overdue upcoming is not LIVE", dueButNotLive.live.length === 0);
-check("footgun overdue upcoming leaves SOON", dueButNotLive.upcoming.length === 0);
+check("footgun overdue past due-hold leaves SOON", dueButNotLive.upcoming.length === 0);
+const dueHeld = splitBoard(
+  {
+    live: [],
+    upcoming: [
+      {
+        name: "JustDue",
+        platform: "youtube",
+        href: "https://www.youtube.com/watch?v=justdue1234",
+        start: iso(footNow - 10 * 60 * 1000),
+      },
+    ],
+    offline: [],
+  },
+  footNow
+);
+check("footgun just-overdue stays due not LIVE", dueHeld.live.length === 0 && dueHeld.upcoming.length === 1 && dueHeld.upcoming[0].due === true);
 
 const twinLive = splitBoard(
   {
@@ -484,7 +503,7 @@ const atExactStart = splitBoard(
   footNow
 );
 check("footgun start===now is not LIVE", atExactStart.live.length === 0);
-check("footgun start===now drops from SOON", atExactStart.upcoming.length === 0);
+check("footgun start===now stays due in SOON", atExactStart.upcoming.length === 1 && atExactStart.upcoming[0].due === true);
 
 // LIVE with UC id drops offline /channel/UC twin even when live.href is a watch URL.
 const watchOnlyLive = splitBoard(
@@ -510,7 +529,8 @@ const watchOnlyLive = splitBoard(
 );
 check("footgun watch+id LIVE drops UC offline twin", watchOnlyLive.live.length === 1 && watchOnlyLive.offline.length === 0);
 
-// Twitch LIVE by login drops offline that only has display-name identity.
+// Display-name alone is not an identity — empty-href offline with same label stays
+// (no tw-name / name: keys). Login-keyed LIVE still drops offline with the same login href.
 const twNameTwin = splitBoard(
   {
     live: [{ name: "Coffee Show", platform: "twitch", href: "https://twitch.tv/cryptocoffee369" }],
@@ -519,7 +539,16 @@ const twNameTwin = splitBoard(
   },
   footNow
 );
-check("footgun twitch login LIVE drops tw-name offline", twNameTwin.offline.length === 0);
+check("footgun display-name alone does not drop empty-href offline", twNameTwin.offline.length === 1);
+const twLoginTwin = splitBoard(
+  {
+    live: [{ name: "Coffee Show", platform: "twitch", href: "https://twitch.tv/cryptocoffee369" }],
+    upcoming: [],
+    offline: [{ name: "Other Label", platform: "twitch", href: "https://twitch.tv/cryptocoffee369" }],
+  },
+  footNow
+);
+check("footgun twitch login LIVE drops same-login offline", twLoginTwin.offline.length === 0);
 
 check(
   "footgun reconcile kills stale Data API live",

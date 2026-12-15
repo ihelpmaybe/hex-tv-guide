@@ -220,7 +220,7 @@
         const k = Board.channelKey(row);
         if (k) priorityKeys.add(k);
       }
-      if (row.name) priorityKeys.add("name:" + String(row.name).trim().toLowerCase());
+      // Do not key on display name — shared labels must not hide other offline crawls.
     }
     const offlineItems = (src.offline || [])
       .filter((row) => {
@@ -230,7 +230,6 @@
           const k = Board.channelKey(row);
           if (k && priorityKeys.has(k)) return false;
         }
-        if (row.name && priorityKeys.has("name:" + String(row.name).trim().toLowerCase())) return false;
         return true;
       })
       .map((row) => ({

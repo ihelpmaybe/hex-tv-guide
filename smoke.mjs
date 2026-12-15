@@ -607,7 +607,7 @@ check("paintedBoardSig changes when live moves", paintedBoardSig(splitDue) !== p
 check("guide-bars SOON has no 12h cap", !kitJs.includes("row._start - now <= UPCOMING_WINDOW_MS") && kitJs.includes("Same law as Guide UPCOMING"));
 check(
   "guide loads local kit chrome",
-  html.includes('href="kit/guide-bars.css?v=12"') && html.includes('src="kit/guide-bars.js?v=14"'),
+  html.includes('href="kit/guide-bars.css?v=13"') && html.includes('src="kit/guide-bars.js?v=14"'),
 );
 check("pages-proof fails closed on inconclusive", fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("player inconclusive") && fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("cannot prove ownership"));
 check("actions freshness uses feed.updated", fs.readFileSync(path.join(root, ".github/workflows/refresh.yml"), "utf8").includes("feed.updated"));
@@ -791,11 +791,11 @@ check(
     css.includes(".row.reddit .name::before"),
 );
 check(
-  "title uses HEX gradient",
-  /h1\s*\{[^}]*background:\s*linear-gradient/.test(kitCss) && kitCss.includes("color: transparent"),
+  "title is a solid label",
+  /h1\s*\{[^}]*color:\s*#fff/.test(kitCss) && !/h1\s*\{[^}]*linear-gradient/.test(kitCss),
 );
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=45"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=46"'));
 check("soft refresh updates twitch offline metas", app.includes('getElementById("twitch")') && app.includes("twitchOff.forEach"));
 const liveDup = splitBoard(
   {
@@ -834,14 +834,14 @@ check("live hero sits on top", html.indexOf('id="live-section"') < html.indexOf(
 check("price ticks show direction", kitJs.includes("priceChange?.h24") && kitJs.includes('"px " + dir') && kitCss.includes(".tick .px.up") && kitCss.includes(".tick .px.down"));
 check("title tickers when long", app.includes("armTitleTickers") && app.includes("is-ticker") && css.includes("title-crawl"));
 check("live row badge", css.includes('.row.live .name::before') && css.includes('content: "LIVE · "'));
-check("live cards heartbeat", css.includes("live-heartbeat") && css.includes(".row.live") && css.includes("upcoming-pulse"));
+check("live cards are square", css.includes("border-radius: 0") && css.includes(".row.live") && !css.includes("live-heartbeat"));
 check(
-  "imminent upcoming green pulse",
+  "imminent upcoming is a hard rule",
   app.includes("upcomingUrgencyClass") &&
     app.includes("imminent-hot") &&
-    css.includes("upcoming-imminent-pulse") &&
-    css.includes("upcoming-imminent-hot-pulse") &&
-    css.includes('.row.upcoming.imminent'),
+    css.includes(".row.upcoming.imminent") &&
+    css.includes("#00f878") &&
+    !css.includes("upcoming-imminent-pulse"),
 );
 const refreshSrc = fs.readFileSync(path.join(root, "refresh.mjs"), "utf8");
 const liveMemSrc = fs.readFileSync(path.join(root, "live-memory.mjs"), "utf8");
@@ -1005,10 +1005,29 @@ check(
     fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("FALSE_LIVE"),
 );
 check(
-  "companion can report hard fails to bug bot",
+  "companion can report alerts to bug bot",
   fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("--report") &&
     fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("/api/report") &&
-    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("guide-companion"),
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("guide-companion") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("REPORT_MED_CODES") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("reportAlertFindings"),
+);
+check(
+  "companion audits Guide Telegram announce state",
+  fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TELEGRAM_MISS") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TELEGRAM_ORPHAN") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TELEGRAM_FALSE_ALERT") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("readAlertedFromFile"),
+);
+check(
+  "companion fails loud when REPORT_API_KEY missing",
+  fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("COMPANION REPORT BLOCKED") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("fatal: true"),
+);
+check(
+  "companion bug-bot lines include a fix hint",
+  fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("function fixHint") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("formatFindingLine"),
 );
 check(
   "proveLiveOwned fail-closed without UC",
@@ -1097,7 +1116,7 @@ check(
   app.includes("function paintClock") && app.includes("setInterval(paintClock"),
 );
 check("sticky memory fields written", refreshSrc.includes("lastLive:") && refreshSrc.includes("lastLiveAt:") && refreshSrc.includes("resolveYoutubeChannelId"));
-check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));
+check("row hover stays flat", css.includes(".row:hover") && css.includes("background: #242424") && !css.includes("scale(1.03)"));
 check(
   "ticker symbol colors",
   ["#ffdb01", "#fe01fa", "#00eaff"].every((color) => kitCss.includes(color)) &&

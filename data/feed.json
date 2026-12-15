@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:02:19.491Z",
+  "updated": "2026-12-15T13:03:45.691Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,16 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "CryptoCoffee",
-      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
-      "href": "https://twitch.tv/cryptocoffee369",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "viewers": 1,
-      "platform": "twitch"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -141,6 +132,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i4.ytimg.com/vi/WNCFYF8qM_4/hqdefault.jpg",
+      "latest": "2026-12-15T11:11:25+00:00",
+      "latestKind": "end",
+      "title": "2027 WILL BE FANTASTIC FOR CRYPTO AND ALTCOINS LIKE SOLANA, HEX AND PULSECHAIN!!!!!!",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -256,15 +256,6 @@
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/ez8z-KVd47g/hqdefault.jpg",
-      "latest": "2026-12-11T23:38:10+00:00",
-      "latestKind": "end",
-      "title": "TRUST THE PROCESS !! IN HEX AND PULSECHAIN AND ETHEREUM AND SOLANA AND ZCASH AND NEAR PROTOCOL !!!!",
-      "platform": "youtube"
     },
     {
       "name": "DJcRYPTOMATic",
@@ -574,17 +565,16 @@
       "latestKind": "end",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
-    }
-  ],
-  "lastLive": [
+    },
     {
       "name": "CryptoCoffee",
-      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "viewers": 1,
+      "latest": "2026-12-14T15:13:36.341727Z",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-15T13:02:19.491Z"
+  "lastLive": [],
+  "lastLiveAt": "2026-12-15T12:33:06.233Z"
 }

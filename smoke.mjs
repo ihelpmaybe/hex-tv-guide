@@ -535,6 +535,23 @@ const stickyCleared = stickLive(
   t0
 );
 check("a confirmed end clears sticky live", stickyCleared.live == null);
+const twitchOfflinePrev = {
+  updated: "2026-11-30T20:50:00Z",
+  live: [{ name: "CryptoCoffee", platform: "twitch", href: "https://twitch.tv/cryptocoffee369", title: "On", viewers: 1 }],
+  offline: [],
+};
+const twitchConfirmedOff = stickLive(
+  { name: "CryptoCoffee", login: "cryptocoffee369", live: null, error: null, clearLive: true },
+  twitchOfflinePrev,
+  t0
+);
+check("confirmed twitch offline clears sticky live", twitchConfirmedOff.live == null);
+const twitchSilentMiss = stickLive(
+  { name: "CryptoCoffee", login: "cryptocoffee369", live: null, error: null },
+  twitchOfflinePrev,
+  t0
+);
+check("twitch without clearLive still sticky on silent miss", twitchSilentMiss.live?.href === "https://twitch.tv/cryptocoffee369");
 const stickyOld = stickLive(
   { name: "RHMax", platform: "youtube", href: "https://www.youtube.com/channel/UCrhmax/live", live: null, error: null, videos: [] },
   { ...previous, updated: "2026-11-30T18:00:00Z" },
@@ -640,6 +657,10 @@ check(
 check(
   "dataApi puts key in query string",
   refreshSrc.includes('&key="') && refreshSrc.includes("encodeURIComponent(YOUTUBE_API_KEY)"),
+);
+check(
+  "twitch confirmed offline sets clearLive",
+  refreshSrc.includes("clearLive: !stream") && refreshSrc.includes("platform !== \"twitch\""),
 );
 check("sticky memory fields written", refreshSrc.includes("lastLive:") && refreshSrc.includes("lastLiveAt:") && refreshSrc.includes("resolveYoutubeChannelId"));
 check("row hover brightens", css.includes(".row:hover") && css.includes("scale(1.03)") && !css.includes(".row:hover { opacity"));

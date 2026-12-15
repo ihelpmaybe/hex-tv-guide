@@ -928,11 +928,15 @@ async function pullTwitch(list) {
     const useLast = Number.isFinite(lastAt) && lastAt > (Number.isFinite(vodAt) ? vodAt : 0);
     const latest = useLast ? last.startedAt : vod?.publishedAt || last?.startedAt || null;
     const latestTitle = useLast ? last?.title || "" : vod?.title || last?.title || "";
+    // stream:null from a successful GQL user lookup is confirmed offline.
+    // Without clearLive, stickLive re-publishes the prior LIVE card and
+    // refreshes updated — Twitch sticky never expires (Pages false-live).
     return {
       ...t,
       name: t.name || user?.displayName || t.login,
       thumb: user?.profileImageURL || "",
       gone: !user,
+      clearLive: !stream,
       live: stream
         ? {
             name: t.name || user.displayName || t.login,
@@ -1182,7 +1186,14 @@ async function main() {
     videos: videos.slice(0, VIDEO_CAP),
     offline,
     // Survive one empty live publish so sticky / prior-live recheck still have memory.
-    lastLive: live.length ? live : previous?.lastLive || previous?.live || [],
+    // Drop Twitch logins we just confirmed offline so a later API blip cannot resurrect them.
+    lastLive: live.length
+      ? live
+      : (previous?.lastLive || previous?.live || []).filter((item) => {
+          if (!item || item.platform !== "twitch") return true;
+          const login = String(item.href || "").match(/twitch\.tv\/([A-Za-z0-9_]+)/i)?.[1]?.toLowerCase();
+          return !login || !twRows.some((row) => row?.clearLive && !row.live && row.login === login);
+        }),
     lastLiveAt: live.length
       ? feedUpdated
       : previous?.lastLiveAt || (previous?.live?.length ? previous.updated : null),

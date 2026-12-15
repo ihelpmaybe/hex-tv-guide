@@ -29,6 +29,11 @@ const LIVE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const UPCOMING_MS = 14 * 24 * 60 * 60 * 1000;
 const ON_AIR_MS = 12 * 60 * 60 * 1000;
 const POOL = 3;
+/** Wall clock for YouTube probes — Twitch must still publish clearLive when Data API quota forces slow innertube. */
+const YT_PROBE_BUDGET_MS = Math.max(
+  60_000,
+  Number(process.env.YT_PROBE_BUDGET_MS || 3 * 60 * 1000) || 3 * 60 * 1000,
+);
 
 const TABS = [
   ["YouTube", ["youtube", "twitch"]],
@@ -132,11 +137,27 @@ function entries(xml) {
   return out;
 }
 
-async function mapPool(items, n, fn) {
+async function mapPool(items, n, fn, opts = {}) {
   const ret = new Array(items.length);
   let i = 0;
+  const deadline = Number.isFinite(opts.deadlineMs) ? Date.now() + opts.deadlineMs : Infinity;
+  let budgetHit = false;
   async function worker() {
     while (i < items.length) {
+      if (Date.now() >= deadline) {
+        budgetHit = true;
+        while (i < items.length) {
+          const idx = i++;
+          const base = items[idx] && typeof items[idx] === "object" ? items[idx] : {};
+          ret[idx] = {
+            ...base,
+            videos: null,
+            live: null,
+            error: "youtube probe budget",
+          };
+        }
+        return;
+      }
       const idx = i++;
       try {
         ret[idx] = await fn(items[idx]);
@@ -150,7 +171,8 @@ async function mapPool(items, n, fn) {
       }
     }
   }
-  await Promise.all(Array.from({ length: Math.min(n, items.length) }, worker));
+  await Promise.all(Array.from({ length: Math.min(n, Math.max(items.length, 1)) }, worker));
+  if (budgetHit) console.log("youtube probe budget hit after " + opts.deadlineMs + "ms");
   return ret;
 }
 
@@ -1202,35 +1224,33 @@ async function main() {
     });
   }
 
-  const [ytRowsRaw, twRowsRaw] = await Promise.all([
-    mapPool(youtubeUnique, POOL, pullYoutube),
-    pullTwitch(twitch).catch((err) => {
-      console.error("twitch batch failed", err.message);
-      return { __twitchBatchFailed: true, err: err.message };
-    }),
-  ]);
-
-  let ytRows = ytRowsRaw;
+  // Twitch first (fast GQL). Never let a slow YouTube quota/innertube pass block Twitch clearLive.
   let twRows;
-  if (twRowsRaw && twRowsRaw.__twitchBatchFailed) {
+  try {
+    twRows = await pullTwitch(twitch);
+  } catch (err) {
+    console.error("twitch batch failed", err.message);
     console.log("twitch batch failed — carrying prior Twitch board");
-    twRows = carryTwitchFromPrevious(twitch, previous, twRowsRaw.err || "twitch batch failed");
-  } else {
-    twRows = twRowsRaw;
+    twRows = carryTwitchFromPrevious(twitch, previous, err.message || "twitch batch failed");
   }
+
+  const ytStarted = Date.now();
+  let ytRows = await mapPool(youtubeUnique, POOL, pullYoutube, { deadlineMs: YT_PROBE_BUDGET_MS });
   if (ytRows.length && ytRows.every((row) => row && row.error)) {
     console.log("youtube all errored — carrying prior YouTube LIVE for assembly re-prove");
     ytRows = carryYoutubeLiveFromPrevious(ytRows, previous);
   }
 
+  const ytBudgetLeft = () => Date.now() - ytStarted < YT_PROBE_BUDGET_MS;
+
   // Pool pressure can miss a real /live. After the batch cools, re-check blanks.
   const blank = ytRows.filter((row) => row && row.id && !row.live && !row.error);
-  if (blank.length) {
+  if (blank.length && ytBudgetLeft()) {
     const rescued = await mapPool(blank, 2, async (ch) => {
       const page = await channelLivePage(ch.id);
       if (!page?.state?.isLiveNow) return null;
       return pullYoutube(ch);
-    });
+    }, { deadlineMs: Math.max(5_000, YT_PROBE_BUDGET_MS - (Date.now() - ytStarted)) });
     let fixed = 0;
     for (const row of rescued) {
       if (!row?.live || !row.id) continue;
@@ -1241,14 +1261,20 @@ async function main() {
       }
     }
     if (fixed) console.log("rescued live after pool", fixed);
+  } else if (blank.length) {
+    console.log("skip youtube rescue — probe budget exhausted");
   }
 
   // Channels that were LIVE last feed (or in lastLive memory) but came back blank — harder second look.
   const priorLive = liveMemory(previous).items.filter((item) => item && item.platform !== "twitch");
-  if (priorLive.length) {
+  if (priorLive.length && ytBudgetLeft()) {
     let restored = 0;
     let cleared = 0;
     for (const prev of priorLive) {
+      if (!ytBudgetLeft()) {
+        console.log("skip prior-live recheck remainder — probe budget exhausted");
+        break;
+      }
       const idx = ytRows.findIndex((row) => row && sameLiveChannel(row, prev));
       if (idx < 0) continue;
       const ch = ytRows[idx];
@@ -1267,6 +1293,8 @@ async function main() {
       cleared += 1;
     }
     if (restored || cleared) console.log("prior-live recheck restored=" + restored + " cleared=" + cleared);
+  } else if (priorLive.length) {
+    console.log("skip prior-live recheck — probe budget exhausted");
   }
 
   const live = [];

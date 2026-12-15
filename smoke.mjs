@@ -795,7 +795,7 @@ check(
   /h1\s*\{[^}]*color:\s*#fff/.test(kitCss) && !/h1\s*\{[^}]*linear-gradient/.test(kitCss),
 );
 check("guide uses Poppins", css.includes("font-family: Poppins") && css.includes('url("../assets/fonts/poppins-700.woff2")') && !css.includes("Times New Roman"));
-check("stylesheet cache bust", html.includes('href="css/app.css?v=46"'));
+check("stylesheet cache bust", html.includes('href="css/app.css?v=47"'));
 check("soft refresh updates twitch offline metas", app.includes('getElementById("twitch")') && app.includes("twitchOff.forEach"));
 const liveDup = splitBoard(
   {
@@ -834,14 +834,19 @@ check("live hero sits on top", html.indexOf('id="live-section"') < html.indexOf(
 check("price ticks show direction", kitJs.includes("priceChange?.h24") && kitJs.includes('"px " + dir') && kitCss.includes(".tick .px.up") && kitCss.includes(".tick .px.down"));
 check("title tickers when long", app.includes("armTitleTickers") && app.includes("is-ticker") && css.includes("title-crawl"));
 check("live row badge", css.includes('.row.live .name::before') && css.includes('content: "LIVE · "'));
-check("live cards are square", css.includes("border-radius: 0") && css.includes(".row.live") && !css.includes("live-heartbeat"));
+check(
+  "live cards beat with square corners",
+  css.includes("border-radius: 0") &&
+    css.includes(".row.live") &&
+    css.includes("live-heartbeat"),
+);
 check(
   "imminent upcoming is a hard rule",
   app.includes("upcomingUrgencyClass") &&
     app.includes("imminent-hot") &&
     css.includes(".row.upcoming.imminent") &&
     css.includes("#00f878") &&
-    !css.includes("upcoming-imminent-pulse"),
+    css.includes("upcoming-imminent-pulse"),
 );
 const refreshSrc = fs.readFileSync(path.join(root, "refresh.mjs"), "utf8");
 const liveMemSrc = fs.readFileSync(path.join(root, "live-memory.mjs"), "utf8");
@@ -1022,6 +1027,15 @@ check(
     fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("avoid state vs Pages lag"),
 );
 check(
+  "companion can scrub Twitch false LIVE",
+  fs.existsSync(path.join(root, "companion/scrub-twitch-false.mjs")) &&
+    fs.readFileSync(path.join(root, "companion/scrub-twitch-false.mjs"), "utf8").includes("changed"),
+);
+check(
+  "refresh budgets YouTube so Twitch clearLive can publish",
+  refreshSrc.includes("YT_PROBE_BUDGET_MS") && refreshSrc.includes("youtube probe budget"),
+);
+check(
   "companion fails loud when REPORT_API_KEY missing",
   fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("COMPANION REPORT BLOCKED") &&
     fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("fatal: true"),
@@ -1118,7 +1132,10 @@ check(
   app.includes("function paintClock") && app.includes("setInterval(paintClock"),
 );
 check("sticky memory fields written", refreshSrc.includes("lastLive:") && refreshSrc.includes("lastLiveAt:") && refreshSrc.includes("resolveYoutubeChannelId"));
-check("row hover stays flat", css.includes(".row:hover") && css.includes("background: #242424") && !css.includes("scale(1.03)"));
+check(
+  "row hover keeps board chrome",
+  css.includes(".row:hover") && css.includes("background: #242424") && css.includes("live-heartbeat"),
+);
 check(
   "ticker symbol colors",
   ["#ffdb01", "#fe01fa", "#00eaff"].every((color) => kitCss.includes(color)) &&

@@ -1037,7 +1037,14 @@ check(
   "companion treats player bot-wall as inconclusive not false LIVE",
   fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("LOGIN_REQUIRED") &&
     fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TVHTML5_SIMPLY") &&
-    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("bot wall or empty"),
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("Bot wall with only a title"),
+);
+check(
+  "companion does not bug-bot routine TRANSITION_GAP no-shows",
+  fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("usual no-show") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes(
+      "// TRANSITION_GAP (probe not live) = usual no-show / waiting room — log only, do not bug-bot.",
+    ),
 );
 check(
   "refresh budgets YouTube so Twitch clearLive can publish",

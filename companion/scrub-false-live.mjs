@@ -74,14 +74,20 @@ async function playerMeta(videoId) {
         status === "LOGIN_REQUIRED" || /sign in to confirm you.?re not a bot/i.test(reason);
       const v = json.videoDetails || {};
       const d = json.microformat?.playerMicroformatRenderer?.liveBroadcastDetails;
+      const liveSignal = d?.isLiveNow === true || v.isLive === true;
       const hasDetails = Boolean(v.videoId || v.title || d);
-      if ((botWall && !hasDetails) || !hasDetails) {
+      if (!hasDetails) {
+        await sleep(200);
+        continue;
+      }
+      // Bot wall with title only — inconclusive; do not scrub as offline.
+      if (botWall && !liveSignal) {
         await sleep(200);
         continue;
       }
       return {
         channelId: v.channelId || json.microformat?.playerMicroformatRenderer?.externalChannelId || null,
-        isLiveNow: d?.isLiveNow === true || v.isLive === true,
+        isLiveNow: liveSignal,
       };
     }
   }

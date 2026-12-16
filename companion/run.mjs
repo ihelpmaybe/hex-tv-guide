@@ -43,7 +43,7 @@ const DEFAULT_BUG_URL = "http://127.0.0.1:8799/api/report";
 const REPORT_MED_CODES = new Set([
   "FEED_STALE",
   "LIVE_FUTURE_START",
-  "TRANSITION_GAP",
+  // TRANSITION_GAP (probe not live) = usual no-show / waiting room — log only, do not bug-bot.
   "TWITCH_CHECK_FAILED",
   "TELEGRAM_MISS",
   "TELEGRAM_ORPHAN",
@@ -356,12 +356,14 @@ async function playerMeta(videoId) {
         status === "LOGIN_REQUIRED" || /sign in to confirm you.?re not a bot/i.test(reason);
       const v = json.videoDetails || {};
       const d = json.microformat?.playerMicroformatRenderer?.liveBroadcastDetails;
+      const liveSignal = d?.isLiveNow === true || v.isLive === true;
       const hasDetails = Boolean(v.videoId || v.title || d);
-      if (botWall && !hasDetails) {
-        await sleep(200);
-        continue; // next client
-      }
       if (!hasDetails) {
+        await sleep(200);
+        continue;
+      }
+      // Bot wall with only a title (no live bit) is inconclusive — never FALSE_LIVE from that.
+      if (botWall && !liveSignal) {
         await sleep(200);
         continue;
       }
@@ -369,7 +371,7 @@ async function playerMeta(videoId) {
         channelId: v.channelId || json.microformat?.playerMicroformatRenderer?.externalChannelId || null,
         title: v.title || "",
         // Prefer liveBroadcastDetails; videoDetails.isLive is the TV-client fallback when WEB is walled.
-        isLiveNow: d?.isLiveNow === true || v.isLive === true,
+        isLiveNow: liveSignal,
         start: d?.startTimestamp || null,
         status: status || client.clientName,
         client: client.clientName,
@@ -391,7 +393,13 @@ async function channelLooksLive(channelId) {
   if (/LIVE_STREAM_OFFLINE/.test(html)) return { ok: true, live: false, reason: "LIVE_STREAM_OFFLINE" };
   const fromWatch = (res.url || "").match(/[?&]v=([A-Za-z0-9_-]{11})/);
   const vid = fromWatch?.[1] || "";
-  if (!vid) return { ok: true, live: false, reason: "no_redirect_video" };
+  if (!vid) {
+    // Bot pages often stay on /live with no watch redirect — inconclusive, not offline.
+    if (/sign in to confirm|LOGIN_REQUIRED|consent\.youtube/i.test(html)) {
+      return { ok: false, reason: "bot_wall" };
+    }
+    return { ok: false, reason: "no_redirect_video" };
+  }
   const meta = await playerMeta(vid);
   if (!meta) return { ok: false, reason: "player_inconclusive", videoId: vid };
   const owned = proveLiveOwned(
@@ -576,14 +584,17 @@ for (const row of feedUpcoming) {
       finding.probe = probe;
       if (probe.ok && probe.live) {
         add("high", "TRANSITION_MISS", "UPCOMING start passed, channel is live, feed has no LIVE", finding);
-      } else {
+      } else if (probe.ok && !probe.live) {
+        // Scheduled start passed and channel is offline — usual no-show / ended early.
         add("med", "TRANSITION_GAP", "UPCOMING start passed and not on LIVE (probe not live)", finding);
+      } else {
+        add("med", "TRANSITION_GAP", "UPCOMING start passed; live probe inconclusive", finding);
       }
       await sleep(350);
       continue;
     }
   }
-  add("high", "TRANSITION_GAP", "UPCOMING start passed and not on LIVE board", finding);
+  add("med", "TRANSITION_GAP", "UPCOMING start passed and not on LIVE board (no probe)", finding);
 }
 
 // Prove YouTube LIVE cards

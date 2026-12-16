@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:07:12.896Z",
+  "updated": "2026-12-16T03:12:30.666Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,14 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "What's The Plan For 2027",
+      "href": "https://www.youtube.com/watch?v=x_TwZi5mpeM",
+      "thumb": "https://i1.ytimg.com/vi/x_TwZi5mpeM/hqdefault.jpg",
+      "published": "2026-12-16T02:00:35+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "title": "The latest crypto scam",
       "href": "https://www.youtube.com/watch?v=n26Ocl-bO14",
@@ -80,22 +88,6 @@
       "href": "https://www.youtube.com/watch?v=F4OfWn6yN_w",
       "thumb": "https://i3.ytimg.com/vi/F4OfWn6yN_w/hqdefault.jpg",
       "published": "2026-12-15T18:53:38+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "title": "Steeler Vs Jaguars $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/qT83p5i4l3Q/hqdefault.jpg",
-      "published": "2026-12-15T07:43:12+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "Why Everybody Is Scared Of 2027",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
-      "published": "2026-12-15T00:56:23+00:00",
       "platform": "youtube"
     },
     {
@@ -115,14 +107,6 @@
       "platform": "youtube"
     },
     {
-      "name": "SaintWolfVision",
-      "title": "Pulsechiain NEWS | DXY ETH and BTC",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
-      "published": "2026-12-14T18:43:45+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "KG",
       "title": "D/D/D High Level Gameplay Yu-Gi-Oh",
       "href": "https://www.youtube.com/watch?v=ug9jdERp0Jg",
@@ -131,27 +115,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Vibra Finance",
-      "title": "Pulsechain holders, What is happening to Richard Heart?",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
-      "published": "2026-12-11T01:42:42+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
       "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
       "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
       "published": "2026-12-08T18:53:54+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "RHMax",
-      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "published": "2026-12-07T20:37:41+00:00",
       "platform": "youtube"
     },
     {
@@ -191,20 +159,11 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/qT83p5i4l3Q/hqdefault.jpg",
-      "latest": "2026-12-15T07:43:12+00:00",
-      "latestKind": "published",
-      "title": "Steeler Vs Jaguars $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "platform": "youtube"
-    },
-    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
       "latest": "2026-12-15T00:56:23+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Why Everybody Is Scared Of 2027",
       "platform": "youtube"
     },
@@ -227,11 +186,20 @@
       "platform": "youtube"
     },
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i2.ytimg.com/vi/qT83p5i4l3Q/hqdefault.jpg",
+      "latest": "2026-12-14T19:27:59+00:00",
+      "latestKind": "end",
+      "title": "Steeler Vs Jaguars $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
       "latest": "2026-12-14T18:43:45+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Pulsechiain NEWS | DXY ETH and BTC",
       "platform": "youtube"
     },
@@ -310,7 +278,7 @@
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
       "latest": "2026-12-11T01:42:42+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Pulsechain holders, What is happening to Richard Heart?",
       "platform": "youtube"
     },
@@ -327,7 +295,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
       "latest": "2026-12-10T22:43:24+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "platform": "youtube"
     },
@@ -363,7 +331,7 @@
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "latest": "2026-12-07T20:37:41+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
@@ -389,7 +357,7 @@
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/hngus7SUesM/hqdefault.jpg",
-      "latest": "2026-11-19T04:01:59+00:00",
+      "latest": "2026-11-18T15:42:21+00:00",
       "latestKind": "end",
       "title": "The Last Hexasian Livestream before GTA VI",
       "platform": "youtube"
@@ -449,10 +417,10 @@
     {
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
-      "latest": "2026-06-04T14:36:00+00:00",
-      "latestKind": "published",
-      "title": "Degen Round Table - Brandon",
+      "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
+      "latest": "2026-06-04T01:40:50+00:00",
+      "latestKind": "end",
+      "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },
     {
@@ -477,7 +445,7 @@
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
       "latest": "2026-01-31T20:32:33+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
     },
@@ -485,7 +453,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
+      "latest": "2025-11-07T07:34:56+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -504,7 +472,7 @@
       "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
       "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
       "latest": "2025-07-31T23:10:48+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "RH MA stream",
       "platform": "youtube"
     },
@@ -521,8 +489,8 @@
       "name": "Whitney Magic",
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
-      "latest": "2025-04-04T14:38:03+00:00",
-      "latestKind": "published",
+      "latest": "2025-04-04T02:32:23+00:00",
+      "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -574,8 +542,8 @@
       "name": "Richard Heart",
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
-      "latest": "2022-07-18T17:21:00+00:00",
-      "latestKind": "published",
+      "latest": "2022-07-18T17:15:45+00:00",
+      "latestKind": "end",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
     },

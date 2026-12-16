@@ -24,7 +24,3 @@ lab/phone-live.png
 lab/canaries.json
 lab/discover-live.mjs
 lab/loop.mjs
-
-node_modules/
-
-dist/

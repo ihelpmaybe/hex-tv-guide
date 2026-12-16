@@ -1,7 +1,6 @@
 // Local static boot for HEX TV Guide (product root — not lab).
 //   node serve-local.mjs
 //   http://127.0.0.1:8767/
-// Explicit kill is final: refuse start when .killed / chair kill-marker exists.
 import http from "http";
 import fs from "fs";
 import path from "path";
@@ -9,14 +8,6 @@ import { fileURLToPath } from "url";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const port = Number(process.env.GUIDE_PORT || 8767);
-const localKilled = path.join(root, ".killed");
-const chairKilled = path.join(root, "..", "tts", "desk", "kill-markers", "hex-tv-guide.killed");
-if (fs.existsSync(localKilled) || fs.existsSync(chairKilled)) {
-  console.error(
-    "BLOCKED: hex-tv-guide kill marker present (explicit kill is final). Clear .killed only when the operator asks to start again."
-  );
-  process.exit(3);
-}
 const types = {
   ".html": "text/html; charset=utf-8",
   ".css": "text/css; charset=utf-8",

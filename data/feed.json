@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:19:53.526Z",
+  "updated": "2026-12-16T20:25:34.272Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,15 +55,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "SaintWolfVision",
-      "title": "Markets hit HARD | Pulsechain DEV speaks",
-      "href": "https://www.youtube.com/watch?v=z9TDMM3SGzs",
-      "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
-      "start": "2026-12-16T20:21:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live"
-    },
     {
       "name": "WhatTheHEX",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
@@ -154,6 +145,14 @@
       "href": "https://www.youtube.com/watch?v=IKyEZHsQ6CY",
       "thumb": "https://i2.ytimg.com/vi/IKyEZHsQ6CY/hqdefault.jpg",
       "published": "2026-12-14T21:12:58+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "Pulsechiain NEWS | DXY ETH and BTC",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
+      "published": "2026-12-14T18:43:45+00:00",
       "platform": "youtube"
     },
     {
@@ -482,7 +481,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:14:42.590Z",
+  "updated": "2026-12-16T04:17:37.424Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -506,7 +506,7 @@
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-14T22:55:49+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
     },

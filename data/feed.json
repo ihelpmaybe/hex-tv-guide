@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:28:56.435Z",
+  "updated": "2026-12-16T01:34:49.526Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Kryptonite Show",
+      "title": "Bitcoin & Altcoins! Mixed PPI! PQAI Update!",
+      "href": "https://www.youtube.com/watch?v=l_BjCQUtIu0",
+      "thumb": "https://i1.ytimg.com/vi/l_BjCQUtIu0/hqdefault.jpg",
+      "platform": "youtube",
+      "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ",
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ"
+    }
+  ],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -196,15 +206,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i1.ytimg.com/vi/l_BjCQUtIu0/hqdefault.jpg",
-      "latest": "2026-12-16T00:42:59+00:00",
-      "latestKind": "published",
-      "title": "Bitcoin & Altcoins! Mixed PPI! PQAI Update!",
-      "platform": "youtube"
-    },
     {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:48:50.117Z",
+  "updated": "2026-12-16T11:55:06.440Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "href": "https://www.youtube.com/watch?v=J6UGspjooCQ",
       "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "viewers": "58",
+      "viewers": "68",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "id": "UCk_xPFneQ39-G1VlVHOn9NA"
@@ -151,19 +151,19 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "title": "\"Good thing I'm not driving then, is it?\"",
+      "href": "https://www.youtube.com/watch?v=0Ae_hFmI9-E",
+      "thumb": "https://i1.ytimg.com/vi/0Ae_hFmI9-E/hqdefault.jpg",
+      "published": "2026-12-14T20:22:45+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "title": "Pulsechiain NEWS | DXY ETH and BTC",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
       "published": "2026-12-14T18:43:45+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
-      "published": "2026-12-14T16:14:09+00:00",
       "platform": "youtube"
     },
     {
@@ -309,7 +309,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
       "latest": "2026-12-14T16:14:09+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
       "platform": "youtube"
     },
@@ -395,7 +395,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T17:57:21+00:00",
+      "latest": "2026-12-10T04:00:25Z",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -664,11 +664,11 @@
       "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "href": "https://www.youtube.com/watch?v=J6UGspjooCQ",
       "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "viewers": "58",
+      "viewers": "68",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "id": "UCk_xPFneQ39-G1VlVHOn9NA"
     }
   ],
-  "lastLiveAt": "2026-12-16T11:48:50.117Z"
+  "lastLiveAt": "2026-12-16T11:55:06.440Z"
 }

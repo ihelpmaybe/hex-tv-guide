@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T05:45:11.730Z",
+  "updated": "2026-12-16T05:48:39.287Z",
   "videoDays": 14,
-  "missed": 0,
+  "missed": 1,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -53,18 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "PulseRayVision",
-      "title": "Round 16 is OVER! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "href": "https://www.youtube.com/watch?v=rJBs29RxnTU",
-      "thumb": "https://i3.ytimg.com/vi/rJBs29RxnTU/hqdefault.jpg",
-      "viewers": "6",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "id": "UCfySj3nKqjM44iD58oB8Hyw"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -663,19 +652,15 @@
       "latestKind": "published",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
-    }
-  ],
-  "lastLive": [
+    },
     {
       "name": "PulseRayVision",
-      "title": "Round 16 is OVER! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "href": "https://www.youtube.com/watch?v=rJBs29RxnTU",
-      "thumb": "https://i3.ytimg.com/vi/rJBs29RxnTU/hqdefault.jpg",
-      "viewers": "6",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "id": "UCfySj3nKqjM44iD58oB8Hyw"
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "",
+      "latest": null,
+      "platform": "youtube"
     }
   ],
+  "lastLive": [],
   "lastLiveAt": "2026-12-16T05:45:11.730Z"
 }

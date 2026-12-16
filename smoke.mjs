@@ -1027,9 +1027,10 @@ check(
     fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("avoid state vs Pages lag"),
 );
 check(
-  "companion can scrub Twitch false LIVE",
-  fs.existsSync(path.join(root, "companion/scrub-twitch-false.mjs")) &&
-    fs.readFileSync(path.join(root, "companion/scrub-twitch-false.mjs"), "utf8").includes("changed"),
+  "companion can scrub false LIVE (YouTube + Twitch)",
+  fs.existsSync(path.join(root, "companion/scrub-false-live.mjs")) &&
+    fs.readFileSync(path.join(root, "companion/scrub-false-live.mjs"), "utf8").includes("player_not_live") &&
+    fs.readFileSync(path.join(root, "companion/scrub-false-live.mjs"), "utf8").includes("twitch_gql_null"),
 );
 check(
   "refresh budgets YouTube so Twitch clearLive can publish",

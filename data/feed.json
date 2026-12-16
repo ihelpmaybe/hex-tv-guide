@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:53:46.057Z",
+  "updated": "2026-12-16T14:59:45.373Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "The Countdown to Christmas 2026",
       "href": "https://www.youtube.com/watch?v=0tE_CYo5v0c",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "viewers": "3",
+      "viewers": "4",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "id": "UCG2YaECrce2XXK1bFQNlZvw"
@@ -163,14 +163,6 @@
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
       "published": "2026-12-11T01:42:42+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
-      "published": "2026-12-10T04:00:25+00:00",
       "platform": "youtube"
     },
     {
@@ -383,20 +375,20 @@
       "platform": "youtube"
     },
     {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T17:57:21+00:00",
+      "name": "DiscourseSyndicate",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "latest": "2026-12-10T18:12:45+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25+00:00",
-      "latestKind": "published",
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
+      "latest": "2026-12-10T04:00:25Z",
+      "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
@@ -572,7 +564,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09Z",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -655,11 +647,11 @@
       "title": "The Countdown to Christmas 2026",
       "href": "https://www.youtube.com/watch?v=0tE_CYo5v0c",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "viewers": "3",
+      "viewers": "4",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "id": "UCG2YaECrce2XXK1bFQNlZvw"
     }
   ],
-  "lastLiveAt": "2026-12-16T14:53:46.057Z"
+  "lastLiveAt": "2026-12-16T14:59:45.373Z"
 }

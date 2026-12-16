@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:42:41.133Z",
+  "updated": "2026-12-16T06:45:01.963Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -72,6 +72,14 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i3.ytimg.com/vi/rJBs29RxnTU/hqdefault.jpg",
       "published": "2026-12-16T05:46:34+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "title": "Bitcoin & Altcoins! Mixed PPI! PQAI Update!",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i1.ytimg.com/vi/l_BjCQUtIu0/hqdefault.jpg",
+      "published": "2026-12-16T00:25:42+00:00",
       "platform": "youtube"
     },
     {
@@ -234,7 +242,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i1.ytimg.com/vi/l_BjCQUtIu0/hqdefault.jpg",
       "latest": "2026-12-16T00:25:42+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Bitcoin & Altcoins! Mixed PPI! PQAI Update!",
       "platform": "youtube"
     },

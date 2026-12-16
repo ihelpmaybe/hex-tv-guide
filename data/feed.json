@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:47:53.605Z",
+  "updated": "2026-12-16T23:53:39.716Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Disney's HEXED pulled from 555 Theatres",
       "href": "https://www.youtube.com/watch?v=hk9eqimxt8M",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
-      "viewers": "12",
+      "viewers": "14",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
@@ -97,8 +97,8 @@
   "videos": [
     {
       "name": "SaintWolfVision",
-      "title": "Members T/A",
-      "href": "https://www.youtube.com/watch?v=VhzeP4dlwVM",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i.ytimg.com/vi/VhzeP4dlwVM/hqdefault.jpg",
       "published": "2026-12-16T23:47:53.017Z",
       "platform": "youtube"
@@ -657,11 +657,11 @@
       "title": "Disney's HEXED pulled from 555 Theatres",
       "href": "https://www.youtube.com/watch?v=hk9eqimxt8M",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
-      "viewers": "12",
+      "viewers": "14",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
     }
   ],
-  "lastLiveAt": "2026-12-16T23:47:53.605Z"
+  "lastLiveAt": "2026-12-16T23:53:39.716Z"
 }

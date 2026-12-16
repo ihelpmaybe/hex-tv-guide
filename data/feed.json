@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:46:17.622Z",
+  "updated": "2026-12-16T01:52:11.482Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -62,7 +62,7 @@
       "platform": "youtube",
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ",
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ",
-      "viewers": "12"
+      "viewers": "15"
     }
   ],
   "upcoming": [
@@ -466,7 +466,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -650,8 +650,8 @@
       "platform": "youtube",
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ",
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ",
-      "viewers": "12"
+      "viewers": "15"
     }
   ],
-  "lastLiveAt": "2026-12-16T01:46:17.622Z"
+  "lastLiveAt": "2026-12-16T01:52:11.482Z"
 }

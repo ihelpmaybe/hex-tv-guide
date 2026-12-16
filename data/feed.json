@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:24:21.863Z",
+  "updated": "2026-12-16T23:30:10.581Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -329,7 +329,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -666,5 +666,5 @@
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
-  "lastLiveAt": "2026-12-16T23:24:21.863Z"
+  "lastLiveAt": "2026-12-16T23:30:10.581Z"
 }

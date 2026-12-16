@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:57:12.775Z",
+  "updated": "2026-12-16T11:00:09.058Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Crypto Seven",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
+      "href": "https://www.youtube.com/watch?v=J6UGspjooCQ",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "start": "2026-12-16T11:15:00Z",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
     {
       "name": "Hex Asians",
       "title": "The Countdown to Christmas 2026",

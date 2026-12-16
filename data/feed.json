@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:41:55.000Z",
+  "updated": "2026-12-16T23:47:53.605Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -63,16 +63,6 @@
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
-    },
-    {
-      "name": "SaintWolfVision",
-      "title": "Members T/A",
-      "href": "https://www.youtube.com/watch?v=VhzeP4dlwVM",
-      "thumb": "https://i.ytimg.com/vi/VhzeP4dlwVM/hqdefault.jpg",
-      "viewers": "",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
   "upcoming": [
@@ -105,6 +95,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "SaintWolfVision",
+      "title": "Members T/A",
+      "href": "https://www.youtube.com/watch?v=VhzeP4dlwVM",
+      "thumb": "https://i.ytimg.com/vi/VhzeP4dlwVM/hqdefault.jpg",
+      "published": "2026-12-16T23:47:53.017Z",
+      "platform": "youtube"
+    },
     {
       "name": "Hex Asians",
       "title": "The Countdown to Christmas 2026",
@@ -219,6 +217,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "SaintWolfVision",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i.ytimg.com/vi/VhzeP4dlwVM/hqdefault.jpg",
+      "latest": "2026-12-16T23:47:53.017Z",
+      "latestKind": "published",
+      "title": "",
+      "platform": "youtube"
+    },
     {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
@@ -654,17 +661,7 @@
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
-    },
-    {
-      "name": "SaintWolfVision",
-      "title": "Members T/A",
-      "href": "https://www.youtube.com/watch?v=VhzeP4dlwVM",
-      "thumb": "https://i.ytimg.com/vi/VhzeP4dlwVM/hqdefault.jpg",
-      "viewers": "",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
-  "lastLiveAt": "2026-12-16T23:41:55.000Z"
+  "lastLiveAt": "2026-12-16T23:47:53.605Z"
 }

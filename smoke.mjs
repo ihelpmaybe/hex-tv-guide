@@ -1030,7 +1030,14 @@ check(
   "companion can scrub false LIVE (YouTube + Twitch)",
   fs.existsSync(path.join(root, "companion/scrub-false-live.mjs")) &&
     fs.readFileSync(path.join(root, "companion/scrub-false-live.mjs"), "utf8").includes("player_not_live") &&
-    fs.readFileSync(path.join(root, "companion/scrub-false-live.mjs"), "utf8").includes("twitch_gql_null"),
+    fs.readFileSync(path.join(root, "companion/scrub-false-live.mjs"), "utf8").includes("twitch_gql_null") &&
+    fs.readFileSync(path.join(root, "companion/scrub-false-live.mjs"), "utf8").includes("TVHTML5_SIMPLY"),
+);
+check(
+  "companion treats player bot-wall as inconclusive not false LIVE",
+  fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("LOGIN_REQUIRED") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TVHTML5_SIMPLY") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("bot wall or empty"),
 );
 check(
   "refresh budgets YouTube so Twitch clearLive can publish",

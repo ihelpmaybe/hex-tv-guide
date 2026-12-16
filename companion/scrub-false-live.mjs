@@ -33,27 +33,57 @@ function twitchLogin(row) {
 }
 
 async function playerMeta(videoId) {
-  for (let attempt = 0; attempt < 3; attempt++) {
-    const res = await fetch("https://www.youtube.com/youtubei/v1/player?prettyPrint=false", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "User-Agent": "Mozilla/5.0" },
-      body: JSON.stringify({
-        context: {
-          client: { clientName: "WEB", clientVersion: "2.20251130.01.00", hl: "en", gl: "US" },
-        },
-        videoId,
-      }),
-    });
-    if (res.ok) {
+  const clients = [
+    { clientName: "WEB", clientVersion: "2.20251130.01.00", ua: "Mozilla/5.0" },
+    {
+      clientName: "ANDROID",
+      clientVersion: "20.10.38",
+      ua: "com.google.android.youtube/20.10.38",
+      key: "AIzaSyA8eiZmM1FaDVjRy-df2KTyQ_vz_yYM39w",
+    },
+    { clientName: "TVHTML5_SIMPLY", clientVersion: "1.0", ua: "Mozilla/5.0" },
+  ];
+  for (const client of clients) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      const url =
+        "https://www.youtube.com/youtubei/v1/player?prettyPrint=false" +
+        (client.key ? "&key=" + client.key : "");
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "User-Agent": client.ua },
+        body: JSON.stringify({
+          context: {
+            client: {
+              clientName: client.clientName,
+              clientVersion: client.clientVersion,
+              hl: "en",
+              gl: "US",
+            },
+          },
+          videoId,
+        }),
+      });
+      if (!res.ok) {
+        await sleep(300);
+        continue;
+      }
       const json = await res.json();
+      const status = String(json.playabilityStatus?.status || "");
+      const reason = String(json.playabilityStatus?.reason || "");
+      const botWall =
+        status === "LOGIN_REQUIRED" || /sign in to confirm you.?re not a bot/i.test(reason);
       const v = json.videoDetails || {};
       const d = json.microformat?.playerMicroformatRenderer?.liveBroadcastDetails;
+      const hasDetails = Boolean(v.videoId || v.title || d);
+      if ((botWall && !hasDetails) || !hasDetails) {
+        await sleep(200);
+        continue;
+      }
       return {
         channelId: v.channelId || json.microformat?.playerMicroformatRenderer?.externalChannelId || null,
         isLiveNow: d?.isLiveNow === true || v.isLive === true,
       };
     }
-    await sleep(400);
   }
   return null;
 }

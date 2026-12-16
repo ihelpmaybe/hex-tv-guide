@@ -605,7 +605,8 @@ function readPlayer(json) {
     // Ended stamp wins over a stale isLiveNow bit.
     isLiveNow = details.isLiveNow === true && !ended;
   } else {
-    // No liveBroadcastDetails → bare video.isLive is inconclusive (premieres / VOD junk).
+    // No liveBroadcastDetails → bare video.isLive is inconclusive here (premieres / VOD junk).
+    // TV-client rescue in innertubePlayer may still promote on explicit isLive.
     isLiveNow = false;
   }
   return {
@@ -740,6 +741,15 @@ async function innertubePlayer(videoId) {
       "AIzaSyA8eiZmM1FaDVjRy-df2KTyQ_vz_yYM39w"
     ));
     const merged = mergeWebAndroid(web, android);
+    if (merged && (merged.isLiveNow || merged.start || merged.end)) return merged;
+    // WEB/ANDROID often return LOGIN_REQUIRED from the host — TV client still exposes isLive.
+    const tvJson = await postPlayer(videoId, "TVHTML5_SIMPLY", "1.0", "");
+    const tv = readPlayer(tvJson);
+    if (tv && (tv.isLiveNow || tv.start || tv.end || tv.isLiveContent)) {
+      const v = tvJson?.videoDetails || {};
+      if (v.isLive === true) return { ...tv, isLiveNow: true, source: "innertube-tv" };
+      if (tv.isLiveNow) return { ...tv, source: "innertube-tv" };
+    }
     if (merged) return merged;
     if (attempt === 0) await new Promise((r) => setTimeout(r, 500));
   }

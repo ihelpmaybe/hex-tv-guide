@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T05:48:39.287Z",
+  "updated": "2026-12-16T05:50:52.205Z",
   "videoDays": 14,
-  "missed": 1,
+  "missed": 0,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -66,6 +66,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "PulseRayVision",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "",
+      "published": "2026-12-16T05:50:52.199Z",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "title": "Bitcoin & Altcoins! Mixed PPI! PQAI Update!",
@@ -220,6 +228,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "",
+      "latest": "2026-12-16T05:50:52.199Z",
+      "latestKind": "published",
+      "title": "",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -651,13 +668,6 @@
       "latest": "2021-11-18T19:17:48+00:00",
       "latestKind": "published",
       "title": "The Hexy Bastard Show",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "",
-      "latest": null,
       "platform": "youtube"
     }
   ],

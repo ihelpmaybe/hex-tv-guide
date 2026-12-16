@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:36:07.642Z",
+  "updated": "2026-12-16T23:41:55.000Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Disney's HEXED pulled from 555 Theatres",
       "href": "https://www.youtube.com/watch?v=hk9eqimxt8M",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
-      "viewers": "8",
+      "viewers": "12",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
@@ -650,7 +650,7 @@
       "title": "Disney's HEXED pulled from 555 Theatres",
       "href": "https://www.youtube.com/watch?v=hk9eqimxt8M",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
-      "viewers": "8",
+      "viewers": "12",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
@@ -666,5 +666,5 @@
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
-  "lastLiveAt": "2026-12-16T23:36:07.642Z"
+  "lastLiveAt": "2026-12-16T23:41:55.000Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:08:36.716Z",
+  "updated": "2026-12-16T18:14:10.650Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,14 @@
   ],
   "videos": [
     {
+      "name": "Hex Asians",
+      "title": "The Countdown to Christmas 2026",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
+      "published": "2026-12-16T15:07:37+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "title": "Round 16 is OVER! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -83,11 +91,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "The latest crypto scam",
-      "href": "https://www.youtube.com/watch?v=n26Ocl-bO14",
-      "thumb": "https://i3.ytimg.com/vi/n26Ocl-bO14/hqdefault.jpg",
-      "published": "2026-12-15T21:58:48+00:00",
+      "name": "DukeOfBooze",
+      "title": "PulseChain Still Standing | G20 Miami Day 2",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i4.ytimg.com/vi/W3NwqX35eSA/hqdefault.jpg",
+      "published": "2026-12-15T19:01:02+00:00",
       "platform": "youtube"
     },
     {
@@ -131,19 +139,19 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "\"Good thing I'm not driving then, is it?\"",
-      "href": "https://www.youtube.com/watch?v=0Ae_hFmI9-E",
-      "thumb": "https://i1.ytimg.com/vi/0Ae_hFmI9-E/hqdefault.jpg",
-      "published": "2026-12-14T20:22:45+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "SaintWolfVision",
       "title": "Pulsechiain NEWS | DXY ETH and BTC",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
       "published": "2026-12-14T18:43:45+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
+      "published": "2026-12-14T16:14:09+00:00",
       "platform": "youtube"
     },
     {
@@ -155,11 +163,35 @@
       "platform": "youtube"
     },
     {
+      "name": "DiscourseSyndicate",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "published": "2026-12-10T04:00:25+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
       "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
       "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
       "published": "2026-12-08T18:53:54+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Fat Sammy",
+      "title": "My Top Crypto Picks for 2027",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "published": "2026-12-08T08:10:33+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "TIME TO DEPLOY DRY POWDER",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "published": "2026-12-08T05:51:36+00:00",
       "platform": "youtube"
     },
     {
@@ -169,6 +201,14 @@
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "published": "2026-12-07T20:37:41+00:00",
       "platform": "youtube"
+    },
+    {
+      "name": "Hans Crypto",
+      "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
+      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
+      "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
+      "published": "2026-12-05T07:09:59+00:00",
+      "platform": "youtube"
     }
   ],
   "offline": [
@@ -177,7 +217,7 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "latest": "2026-12-16T15:07:37+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
@@ -221,8 +261,17 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i4.ytimg.com/vi/W3NwqX35eSA/hqdefault.jpg",
       "latest": "2026-12-15T19:01:02+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "PulseChain Still Standing | G20 Miami Day 2",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
+      "latest": "2026-12-15T03:15:27+00:00",
+      "latestKind": "end",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
     },
     {
@@ -266,7 +315,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
       "latest": "2026-12-14T16:14:09+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
       "platform": "youtube"
     },
@@ -279,12 +328,12 @@
       "platform": "twitch"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
-      "latest": "2026-12-14T15:13:33+00:00",
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
+      "latest": "2026-12-13T12:47:46+00:00",
       "latestKind": "end",
-      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
+      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
       "platform": "youtube"
     },
     {
@@ -294,15 +343,6 @@
       "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "latest": "2026-12-13T00:19:59+00:00",
-      "latestKind": "end",
-      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
       "platform": "youtube"
     },
     {
@@ -317,7 +357,7 @@
       "name": "Cabana Crypto",
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58+00:00",
+      "latest": "2026-12-12T00:09:58Z",
       "latestKind": "end",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
@@ -352,7 +392,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25+00:00",
+      "latest": "2026-12-10T04:00:25Z",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -362,7 +402,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
       "latest": "2026-12-10T04:00:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
@@ -371,7 +411,7 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-08T08:10:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -380,7 +420,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -398,7 +438,7 @@
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T07:09:59+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -440,7 +480,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -493,7 +533,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -521,7 +561,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -538,7 +578,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

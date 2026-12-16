@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:47:23.930Z",
+  "updated": "2026-12-16T14:53:46.057Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -386,7 +386,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25Z",
+      "latest": "2026-12-10T17:57:21+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -661,5 +661,5 @@
       "id": "UCG2YaECrce2XXK1bFQNlZvw"
     }
   ],
-  "lastLiveAt": "2026-12-16T14:47:23.930Z"
+  "lastLiveAt": "2026-12-16T14:53:46.057Z"
 }

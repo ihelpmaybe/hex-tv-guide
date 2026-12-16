@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:06:00.076Z",
+  "updated": "2026-12-16T01:11:23.981Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,18 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "Kryptonite Show",
-      "title": "Bitcoin & Altcoins! Mixed PPI! PQAI Update!",
-      "href": "https://www.youtube.com/watch?v=l_BjCQUtIu0",
-      "thumb": "https://i.ytimg.com/vi/l_BjCQUtIu0/hqdefault.jpg",
-      "viewers": "6",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -86,19 +75,19 @@
       "platform": "youtube"
     },
     {
+      "name": "YourFriendSommi",
+      "title": "🧃 Why We're Still Buying In 2027",
+      "href": "https://www.youtube.com/watch?v=-gLGHBK7Xqc",
+      "thumb": "https://i2.ytimg.com/vi/-gLGHBK7Xqc/hqdefault.jpg",
+      "published": "2026-12-15T21:08:45+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "Reacting to Crypto comments sippin haterade - Bitcoin PulseChain HEX Ethereum",
       "href": "https://www.youtube.com/watch?v=F4OfWn6yN_w",
       "thumb": "https://i3.ytimg.com/vi/F4OfWn6yN_w/hqdefault.jpg",
       "published": "2026-12-15T18:53:38+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "Why Everybody Is Scared Of 2027",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
-      "published": "2026-12-15T00:56:23+00:00",
       "platform": "youtube"
     },
     {
@@ -144,6 +133,15 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i1.ytimg.com/vi/l_BjCQUtIu0/hqdefault.jpg",
+      "latest": "2026-12-16T00:25:42+00:00",
+      "latestKind": "end",
+      "title": "Bitcoin & Altcoins! Mixed PPI! PQAI Update!",
+      "platform": "youtube"
+    },
+    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
@@ -165,7 +163,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
       "latest": "2026-12-15T00:56:23+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Why Everybody Is Scared Of 2027",
       "platform": "youtube"
     },
@@ -320,15 +318,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-08T08:10:33+00:00",
-      "latestKind": "end",
-      "title": "My Top Crypto Picks for 2027",
-      "platform": "youtube"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
@@ -344,6 +333,15 @@
       "latest": "2026-12-07T20:37:41+00:00",
       "latestKind": "end",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
+      "platform": "youtube"
+    },
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-07T20:01:57+00:00",
+      "latestKind": "end",
+      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -419,17 +417,17 @@
     {
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
-      "latest": "2026-06-04T01:40:50+00:00",
+      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
+      "latest": "2026-06-04T14:36:00+00:00",
       "latestKind": "end",
-      "title": "Degen Round Table - Brandon 📱",
+      "title": "Degen Round Table - Brandon",
       "platform": "youtube"
     },
     {
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -473,7 +471,7 @@
       "name": "Topgun Hexadian",
       "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
       "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
-      "latest": "2025-08-01T11:17:36+00:00",
+      "latest": "2025-07-31T23:10:48+00:00",
       "latestKind": "end",
       "title": "RH MA stream",
       "platform": "youtube"
@@ -491,8 +489,8 @@
       "name": "Whitney Magic",
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
-      "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "published",
+      "latest": "2025-04-04T14:38:03+00:00",
+      "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -500,7 +498,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -577,17 +575,6 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [
-    {
-      "name": "Kryptonite Show",
-      "title": "Bitcoin & Altcoins! Mixed PPI! PQAI Update!",
-      "href": "https://www.youtube.com/watch?v=l_BjCQUtIu0",
-      "thumb": "https://i.ytimg.com/vi/l_BjCQUtIu0/hqdefault.jpg",
-      "viewers": "6",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
-    }
-  ],
+  "lastLive": [],
   "lastLiveAt": "2026-12-16T01:06:00.076Z"
 }

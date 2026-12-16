@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:30:54.007Z",
+  "updated": "2026-12-16T05:36:34.806Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Round 16 is OVER! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "href": "https://www.youtube.com/watch?v=rJBs29RxnTU",
       "thumb": "https://i3.ytimg.com/vi/rJBs29RxnTU/hqdefault.jpg",
-      "viewers": "5",
+      "viewers": "6",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
@@ -86,19 +86,11 @@
       "platform": "youtube"
     },
     {
-      "name": "DukeOfBooze",
-      "title": "PulseChain Still Standing | G20 Miami Day 2",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i4.ytimg.com/vi/W3NwqX35eSA/hqdefault.jpg",
-      "published": "2026-12-15T19:01:02+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
-      "title": "Reacting to Crypto comments sippin haterade - Bitcoin PulseChain HEX Ethereum",
-      "href": "https://www.youtube.com/watch?v=F4OfWn6yN_w",
-      "thumb": "https://i3.ytimg.com/vi/F4OfWn6yN_w/hqdefault.jpg",
-      "published": "2026-12-15T18:53:38+00:00",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
+      "published": "2026-12-15T03:15:27+00:00",
       "platform": "youtube"
     },
     {
@@ -147,6 +139,14 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
       "published": "2026-12-14T18:43:45+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
+      "published": "2026-12-13T12:01:24+00:00",
       "platform": "youtube"
     },
     {
@@ -228,8 +228,8 @@
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i4.ytimg.com/vi/W3NwqX35eSA/hqdefault.jpg",
-      "latest": "2026-12-15T19:01:02+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-15T20:45:10+00:00",
+      "latestKind": "end",
       "title": "PulseChain Still Standing | G20 Miami Day 2",
       "platform": "youtube"
     },
@@ -238,7 +238,7 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
       "latest": "2026-12-15T03:15:27+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
     },
@@ -309,7 +309,7 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
       "latest": "2026-12-13T12:01:24+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
     },
@@ -467,7 +467,7 @@
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
       "latest": "2026-08-26T11:51:30+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
     },
@@ -494,7 +494,7 @@
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
       "latest": "2026-05-28T11:58:01+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
     },
@@ -528,8 +528,8 @@
       "name": "KvltDeDi",
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
-      "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "published",
+      "latest": "2025-08-16T10:46:27+00:00",
+      "latestKind": "end",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },
@@ -546,8 +546,8 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "published",
+      "latest": "2025-07-11T17:31:51+00:00",
+      "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -592,7 +592,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -647,11 +647,11 @@
       "title": "Round 16 is OVER! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "href": "https://www.youtube.com/watch?v=rJBs29RxnTU",
       "thumb": "https://i3.ytimg.com/vi/rJBs29RxnTU/hqdefault.jpg",
-      "viewers": "5",
+      "viewers": "6",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
     }
   ],
-  "lastLiveAt": "2026-12-16T05:30:54.007Z"
+  "lastLiveAt": "2026-12-16T05:36:34.806Z"
 }

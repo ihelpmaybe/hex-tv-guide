@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:29:55.304Z",
+  "updated": "2026-12-16T14:35:33.335Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -142,19 +142,19 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "\"Good thing I'm not driving then, is it?\"",
-      "href": "https://www.youtube.com/watch?v=0Ae_hFmI9-E",
-      "thumb": "https://i1.ytimg.com/vi/0Ae_hFmI9-E/hqdefault.jpg",
-      "published": "2026-12-14T20:22:45+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "SaintWolfVision",
       "title": "Pulsechiain NEWS | DXY ETH and BTC",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/MFd1B3CCgmE/hqdefault.jpg",
       "published": "2026-12-14T18:43:45+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
+      "published": "2026-12-14T16:14:09+00:00",
       "platform": "youtube"
     },
     {
@@ -309,7 +309,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i4.ytimg.com/vi/oo0YgZwbhz4/hqdefault.jpg",
       "latest": "2026-12-14T16:14:09+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.459 – THE FED VS. CRYPTO: WHO CONTROLS THE MONEY?",
       "platform": "youtube"
     },
@@ -661,5 +661,5 @@
       "id": "UCG2YaECrce2XXK1bFQNlZvw"
     }
   ],
-  "lastLiveAt": "2026-12-16T14:29:55.304Z"
+  "lastLiveAt": "2026-12-16T14:35:33.335Z"
 }

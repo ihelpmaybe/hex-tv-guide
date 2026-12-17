@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T22:44:57.233Z",
+  "updated": "2026-12-17T22:50:33.740Z",
   "videoDays": 14,
-  "missed": 29,
+  "missed": 30,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -57,14 +57,6 @@
   "upcoming": [],
   "videos": [
     {
-      "name": "Degen Roundtable",
-      "title": "Fuck it. I'm going for it.",
-      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
-      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
-      "published": "2026-12-17T18:25:42+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "title": "If HEX Isn’t a Crypto Ponzi, Who Pays The Miners? (Bitcoin PulseChain Ethereum)",
       "href": "https://www.youtube.com/watch?v=BHU1OLTzE8k",
@@ -105,15 +97,6 @@
       "latest": "2026-12-17T14:01:31.643933Z",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "twitch"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "latest": "2026-12-17T14:01:20+00:00",
-      "latestKind": "end",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
-      "platform": "youtube"
     },
     {
       "name": "Crypto Seven",
@@ -270,6 +253,13 @@
       "latest": "2023-08-04T03:34:55.552878Z",
       "title": "Movie Review: THE HIGHEST OF STAKES",
       "platform": "twitch"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "",
+      "latest": null,
+      "platform": "youtube"
     },
     {
       "name": "DiscourseSyndicate",

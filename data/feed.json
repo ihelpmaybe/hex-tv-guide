@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:51:00.082Z",
+  "updated": "2026-12-17T03:56:51.088Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -241,6 +241,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "latest": "2026-12-17T00:17:17+00:00",
+      "latestKind": "end",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
@@ -256,15 +265,6 @@
       "latest": "2026-12-16T15:07:37+00:00",
       "latestKind": "published",
       "title": "The Countdown to Christmas 2026",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "latest": "2026-12-16T12:08:07+00:00",
-      "latestKind": "end",
-      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {

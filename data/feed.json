@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:17:48.650Z",
+  "updated": "2026-12-17T14:23:34.034Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,15 +55,6 @@
   "featured": [],
   "live": [],
   "upcoming": [
-    {
-      "name": "Crypto Seven",
-      "title": "2027 PRICE EXPLOSION AS PEOPLE SEE CRYPTO AS THE ONLY SAFETY FROM QUANTUM AND AI!!!!!!",
-      "href": "https://www.youtube.com/watch?v=9qLPGtPUcBo",
-      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
-      "start": "2026-12-17T14:20:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
     {
       "name": "WhatTheHEX",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
@@ -231,6 +222,15 @@
       "platform": "twitch"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
+      "latest": "2026-12-17T13:54:03+00:00",
+      "latestKind": "end",
+      "title": "2027 PRICE EXPLOSION AS PEOPLE SEE CRYPTO AS THE ONLY SAFETY FROM QUANTUM AND AI!!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
@@ -264,15 +264,6 @@
       "latest": "2026-12-17T01:00:10+00:00",
       "latestKind": "published",
       "title": "Disney's HEXED pulled from 555 Theatres",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "latest": "2026-12-17T00:17:17+00:00",
-      "latestKind": "end",
-      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {

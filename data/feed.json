@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:35:49.548Z",
+  "updated": "2026-12-17T04:41:19.922Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -92,6 +92,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "published": "2026-12-17T00:17:17+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
@@ -125,10 +133,10 @@
     },
     {
       "name": "CryptoCoffee",
-      "title": "Reacting to Crypto comments sippin haterade - Bitcoin PulseChain HEX Ethereum",
-      "href": "https://www.youtube.com/watch?v=F4OfWn6yN_w",
-      "thumb": "https://i3.ytimg.com/vi/F4OfWn6yN_w/hqdefault.jpg",
-      "published": "2026-12-15T18:53:38+00:00",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
+      "published": "2026-12-15T03:15:27+00:00",
       "platform": "youtube"
     },
     {
@@ -169,14 +177,6 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
       "published": "2026-12-10T18:12:45+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
-      "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
-      "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
-      "published": "2026-12-08T18:53:54+00:00",
       "platform": "youtube"
     },
     {
@@ -236,7 +236,7 @@
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
       "latest": "2026-12-17T00:17:17+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
@@ -289,7 +289,7 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
       "latest": "2026-12-15T03:15:27+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
     },
@@ -482,7 +482,7 @@
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
       "latest": "2026-08-26T11:51:30+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
     },
@@ -535,7 +535,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -607,7 +607,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

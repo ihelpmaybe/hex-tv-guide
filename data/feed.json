@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:44:43.758Z",
+  "updated": "2026-12-17T07:47:03.910Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -97,6 +97,14 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
       "published": "2026-12-17T01:00:10+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "Markets Hit HARD | PulseChain Dev Speaks",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
+      "published": "2026-12-16T19:38:24+00:00",
       "platform": "youtube"
     },
     {
@@ -261,7 +269,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
       "latest": "2026-12-16T19:38:24+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "platform": "youtube"
     },

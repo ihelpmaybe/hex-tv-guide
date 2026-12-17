@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T07:41:04.968Z",
+  "updated": "2026-12-17T07:44:43.758Z",
   "videoDays": 14,
-  "missed": 1,
+  "missed": 0,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -76,6 +76,14 @@
   ],
   "videos": [
     {
+      "name": "Kryptonite Show",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "",
+      "published": "2026-12-17T07:44:43.750Z",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
@@ -89,14 +97,6 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
       "published": "2026-12-17T01:00:10+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "title": "Markets Hit HARD | PulseChain Dev Speaks",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
-      "published": "2026-12-16T19:38:24+00:00",
       "platform": "youtube"
     },
     {
@@ -230,6 +230,15 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "",
+      "latest": "2026-12-17T07:44:43.750Z",
+      "latestKind": "published",
+      "title": "",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
@@ -252,7 +261,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
       "latest": "2026-12-16T19:38:24+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "platform": "youtube"
     },
@@ -660,13 +669,6 @@
       "latest": "2021-11-18T19:17:48+00:00",
       "latestKind": "published",
       "title": "The Hexy Bastard Show",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "",
-      "latest": null,
       "platform": "youtube"
     }
   ],

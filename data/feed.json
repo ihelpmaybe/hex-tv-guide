@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:13:37.790Z",
+  "updated": "2026-12-17T06:16:09.078Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -89,14 +89,6 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i1.ytimg.com/vi/8J-7KEyxrS8/hqdefault.jpg",
       "published": "2026-12-17T00:37:43+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "published": "2026-12-17T00:17:17+00:00",
       "platform": "youtube"
     },
     {
@@ -204,6 +196,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
+      "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
+      "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
+      "published": "2026-12-08T18:53:54+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Fat Sammy",
       "title": "My Top Crypto Picks for 2027",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
@@ -256,15 +256,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "latest": "2026-12-17T00:17:17+00:00",
-      "latestKind": "published",
-      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
@@ -298,6 +289,15 @@
       "latest": "2026-12-16T15:07:37+00:00",
       "latestKind": "published",
       "title": "The Countdown to Christmas 2026",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "latest": "2026-12-16T12:08:07+00:00",
+      "latestKind": "end",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {

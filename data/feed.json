@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:41:35.974Z",
+  "updated": "2026-12-17T20:47:33.897Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -222,6 +222,15 @@
       "platform": "twitch"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "latest": "2026-12-17T14:01:20+00:00",
+      "latestKind": "end",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
@@ -246,15 +255,6 @@
       "latest": "2026-12-17T07:34:29+00:00",
       "latestKind": "published",
       "title": "The White House and the State Department Involved With Potential Richard Heart Rescue?",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "latest": "2026-12-17T01:26:34+00:00",
-      "latestKind": "end",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },
     {
@@ -350,7 +350,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -473,7 +473,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -500,7 +500,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -526,7 +526,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -571,7 +571,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -658,5 +658,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-17T20:41:35.974Z"
+  "lastLiveAt": "2026-12-17T20:47:33.897Z"
 }

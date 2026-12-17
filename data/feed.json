@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:06:54.707Z",
+  "updated": "2026-12-17T06:09:08.062Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -75,14 +75,6 @@
     }
   ],
   "videos": [
-    {
-      "name": "CryptoCoffee",
-      "title": "If HEX Isn’t a Crypto Ponzi, Who Pays The Miners? (Bitcoin PulseChain Ethereum)",
-      "href": "https://www.youtube.com/watch?v=BHU1OLTzE8k",
-      "thumb": "https://i3.ytimg.com/vi/BHU1OLTzE8k/hqdefault.jpg",
-      "published": "2026-12-17T04:59:53+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "DukeOfBooze",
       "title": "Disney's HEXED pulled from 555 Theatres",
@@ -161,6 +153,14 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "published": "2026-12-14T21:48:44+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
+      "published": "2026-12-14T15:13:33+00:00",
       "platform": "youtube"
     },
     {
@@ -348,7 +348,7 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
       "latest": "2026-12-14T15:13:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
     },

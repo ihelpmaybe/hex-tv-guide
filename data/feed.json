@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:32:07.870Z",
+  "updated": "2026-12-17T13:37:44.176Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "href": "https://www.youtube.com/watch?v=UGEUTJ84wyM",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "viewers": "89",
+      "viewers": "104",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -69,7 +69,7 @@
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "viewers": 4,
+      "viewers": 3,
       "platform": "twitch"
     }
   ],
@@ -119,19 +119,19 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "published": "2026-12-16T22:58:52+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
       "published": "2026-12-16T21:49:46+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "Camping in the woods vs. selling the trees",
-      "href": "https://www.youtube.com/watch?v=dzoA-0TsNJs",
-      "thumb": "https://i1.ytimg.com/vi/dzoA-0TsNJs/hqdefault.jpg",
-      "published": "2026-12-16T18:17:06+00:00",
       "platform": "youtube"
     },
     {
@@ -264,7 +264,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "latest": "2026-12-16T22:58:52+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },
@@ -404,7 +404,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25Z",
+      "latest": "2026-12-10T17:57:21+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -664,7 +664,7 @@
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "href": "https://www.youtube.com/watch?v=UGEUTJ84wyM",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "viewers": "89",
+      "viewers": "104",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -674,9 +674,9 @@
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "viewers": 4,
+      "viewers": 3,
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-17T13:32:07.870Z"
+  "lastLiveAt": "2026-12-17T13:37:44.176Z"
 }

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T22:56:09.497Z",
+  "updated": "2026-12-17T23:01:32.621Z",
   "videoDays": 14,
-  "missed": 30,
+  "missed": 29,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "Fuck it. I'm going for it.",
+      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
+      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
+      "published": "2026-12-17T18:25:42+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "If HEX Isn’t a Crypto Ponzi, Who Pays The Miners? (Bitcoin PulseChain Ethereum)",
       "href": "https://www.youtube.com/watch?v=BHU1OLTzE8k",
@@ -99,21 +107,30 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
+      "latest": "2026-12-17T14:01:29+00:00",
+      "latestKind": "end",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "latest": "2026-12-17T14:01:20+00:00",
+      "latestKind": "end",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
       "latest": "2026-12-17T13:54:03+00:00",
       "latestKind": "end",
       "title": "2027 PRICE EXPLOSION FOR ETHEREUM AND PULSECHAIN AND HEX!!!!!!",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "latest": "2026-12-17T11:51:32+00:00",
-      "latestKind": "end",
-      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "youtube"
     },
     {
@@ -223,7 +240,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
+      "latest": "2025-11-07T07:34:56+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -253,13 +270,6 @@
       "latest": "2023-08-04T03:34:55.552878Z",
       "title": "Movie Review: THE HIGHEST OF STAKES",
       "platform": "twitch"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "",
-      "latest": null,
-      "platform": "youtube"
     },
     {
       "name": "DiscourseSyndicate",

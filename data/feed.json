@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:51:42.116Z",
+  "updated": "2026-12-17T12:57:18.739Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,26 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "CryptoCoffee",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
+      "href": "https://www.youtube.com/watch?v=UGEUTJ84wyM",
+      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
+      "viewers": "19",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
+      "viewers": 0,
+      "platform": "twitch"
+    }
+  ],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -214,15 +233,6 @@
   ],
   "offline": [
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "latest": "2026-12-17T11:51:32+00:00",
-      "latestKind": "end",
-      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i1.ytimg.com/vi/dL6gkrL0Nd0/hqdefault.jpg",
@@ -321,14 +331,6 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://twitch.tv/cryptocoffee369",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "latest": "2026-12-14T15:13:36.341727Z",
-      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
-      "platform": "twitch"
-    },
-    {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
@@ -402,7 +404,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T17:57:21+00:00",
+      "latest": "2026-12-10T04:00:25Z",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -656,6 +658,25 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-17T07:32:43.773Z"
+  "lastLive": [
+    {
+      "name": "CryptoCoffee",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
+      "href": "https://www.youtube.com/watch?v=UGEUTJ84wyM",
+      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
+      "viewers": "19",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
+      "href": "https://twitch.tv/cryptocoffee369",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
+      "viewers": 0,
+      "platform": "twitch"
+    }
+  ],
+  "lastLiveAt": "2026-12-17T12:57:18.739Z"
 }

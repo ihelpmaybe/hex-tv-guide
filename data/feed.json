@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:39:03.846Z",
+  "updated": "2026-12-17T15:44:46.833Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,6 +76,14 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "published": "2026-12-17T14:01:20+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "title": "The White House and the State Department Involved With Potential Richard Heart Rescue?",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -105,14 +113,6 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
       "published": "2026-12-16T21:49:46+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "Camping in the woods vs. selling the trees",
-      "href": "https://www.youtube.com/watch?v=dzoA-0TsNJs",
-      "thumb": "https://i1.ytimg.com/vi/dzoA-0TsNJs/hqdefault.jpg",
-      "published": "2026-12-16T18:17:06+00:00",
       "platform": "youtube"
     },
     {
@@ -226,7 +226,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "latest": "2026-12-17T14:01:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },

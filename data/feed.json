@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:17:51.163Z",
+  "updated": "2026-12-17T20:23:51.056Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,6 +76,14 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "Fuck it. I'm going for it.",
+      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
+      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
+      "published": "2026-12-17T18:25:42+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "title": "The White House and the State Department Involved With Potential Richard Heart Rescue?",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -89,14 +97,6 @@
       "href": "https://www.youtube.com/watch?v=BHU1OLTzE8k",
       "thumb": "https://i3.ytimg.com/vi/BHU1OLTzE8k/hqdefault.jpg",
       "published": "2026-12-17T04:59:53+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "published": "2026-12-17T01:26:34+00:00",
       "platform": "youtube"
     },
     {
@@ -230,6 +230,15 @@
       "platform": "twitch"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "latest": "2026-12-17T14:01:20+00:00",
+      "latestKind": "end",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
@@ -254,15 +263,6 @@
       "latest": "2026-12-17T07:34:29+00:00",
       "latestKind": "published",
       "title": "The White House and the State Department Involved With Potential Richard Heart Rescue?",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "latest": "2026-12-17T01:26:34+00:00",
-      "latestKind": "published",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },
     {
@@ -666,5 +666,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-17T20:17:51.163Z"
+  "lastLiveAt": "2026-12-17T20:23:51.056Z"
 }

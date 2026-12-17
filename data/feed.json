@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:57:16.498Z",
+  "updated": "2026-12-17T04:59:31.583Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -392,7 +392,7 @@
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
       "latest": "2026-12-11T14:28:00+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Pulsechain holders, What is happening to Richard Heart?",
       "platform": "youtube"
     },

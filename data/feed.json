@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:04:21.465Z",
+  "updated": "2026-12-17T07:06:42.631Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -675,7 +675,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:34:01.885Z",
+  "updated": "2026-12-17T21:40:15.994Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,20 +59,10 @@
       "title": "🧃 The Brutal Reality of 2027",
       "href": "https://www.youtube.com/watch?v=6FewdeMmzjI",
       "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
-      "viewers": "318",
+      "viewers": "338",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "id": "UCeXcbXPVKdc1Gs4E7z-j7sA"
-    },
-    {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
-      "href": "https://www.youtube.com/watch?v=mstIbGd8mwU",
-      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
-      "viewers": "64",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "id": "UCrBoreM2Dk6fgtvWSw21wdA"
     },
     {
       "name": "WhatTheHEX",
@@ -95,6 +85,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
+      "href": "https://www.youtube.com/watch?v=mstIbGd8mwU",
+      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
+      "published": "2026-12-17T21:40:13.331Z",
+      "platform": "youtube"
+    },
     {
       "name": "Degen Roundtable",
       "title": "Fuck it. I'm going for it.",
@@ -125,6 +123,14 @@
       "href": "https://www.youtube.com/watch?v=BHU1OLTzE8k",
       "thumb": "https://i3.ytimg.com/vi/BHU1OLTzE8k/hqdefault.jpg",
       "published": "2026-12-17T04:59:53+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DukeOfBooze",
+      "title": "Disney's HEXED pulled from 555 Theatres",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
+      "published": "2026-12-17T01:00:10+00:00",
       "platform": "youtube"
     },
     {
@@ -210,6 +216,15 @@
   ],
   "offline": [
     {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
+      "latest": "2026-12-17T21:40:13.331Z",
+      "latestKind": "published",
+      "title": "",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
@@ -227,10 +242,19 @@
       "platform": "twitch"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "latest": "2026-12-17T14:01:20+00:00",
+      "latestKind": "end",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "latest": "2026-12-17T14:01:29+00:00",
+      "latest": "2026-12-17T11:51:32+00:00",
       "latestKind": "end",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "youtube"
@@ -245,20 +269,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "latest": "2026-12-17T01:26:34+00:00",
-      "latestKind": "end",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
       "latest": "2026-12-17T01:00:10+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Disney's HEXED pulled from 555 Theatres",
       "platform": "youtube"
     },
@@ -360,19 +375,19 @@
       "platform": "youtube"
     },
     {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25+00:00",
+      "name": "DiscourseSyndicate",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "latest": "2026-12-10T18:12:45+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25+00:00",
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
+      "latest": "2026-12-10T17:57:21+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -390,7 +405,7 @@
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:42:13+00:00",
+      "latest": "2026-12-08T05:51:36+00:00",
       "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
@@ -504,7 +519,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -549,7 +564,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -632,20 +647,10 @@
       "title": "🧃 The Brutal Reality of 2027",
       "href": "https://www.youtube.com/watch?v=6FewdeMmzjI",
       "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
-      "viewers": "318",
+      "viewers": "338",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "id": "UCeXcbXPVKdc1Gs4E7z-j7sA"
-    },
-    {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
-      "href": "https://www.youtube.com/watch?v=mstIbGd8mwU",
-      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
-      "viewers": "64",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "id": "UCrBoreM2Dk6fgtvWSw21wdA"
     },
     {
       "name": "WhatTheHEX",
@@ -656,5 +661,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-17T21:34:01.885Z"
+  "lastLiveAt": "2026-12-17T21:40:15.994Z"
 }

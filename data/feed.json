@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:56:10.839Z",
+  "updated": "2026-12-17T02:01:37.218Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -87,22 +87,6 @@
   ],
   "videos": [
     {
-      "name": "DukeOfBooze",
-      "title": "Disney's HEXED pulled from 555 Theatres",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
-      "published": "2026-12-17T01:00:10+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "published": "2026-12-16T22:58:52+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "SaintWolfVision",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
@@ -111,11 +95,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Hex Asians",
-      "title": "The Countdown to Christmas 2026",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "published": "2026-12-16T15:07:37+00:00",
+      "name": "Degen Roundtable",
+      "title": "Camping in the woods vs. selling the trees",
+      "href": "https://www.youtube.com/watch?v=dzoA-0TsNJs",
+      "thumb": "https://i1.ytimg.com/vi/dzoA-0TsNJs/hqdefault.jpg",
+      "published": "2026-12-16T18:17:06+00:00",
       "platform": "youtube"
     },
     {
@@ -124,6 +108,14 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i3.ytimg.com/vi/rJBs29RxnTU/hqdefault.jpg",
       "published": "2026-12-16T05:46:34+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "The latest crypto scam",
+      "href": "https://www.youtube.com/watch?v=n26Ocl-bO14",
+      "thumb": "https://i3.ytimg.com/vi/n26Ocl-bO14/hqdefault.jpg",
+      "published": "2026-12-15T21:58:48+00:00",
       "platform": "youtube"
     },
     {
@@ -167,27 +159,11 @@
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
-      "published": "2026-12-10T04:00:25+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
       "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
       "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
       "published": "2026-12-08T18:53:54+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "TIME TO DEPLOY DRY POWDER",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "published": "2026-12-08T05:42:13+00:00",
       "platform": "youtube"
     },
     {
@@ -197,31 +173,24 @@
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "published": "2026-12-07T20:37:41+00:00",
       "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "title": "My Top Crypto Picks for 2027",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "published": "2026-12-07T20:01:57+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hans Crypto",
-      "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
-      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
-      "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "published": "2026-12-05T19:29:22+00:00",
-      "platform": "youtube"
     }
   ],
   "offline": [
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "latest": "2026-12-17T01:26:34+00:00",
+      "latestKind": "end",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "platform": "youtube"
+    },
     {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
       "latest": "2026-12-17T01:00:10+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Disney's HEXED pulled from 555 Theatres",
       "platform": "youtube"
     },
@@ -232,15 +201,6 @@
       "latest": "2026-12-17T00:17:17+00:00",
       "latestKind": "end",
       "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "latest": "2026-12-16T22:58:52+00:00",
-      "latestKind": "published",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },
     {
@@ -257,7 +217,7 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "latest": "2026-12-16T15:07:37+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
@@ -277,15 +237,6 @@
       "latest": "2026-12-15T22:11:01.532331Z",
       "title": "[HEX-N-SOUL] :: [Rollerskating Jam] :: [80s Soul,Funk,Disco Classics] :: [RnB, HipHop & NewJack Swing] :: [ENG/GER/FR]",
       "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
-      "latest": "2026-12-15T03:15:27+00:00",
-      "latestKind": "end",
-      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
-      "platform": "youtube"
     },
     {
       "name": "YourFriendSommi",
@@ -321,6 +272,15 @@
       "latest": "2026-12-14T15:13:36.341727Z",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "platform": "twitch"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
+      "latest": "2026-12-14T15:13:33+00:00",
+      "latestKind": "end",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
+      "platform": "youtube"
     },
     {
       "name": "Coexistence Steven",
@@ -397,7 +357,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
       "latest": "2026-12-10T04:00:25+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
@@ -406,7 +366,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:42:13+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -424,7 +384,7 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -432,8 +392,8 @@
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T19:29:22+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-05T07:09:59+00:00",
+      "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -528,7 +488,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
+      "latest": "2025-11-07T07:34:56+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -555,8 +515,8 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T17:31:51+00:00",
-      "latestKind": "published",
+      "latest": "2025-07-11T05:12:05+00:00",
+      "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -600,7 +560,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -662,5 +622,5 @@
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-17T01:56:10.839Z"
+  "lastLiveAt": "2026-12-17T02:01:37.218Z"
 }

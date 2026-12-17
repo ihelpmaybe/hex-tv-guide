@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:23:34.034Z",
+  "updated": "2026-12-17T14:29:08.278Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,18 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Crypto Seven",
+      "title": "2027 PRICE EXPLOSION AS PEOPLE SEE CRYPTO AS THE ONLY SAFETY FROM QUANTUM AND AI!!!!!!",
+      "href": "https://www.youtube.com/watch?v=9qLPGtPUcBo",
+      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
+      "viewers": "8",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
   "upcoming": [
     {
       "name": "WhatTheHEX",
@@ -220,15 +231,6 @@
       "latest": "2026-12-17T14:01:31.643933Z",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "twitch"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
-      "latest": "2026-12-17T13:54:03+00:00",
-      "latestKind": "end",
-      "title": "2027 PRICE EXPLOSION AS PEOPLE SEE CRYPTO AS THE ONLY SAFETY FROM QUANTUM AND AI!!!!!!",
-      "platform": "youtube"
     },
     {
       "name": "CryptoCoffee",
@@ -656,6 +658,17 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-17T14:01:10.056Z"
+  "lastLive": [
+    {
+      "name": "Crypto Seven",
+      "title": "2027 PRICE EXPLOSION AS PEOPLE SEE CRYPTO AS THE ONLY SAFETY FROM QUANTUM AND AI!!!!!!",
+      "href": "https://www.youtube.com/watch?v=9qLPGtPUcBo",
+      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
+      "viewers": "8",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "lastLiveAt": "2026-12-17T14:29:08.278Z"
 }

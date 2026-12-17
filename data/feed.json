@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:03:43.045Z",
+  "updated": "2026-12-17T01:09:12.261Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -69,7 +69,7 @@
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "href": "https://www.youtube.com/watch?v=JjmCBpevSLU",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "viewers": "0",
+      "viewers": "3",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "id": "UCvhDlmQCGRM7U0HXKHW__kg"
@@ -97,14 +97,6 @@
   ],
   "videos": [
     {
-      "name": "YourFriendSommi",
-      "title": "🧃 We Have To Fight Back",
-      "href": "https://www.youtube.com/watch?v=XlZ3qfHB0F8",
-      "thumb": "https://i1.ytimg.com/vi/XlZ3qfHB0F8/hqdefault.jpg",
-      "published": "2026-12-16T21:49:07+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "title": "Camping in the woods vs. selling the trees",
       "href": "https://www.youtube.com/watch?v=dzoA-0TsNJs",
@@ -126,6 +118,14 @@
       "href": "https://www.youtube.com/watch?v=F4OfWn6yN_w",
       "thumb": "https://i3.ytimg.com/vi/F4OfWn6yN_w/hqdefault.jpg",
       "published": "2026-12-15T18:53:38+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "Why Everybody Is Scared Of 2027",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
+      "published": "2026-12-15T00:56:23+00:00",
       "platform": "youtube"
     },
     {
@@ -175,7 +175,7 @@
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
-      "latest": "2026-12-16T21:49:46+00:00",
+      "latest": "2026-12-16T19:38:24+00:00",
       "latestKind": "end",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "platform": "youtube"
@@ -220,7 +220,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
       "latest": "2026-12-15T00:56:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Why Everybody Is Scared Of 2027",
       "platform": "youtube"
     },
@@ -298,7 +298,7 @@
       "name": "Vibra Finance",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i4.ytimg.com/vi/s1uRyMzMD40/hqdefault.jpg",
-      "latest": "2026-12-11T01:42:42+00:00",
+      "latest": "2026-12-11T14:28:00+00:00",
       "latestKind": "end",
       "title": "Pulsechain holders, What is happening to Richard Heart?",
       "platform": "youtube"
@@ -316,7 +316,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i4.ytimg.com/vi/OuCia4Glyi4/hqdefault.jpg",
       "latest": "2026-12-10T22:43:24+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "What the HEX ?!? - Episode 196 lets review the latest crypto security incidents",
       "platform": "youtube"
     },
@@ -395,7 +395,7 @@
       "name": "KG",
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
-      "latest": "2026-10-12T09:28:38+00:00",
+      "latest": "2026-10-12T09:34:43+00:00",
       "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
@@ -429,10 +429,10 @@
     {
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
-      "latest": "2026-06-04T01:40:50+00:00",
+      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
+      "latest": "2026-06-04T14:36:00+00:00",
       "latestKind": "end",
-      "title": "Degen Round Table - Brandon 📱",
+      "title": "Degen Round Table - Brandon",
       "platform": "youtube"
     },
     {
@@ -456,7 +456,7 @@
       "name": "WhalesOnly",
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
-      "latest": "2026-01-31T20:32:33+00:00",
+      "latest": "2026-02-01T08:38:23+00:00",
       "latestKind": "end",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
@@ -502,7 +502,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -510,7 +510,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -554,7 +554,7 @@
       "name": "Richard Heart",
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
-      "latest": "2022-07-18T17:15:45+00:00",
+      "latest": "2022-07-18T17:21:00+00:00",
       "latestKind": "end",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
@@ -603,11 +603,11 @@
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "href": "https://www.youtube.com/watch?v=JjmCBpevSLU",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "viewers": "0",
+      "viewers": "3",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "id": "UCvhDlmQCGRM7U0HXKHW__kg"
     }
   ],
-  "lastLiveAt": "2026-12-17T01:03:43.045Z"
+  "lastLiveAt": "2026-12-17T01:09:12.261Z"
 }

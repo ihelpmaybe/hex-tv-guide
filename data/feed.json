@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:15:04.290Z",
+  "updated": "2026-12-17T22:20:47.494Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -83,14 +83,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "Fuck it. I'm going for it.",
-      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
-      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
-      "published": "2026-12-17T18:25:42+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "Ethereum Is Worth More! PQAI Advancing!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -99,11 +91,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "PEPE vs DOGE",
-      "href": "https://www.youtube.com/watch?v=IRBT5AEPaOw",
-      "thumb": "https://i2.ytimg.com/vi/IRBT5AEPaOw/hqdefault.jpg",
-      "published": "2026-12-17T06:15:08+00:00",
+      "name": "Degen Roundtable",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "published": "2026-12-17T14:01:20+00:00",
       "platform": "youtube"
     },
     {
@@ -171,6 +163,14 @@
       "platform": "youtube"
     },
     {
+      "name": "DiscourseSyndicate",
+      "title": "How to Stay Merry and Bright When It's All Going to Zero...",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
+      "published": "2026-12-10T18:12:45+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
       "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
@@ -184,6 +184,14 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "published": "2026-12-08T08:10:33+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "TIME TO DEPLOY DRY POWDER",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "published": "2026-12-08T05:51:36+00:00",
       "platform": "youtube"
     },
     {
@@ -210,7 +218,7 @@
       "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
       "latest": "2026-12-17T22:15:02.138Z",
       "latestKind": "published",
-      "title": "",
+      "title": "🧃 The Brutal Reality of 2027",
       "platform": "youtube"
     },
     {
@@ -252,7 +260,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "latest": "2026-12-17T14:01:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },
@@ -349,9 +357,18 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {
@@ -361,15 +378,6 @@
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
     },
     {
       "name": "Vibra Finance",
@@ -385,7 +393,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/FdAAjEmwgGQ/hqdefault.jpg",
       "latest": "2026-12-10T18:12:45+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
     },
@@ -393,7 +401,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T04:00:25+00:00",
+      "latest": "2026-12-10T17:57:21+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -412,7 +420,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -499,7 +507,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"

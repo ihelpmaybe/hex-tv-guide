@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:37:44.176Z",
+  "updated": "2026-12-17T13:43:30.276Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "href": "https://www.youtube.com/watch?v=UGEUTJ84wyM",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "viewers": "104",
+      "viewers": "116",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -664,7 +664,7 @@
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "href": "https://www.youtube.com/watch?v=UGEUTJ84wyM",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "viewers": "104",
+      "viewers": "116",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -678,5 +678,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-17T13:37:44.176Z"
+  "lastLiveAt": "2026-12-17T13:43:30.276Z"
 }

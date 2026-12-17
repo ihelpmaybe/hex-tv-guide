@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:55:31.966Z",
+  "updated": "2026-12-17T14:01:10.056Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "href": "https://www.youtube.com/watch?v=UGEUTJ84wyM",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "viewers": "136",
+      "viewers": "144",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -74,6 +74,15 @@
     }
   ],
   "upcoming": [
+    {
+      "name": "Crypto Seven",
+      "title": "2027 PRICE EXPLOSION AS PEOPLE SEE CRYPTO AS THE ONLY SAFETY FROM QUANTUM AND AI!!!!!!",
+      "href": "https://www.youtube.com/watch?v=9qLPGtPUcBo",
+      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
+      "start": "2026-12-17T14:20:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
     {
       "name": "WhatTheHEX",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
@@ -664,7 +673,7 @@
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "href": "https://www.youtube.com/watch?v=UGEUTJ84wyM",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "viewers": "136",
+      "viewers": "144",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -678,5 +687,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-17T13:55:31.966Z"
+  "lastLiveAt": "2026-12-17T14:01:10.056Z"
 }

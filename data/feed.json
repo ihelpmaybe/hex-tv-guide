@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:04:21.217Z",
+  "updated": "2026-12-17T06:06:54.707Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,6 +76,14 @@
   ],
   "videos": [
     {
+      "name": "CryptoCoffee",
+      "title": "If HEX Isn’t a Crypto Ponzi, Who Pays The Miners? (Bitcoin PulseChain Ethereum)",
+      "href": "https://www.youtube.com/watch?v=BHU1OLTzE8k",
+      "thumb": "https://i3.ytimg.com/vi/BHU1OLTzE8k/hqdefault.jpg",
+      "published": "2026-12-17T04:59:53+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "DukeOfBooze",
       "title": "Disney's HEXED pulled from 555 Theatres",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
@@ -129,14 +137,6 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "published": "2026-12-16T15:07:37+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
-      "published": "2026-12-15T03:15:27+00:00",
       "platform": "youtube"
     },
     {
@@ -309,15 +309,6 @@
       "platform": "twitch"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
-      "latest": "2026-12-15T03:15:27+00:00",
-      "latestKind": "published",
-      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
-      "platform": "youtube"
-    },
-    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i2.ytimg.com/vi/EDA1JrufvSA/hqdefault.jpg",
@@ -351,6 +342,15 @@
       "latest": "2026-12-14T15:13:36.341727Z",
       "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
       "platform": "twitch"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/e97GOFN1Q-A/hqdefault.jpg",
+      "latest": "2026-12-14T15:13:33+00:00",
+      "latestKind": "end",
+      "title": "Richard Heart Update - What Headlines Missed (Crypto Live AMA PulseChain Bitcoin HEX Ethereum)",
+      "platform": "youtube"
     },
     {
       "name": "Coexistence Steven",

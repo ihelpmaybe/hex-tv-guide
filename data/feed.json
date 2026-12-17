@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:23:51.056Z",
+  "updated": "2026-12-17T20:29:55.899Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -393,7 +393,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/hfjO_3p666Y/hqdefault.jpg",
-      "latest": "2026-12-10T17:57:21+00:00",
+      "latest": "2026-12-10T04:00:25+00:00",
       "latestKind": "end",
       "title": "How to Stay Merry and Bright When It's All Going to Zero...",
       "platform": "youtube"
@@ -508,7 +508,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -606,7 +606,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -666,5 +666,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-17T20:23:51.056Z"
+  "lastLiveAt": "2026-12-17T20:29:55.899Z"
 }

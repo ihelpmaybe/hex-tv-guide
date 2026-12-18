@@ -26,7 +26,7 @@ const { splitBoard, channelKey } = require("../js/board.js");
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = path.join(root, "companion", "out");
-const PAGES_FEED = "https://ihelpmaybe.github.io/hex-tv-guide/data/feed.json";
+const PAGES_FEED = "https://raw.githubusercontent.com/ihelpmaybe/hex-tv-guide/main/data/feed.json";
 const STALE_MS = 90 * 60 * 1000;
 
 const args = process.argv.slice(2);
@@ -442,7 +442,7 @@ async function loadFeed() {
     return { source: path.resolve(feedArg), feed: JSON.parse(text) };
   }
   if (usePages) {
-    const res = await fetch(PAGES_FEED + "?t=" + Date.now(), { cache: "no-store" });
+    const res = await fetch(PAGES_FEED, { cache: "no-cache" });
     if (!res.ok) throw new Error("pages feed " + res.status);
     return { source: PAGES_FEED, feed: await res.json() };
   }

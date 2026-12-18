@@ -1020,7 +1020,8 @@ check(
   fs.existsSync(path.join(root, "companion/run.mjs")) &&
     fs.existsSync(path.join(root, "companion/face.html")) &&
     fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("TRANSITION_GAP") &&
-    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("FALSE_LIVE"),
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("FALSE_LIVE") &&
+    fs.readFileSync(path.join(root, "companion/run.mjs"), "utf8").includes("raw.githubusercontent.com/ihelpmaybe/hex-tv-guide/main/data/feed.json"),
 );
 check(
   "companion can report alerts to bug bot",

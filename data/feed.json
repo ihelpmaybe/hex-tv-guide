@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:29:45.414Z",
+  "updated": "2026-12-18T12:35:28.285Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -73,14 +73,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "title": "Crypto Rallies! Ethereum Bullish: BTC Ratio Break & S&P Global Top Rating!",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/Ny1Hq8PYjhk/hqdefault.jpg",
-      "published": "2026-12-18T02:25:52+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Vibra Finance",
       "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
@@ -137,14 +129,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Hex Asians",
-      "title": "The Countdown to Christmas 2026",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "published": "2026-12-16T15:07:37+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "title": "Round 16 is OVER! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -158,6 +142,14 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "published": "2026-12-14T21:48:44+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "KG",
+      "title": "D/D/D High Level Gameplay Yu-Gi-Oh",
+      "href": "https://www.youtube.com/watch?v=ug9jdERp0Jg",
+      "thumb": "https://i2.ytimg.com/vi/ug9jdERp0Jg/hqdefault.jpg",
+      "published": "2026-12-11T08:01:09+00:00",
       "platform": "youtube"
     },
     {
@@ -188,24 +180,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/Ny1Hq8PYjhk/hqdefault.jpg",
-      "latest": "2026-12-18T02:25:52+00:00",
-      "latestKind": "published",
-      "title": "Crypto Rallies! Ethereum Bullish: BTC Ratio Break & S&P Global Top Rating!",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "latest": "2026-12-18T02:08:29+00:00",
-      "latestKind": "end",
-      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
-      "platform": "youtube"
-    },
-    {
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
@@ -230,6 +204,15 @@
       "latest": "2026-12-18T01:00:23+00:00",
       "latestKind": "published",
       "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/Ny1Hq8PYjhk/hqdefault.jpg",
+      "latest": "2026-12-18T00:17:35+00:00",
+      "latestKind": "end",
+      "title": "Crypto Rallies! Ethereum Bullish: BTC Ratio Break & S&P Global Top Rating!",
       "platform": "youtube"
     },
     {
@@ -276,6 +259,15 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
+      "latest": "2026-12-17T14:01:29+00:00",
+      "latestKind": "end",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
@@ -307,7 +299,7 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "latest": "2026-12-16T15:07:37+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
@@ -341,7 +333,7 @@
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "latest": "2026-12-13T00:19:59+00:00",
+      "latest": "2026-12-13T12:47:46+00:00",
       "latestKind": "end",
       "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
       "platform": "youtube"
@@ -403,7 +395,7 @@
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T19:29:22+00:00",
+      "latest": "2026-12-05T07:09:59+00:00",
       "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
@@ -421,7 +413,7 @@
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
       "latest": "2026-10-18T02:50:09+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -429,8 +421,8 @@
       "name": "KG",
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
-      "latest": "2026-10-12T09:28:38+00:00",
-      "latestKind": "published",
+      "latest": "2026-10-12T09:34:43+00:00",
+      "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
     },
@@ -446,7 +438,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -473,7 +465,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -544,7 +536,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -571,7 +563,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -597,8 +589,8 @@
       "name": "HodlDog",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
-      "latest": "2022-05-07T21:15:08+00:00",
-      "latestKind": "published",
+      "latest": "2022-05-07T21:29:21+00:00",
+      "latestKind": "end",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },
@@ -616,7 +608,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }

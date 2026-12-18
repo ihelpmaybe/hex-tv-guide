@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:51:15.594Z",
+  "updated": "2026-12-18T19:57:12.340Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -65,14 +65,6 @@
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i2.ytimg.com/vi/iytaJAMJ10U/hqdefault.jpg",
-      "published": "2026-12-18T18:16:23+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Coexistence Steven",
       "title": "What Happened to Richard Heart? Facts, Allegations & Mystery",
       "href": "https://www.youtube.com/watch?v=V1nI7YdYIHI",
@@ -102,6 +94,14 @@
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
       "published": "2026-12-18T01:00:23+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Why Bitcoin Mining Is TRASH",
+      "href": "https://www.youtube.com/watch?v=fzdl2sd59_E",
+      "thumb": "https://i3.ytimg.com/vi/fzdl2sd59_E/hqdefault.jpg",
+      "published": "2026-12-17T23:04:02+00:00",
       "platform": "youtube"
     },
     {
@@ -185,14 +185,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "TIME TO DEPLOY DRY POWDER",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "published": "2026-12-08T05:51:36+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "RHMax",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
@@ -215,7 +207,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iytaJAMJ10U/hqdefault.jpg",
       "latest": "2026-12-18T18:16:23+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
     },
@@ -226,6 +218,15 @@
       "latest": "2026-12-18T17:10:44+00:00",
       "latestKind": "end",
       "title": "BOTTOM SIGNALS IN HEX AND PULSECHAIN !!!!!!!!!!",
+      "platform": "youtube"
+    },
+    {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
+      "latest": "2026-12-18T16:53:37+00:00",
+      "latestKind": "end",
+      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
     },
     {
@@ -253,15 +254,6 @@
       "latest": "2026-12-18T02:08:29+00:00",
       "latestKind": "end",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
-      "platform": "youtube"
-    },
-    {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
-      "latest": "2026-12-18T02:04:36+00:00",
-      "latestKind": "end",
-      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
     },
     {
@@ -370,21 +362,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
-      "latest": "2026-12-13T12:47:46+00:00",
-      "latestKind": "end",
-      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
-      "platform": "youtube"
-    },
-    {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
       "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i1.ytimg.com/vi/HL6uUnfNIEU/hqdefault.jpg",
+      "latest": "2026-12-13T00:19:59+00:00",
+      "latestKind": "end",
+      "title": "PulseChain Campfire Christmas Special: Love, Hope, Peace & Salvation",
       "platform": "youtube"
     },
     {
@@ -418,7 +410,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },

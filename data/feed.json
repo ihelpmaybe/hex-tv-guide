@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:07:52.244Z",
+  "updated": "2026-12-18T21:14:02.135Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,16 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "WhatTheHEX",
+      "title": "Lets play HEX Bingo !!! with token giveaways to the winners",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
+      "viewers": 0,
+      "platform": "twitch"
+    }
+  ],
   "upcoming": [],
   "videos": [
     {
@@ -281,14 +290,6 @@
       "latestKind": "published",
       "title": "🧃 The Brutal Reality of 2027",
       "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://twitch.tv/whatthehexofficial",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
-      "latest": "2026-12-17T21:38:25.672846Z",
-      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
-      "platform": "twitch"
     },
     {
       "name": "WhatTheHEX",
@@ -653,6 +654,15 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-18T17:07:44.618Z"
+  "lastLive": [
+    {
+      "name": "WhatTheHEX",
+      "title": "Lets play HEX Bingo !!! with token giveaways to the winners",
+      "href": "https://twitch.tv/whatthehexofficial",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
+      "viewers": 0,
+      "platform": "twitch"
+    }
+  ],
+  "lastLiveAt": "2026-12-18T21:14:02.135Z"
 }

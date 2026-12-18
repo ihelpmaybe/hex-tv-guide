@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:52:20.504Z",
+  "updated": "2026-12-18T23:58:15.773Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "href": "https://www.youtube.com/watch?v=Z2QP-LD9z7g",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "viewers": "30",
+      "viewers": "34",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
@@ -661,11 +661,11 @@
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "href": "https://www.youtube.com/watch?v=Z2QP-LD9z7g",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "viewers": "30",
+      "viewers": "34",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
     }
   ],
-  "lastLiveAt": "2026-12-18T23:52:20.504Z"
+  "lastLiveAt": "2026-12-18T23:58:15.773Z"
 }

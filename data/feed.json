@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:10:29.235Z",
+  "updated": "2026-12-18T23:16:41.993Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -302,15 +302,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
-      "latest": "2026-12-17T14:48:46+00:00",
-      "latestKind": "end",
-      "title": "2027 PRICE EXPLOSION FOR ETHEREUM AND PULSECHAIN AND HEX!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
@@ -334,6 +325,15 @@
       "latest": "2026-12-17T01:00:10+00:00",
       "latestKind": "published",
       "title": "Disney's HEXED pulled from 555 Theatres",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "latest": "2026-12-17T00:17:17+00:00",
+      "latestKind": "end",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -674,5 +674,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-18T23:10:29.235Z"
+  "lastLiveAt": "2026-12-18T23:16:41.993Z"
 }

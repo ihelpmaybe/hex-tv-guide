@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:25:48.958Z",
+  "updated": "2026-12-18T06:28:11.072Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -73,11 +73,27 @@
       "platform": "youtube"
     },
     {
+      "name": "Kryptonite Show",
+      "title": "Crypto Rallies! Ethereum Bullish: BTC Ratio Break & S&P Global Top Rating!",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/Ny1Hq8PYjhk/hqdefault.jpg",
+      "published": "2026-12-18T02:25:52+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
       "published": "2026-12-18T02:08:29+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i2.ytimg.com/vi/iytaJAMJ10U/hqdefault.jpg",
+      "published": "2026-12-18T02:04:36+00:00",
       "platform": "youtube"
     },
     {
@@ -241,7 +257,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/Ny1Hq8PYjhk/hqdefault.jpg",
       "latest": "2026-12-18T02:25:52+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Crypto Rallies! Ethereum Bullish: BTC Ratio Break & S&P Global Top Rating!",
       "platform": "youtube"
     },
@@ -259,7 +275,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iytaJAMJ10U/hqdefault.jpg",
       "latest": "2026-12-18T02:04:36+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
     },

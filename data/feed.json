@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:53:09.034Z",
+  "updated": "2026-12-18T22:59:01.721Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -248,15 +248,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
-      "latest": "2026-12-18T02:51:58+00:00",
-      "latestKind": "end",
-      "title": "2027 PRICE EXPLOSION FOR ETHEREUM AND PULSECHAIN AND HEX!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/Ny1Hq8PYjhk/hqdefault.jpg",
@@ -308,6 +299,15 @@
       "latest": "2026-12-17T21:38:20+00:00",
       "latestKind": "published",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
+      "latest": "2026-12-17T14:48:46+00:00",
+      "latestKind": "end",
+      "title": "2027 PRICE EXPLOSION FOR ETHEREUM AND PULSECHAIN AND HEX!!!!!!",
       "platform": "youtube"
     },
     {
@@ -674,5 +674,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-18T22:53:09.034Z"
+  "lastLiveAt": "2026-12-18T22:59:01.721Z"
 }

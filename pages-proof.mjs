@@ -1,6 +1,6 @@
 // Prove the public Pages feed: every LIVE card's video belongs to that channel.
 // Run: node pages-proof.mjs
-const FEED = "https://ihelpmaybe.github.io/hex-tv-guide/data/feed.json";
+const FEED = "https://raw.githubusercontent.com/ihelpmaybe/hex-tv-guide/main/data/feed.json";
 
 async function playerMeta(videoId) {
   for (let attempt = 0; attempt < 3; attempt++) {

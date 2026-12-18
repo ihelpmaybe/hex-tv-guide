@@ -3,9 +3,9 @@
     typeof window !== "undefined" && window.IHMB_GUIDE_BARS && typeof window.IHMB_GUIDE_BARS === "object"
       ? window.IHMB_GUIDE_BARS
       : {};
-  const SHARED_FEED = "https://ihelpmaybe.github.io/hex-tv-guide/data/feed.js";
-  const SHARED_CONFIG = "https://ihelpmaybe.github.io/hex-tv-guide/data/bars-config.json";
-  const SHARED_PAPERBOY = "https://ihelpmaybe.github.io/hex-tv-guide/data/paperboy.json";
+  const SHARED_FEED = "https://raw.githubusercontent.com/ihelpmaybe/hex-tv-guide/main/data/feed.js";
+  const SHARED_CONFIG = "https://raw.githubusercontent.com/ihelpmaybe/hex-tv-guide/main/data/bars-config.json";
+  const SHARED_PAPERBOY = "https://raw.githubusercontent.com/ihelpmaybe/hex-tv-guide/main/data/paperboy.json";
   const FEED_URL = hostCfg.feedUrl || SHARED_FEED;
   const PAPERBOY_URL = hostCfg.paperboyUrl || SHARED_PAPERBOY;
   const CONFIG_URL = hostCfg.configUrl || SHARED_CONFIG;
@@ -14,11 +14,11 @@
   /** Host may force-hide prices (e.g. chart masthead). Shared config still owns symbols/speeds. */
   const HOST_ALLOW_PRICES = hostCfg.showPrices !== false;
   const SHOW_NEWS = hostCfg.showNews !== false;
-  /** Live + prices re-check often; shared config is the global control plane. */
+  /** Live + prices re-check every minute; news + shared config poll less often (all 304-cached). */
   const PRICE_MS = 60 * 1000;
-  const FEED_MS = 30 * 1000;
-  const NEWS_MS = 60 * 1000;
-  const CONFIG_MS = 60 * 1000;
+  const FEED_MS = 60 * 1000;
+  const NEWS_MS = 5 * 60 * 1000;
+  const CONFIG_MS = 5 * 60 * 1000;
   const UPCOMING_WINDOW_MS = 12 * 60 * 60 * 1000;
 
   function $(id) {
@@ -436,7 +436,7 @@
   }
 
   async function loadFeedJson() {
-    const text = await fetch(FEED_URL, { cache: "no-store" }).then((r) => {
+    const text = await fetch(FEED_URL, { cache: "no-cache" }).then((r) => {
       if (!r.ok) throw new Error(String(r.status));
       return r.text();
     });
@@ -447,7 +447,7 @@
 
   async function loadPaperboyFile() {
     try {
-      const data = await fetch(PAPERBOY_URL, { cache: "no-store" }).then((r) => {
+      const data = await fetch(PAPERBOY_URL, { cache: "no-cache" }).then((r) => {
         if (!r.ok) throw new Error(String(r.status));
         return r.json();
       });
@@ -482,7 +482,7 @@
 
   async function loadConfigMeta() {
     try {
-      const data = await fetch(CONFIG_URL, { cache: "no-store" }).then((r) => {
+      const data = await fetch(CONFIG_URL, { cache: "no-cache" }).then((r) => {
         if (!r.ok) throw new Error(String(r.status));
         return r.json();
       });
@@ -580,32 +580,35 @@
     }
   }
 
-  async function refreshNews() {
+  async function refreshNews(opts) {
     if (!SHOW_NEWS) {
       const bar = newsBar();
       if (bar) bar.hidden = true;
       return;
     }
-    await loadConfigMeta();
+    if (!opts || !opts.skipConfig) await loadConfigMeta();
     const data = await loadPaperboyFile();
     paintNews(data.items, { enabled: paperboyEnabled(), home: data.home });
+  }
+
+  async function refreshFeedOnly() {
+    if (FEED_FROM_HOST) return;
+    try {
+      const feed = await loadFeedJson();
+      paintLiveSoon(feed);
+    } catch {
+      const bar = liveBar();
+      if (bar) bar.hidden = true;
+    }
   }
 
   async function refresh(manual) {
     if (manual) setRefreshBusy(true);
     try {
-      if (!FEED_FROM_HOST) {
-        try {
-          const feed = await loadFeedJson();
-          paintLiveSoon(feed);
-        } catch {
-          const bar = liveBar();
-          if (bar) bar.hidden = true;
-        }
-      }
+      await refreshFeedOnly();
     } finally {
       try {
-        await refreshNews();
+        await refreshNews({ skipConfig: !manual });
       } catch {
         paintNews([], { enabled: paperboyEnabled(), home: "https://pulsepaperboy.com/" });
       }
@@ -615,7 +618,7 @@
 
   function softRefresh() {
     if (FEED_FROM_HOST || !tabVisible()) return;
-    refresh(false).catch(() => {});
+    refreshFeedOnly().catch(() => {});
   }
 
   function softPrices() {
@@ -625,10 +628,25 @@
 
   function softNews() {
     if (!tabVisible()) return;
-    refreshNews().catch(() => {});
+    refreshNews({ skipConfig: true }).catch(() => {});
   }
 
   function softConfig() {
+    if (!tabVisible()) return;
+    const prevPrices = pricesAllowed();
+    const prevNews = paperboyEnabled();
+    const prevHexTv = hexTvAllowed();
+    loadConfigMeta()
+      .then(() => {
+        if (FEED_FROM_HOST) paintLiveSoon(lastFeed);
+        else if (!prevHexTv && hexTvAllowed()) softRefresh();
+        if (!prevPrices && pricesAllowed()) softPrices();
+        if (!prevNews && paperboyEnabled()) softNews();
+      })
+      .catch(() => {});
+  }
+
+  function catchUpVisible() {
     if (!tabVisible()) return;
     loadConfigMeta()
       .then(() => {
@@ -688,13 +706,13 @@
 
   loadConfigMeta()
     .then(() => {
-      if (!FEED_FROM_HOST) refresh(false);
-      else refreshNews().catch(() => {});
+      if (!FEED_FROM_HOST) refreshFeedOnly().catch(() => {});
+      refreshNews({ skipConfig: true }).catch(() => {});
       loadPrices();
     })
     .catch(() => {
-      if (!FEED_FROM_HOST) refresh(false);
-      else refreshNews().catch(() => {});
+      if (!FEED_FROM_HOST) refreshFeedOnly().catch(() => {});
+      refreshNews({ skipConfig: true }).catch(() => {});
       loadPrices();
     });
   if (!FEED_FROM_HOST) setInterval(softRefresh, FEED_MS);
@@ -703,6 +721,6 @@
   setInterval(softConfig, CONFIG_MS);
   document.addEventListener("visibilitychange", () => {
     if (!tabVisible()) return;
-    softConfig();
+    catchUpVisible();
   });
 })();

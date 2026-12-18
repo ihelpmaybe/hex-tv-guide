@@ -108,12 +108,25 @@ check(
   "page reads the feed",
   !html.includes("data/feed.js") &&
     html.includes('src="js/board.js?v=9"') &&
-    html.includes('src="js/app.js?v=48"') &&
+    html.includes('src="js/app.js?v=49"') &&
     app.includes("Loading the board") &&
-    app.includes('fetch("data/feed.json?ts="') &&
+    app.includes("raw.githubusercontent.com/ihelpmaybe/hex-tv-guide/main/data/feed.json") &&
+    app.includes('fetch(FEED_URL, { cache: "no-cache" })') &&
+    !app.includes("data/feed.json?ts=") &&
     !app.includes("render(window.HEX_TV)") &&
     html.includes('id="lt-guide-bars"') &&
     html.includes("brand-mark"),
+);
+check(
+  "polls use conditional 304 cache without double-polling",
+  !kitJs.includes("fetch(FEED_URL, { cache: \"no-store\" })") &&
+    !kitJs.includes("fetch(PAPERBOY_URL, { cache: \"no-store\" })") &&
+    !kitJs.includes("fetch(CONFIG_URL, { cache: \"no-store\" })") &&
+    kitJs.includes('fetch(FEED_URL, { cache: "no-cache" })') &&
+    kitJs.includes('fetch(PAPERBOY_URL, { cache: "no-cache" })') &&
+    kitJs.includes('fetch(CONFIG_URL, { cache: "no-cache" })') &&
+    kitJs.includes("function catchUpVisible") &&
+    kitJs.includes("refreshNews({ skipConfig: true })"),
 );
 check("one board law module", fs.existsSync(path.join(root, "js/board.js")) && app.includes("IHMBGuideBoard") && app.includes("feedLoadGen"));
 check(
@@ -607,7 +620,7 @@ check("paintedBoardSig changes when live moves", paintedBoardSig(splitDue) !== p
 check("guide-bars SOON has no 12h cap", !kitJs.includes("row._start - now <= UPCOMING_WINDOW_MS") && kitJs.includes("Same law as Guide UPCOMING"));
 check(
   "guide loads local kit chrome",
-  html.includes('href="kit/guide-bars.css?v=13"') && html.includes('src="kit/guide-bars.js?v=14"'),
+  html.includes('href="kit/guide-bars.css?v=13"') && html.includes('src="kit/guide-bars.js?v=15"'),
 );
 check("pages-proof fails closed on inconclusive", fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("player inconclusive") && fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("cannot prove ownership"));
 check("actions freshness uses feed.updated", fs.readFileSync(path.join(root, ".github/workflows/refresh.yml"), "utf8").includes("feed.updated"));
@@ -1111,7 +1124,7 @@ check(
 );
 check(
   "cache bust board+app after LIVE harden",
-  html.includes("board.js?v=9") && html.includes("app.js?v=48"),
+  html.includes("board.js?v=9") && html.includes("app.js?v=49"),
 );
 check(
   "channelHref prefers UC over handle",

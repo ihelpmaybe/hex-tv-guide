@@ -2,6 +2,15 @@ const FIRST_OFFLINE = 12;
 const FEED_MS = 60 * 1000;
 /** After this age, a failed poll must not keep painting LIVE from lastGoodFeed. */
 const FEED_STALE_MS = 3 * 60 * 1000;
+/** Live feed published by the refresh loop in the product repo (hub Pages serves static app files). */
+const LIVE_FEED_URL =
+  "https://raw.githubusercontent.com/ihelpmaybe/hex-tv-guide/main/data/feed.json";
+const FEED_URL =
+  window.IHMB_GUIDE_BARS && typeof window.IHMB_GUIDE_BARS.feedJsonUrl === "string"
+    ? window.IHMB_GUIDE_BARS.feedJsonUrl
+    : /^(localhost|127\.0\.0\.1)$/i.test(location.hostname) || location.protocol === "file:"
+      ? "data/feed.json"
+      : LIVE_FEED_URL;
 /** Community subs — same set as hub socials Reddit group. */
 const REDDIT = [
   {
@@ -679,7 +688,8 @@ async function loadFeed(manual) {
   const gen = ++feedLoadGen;
   if (manual) setRefreshBusy(true);
   try {
-    const res = await fetch("data/feed.json?ts=" + Date.now(), { cache: "no-store" });
+    // Revalidate via ETag/Last-Modified so unchanged polls return 304 (0 body bytes).
+    const res = await fetch(FEED_URL, { cache: "no-cache" });
     if (gen !== feedLoadGen) return;
     if (!res.ok) {
       setFeedStatus("Couldn't refresh — showing the last good list");
@@ -744,7 +754,7 @@ function softRefresh() {
   loadFeed().catch(() => {});
 }
 
-// Pause polling while the tab is hidden; catch up when he comes back.
+// Pause polling while the tab is hidden; catch up when the visitor returns.
 setInterval(softRefresh, FEED_MS);
 setInterval(paintClock, FEED_MS);
 document.addEventListener("visibilitychange", () => {

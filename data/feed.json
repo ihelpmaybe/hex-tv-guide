@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:53:53.817Z",
+  "updated": "2026-12-18T02:59:34.606Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -243,15 +243,6 @@
   ],
   "offline": [
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
-      "latest": "2026-12-18T02:51:58+00:00",
-      "latestKind": "end",
-      "title": "2027 PRICE EXPLOSION FOR ETHEREUM AND PULSECHAIN AND HEX!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
@@ -368,6 +359,15 @@
       "platform": "twitch"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
+      "latest": "2026-12-17T14:48:46+00:00",
+      "latestKind": "end",
+      "title": "2027 PRICE EXPLOSION FOR ETHEREUM AND PULSECHAIN AND HEX!!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
@@ -457,20 +457,20 @@
     },
     {
       "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
     },
     {
       "name": "Dollar Cost Crypto",
@@ -644,7 +644,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"

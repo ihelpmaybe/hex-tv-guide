@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:04:16.690Z",
+  "updated": "2026-12-18T06:06:37.646Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -134,6 +134,14 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "published": "2026-12-17T01:26:34+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DukeOfBooze",
+      "title": "Disney's HEXED pulled from 555 Theatres",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
+      "published": "2026-12-17T01:00:10+00:00",
       "platform": "youtube"
     },
     {
@@ -337,7 +345,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
       "latest": "2026-12-17T01:00:10+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Disney's HEXED pulled from 555 Theatres",
       "platform": "youtube"
     },

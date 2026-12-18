@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:18:31.403Z",
+  "updated": "2026-12-18T06:21:07.368Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -166,14 +166,6 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i3.ytimg.com/vi/rJBs29RxnTU/hqdefault.jpg",
       "published": "2026-12-16T05:46:34+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Mati Allin",
-      "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
-      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
-      "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
-      "published": "2026-12-14T21:48:44+00:00",
       "platform": "youtube"
     },
     {
@@ -389,7 +381,7 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "latest": "2026-12-14T21:48:44+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "platform": "youtube"
     },

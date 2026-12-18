@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:48:15.681Z",
+  "updated": "2026-12-18T02:53:53.817Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -243,6 +243,15 @@
   ],
   "offline": [
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
+      "latest": "2026-12-18T02:51:58+00:00",
+      "latestKind": "end",
+      "title": "2027 PRICE EXPLOSION FOR ETHEREUM AND PULSECHAIN AND HEX!!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
@@ -365,15 +374,6 @@
       "latest": "2026-12-17T14:01:31.643933Z",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "twitch"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
-      "latest": "2026-12-17T13:54:03+00:00",
-      "latestKind": "end",
-      "title": "2027 PRICE EXPLOSION FOR ETHEREUM AND PULSECHAIN AND HEX!!!!!!",
-      "platform": "youtube"
     },
     {
       "name": "Hex Asians",

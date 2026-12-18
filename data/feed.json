@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:58:30.650Z",
+  "updated": "2026-12-18T11:01:17.191Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "Coexistence Steven",
+      "title": "What Happened to Richard Heart? Facts, Allegations & Mystery",
+      "href": "https://www.youtube.com/watch?v=V1nI7YdYIHI",
+      "thumb": "https://i3.ytimg.com/vi/V1nI7YdYIHI/hqdefault.jpg",
+      "published": "2026-12-18T11:00:33+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "It Keeps Getting Worse",
       "href": "https://www.youtube.com/watch?v=U-2t_5m4Ksk",
@@ -86,14 +94,6 @@
       "href": "https://www.youtube.com/watch?v=BHU1OLTzE8k",
       "thumb": "https://i3.ytimg.com/vi/BHU1OLTzE8k/hqdefault.jpg",
       "published": "2026-12-17T04:59:53+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "HEX’s Paper Wealth Became a SCAMMER Honeypot #shorts",
-      "href": "https://www.youtube.com/watch?v=IKyEZHsQ6CY",
-      "thumb": "https://i2.ytimg.com/vi/IKyEZHsQ6CY/hqdefault.jpg",
-      "published": "2026-12-14T21:12:58+00:00",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:59:01.721Z",
+  "updated": "2026-12-18T23:04:32.449Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,19 +76,19 @@
   ],
   "videos": [
     {
+      "name": "Coexistence Steven",
+      "title": "Crypto’s 2027 Evolution: The Best Projects Will Break Through the Noise #shorts",
+      "href": "https://www.youtube.com/watch?v=1KWZAeBnWk4",
+      "thumb": "https://i2.ytimg.com/vi/1KWZAeBnWk4/hqdefault.jpg",
+      "published": "2026-12-18T22:41:39+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "Why They Can't Ignore PulseChain (pump fun, richard heart, cyberattacks, bitcoin, hex, ethereum)",
       "href": "https://www.youtube.com/watch?v=ZDfPvedwDCY",
       "thumb": "https://i3.ytimg.com/vi/ZDfPvedwDCY/hqdefault.jpg",
       "published": "2026-12-18T18:30:06+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "What Happened to Richard Heart? Facts, Allegations & Mystery",
-      "href": "https://www.youtube.com/watch?v=V1nI7YdYIHI",
-      "thumb": "https://i3.ytimg.com/vi/V1nI7YdYIHI/hqdefault.jpg",
-      "published": "2026-12-18T11:00:33+00:00",
       "platform": "youtube"
     },
     {
@@ -141,10 +141,10 @@
     },
     {
       "name": "Degen Roundtable",
-      "title": "Fuck it. I'm going for it.",
-      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
-      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
-      "published": "2026-12-17T18:25:42+00:00",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "published": "2026-12-17T14:01:20+00:00",
       "platform": "youtube"
     },
     {
@@ -302,15 +302,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/9qLPGtPUcBo/hqdefault.jpg",
-      "latest": "2026-12-17T14:48:46+00:00",
-      "latestKind": "end",
-      "title": "2027 PRICE EXPLOSION FOR ETHEREUM AND PULSECHAIN AND HEX!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
@@ -323,7 +314,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "latest": "2026-12-17T14:01:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },
@@ -334,6 +325,15 @@
       "latest": "2026-12-17T01:00:10+00:00",
       "latestKind": "published",
       "title": "Disney's HEXED pulled from 555 Theatres",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "latest": "2026-12-17T00:17:17+00:00",
+      "latestKind": "end",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -674,5 +674,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-18T22:59:01.721Z"
+  "lastLiveAt": "2026-12-18T23:04:32.449Z"
 }

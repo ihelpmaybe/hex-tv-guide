@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:40:39.742Z",
+  "updated": "2026-12-18T23:46:34.689Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "href": "https://www.youtube.com/watch?v=Z2QP-LD9z7g",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "viewers": "21",
+      "viewers": "28",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
@@ -140,6 +140,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Hex Asians",
+      "title": "The Countdown to Christmas 2026",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
+      "published": "2026-12-17T03:19:08+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
@@ -177,6 +185,14 @@
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "published": "2026-12-07T20:37:41+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Hans Crypto",
+      "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
+      "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
+      "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
+      "published": "2026-12-05T19:29:22+00:00",
       "platform": "youtube"
     }
   ],
@@ -274,7 +290,7 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "latest": "2026-12-17T03:19:08+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
@@ -297,21 +313,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "latest": "2026-12-17T00:17:17+00:00",
-      "latestKind": "end",
-      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
       "latest": "2026-12-16T21:49:46+00:00",
       "latestKind": "published",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "latest": "2026-12-16T12:08:07+00:00",
+      "latestKind": "end",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -370,7 +386,7 @@
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:42:13+00:00",
+      "latest": "2026-12-08T05:51:36+00:00",
       "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
@@ -398,7 +414,7 @@
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T19:29:22+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -467,7 +483,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -565,7 +581,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -621,11 +637,11 @@
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "href": "https://www.youtube.com/watch?v=Z2QP-LD9z7g",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "viewers": "21",
+      "viewers": "28",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
     }
   ],
-  "lastLiveAt": "2026-12-18T23:40:39.742Z"
+  "lastLiveAt": "2026-12-18T23:46:34.689Z"
 }

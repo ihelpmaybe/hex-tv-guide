@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:39:54.415Z",
+  "updated": "2026-12-18T13:46:07.201Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -89,11 +89,11 @@
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i2.ytimg.com/vi/iytaJAMJ10U/hqdefault.jpg",
-      "published": "2026-12-18T00:34:19+00:00",
+      "name": "Dollar Cost Crypto",
+      "title": "Why Bitcoin Mining Is TRASH",
+      "href": "https://www.youtube.com/watch?v=fzdl2sd59_E",
+      "thumb": "https://i3.ytimg.com/vi/fzdl2sd59_E/hqdefault.jpg",
+      "published": "2026-12-17T23:04:02+00:00",
       "platform": "youtube"
     },
     {
@@ -185,14 +185,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "TIME TO DEPLOY DRY POWDER",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "published": "2026-12-08T05:51:36+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "RHMax",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
@@ -269,7 +261,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iytaJAMJ10U/hqdefault.jpg",
       "latest": "2026-12-18T00:34:19+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
     },
@@ -311,7 +303,7 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "latest": "2026-12-17T01:26:34+00:00",
+      "latest": "2026-12-17T14:01:20+00:00",
       "latestKind": "end",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
@@ -382,18 +374,9 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18Z",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {
@@ -403,6 +386,15 @@
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58Z",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
     },
     {
       "name": "Fat Sammy",
@@ -418,7 +410,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -576,7 +568,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09Z",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

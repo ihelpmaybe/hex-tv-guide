@@ -391,22 +391,38 @@ async function channelLooksLive(channelId) {
   if (!res.ok) return { ok: false, reason: "http_" + res.status };
   const html = await res.text();
   if (/LIVE_STREAM_OFFLINE/.test(html)) return { ok: true, live: false, reason: "LIVE_STREAM_OFFLINE" };
-  const fromWatch = (res.url || "").match(/[?&]v=([A-Za-z0-9_-]{11})/);
-  const vid = fromWatch?.[1] || "";
-  if (!vid) {
+  const ids = [];
+  const finalUrl = res.url || "";
+  const fromWatch = finalUrl.match(/[?&]v=([A-Za-z0-9_-]{11})/);
+  const fromLive = finalUrl.match(/\/live\/([A-Za-z0-9_-]{11})/);
+  const fromCanonical = html.match(/rel="canonical"[^>]+watch\?v=([A-Za-z0-9_-]{11})/i);
+  for (const id of [fromWatch?.[1], fromLive?.[1], fromCanonical?.[1]]) {
+    if (id && !ids.includes(id)) ids.push(id);
+  }
+  for (const m of html.matchAll(/"videoId"\s*:\s*"([A-Za-z0-9_-]{11})"/g)) {
+    if (!ids.includes(m[1])) ids.push(m[1]);
+    if (ids.length >= 6) break;
+  }
+  if (!ids.length) {
     // Bot pages often stay on /live with no watch redirect — inconclusive, not offline.
     if (/sign in to confirm|LOGIN_REQUIRED|consent\.youtube/i.test(html)) {
       return { ok: false, reason: "bot_wall" };
     }
     return { ok: false, reason: "no_redirect_video" };
   }
-  const meta = await playerMeta(vid);
-  if (!meta) return { ok: false, reason: "player_inconclusive", videoId: vid };
-  const owned = proveLiveOwned(
-    { isLiveNow: meta.isLiveNow, channelId: meta.channelId, start: meta.start },
-    channelId,
-  );
-  return { ok: true, live: owned, reason: owned ? "player_owned_live" : "not_owned_or_not_live", videoId: vid, meta };
+  let sawOwnedOffline = false;
+  for (const vid of ids) {
+    const meta = await playerMeta(vid);
+    if (!meta) continue;
+    const owned = proveLiveOwned(
+      { isLiveNow: meta.isLiveNow, channelId: meta.channelId, start: meta.start },
+      channelId,
+    );
+    if (owned) return { ok: true, live: true, reason: "player_owned_live", videoId: vid, meta };
+    if (meta.channelId === channelId) sawOwnedOffline = true;
+  }
+  if (sawOwnedOffline) return { ok: true, live: false, reason: "not_owned_or_not_live", videoId: ids[0] };
+  return { ok: false, reason: "player_inconclusive", videoId: ids[0] };
 }
 
 async function twitchStreams(logins) {
@@ -550,9 +566,10 @@ function noteTelegramFalseAlert(row, extra = {}) {
   });
 }
 
-// Duplicate LIVE identities
+// Duplicate LIVE identities (inspect raw feed.live before splitBoard dedupes)
 const seenKeys = new Set();
-for (const row of live) {
+for (const row of feed.live || []) {
+  if (!row) continue;
   const key = channelKey(row) || ("href:" + (row.href || row.name || ""));
   if (seenKeys.has(key)) {
     add("high", "LIVE_DUP", "duplicate LIVE identity", { name: row.name, key, href: row.href });

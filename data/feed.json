@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:26:23.422Z",
+  "updated": "2026-12-19T16:32:28.318Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -73,11 +73,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "is SUI dead?",
-      "href": "https://www.youtube.com/watch?v=l-4qCScWIBU",
-      "thumb": "https://i1.ytimg.com/vi/l-4qCScWIBU/hqdefault.jpg",
-      "published": "2026-12-19T01:28:34+00:00",
+      "name": "DiscourseSyndicate",
+      "title": "HEXICANS FN Hangout - Monday's Mission",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
+      "published": "2026-12-19T02:25:13+00:00",
       "platform": "youtube"
     },
     {
@@ -129,6 +129,14 @@
       "platform": "youtube"
     },
     {
+      "name": "DukeOfBooze",
+      "title": "Disney's HEXED pulled from 555 Theatres",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
+      "published": "2026-12-17T01:00:10+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
@@ -169,6 +177,22 @@
       "platform": "youtube"
     },
     {
+      "name": "Fat Sammy",
+      "title": "My Top Crypto Picks for 2027",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "published": "2026-12-08T08:10:33+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "TIME TO DEPLOY DRY POWDER",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "published": "2026-12-08T05:51:36+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "RHMax",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
@@ -178,6 +202,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
+      "latest": "2026-12-19T12:52:08+00:00",
+      "latestKind": "end",
+      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -192,17 +225,8 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T02:25:13+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEXICANS FN Hangout - Monday's Mission",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-19T00:21:42+00:00",
-      "latestKind": "end",
-      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
     },
     {
@@ -229,15 +253,6 @@
       "latest": "2026-12-18T04:24:53+00:00",
       "latestKind": "published",
       "title": "Are You Making Ends Meet?",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "latest": "2026-12-18T02:08:29+00:00",
-      "latestKind": "end",
-      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "youtube"
     },
     {
@@ -276,10 +291,19 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
+      "latest": "2026-12-17T14:01:29+00:00",
+      "latestKind": "end",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "latest": "2026-12-17T01:26:34+00:00",
+      "latest": "2026-12-17T14:01:20+00:00",
       "latestKind": "end",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
@@ -289,8 +313,17 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
       "latest": "2026-12-17T01:00:10+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Disney's HEXED pulled from 555 Theatres",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "latest": "2026-12-17T00:17:17+00:00",
+      "latestKind": "end",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -309,15 +342,6 @@
       "latest": "2026-12-16T15:07:37+00:00",
       "latestKind": "published",
       "title": "The Countdown to Christmas 2026",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "latest": "2026-12-16T12:08:07+00:00",
-      "latestKind": "end",
-      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -350,9 +374,18 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {
@@ -364,20 +397,11 @@
       "platform": "twitch"
     },
     {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
-    },
-    {
       "name": "Fat Sammy",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-08T08:10:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -386,7 +410,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -446,7 +470,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -499,7 +523,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -527,7 +551,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T17:31:51+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },

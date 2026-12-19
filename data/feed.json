@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:50:53.481Z",
+  "updated": "2026-12-19T01:57:02.675Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/watch?v=Nsk-8H3UG9A",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "viewers": "43",
+      "viewers": "52",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "id": "UCmogLEBMMWglIYou2XMMRUw"
@@ -69,7 +69,7 @@
       "title": "Ethereum Breaks Out! Let's Talk Crypto!",
       "href": "https://www.youtube.com/watch?v=R7IK5fR9kI0",
       "thumb": "https://i3.ytimg.com/vi/R7IK5fR9kI0/hqdefault.jpg",
-      "viewers": "9",
+      "viewers": "11",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
@@ -646,7 +646,7 @@
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/watch?v=Nsk-8H3UG9A",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "viewers": "43",
+      "viewers": "52",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "id": "UCmogLEBMMWglIYou2XMMRUw"
@@ -656,11 +656,11 @@
       "title": "Ethereum Breaks Out! Let's Talk Crypto!",
       "href": "https://www.youtube.com/watch?v=R7IK5fR9kI0",
       "thumb": "https://i3.ytimg.com/vi/R7IK5fR9kI0/hqdefault.jpg",
-      "viewers": "9",
+      "viewers": "11",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-19T01:50:53.481Z"
+  "lastLiveAt": "2026-12-19T01:57:02.675Z"
 }

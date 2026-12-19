@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:03:22.868Z",
+  "updated": "2026-12-19T02:09:08.952Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/watch?v=Nsk-8H3UG9A",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "viewers": "58",
+      "viewers": "63",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "id": "UCmogLEBMMWglIYou2XMMRUw"
@@ -127,10 +127,10 @@
     },
     {
       "name": "Degen Roundtable",
-      "title": "Fuck it. I'm going for it.",
-      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
-      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
-      "published": "2026-12-17T18:25:42+00:00",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "published": "2026-12-17T14:01:20+00:00",
       "platform": "youtube"
     },
     {
@@ -299,7 +299,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "latest": "2026-12-17T14:01:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },
@@ -646,7 +646,7 @@
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/watch?v=Nsk-8H3UG9A",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "viewers": "58",
+      "viewers": "63",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "id": "UCmogLEBMMWglIYou2XMMRUw"
@@ -662,5 +662,5 @@
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-19T02:03:22.868Z"
+  "lastLiveAt": "2026-12-19T02:09:08.952Z"
 }

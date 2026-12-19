@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:28:11.057Z",
+  "updated": "2026-12-19T05:30:31.260Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -130,10 +130,10 @@
     },
     {
       "name": "Degen Roundtable",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "published": "2026-12-17T01:26:34+00:00",
+      "title": "Fuck it. I'm going for it.",
+      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
+      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
+      "published": "2026-12-17T18:25:42+00:00",
       "platform": "youtube"
     },
     {
@@ -150,14 +150,6 @@
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
       "published": "2026-12-17T00:17:17+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "title": "Markets Hit HARD | PulseChain Dev Speaks",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
-      "published": "2026-12-16T21:49:46+00:00",
       "platform": "youtube"
     },
     {
@@ -336,7 +328,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "latest": "2026-12-17T01:26:34+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },
@@ -363,7 +355,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
       "latest": "2026-12-16T21:49:46+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "platform": "youtube"
     },

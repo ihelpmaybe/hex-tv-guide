@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:48:46.398Z",
+  "updated": "2026-12-19T12:54:34.110Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -73,6 +73,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Dollar Cost Crypto",
+      "title": "is SUI dead?",
+      "href": "https://www.youtube.com/watch?v=l-4qCScWIBU",
+      "thumb": "https://i1.ytimg.com/vi/l-4qCScWIBU/hqdefault.jpg",
+      "published": "2026-12-19T01:28:34+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "title": "Crypto’s 2027 Evolution: The Best Projects Will Break Through the Noise #shorts",
       "href": "https://www.youtube.com/watch?v=1KWZAeBnWk4",
@@ -118,14 +126,6 @@
       "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
       "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
       "published": "2026-12-17T18:25:42+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "title": "Disney's HEXED pulled from 555 Theatres",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
-      "published": "2026-12-17T01:18:22+00:00",
       "platform": "youtube"
     },
     {
@@ -177,22 +177,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "TIME TO DEPLOY DRY POWDER",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "published": "2026-12-08T05:51:36+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "title": "My Top Crypto Picks for 2027",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "published": "2026-12-07T20:01:57+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Hans Crypto",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
@@ -221,21 +205,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
+      "latest": "2026-12-19T00:21:42Z",
+      "latestKind": "end",
+      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
+      "platform": "youtube"
+    },
+    {
       "name": "WhatTheHEX",
       "href": "https://twitch.tv/whatthehexofficial",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
       "latest": "2026-12-18T23:21:43.27672Z",
       "title": "Lets play HEX Bingo !!! with token giveaways to the winners",
       "platform": "twitch"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-18T22:45:02+00:00",
-      "latestKind": "end",
-      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
-      "platform": "youtube"
     },
     {
       "name": "LightWonder",
@@ -313,7 +297,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
       "latest": "2026-12-17T01:18:22+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Disney's HEXED pulled from 555 Theatres",
       "platform": "youtube"
     },
@@ -374,18 +358,9 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18Z",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {
@@ -397,6 +372,15 @@
       "platform": "twitch"
     },
     {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58Z",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
@@ -406,21 +390,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-08T08:10:33+00:00",
+      "latestKind": "end",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "published",
-      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -568,7 +552,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09Z",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

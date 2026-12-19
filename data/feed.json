@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:26:02.476Z",
+  "updated": "2026-12-19T02:31:42.736Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -129,6 +129,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Mati Allin",
+      "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
+      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
+      "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
+      "published": "2026-12-14T21:48:44+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "KG",
       "title": "D/D/D High Level Gameplay Yu-Gi-Oh",
       "href": "https://www.youtube.com/watch?v=ug9jdERp0Jg",
@@ -163,6 +171,15 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/R7IK5fR9kI0/hqdefault.jpg",
+      "latest": "2026-12-19T02:25:48+00:00",
+      "latestKind": "end",
+      "title": "Ethereum Breaks Out! Let's Talk Crypto!",
+      "platform": "youtube"
+    },
+    {
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
@@ -181,15 +198,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/R7IK5fR9kI0/hqdefault.jpg",
-      "latest": "2026-12-19T00:10:15+00:00",
-      "latestKind": "end",
-      "title": "Ethereum Breaks Out! Let's Talk Crypto!",
-      "platform": "youtube"
-    },
-    {
       "name": "WhatTheHEX",
       "href": "https://twitch.tv/whatthehexofficial",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/228a278f-0118-469b-ad42-4c52ef977b4e-profile_image-150x150.png",
@@ -204,6 +212,15 @@
       "latest": "2026-12-18T04:24:53+00:00",
       "latestKind": "end",
       "title": "Are You Making Ends Meet?",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
+      "latest": "2026-12-18T02:08:29+00:00",
+      "latestKind": "end",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "youtube"
     },
     {
@@ -249,15 +266,6 @@
       "latest": "2026-12-17T14:01:31.643933Z",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "latest": "2026-12-17T14:01:29+00:00",
-      "latestKind": "end",
-      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
-      "platform": "youtube"
     },
     {
       "name": "Degen Roundtable",
@@ -326,7 +334,7 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "latest": "2026-12-14T21:48:44+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "platform": "youtube"
     },
@@ -510,7 +518,7 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T05:12:05+00:00",
+      "latest": "2025-07-11T17:31:51+00:00",
       "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
@@ -528,7 +536,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -555,7 +563,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -605,27 +613,6 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [
-    {
-      "name": "DiscourseSyndicate",
-      "title": "HEXICANS FN Hangout - Monday's Mission",
-      "href": "https://www.youtube.com/watch?v=Nsk-8H3UG9A",
-      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "viewers": "73",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "id": "UCmogLEBMMWglIYou2XMMRUw"
-    },
-    {
-      "name": "Kryptonite Show",
-      "title": "Ethereum Breaks Out! Let's Talk Crypto!",
-      "href": "https://www.youtube.com/watch?v=R7IK5fR9kI0",
-      "thumb": "https://i3.ytimg.com/vi/R7IK5fR9kI0/hqdefault.jpg",
-      "viewers": "14",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
-    }
-  ],
+  "lastLive": [],
   "lastLiveAt": "2026-12-19T02:20:18.190Z"
 }

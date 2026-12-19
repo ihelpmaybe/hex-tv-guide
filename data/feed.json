@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:06:11.212Z",
+  "updated": "2026-12-19T07:08:27.258Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -565,7 +565,7 @@
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
       "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },

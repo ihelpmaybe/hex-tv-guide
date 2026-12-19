@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:21:22.019Z",
+  "updated": "2026-12-19T05:23:41.644Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -130,10 +130,10 @@
     },
     {
       "name": "Degen Roundtable",
-      "title": "Fuck it. I'm going for it.",
-      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
-      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
-      "published": "2026-12-17T18:25:42+00:00",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "published": "2026-12-17T01:26:34+00:00",
       "platform": "youtube"
     },
     {
@@ -336,7 +336,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "latest": "2026-12-17T01:26:34+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },
@@ -583,7 +583,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -628,7 +628,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

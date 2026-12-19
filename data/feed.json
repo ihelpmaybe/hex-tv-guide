@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:34:50.930Z",
+  "updated": "2026-12-19T04:40:39.139Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -65,11 +65,11 @@
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "title": "HEXICANS FN Hangout - Monday's Mission",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "published": "2026-12-19T01:12:23+00:00",
+      "name": "Dollar Cost Crypto",
+      "title": "is SUI dead?",
+      "href": "https://www.youtube.com/watch?v=l-4qCScWIBU",
+      "thumb": "https://i1.ytimg.com/vi/l-4qCScWIBU/hqdefault.jpg",
+      "published": "2026-12-19T01:28:34+00:00",
       "platform": "youtube"
     },
     {
@@ -177,14 +177,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "TIME TO DEPLOY DRY POWDER",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "published": "2026-12-08T05:42:13+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "RHMax",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
@@ -224,7 +216,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T01:12:23+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
     },
@@ -326,15 +318,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "latest": "2026-12-17T00:17:17+00:00",
-      "latestKind": "end",
-      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
@@ -350,6 +333,15 @@
       "latest": "2026-12-16T15:07:37+00:00",
       "latestKind": "published",
       "title": "The Countdown to Christmas 2026",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "latest": "2026-12-16T12:08:07+00:00",
+      "latestKind": "end",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -382,18 +374,9 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {
@@ -405,11 +388,20 @@
       "platform": "twitch"
     },
     {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:42:13+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-08T05:51:36+00:00",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },

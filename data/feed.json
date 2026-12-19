@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:09:08.952Z",
+  "updated": "2026-12-19T02:14:46.118Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/watch?v=Nsk-8H3UG9A",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "viewers": "63",
+      "viewers": "67",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "id": "UCmogLEBMMWglIYou2XMMRUw"
@@ -646,7 +646,7 @@
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/watch?v=Nsk-8H3UG9A",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "viewers": "63",
+      "viewers": "67",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "id": "UCmogLEBMMWglIYou2XMMRUw"
@@ -662,5 +662,5 @@
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-19T02:09:08.952Z"
+  "lastLiveAt": "2026-12-19T02:14:46.118Z"
 }

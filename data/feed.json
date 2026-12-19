@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:06:09.143Z",
+  "updated": "2026-12-19T19:12:14.753Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -65,14 +65,6 @@
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "title": "HEXICANS FN Hangout - Monday's Mission",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "published": "2026-12-19T18:06:15+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "Ethereum Breaks Out! Let's Talk Crypto!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -86,6 +78,14 @@
       "href": "https://www.youtube.com/watch?v=DkWpa-Rfm2U",
       "thumb": "https://i1.ytimg.com/vi/DkWpa-Rfm2U/hqdefault.jpg",
       "published": "2026-12-19T11:13:22+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "is SUI dead?",
+      "href": "https://www.youtube.com/watch?v=l-4qCScWIBU",
+      "thumb": "https://i1.ytimg.com/vi/l-4qCScWIBU/hqdefault.jpg",
+      "published": "2026-12-19T01:28:34+00:00",
       "platform": "youtube"
     },
     {
@@ -185,14 +185,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "TIME TO DEPLOY DRY POWDER",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "published": "2026-12-08T05:51:36+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "RHMax",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
@@ -216,7 +208,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T18:06:15+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
     },
@@ -265,15 +257,6 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "latest": "2026-12-18T02:08:29+00:00",
-      "latestKind": "end",
-      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
-      "platform": "youtube"
-    },
-    {
       "name": "Vibra Finance",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
@@ -309,6 +292,15 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
+      "latest": "2026-12-17T14:01:29+00:00",
+      "latestKind": "end",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
@@ -336,21 +328,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "latest": "2026-12-17T00:17:17+00:00",
-      "latestKind": "end",
-      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
       "latest": "2026-12-16T21:49:46+00:00",
       "latestKind": "published",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "latest": "2026-12-16T12:08:07+00:00",
+      "latestKind": "end",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -381,20 +373,20 @@
     },
     {
       "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
     },
     {
       "name": "Fat Sammy",
@@ -409,8 +401,8 @@
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-08T05:42:13+00:00",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -523,7 +515,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
+      "latest": "2025-11-07T07:34:56+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:19:26.091Z",
+  "updated": "2026-12-19T22:24:47.981Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -58,10 +58,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "🔨 How To Make Money (PART 1)",
-      "href": "https://www.youtube.com/watch?v=uU2IsVeSESY",
-      "thumb": "https://i2.ytimg.com/vi/uU2IsVeSESY/hqdefault.jpg",
-      "published": "2026-12-19T14:00:35+00:00",
+      "title": "🧃 CRYPTO WILL GO TO NEGATIVE NUMBERS",
+      "href": "https://www.youtube.com/watch?v=FCC82G2APdY",
+      "thumb": "https://i3.ytimg.com/vi/FCC82G2APdY/hqdefault.jpg",
+      "published": "2026-12-19T22:15:16+00:00",
       "platform": "youtube"
     },
     {
@@ -317,21 +317,21 @@
       "platform": "youtube"
     },
     {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-08T08:39:26+00:00",
-      "latestKind": "end",
-      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:42:13+00:00",
       "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
+      "platform": "youtube"
+    },
+    {
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "latest": "2026-12-07T20:37:41+00:00",
+      "latestKind": "end",
+      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
     {
@@ -541,7 +541,7 @@
       "name": "HodlDog",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
-      "latest": "2022-05-07T21:29:21+00:00",
+      "latest": "2022-05-07T21:15:08+00:00",
       "latestKind": "end",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"

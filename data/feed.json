@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:43:48.322Z",
+  "updated": "2026-12-20T19:49:45.970Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "[HEX-N-VIBES] :: [liquid drum & bass] :: [oldschool jungle smackers] :: [staking music] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 0,
+      "viewers": 18,
       "platform": "twitch"
     }
   ],
@@ -97,14 +97,6 @@
       "href": "https://www.youtube.com/watch?v=DkWpa-Rfm2U",
       "thumb": "https://i1.ytimg.com/vi/DkWpa-Rfm2U/hqdefault.jpg",
       "published": "2026-12-19T11:13:22+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "title": "HEXICANS FN Hangout - Monday's Mission",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "published": "2026-12-19T02:25:13+00:00",
       "platform": "youtube"
     },
     {
@@ -250,21 +242,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-19T12:52:08+00:00",
-      "latestKind": "end",
-      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
-      "platform": "youtube"
-    },
-    {
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "latest": "2026-12-19T02:25:13+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-19T18:06:15+00:00",
+      "latestKind": "end",
       "title": "HEXICANS FN Hangout - Monday's Mission",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
+      "latest": "2026-12-19T00:21:42+00:00",
+      "latestKind": "end",
+      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
     },
     {
@@ -377,7 +369,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -654,9 +646,9 @@
       "title": "[HEX-N-VIBES] :: [liquid drum & bass] :: [oldschool jungle smackers] :: [staking music] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 0,
+      "viewers": 18,
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-20T19:43:48.322Z"
+  "lastLiveAt": "2026-12-20T19:49:45.970Z"
 }

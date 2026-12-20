@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:56:21.869Z",
+  "updated": "2026-12-20T16:02:35.291Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,18 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "Crypto Seven",
-      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
-      "href": "https://www.youtube.com/watch?v=FgF1WL3oFrc",
-      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
-      "viewers": "50",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Kryptonite Show",
@@ -215,6 +204,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
+      "latest": "2026-12-20T12:17:25+00:00",
+      "latestKind": "end",
+      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -527,7 +525,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
+      "latest": "2025-11-07T07:34:56+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -599,7 +597,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -649,17 +647,6 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [
-    {
-      "name": "Crypto Seven",
-      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
-      "href": "https://www.youtube.com/watch?v=FgF1WL3oFrc",
-      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
-      "viewers": "50",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
-    }
-  ],
+  "lastLive": [],
   "lastLiveAt": "2026-12-20T15:56:21.869Z"
 }

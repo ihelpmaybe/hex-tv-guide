@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:26:11.332Z",
+  "updated": "2026-12-20T06:28:21.284Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -92,10 +92,10 @@
     },
     {
       "name": "Coexistence Steven",
-      "title": "Crypto’s 2027 Evolution: The Best Projects Will Break Through the Noise #shorts",
-      "href": "https://www.youtube.com/watch?v=1KWZAeBnWk4",
-      "thumb": "https://i2.ytimg.com/vi/1KWZAeBnWk4/hqdefault.jpg",
-      "published": "2026-12-18T22:41:39+00:00",
+      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
+      "published": "2026-12-19T00:21:42+00:00",
       "platform": "youtube"
     },
     {
@@ -269,7 +269,7 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
       "latest": "2026-12-19T00:21:42+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
     },

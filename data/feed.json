@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:59:21.298Z",
+  "updated": "2026-12-20T05:02:50.413Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -168,14 +168,6 @@
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
       "published": "2026-12-17T00:17:17+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hex Asians",
-      "title": "The Countdown to Christmas 2026",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "published": "2026-12-16T15:07:37+00:00",
       "platform": "youtube"
     },
     {
@@ -353,6 +345,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Hex Asians",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
+      "latest": "2026-12-17T03:19:08+00:00",
+      "latestKind": "end",
+      "title": "The Countdown to Christmas 2026",
+      "platform": "youtube"
+    },
+    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
@@ -368,15 +369,6 @@
       "latest": "2026-12-17T00:17:17+00:00",
       "latestKind": "published",
       "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hex Asians",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "latest": "2026-12-16T15:07:37+00:00",
-      "latestKind": "published",
-      "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
     {

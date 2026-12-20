@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:55:24.094Z",
+  "updated": "2026-12-20T03:01:03.672Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -130,10 +130,10 @@
     },
     {
       "name": "Degen Roundtable",
-      "title": "Fuck it. I'm going for it.",
-      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
-      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
-      "published": "2026-12-17T18:25:42+00:00",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "published": "2026-12-17T14:01:20+00:00",
       "platform": "youtube"
     },
     {
@@ -313,7 +313,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "latest": "2026-12-17T14:01:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },

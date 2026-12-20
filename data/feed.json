@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:41:26.452Z",
+  "updated": "2026-12-20T14:47:07.343Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,14 +76,6 @@
   ],
   "videos": [
     {
-      "name": "Dollar Cost Crypto",
-      "title": "Why Credit Scores Are BAD",
-      "href": "https://www.youtube.com/watch?v=MbKHraB4Wjk",
-      "thumb": "https://i2.ytimg.com/vi/MbKHraB4Wjk/hqdefault.jpg",
-      "published": "2026-12-20T03:13:30+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "LightWonder",
       "title": "Discernment....smh",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -156,6 +148,14 @@
       "platform": "youtube"
     },
     {
+      "name": "DukeOfBooze",
+      "title": "Disney's HEXED pulled from 555 Theatres",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
+      "published": "2026-12-17T01:18:22+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Hex Asians",
       "title": "The Countdown to Christmas 2026",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
@@ -177,6 +177,14 @@
       "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
       "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
       "published": "2026-12-08T18:53:54+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "TIME TO DEPLOY DRY POWDER",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "published": "2026-12-08T05:51:36+00:00",
       "platform": "youtube"
     },
     {
@@ -237,7 +245,7 @@
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-19T00:21:42Z",
+      "latest": "2026-12-19T12:52:08+00:00",
       "latestKind": "end",
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
@@ -326,7 +334,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
       "latest": "2026-12-17T01:18:22+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Disney's HEXED pulled from 555 Theatres",
       "platform": "youtube"
     },
@@ -369,7 +377,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18Z",
+      "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -396,7 +404,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:47:07.343Z",
+  "updated": "2026-12-20T14:52:49.844Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -75,6 +75,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Why Credit Scores Are BAD",
+      "href": "https://www.youtube.com/watch?v=MbKHraB4Wjk",
+      "thumb": "https://i2.ytimg.com/vi/MbKHraB4Wjk/hqdefault.jpg",
+      "published": "2026-12-20T03:13:30+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "LightWonder",
       "title": "Discernment....smh",
@@ -177,14 +185,6 @@
       "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
       "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
       "published": "2026-12-08T18:53:54+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "TIME TO DEPLOY DRY POWDER",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "published": "2026-12-08T05:51:36+00:00",
       "platform": "youtube"
     },
     {
@@ -377,7 +377,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18Z",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -404,7 +404,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },

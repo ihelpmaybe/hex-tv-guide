@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:08:51.740Z",
+  "updated": "2026-12-20T06:12:22.157Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -99,6 +99,14 @@
       "platform": "youtube"
     },
     {
+      "name": "AwildSJ",
+      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
+      "published": "2026-12-18T16:53:37+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Vibra Finance",
       "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
@@ -112,14 +120,6 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
       "published": "2026-12-17T22:09:01+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
-      "published": "2026-12-17T21:38:20+00:00",
       "platform": "youtube"
     },
     {
@@ -163,14 +163,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "published": "2026-12-16T12:08:07+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Mati Allin",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
@@ -192,6 +184,14 @@
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
       "published": "2026-12-12T00:09:58+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
+      "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
+      "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
+      "published": "2026-12-08T18:53:54+00:00",
       "platform": "youtube"
     },
     {
@@ -278,8 +278,17 @@
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
       "latest": "2026-12-18T16:53:37+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
+      "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
+      "latest": "2026-12-18T09:47:20+00:00",
+      "latestKind": "end",
+      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
     {
@@ -298,15 +307,6 @@
       "latest": "2026-12-17T22:09:01+00:00",
       "latestKind": "published",
       "title": "🧃 The Brutal Reality of 2027",
-      "platform": "youtube"
-    },
-    {
-      "name": "WhatTheHEX",
-      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
-      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
-      "latest": "2026-12-17T21:38:20+00:00",
-      "latestKind": "published",
-      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
     {
@@ -366,8 +366,8 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "latest": "2026-12-16T12:08:07+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-17T00:17:17+00:00",
+      "latestKind": "end",
       "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },

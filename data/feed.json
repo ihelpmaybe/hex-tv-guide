@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:16:25.378Z",
+  "updated": "2026-12-20T12:21:34.515Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -56,6 +56,15 @@
   "live": [],
   "upcoming": [
     {
+      "name": "Crypto Seven",
+      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
+      "href": "https://www.youtube.com/watch?v=FgF1WL3oFrc",
+      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
+      "start": "2026-12-20T16:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
+    {
       "name": "Kryptonite Show",
       "title": "TruDefi One Year Anniversary Show! Interview With Founders Daniel & Neil! 🚀",
       "href": "https://www.youtube.com/watch?v=TwWI0XKdgPc",
@@ -66,6 +75,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "YourFriendSommi",
+      "title": "What Heavy Lifting We Need To Do In 2027",
+      "href": "https://www.youtube.com/watch?v=fGHNJoBWYxc",
+      "thumb": "https://i3.ytimg.com/vi/fGHNJoBWYxc/hqdefault.jpg",
+      "published": "2026-12-20T11:00:11+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "Dollar Cost Crypto",
       "title": "Why Credit Scores Are BAD",
@@ -88,14 +105,6 @@
       "href": "https://www.youtube.com/watch?v=1KWZAeBnWk4",
       "thumb": "https://i2.ytimg.com/vi/1KWZAeBnWk4/hqdefault.jpg",
       "published": "2026-12-18T22:41:39+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "🧃 The Brutal Reality of 2027",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
-      "published": "2026-12-17T22:09:01+00:00",
       "platform": "youtube"
     },
     {
@@ -152,21 +161,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-19T12:52:08+00:00",
-      "latestKind": "end",
-      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
-      "platform": "youtube"
-    },
-    {
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T02:25:13+00:00",
       "latestKind": "end",
       "title": "HEXICANS FN Hangout - Monday's Mission",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
+      "latest": "2026-12-19T00:21:42Z",
+      "latestKind": "end",
+      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
     },
     {
@@ -200,7 +209,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
       "latest": "2026-12-17T22:09:01+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "🧃 The Brutal Reality of 2027",
       "platform": "youtube"
     },
@@ -296,7 +305,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-12T23:47:18Z",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -349,7 +358,7 @@
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T19:29:22+00:00",
+      "latest": "2026-12-05T07:09:59+00:00",
       "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
@@ -409,10 +418,10 @@
     {
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
-      "latest": "2026-06-04T14:36:00+00:00",
+      "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
+      "latest": "2026-06-04T01:40:50+00:00",
       "latestKind": "end",
-      "title": "Degen Round Table - Brandon",
+      "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },
     {
@@ -445,7 +454,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
+      "latest": "2025-11-07T07:34:56+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -482,7 +491,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },

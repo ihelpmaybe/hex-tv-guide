@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:12:22.157Z",
+  "updated": "2026-12-20T06:15:53.281Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -163,6 +163,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
+      "published": "2026-12-17T00:17:17+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Mati Allin",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
@@ -184,14 +192,6 @@
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
       "published": "2026-12-12T00:09:58+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "title": "THE HUGE CHALLENGE TO SHIFT OVERNIGHT FROM BEAR TO. BULL AND FSM FOUNDER RATE OFFER!!!!!",
-      "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
-      "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
-      "published": "2026-12-08T18:53:54+00:00",
       "platform": "youtube"
     },
     {
@@ -367,7 +367,7 @@
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
       "latest": "2026-12-17T00:17:17+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
@@ -577,8 +577,8 @@
       "name": "Whitney Magic",
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
-      "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "published",
+      "latest": "2025-04-04T14:38:03+00:00",
+      "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },

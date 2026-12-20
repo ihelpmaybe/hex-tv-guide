@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:20:51.573Z",
+  "updated": "2026-12-20T07:23:09.735Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -471,7 +471,7 @@
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
       "latest": "2026-10-18T02:50:09+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "We're F*cked",
       "platform": "youtube"
     },

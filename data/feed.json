@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:45:48.217Z",
+  "updated": "2026-12-20T04:49:57.002Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -75,14 +75,6 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "title": "Live agproject Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i1.ytimg.com/vi/LVfCNuIjGac/hqdefault.jpg",
-      "published": "2026-12-19T18:50:44+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "DiscourseSyndicate",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
@@ -96,6 +88,14 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
       "published": "2026-12-19T12:52:08+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "AwildSJ",
+      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
+      "published": "2026-12-18T16:53:37+00:00",
       "platform": "youtube"
     },
     {
@@ -171,6 +171,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Mati Allin",
+      "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
+      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
+      "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
+      "published": "2026-12-14T21:48:44+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Chrispyman",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
@@ -184,6 +192,14 @@
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
       "published": "2026-12-12T12:33:18+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Fat Sammy",
+      "title": "My Top Crypto Picks for 2027",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "published": "2026-12-08T08:10:33+00:00",
       "platform": "youtube"
     },
     {
@@ -226,8 +242,8 @@
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/LVfCNuIjGac/hqdefault.jpg",
-      "latest": "2026-12-19T18:50:44+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-19T18:12:14+00:00",
+      "latestKind": "end",
       "title": "Live agproject Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "platform": "youtube"
     },
@@ -262,7 +278,7 @@
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
       "latest": "2026-12-18T16:53:37+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
     },
@@ -368,7 +384,7 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "latest": "2026-12-14T21:48:44+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "platform": "youtube"
     },
@@ -403,7 +419,7 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-08T08:10:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -473,7 +489,7 @@
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
       "latest": "2026-08-26T11:51:30+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
     },
@@ -491,7 +507,7 @@
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
       "latest": "2026-06-04T14:36:00+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Degen Round Table - Brandon",
       "platform": "youtube"
     },
@@ -534,8 +550,8 @@
       "name": "KvltDeDi",
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
-      "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "published",
+      "latest": "2025-08-16T10:46:27+00:00",
+      "latestKind": "end",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },
@@ -571,7 +587,7 @@
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
       "latest": "2025-03-27T08:56:43+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
     },

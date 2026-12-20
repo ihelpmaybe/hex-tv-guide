@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:33:00.406Z",
+  "updated": "2026-12-20T15:39:01.480Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,19 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "Crypto Seven",
       "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
       "href": "https://www.youtube.com/watch?v=FgF1WL3oFrc",
       "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
-      "start": "2026-12-20T16:00:00+00:00",
+      "viewers": "20",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "upcoming": [
     {
       "name": "Kryptonite Show",
       "title": "TruDefi One Year Anniversary Show! Interview With Founders Daniel & Neil! 🚀",
@@ -141,10 +143,10 @@
     },
     {
       "name": "Degen Roundtable",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "published": "2026-12-17T01:26:34+00:00",
+      "title": "Fuck it. I'm going for it.",
+      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
+      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
+      "published": "2026-12-17T18:25:42+00:00",
       "platform": "youtube"
     },
     {
@@ -323,8 +325,8 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "latest": "2026-12-17T01:26:34+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-17T14:01:20+00:00",
+      "latestKind": "end",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },
@@ -335,15 +337,6 @@
       "latest": "2026-12-17T01:00:10+00:00",
       "latestKind": "published",
       "title": "Disney's HEXED pulled from 555 Theatres",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/J6UGspjooCQ/hqdefault.jpg",
-      "latest": "2026-12-17T00:17:17+00:00",
-      "latestKind": "end",
-      "title": "ACTUAL POSITIVE NEWS FOR HEX AND PULSECHAIN !!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -656,6 +649,17 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-20T02:20:06.731Z"
+  "lastLive": [
+    {
+      "name": "Crypto Seven",
+      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
+      "href": "https://www.youtube.com/watch?v=FgF1WL3oFrc",
+      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
+      "viewers": "20",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "lastLiveAt": "2026-12-20T15:39:01.480Z"
 }

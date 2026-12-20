@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:53:30.106Z",
+  "updated": "2026-12-20T04:56:59.303Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -144,6 +144,14 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "published": "2026-12-17T14:01:20+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "Markets Hit HARD | PulseChain Dev Speaks",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
+      "published": "2026-12-17T10:11:16+00:00",
       "platform": "youtube"
     },
     {
@@ -340,7 +348,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
       "latest": "2026-12-17T10:11:16+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "platform": "youtube"
     },
@@ -542,7 +550,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },

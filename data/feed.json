@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:04:59.798Z",
+  "updated": "2026-12-20T10:08:01.206Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -120,14 +120,6 @@
       "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
       "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
       "published": "2026-12-08T18:53:54+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "title": "Iroso Umbo",
-      "href": "https://www.youtube.com/watch?v=9EuqSIiJK1k",
-      "thumb": "https://i2.ytimg.com/vi/9EuqSIiJK1k/hqdefault.jpg",
-      "published": "2026-12-06T10:05:25+00:00",
       "platform": "youtube"
     }
   ],

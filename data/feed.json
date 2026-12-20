@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:20:45.077Z",
+  "updated": "2026-12-20T01:26:27.137Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -68,11 +68,11 @@
   "upcoming": [],
   "videos": [
     {
-      "name": "YourFriendSommi",
-      "title": "🧃 CRYPTO WILL GO TO NEGATIVE NUMBERS",
-      "href": "https://www.youtube.com/watch?v=FCC82G2APdY",
-      "thumb": "https://i3.ytimg.com/vi/FCC82G2APdY/hqdefault.jpg",
-      "published": "2026-12-19T22:15:16+00:00",
+      "name": "PulseRayVision",
+      "title": "Live agproject Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i1.ytimg.com/vi/LVfCNuIjGac/hqdefault.jpg",
+      "published": "2026-12-19T18:50:44+00:00",
       "platform": "youtube"
     },
     {
@@ -100,11 +100,43 @@
       "platform": "youtube"
     },
     {
+      "name": "Vibra Finance",
+      "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
+      "published": "2026-12-18T01:00:23+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "🧃 The Brutal Reality of 2027",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
+      "published": "2026-12-17T22:09:01+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
+      "published": "2026-12-17T21:38:20+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "title": "Fuck it. I'm going for it.",
       "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
       "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
       "published": "2026-12-17T18:25:42+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "Markets Hit HARD | PulseChain Dev Speaks",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
+      "published": "2026-12-16T21:49:46+00:00",
       "platform": "youtube"
     },
     {
@@ -121,6 +153,14 @@
       "href": "https://www.youtube.com/watch?v=74nTnRGaeOI",
       "thumb": "https://i4.ytimg.com/vi/74nTnRGaeOI/hqdefault.jpg",
       "published": "2026-12-08T18:53:54+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "RHMax",
+      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "published": "2026-12-07T20:37:41+00:00",
       "platform": "youtube"
     },
     {
@@ -147,7 +187,7 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i1.ytimg.com/vi/LVfCNuIjGac/hqdefault.jpg",
       "latest": "2026-12-19T18:50:44+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Live agproject Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "platform": "youtube"
     },
@@ -191,7 +231,7 @@
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
       "latest": "2026-12-18T01:00:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
       "platform": "youtube"
     },
@@ -200,7 +240,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
       "latest": "2026-12-17T22:09:01+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🧃 The Brutal Reality of 2027",
       "platform": "youtube"
     },
@@ -209,7 +249,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "latest": "2026-12-17T21:38:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
@@ -234,16 +274,25 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "latest": "2026-12-17T01:26:34+00:00",
+      "latest": "2026-12-17T14:01:20+00:00",
       "latestKind": "end",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "platform": "youtube"
+    },
+    {
+      "name": "Hex Asians",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
+      "latest": "2026-12-17T03:19:08+00:00",
+      "latestKind": "end",
+      "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
     {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
-      "latest": "2026-12-17T01:00:10+00:00",
+      "latest": "2026-12-17T01:18:22+00:00",
       "latestKind": "end",
       "title": "Disney's HEXED pulled from 555 Theatres",
       "platform": "youtube"
@@ -253,17 +302,8 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
       "latest": "2026-12-16T21:49:46+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hex Asians",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "latest": "2026-12-16T15:07:37+00:00",
-      "latestKind": "end",
-      "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
     {
@@ -319,6 +359,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-08T08:10:33+00:00",
+      "latestKind": "end",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
@@ -332,17 +381,8 @@
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "latest": "2026-12-07T20:37:41+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "end",
-      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -411,7 +451,7 @@
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
       "latest": "2026-06-04T01:40:50+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },
@@ -437,7 +477,7 @@
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
       "latest": "2026-01-31T20:32:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
     },
@@ -464,7 +504,7 @@
       "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
       "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
       "latest": "2025-07-31T23:10:48+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "RH MA stream",
       "platform": "youtube"
     },
@@ -472,7 +512,7 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T05:12:05+00:00",
+      "latest": "2025-07-11T17:31:51+00:00",
       "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
@@ -482,7 +522,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -535,7 +575,7 @@
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
       "latest": "2022-07-18T17:15:45+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
     },
@@ -579,5 +619,5 @@
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-20T01:20:45.077Z"
+  "lastLiveAt": "2026-12-20T01:26:27.137Z"
 }

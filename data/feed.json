@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:50:01.169Z",
+  "updated": "2026-12-20T05:53:27.567Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -160,14 +160,6 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hk9eqimxt8M/hqdefault.jpg",
       "published": "2026-12-17T01:00:10+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "title": "Markets Hit HARD | PulseChain Dev Speaks",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
-      "published": "2026-12-16T21:49:46+00:00",
       "platform": "youtube"
     },
     {
@@ -335,6 +327,15 @@
       "platform": "youtube"
     },
     {
+      "name": "SaintWolfVision",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
+      "latest": "2026-12-17T10:11:16+00:00",
+      "latestKind": "end",
+      "title": "Markets Hit HARD | PulseChain Dev Speaks",
+      "platform": "youtube"
+    },
+    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
@@ -359,15 +360,6 @@
       "latest": "2026-12-17T01:00:10+00:00",
       "latestKind": "published",
       "title": "Disney's HEXED pulled from 555 Theatres",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i3.ytimg.com/vi/z9TDMM3SGzs/hqdefault.jpg",
-      "latest": "2026-12-16T21:49:46+00:00",
-      "latestKind": "published",
-      "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "platform": "youtube"
     },
     {

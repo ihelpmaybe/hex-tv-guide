@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:00:50.215Z",
+  "updated": "2026-12-21T06:04:13.806Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,14 +66,6 @@
     }
   ],
   "videos": [
-    {
-      "name": "YourFriendSommi",
-      "title": "☠️ Suddenly, It All Adds Up",
-      "href": "https://www.youtube.com/watch?v=_xL2dzQyGUU",
-      "thumb": "https://i4.ytimg.com/vi/_xL2dzQyGUU/hqdefault.jpg",
-      "published": "2026-12-21T05:00:15+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "LightWonder",
       "title": "The Dev Spoke",
@@ -144,6 +136,14 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
       "published": "2026-12-18T02:08:29+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "🧃 The Brutal Reality of 2027",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
+      "published": "2026-12-17T22:13:26+00:00",
       "platform": "youtube"
     },
     {
@@ -339,7 +339,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
       "latest": "2026-12-17T22:13:26+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🧃 The Brutal Reality of 2027",
       "platform": "youtube"
     },
@@ -506,7 +506,7 @@
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-14T22:55:49+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
     },
@@ -541,7 +541,7 @@
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
       "latest": "2026-02-01T08:38:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
     },
@@ -559,7 +559,7 @@
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
       "latest": "2025-08-16T10:46:27+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },

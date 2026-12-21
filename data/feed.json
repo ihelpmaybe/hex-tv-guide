@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:19:29.363Z",
+  "updated": "2026-12-21T06:21:54.720Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -88,6 +88,14 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
       "published": "2026-12-21T01:18:09+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "Live agproject Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i4.ytimg.com/vi/SqwL_ZiC8Yc/hqdefault.jpg",
+      "published": "2026-12-21T00:19:49+00:00",
       "platform": "youtube"
     },
     {
@@ -261,7 +269,7 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/SqwL_ZiC8Yc/hqdefault.jpg",
       "latest": "2026-12-21T00:19:49+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Live agproject Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "platform": "youtube"
     },
@@ -507,7 +515,7 @@
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
       "latest": "2026-06-04T01:40:50+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },

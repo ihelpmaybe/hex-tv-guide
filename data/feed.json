@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:06:24.736Z",
+  "updated": "2026-12-21T14:12:01.029Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "FORMER DEV BREAKS SILENCE — Richard Heart & PulseChain",
       "href": "https://www.youtube.com/watch?v=Itasa7zYnxE",
       "thumb": "https://i2.ytimg.com/vi/Itasa7zYnxE/hqdefault.jpg",
-      "viewers": "136",
+      "viewers": "144",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
@@ -378,20 +378,20 @@
     },
     {
       "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58Z",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
     },
     {
       "name": "Dollar Cost Crypto",
@@ -648,11 +648,11 @@
       "title": "FORMER DEV BREAKS SILENCE — Richard Heart & PulseChain",
       "href": "https://www.youtube.com/watch?v=Itasa7zYnxE",
       "thumb": "https://i2.ytimg.com/vi/Itasa7zYnxE/hqdefault.jpg",
-      "viewers": "136",
+      "viewers": "144",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
-  "lastLiveAt": "2026-12-21T14:06:24.736Z"
+  "lastLiveAt": "2026-12-21T14:12:01.029Z"
 }

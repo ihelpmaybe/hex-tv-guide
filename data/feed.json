@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:56:32.756Z",
+  "updated": "2026-12-21T06:00:50.215Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,14 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "☠️ Suddenly, It All Adds Up",
+      "href": "https://www.youtube.com/watch?v=_xL2dzQyGUU",
+      "thumb": "https://i4.ytimg.com/vi/_xL2dzQyGUU/hqdefault.jpg",
+      "published": "2026-12-21T05:00:15+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "LightWonder",
       "title": "The Dev Spoke",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -99,14 +107,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "Why Crypto Needs to Unite Across Blockchains and TradFi #shorts",
-      "href": "https://www.youtube.com/watch?v=tgCIbBUJVlU",
-      "thumb": "https://i1.ytimg.com/vi/tgCIbBUJVlU/hqdefault.jpg",
-      "published": "2026-12-20T21:22:35+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "DiscourseSyndicate",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
@@ -115,19 +115,35 @@
       "platform": "youtube"
     },
     {
+      "name": "Coexistence Steven",
+      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
+      "published": "2026-12-19T12:52:08+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "AwildSJ",
+      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
+      "published": "2026-12-18T16:53:37+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Vibra Finance",
+      "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
+      "published": "2026-12-18T13:53:50+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
       "published": "2026-12-18T02:08:29+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "🧃 The Brutal Reality of 2027",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
-      "published": "2026-12-17T22:09:01+00:00",
       "platform": "youtube"
     },
     {
@@ -168,6 +184,22 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "published": "2026-12-14T21:48:44+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
+      "published": "2026-12-13T12:01:24+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "published": "2026-12-12T12:33:18+00:00",
       "platform": "youtube"
     },
     {
@@ -263,7 +295,7 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
       "latest": "2026-12-19T12:52:08+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
     },
@@ -280,7 +312,7 @@
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
       "latest": "2026-12-18T16:53:37+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
     },
@@ -289,7 +321,7 @@
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
       "latest": "2026-12-18T13:53:50+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
       "platform": "youtube"
     },
@@ -306,8 +338,8 @@
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/6FewdeMmzjI/hqdefault.jpg",
-      "latest": "2026-12-17T22:09:01+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-17T22:13:26+00:00",
+      "latestKind": "end",
       "title": "🧃 The Brutal Reality of 2027",
       "platform": "youtube"
     },
@@ -369,7 +401,7 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
       "latest": "2026-12-13T12:01:24+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
     },
@@ -378,7 +410,7 @@
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
       "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
@@ -492,7 +524,7 @@
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
       "latest": "2026-05-28T11:58:01+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
     },
@@ -508,8 +540,8 @@
       "name": "WhalesOnly",
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
-      "latest": "2026-01-31T20:32:33+00:00",
-      "latestKind": "published",
+      "latest": "2026-02-01T08:38:23+00:00",
+      "latestKind": "end",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
     },
@@ -563,7 +595,7 @@
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
       "latest": "2025-03-27T08:56:43+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
     },
@@ -616,7 +648,7 @@
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
       "latest": "2022-05-07T21:29:21+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },

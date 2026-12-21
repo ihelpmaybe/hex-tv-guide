@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:39:11.961Z",
+  "updated": "2026-12-21T03:42:39.571Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -176,14 +176,6 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "published": "2026-12-16T15:07:37+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Mati Allin",
-      "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
-      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
-      "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
-      "published": "2026-12-14T21:48:44+00:00",
       "platform": "youtube"
     },
     {
@@ -392,7 +384,7 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "latest": "2026-12-14T21:48:44+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "platform": "youtube"
     },
@@ -549,8 +541,8 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
-      "latestKind": "published",
+      "latest": "2025-11-07T07:46:53+00:00",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:37:00.537Z",
+  "updated": "2026-12-21T00:42:41.664Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -130,10 +130,10 @@
     },
     {
       "name": "Degen Roundtable",
-      "title": "Fuck it. I'm going for it.",
-      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
-      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
-      "published": "2026-12-17T18:25:42+00:00",
+      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
+      "published": "2026-12-17T14:01:20+00:00",
       "platform": "youtube"
     },
     {
@@ -232,7 +232,7 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
-      "latest": "2026-12-20T16:00:22+00:00",
+      "latest": "2026-12-20T12:17:25+00:00",
       "latestKind": "end",
       "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
       "platform": "youtube"
@@ -330,7 +330,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
       "latest": "2026-12-17T14:01:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
       "platform": "youtube"
     },

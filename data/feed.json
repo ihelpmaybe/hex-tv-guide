@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:24:37.957Z",
+  "updated": "2026-12-21T06:27:08.152Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -471,7 +471,7 @@
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
       "latest": "2026-10-18T02:50:09+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -506,7 +506,7 @@
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-14T22:55:49+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
     },
@@ -523,8 +523,8 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
-      "latestKind": "published",
+      "latest": "2026-05-27T23:37:35+00:00",
+      "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
     },
@@ -639,7 +639,7 @@
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
       "latest": "2022-07-18T17:15:45+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
     },

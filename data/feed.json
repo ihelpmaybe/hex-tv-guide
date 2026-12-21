@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:11:21.160Z",
+  "updated": "2026-12-21T02:17:11.573Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -71,7 +71,7 @@
       "title": "Crypto News! DATS & PCE Updates Ahead! Take A Look At PulseChain Bots!",
       "href": "https://www.youtube.com/watch?v=0QnMlX8KC4U",
       "thumb": "https://i1.ytimg.com/vi/0QnMlX8KC4U/hqdefault.jpg",
-      "published": "2026-12-21T02:11:18.962Z",
+      "published": "2026-12-21T02:17:09.469Z",
       "platform": "youtube"
     },
     {
@@ -147,6 +147,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Hex Asians",
+      "title": "The Countdown to Christmas 2026",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
+      "published": "2026-12-17T03:19:08+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "title": "Markets Hit HARD | PulseChain Dev Speaks",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
@@ -184,7 +192,7 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
-      "latest": "2026-12-21T01:18:09+00:00",
+      "latest": "2026-12-21T01:13:46+00:00",
       "latestKind": "end",
       "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
       "platform": "youtube"
@@ -228,7 +236,7 @@
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "latest": "2026-12-19T02:25:13+00:00",
+      "latest": "2026-12-19T18:06:15+00:00",
       "latestKind": "end",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
@@ -249,6 +257,15 @@
       "latest": "2026-12-18T23:21:43.27672Z",
       "title": "Lets play HEX Bingo !!! with token giveaways to the winners",
       "platform": "twitch"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
+      "latest": "2026-12-18T02:08:29+00:00",
+      "latestKind": "end",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
+      "platform": "youtube"
     },
     {
       "name": "AwildSJ",
@@ -295,20 +312,11 @@
       "platform": "twitch"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "latest": "2026-12-17T14:01:29+00:00",
-      "latestKind": "end",
-      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
-      "platform": "youtube"
-    },
-    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "latest": "2026-12-17T03:19:08+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
@@ -375,21 +383,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:42:13+00:00",
-      "latestKind": "end",
-      "title": "TIME TO DEPLOY DRY POWDER",
-      "platform": "youtube"
-    },
-    {
       "name": "Fat Sammy",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T20:01:57+00:00",
+      "latest": "2026-12-08T08:10:33+00:00",
       "latestKind": "end",
       "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
+      "latest": "2026-12-08T05:51:36+00:00",
+      "latestKind": "end",
+      "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
     {
@@ -397,7 +405,7 @@
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T07:09:59+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -414,7 +422,7 @@
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
       "latest": "2026-10-18T02:59:16+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -466,7 +474,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -520,7 +528,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T17:31:51+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -609,7 +617,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:21:54.720Z",
+  "updated": "2026-12-21T06:24:37.957Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -470,8 +470,8 @@
       "name": "Hexologist",
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
-      "latest": "2026-10-18T02:59:16+00:00",
-      "latestKind": "published",
+      "latest": "2026-10-18T02:50:09+00:00",
+      "latestKind": "end",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -639,7 +639,7 @@
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
       "latest": "2022-07-18T17:15:45+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
     },

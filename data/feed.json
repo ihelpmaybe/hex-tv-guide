@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:32:54.684Z",
+  "updated": "2026-12-21T15:38:57.532Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -224,12 +224,12 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i1.ytimg.com/vi/0QnMlX8KC4U/hqdefault.jpg",
-      "latest": "2026-12-21T02:05:43+00:00",
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
+      "latest": "2026-12-21T04:04:30+00:00",
       "latestKind": "end",
-      "title": "Crypto News! DATS & PCE Updates Ahead! Take A Look At PulseChain Bots!",
+      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -251,21 +251,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i1.ytimg.com/vi/0QnMlX8KC4U/hqdefault.jpg",
+      "latest": "2026-12-20T22:59:22+00:00",
+      "latestKind": "end",
+      "title": "Crypto News! DATS & PCE Updates Ahead! Take A Look At PulseChain Bots!",
+      "platform": "youtube"
+    },
+    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
       "latest": "2026-12-20T21:57:24.075041Z",
       "title": "[HEX-N-VIBES] :: [liquid drum & bass] :: [oldschool jungle smackers] :: [staking music] :: [ENG/GER/FR]",
       "platform": "twitch"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
-      "latest": "2026-12-20T16:00:22+00:00",
-      "latestKind": "end",
-      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
-      "platform": "youtube"
     },
     {
       "name": "Coexistence Steven",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:39:32.912Z",
+  "updated": "2026-12-21T18:45:27.994Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -103,10 +103,10 @@
     },
     {
       "name": "Coexistence Steven",
-      "title": "Why Crypto Needs to Unite Across Blockchains and TradFi #shorts",
-      "href": "https://www.youtube.com/watch?v=tgCIbBUJVlU",
-      "thumb": "https://i1.ytimg.com/vi/tgCIbBUJVlU/hqdefault.jpg",
-      "published": "2026-12-20T21:22:35+00:00",
+      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
+      "published": "2026-12-19T12:52:08+00:00",
       "platform": "youtube"
     },
     {
@@ -257,7 +257,7 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
       "latest": "2026-12-19T12:52:08+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
     },
@@ -362,7 +362,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -584,7 +584,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -645,5 +645,5 @@
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
     }
   ],
-  "lastLiveAt": "2026-12-21T18:39:32.912Z"
+  "lastLiveAt": "2026-12-21T18:45:27.994Z"
 }

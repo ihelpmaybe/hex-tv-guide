@@ -28,6 +28,8 @@ const VIDEO_CAP = 24;
 const LIVE_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const UPCOMING_MS = 14 * 24 * 60 * 60 * 1000;
 const ON_AIR_MS = 12 * 60 * 60 * 1000;
+/** Match js/board.js — keep just-overdue SOON on the feed so refresh can still promote LIVE. */
+const DUE_HOLD_MS = 30 * 60 * 1000;
 const POOL = 3;
 /** Wall clock for YouTube probes — Twitch must still publish clearLive when Data API quota forces slow innertube. */
 const YT_PROBE_BUDGET_MS = Math.max(
@@ -313,7 +315,7 @@ ${body}
 `;
 }
 
-function watchList(videos, streams, now) {
+function watchList(videos, streams, now, extra) {
   const recent = (videos || []).filter((video) => {
     const age = now - new Date(video.published).getTime();
     return Number.isFinite(age) && age >= 0 && age < LIVE_WINDOW_MS;
@@ -326,6 +328,12 @@ function watchList(videos, streams, now) {
       recent.push(stream);
       seen.add(stream.videoId);
     }
+  }
+  // Previous SOON / due video must stay on the probe list even when RSS lags.
+  for (const stream of extra || []) {
+    if (!stream || !stream.videoId || seen.has(stream.videoId)) continue;
+    recent.push(stream);
+    seen.add(stream.videoId);
   }
   return recent;
 }
@@ -436,6 +444,66 @@ function offlineCard(row, now) {
     };
   }
   return { missed: false, card: null };
+}
+
+/**
+ * Keep a just-overdue SOON card on the feed until due-hold expires or LIVE proves.
+ * Dropping it immediately hid TRANSITION_MISS from the next companion pass.
+ */
+function holdDueUpcoming(row, previous, now) {
+  if (!row || row.live || !previous) return row;
+  const prev = (previous.upcoming || []).find((item) => sameLiveChannel(row, item)) || null;
+  if (!prev) return row;
+  const start = Date.parse(prev.start || "");
+  if (!Number.isFinite(start) || start > now || now - start > DUE_HOLD_MS) return row;
+  if (row.upcoming) {
+    const current = Date.parse(row.upcoming.start || "");
+    if (Number.isFinite(current) && current > now) return row;
+    const prevVid = watchVideoId(prev.href);
+    const curVid = watchVideoId(row.upcoming.href);
+    if (prevVid && curVid && prevVid === curVid) return row;
+  }
+  return {
+    ...row,
+    upcoming: {
+      name: row.name || prev.name,
+      title: prev.title || row.upcoming?.title || "",
+      href: prev.href,
+      thumb: prev.thumb || "",
+      start: prev.start,
+      platform: "youtube",
+      channel: prev.channel || row.href || "",
+    },
+  };
+}
+
+function probeRank(ch, previous, now) {
+  if (!ch || !previous) return 3;
+  const liveHit = liveMemory(previous).items.some(
+    (item) => item && item.platform !== "twitch" && sameLiveChannel(ch, item)
+  );
+  if (liveHit) return 0;
+  const up = (previous.upcoming || []).find((item) => sameLiveChannel(ch, item));
+  if (!up) return 3;
+  const start = Date.parse(up.start || "");
+  if (!Number.isFinite(start)) return 2;
+  if (start <= now + 10 * 60 * 1000) return 1;
+  return 2;
+}
+
+function extraWatchFromPrevious(ch, previous) {
+  const prev = (previous?.upcoming || []).find((item) => sameLiveChannel(ch, item));
+  const videoId = watchVideoId(prev?.href);
+  if (!videoId) return [];
+  return [
+    {
+      videoId,
+      title: prev.title || "",
+      href: prev.href,
+      thumb: prev.thumb || "",
+      published: prev.start || new Date().toISOString(),
+    },
+  ];
 }
 
 function watchVideoId(href) {
@@ -784,6 +852,21 @@ async function watchPageTimes(videoId) {
 }
 
 /**
+ * Data API "not live" / upcoming can lag a show that just went on air.
+ * Settled VODs with a past end stamp do not need another player hit.
+ */
+function dataApiNeedsPlayer(state, now = Date.now()) {
+  if (!state) return true;
+  if (state.isLiveNow) return true;
+  const endMs = Date.parse(state.end || "");
+  if (Number.isFinite(endMs) && endMs <= now) return false;
+  if (state.isLiveContent) return true;
+  const startMs = Date.parse(state.start || "");
+  if (Number.isFinite(startMs) && !state.end) return true;
+  return false;
+}
+
+/**
  * When Data API says LIVE, require Innertube confirm. Tube missing or "not live"
  * → fail closed (stale liveBroadcastContent must not sole-source every prove gate).
  */
@@ -811,6 +894,53 @@ function reconcileDataApiLive(dataHit, tube) {
   return dataHit;
 }
 
+/**
+ * Data API not-live / upcoming may lag. Innertube live can promote; missing tube
+ * keeps the Data API read (fail closed for LIVE, same as reconcileDataApiLive).
+ */
+function crossCheckDataApi(dataHit, tube) {
+  if (!dataHit) return tube || null;
+  if (dataHit.isLiveNow) return reconcileDataApiLive(dataHit, tube);
+  if (!tube) return dataHit;
+  if (tube.isLiveNow === true) {
+    return {
+      ...dataHit,
+      ...tube,
+      isLiveNow: true,
+      isLiveContent: true,
+      end: null,
+      views: tube.views || dataHit.views || "",
+      channelId: tube.channelId || dataHit.channelId || null,
+      title: tube.title || dataHit.title || "",
+      source: "dataApi+innertube",
+    };
+  }
+  return {
+    ...dataHit,
+    isLiveNow: false,
+    start: tube.start || dataHit.start,
+    end: tube.end || dataHit.end,
+    isLiveContent: tube.isLiveContent || dataHit.isLiveContent,
+    channelId: tube.channelId || dataHit.channelId || null,
+    title: tube.title || dataHit.title || "",
+    views: tube.views || dataHit.views || "",
+    source: "dataApi+innertube",
+  };
+}
+
+async function playerFromApi(videoId, dataHit) {
+  if (dataHit && playerUseful(dataHit) && !dataApiNeedsPlayer(dataHit)) return dataHit;
+  if (dataHit && playerUseful(dataHit)) {
+    // LIVE claims get an Innertube cross-check; lagging not-live / upcoming does too.
+    const tube = await innertubePlayer(videoId);
+    const merged = crossCheckDataApi(dataHit, tube);
+    if (playerUseful(merged) || merged?.isLiveNow) return merged;
+  }
+  const tube = await innertubePlayer(videoId);
+  if (playerUseful(tube)) return tube;
+  return watchPageTimes(videoId);
+}
+
 /** Prefer Data API; LIVE claims get an Innertube cross-check; then watch-page timestamps. */
 async function youtubePlayer(videoId) {
   if (!videoId) return null;
@@ -819,14 +949,7 @@ async function youtubePlayer(videoId) {
     const map = await dataApiVideos([videoId]);
     dataHit = map.get(videoId) || null;
   }
-  if (dataHit && playerUseful(dataHit)) {
-    if (!dataHit.isLiveNow) return dataHit;
-    const tube = await innertubePlayer(videoId);
-    return reconcileDataApiLive(dataHit, tube);
-  }
-  const tube = await innertubePlayer(videoId);
-  if (playerUseful(tube)) return tube;
-  return watchPageTimes(videoId);
+  return playerFromApi(videoId, dataHit);
 }
 
 /**
@@ -871,8 +994,13 @@ async function channelLivePage(channelId) {
     if (dataHit?.isLiveNow) {
       // Same law as youtubePlayer — never sole-source LIVE from batch Data API.
       state = reconcileDataApiLive(dataHit, await innertubePlayer(videoId));
+    } else if (dataHit && playerUseful(dataHit) && !dataApiNeedsPlayer(dataHit)) {
+      state = dataHit;
+    } else if (dataHit) {
+      // Data API not-live can lag a show that /live already started — ask the player.
+      state = crossCheckDataApi(dataHit, await innertubePlayer(videoId));
     } else {
-      state = dataHit || (await innertubePlayer(videoId));
+      state = await innertubePlayer(videoId);
     }
     if (!state) continue;
     // Hard ownership — never hang another channel's live on this card.
@@ -916,12 +1044,12 @@ async function pullYoutube(ch) {
   const now = Date.now();
   const items = [];
   const seenIds = new Set();
-  const watched = watchList(videos, streams, now);
+  const watched = watchList(videos, streams, now, ch.extraWatch);
   const apiMap = await dataApiVideos(watched.map((video) => video.videoId));
   for (const video of watched) {
     seenIds.add(video.videoId);
     const apiState = apiMap.get(video.videoId);
-    const state = playerUseful(apiState) ? apiState : await innertubePlayer(video.videoId);
+    const state = await playerFromApi(video.videoId, apiState || null);
     if (state) items.push({ video, state });
   }
   let chosen = chooseBroadcasts(name, items, now, ch.href || "");
@@ -1144,6 +1272,36 @@ async function pullTwitch(list) {
   });
 }
 
+async function reconfirmTwitchLive(rows) {
+  const claimed = (rows || []).filter((row) => row && row.live && row.login);
+  if (!claimed.length) return rows;
+  const fresh = await pullTwitch(claimed);
+  const byLogin = new Map(fresh.map((row) => [String(row.login || "").toLowerCase(), row]));
+  return (rows || []).map((row) => {
+    if (!row?.live) return row;
+    const next = byLogin.get(String(row.login || "").toLowerCase());
+    if (!next?.live) {
+      console.log("twitch reconfirm dropped " + (row.login || row.name || ""));
+      return {
+        ...row,
+        live: null,
+        clearLive: true,
+        latest: next?.latest || row.latest || null,
+        latestTitle: next?.latestTitle || row.latestTitle || "",
+        thumb: next?.thumb || row.thumb || "",
+      };
+    }
+    return {
+      ...row,
+      live: next.live,
+      latest: next.latest || row.latest,
+      latestTitle: next.latestTitle || row.latestTitle,
+      thumb: next.thumb || row.thumb,
+      clearLive: false,
+    };
+  });
+}
+
 function byTimeDesc(a, b) {
   return new Date(b || 0).getTime() - new Date(a || 0).getTime();
 }
@@ -1187,6 +1345,12 @@ async function main() {
   } catch {
     /* first build */
   }
+
+  const rankNow = Date.now();
+  for (const ch of youtubeUnique) {
+    ch.extraWatch = extraWatchFromPrevious(ch, previous);
+  }
+  youtubeUnique.sort((a, b) => probeRank(a, previous, rankNow) - probeRank(b, previous, rankNow));
 
   function twitchLoginKey(row) {
     if (row?.login) return String(row.login).toLowerCase();
@@ -1307,6 +1471,35 @@ async function main() {
     console.log("skip prior-live recheck — probe budget exhausted");
   }
 
+  // SOON whose start is due/overdue — second /live look before we drop the card.
+  const priorUpcoming = (previous?.upcoming || []).filter((item) => item && item.platform !== "twitch");
+  if (priorUpcoming.length && ytBudgetLeft()) {
+    let promoted = 0;
+    for (const prev of priorUpcoming) {
+      if (!ytBudgetLeft()) {
+        console.log("skip due-upcoming recheck remainder — probe budget exhausted");
+        break;
+      }
+      const start = Date.parse(prev.start || "");
+      if (!Number.isFinite(start) || start > Date.now() + 10 * 60 * 1000) continue;
+      const idx = ytRows.findIndex((row) => row && sameLiveChannel(row, prev));
+      if (idx < 0) continue;
+      const ch = ytRows[idx];
+      if (!ch || ch.live || !ch.id) continue;
+      const page = await channelLivePage(ch.id);
+      if (page?.state?.isLiveNow) {
+        const pulled = await pullYoutube(ch);
+        if (pulled?.live) {
+          ytRows[idx] = pulled;
+          promoted += 1;
+        }
+      }
+    }
+    if (promoted) console.log("due-upcoming recheck promoted=" + promoted);
+  } else if (priorUpcoming.length) {
+    console.log("skip due-upcoming recheck — probe budget exhausted");
+  }
+
   const live = [];
   const upcoming = [];
   const videos = [];
@@ -1344,6 +1537,7 @@ async function main() {
         };
       }
     }
+    row = holdDueUpcoming(row, previous, now);
     const placed = offlineCard(row, now);
     if (placed.missed) missed += 1;
     if (row?.live) live.push(row.live);
@@ -1361,6 +1555,16 @@ async function main() {
         platform: "youtube",
       });
     }
+  }
+
+  // YouTube work can take minutes — re-query GQL so a stream that ended mid-refresh is not published LIVE.
+  try {
+    twRows = await reconfirmTwitchLive(twRows);
+  } catch (err) {
+    console.error("twitch reconfirm failed", err && err.message ? err.message : err);
+    twRows = (twRows || []).map((row) =>
+      row?.live ? { ...row, live: null, clearLive: true } : row
+    );
   }
 
   for (const raw of twRows) {
@@ -1407,6 +1611,36 @@ async function main() {
   }
   live.length = 0;
   live.push(...liveUnique);
+
+  // Final YouTube prove at publish — a stream can end while later channels are still probing.
+  for (let i = live.length - 1; i >= 0; i--) {
+    const row = live[i];
+    if (!row || row.platform === "twitch") continue;
+    const vid = watchVideoId(row.href);
+    const proved = vid ? await youtubePlayer(vid) : null;
+    // Inconclusive player (bot wall) must not unwind a LIVE card this cycle already proved.
+    if (!proved) continue;
+    if (!proveLiveOwned(proved, row.id || "")) {
+      live.splice(i, 1);
+      const alreadyOff = offline.some((item) => sameLiveChannel(item, row));
+      if (!alreadyOff) {
+        offline.push({
+          name: row.name,
+          href: row.channel || row.href,
+          thumb: row.thumb || "",
+          latest: null,
+          title: row.title || "",
+          platform: "youtube",
+        });
+      }
+      continue;
+    }
+    live[i] = {
+      ...row,
+      title: row.title || proved.title || "",
+      viewers: proved.views || row.viewers || "",
+    };
+  }
 
   live.sort((a, b) => Number(b.viewers || 0) - Number(a.viewers || 0));
   upcoming.sort((a, b) => new Date(a.start).getTime() - new Date(b.start).getTime());
@@ -1539,6 +1773,9 @@ export {
   watchList,
   chooseBroadcasts,
   offlineCard,
+  holdDueUpcoming,
+  dataApiNeedsPlayer,
+  crossCheckDataApi,
   recall,
   stickLive,
   liveMemory,
@@ -1561,6 +1798,7 @@ export {
   pruneLastLiveMemory,
   reconcileDataApiLive,
   proveLiveOwned,
+  DUE_HOLD_MS,
   RECALL_MS,
   STICKY_LIVE_MS,
   mergeWebAndroid,

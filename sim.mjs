@@ -13,6 +13,9 @@ import {
   pastStream,
   videoPicks,
   reconcileDataApiLive,
+  crossCheckDataApi,
+  dataApiNeedsPlayer,
+  holdDueUpcoming,
   readPlayer,
   proveLiveOwned,
   mergeWebAndroid,
@@ -556,6 +559,25 @@ check(
     { isLiveNow: true, end: null, source: "dataApi" },
     { isLiveNow: false, end: iso(footNow - hour), source: "innertube" }
   )?.isLiveNow === false
+);
+check(
+  "footgun Data API upcoming lag yields to innertube live",
+  crossCheckDataApi(
+    { isLiveNow: false, isLiveContent: true, start: iso(footNow - 60 * 1000), end: null, source: "dataApi" },
+    { isLiveNow: true, isLiveContent: true, start: iso(footNow - 60 * 1000), end: null, channelId: "UCaaaaaaaaaaaaaaaaaaaaaa" }
+  )?.isLiveNow === true
+);
+check(
+  "footgun settled Data API end skips extra player",
+  dataApiNeedsPlayer({ isLiveNow: false, end: iso(footNow - hour), start: iso(footNow - 2 * hour) }, footNow) === false
+);
+check(
+  "footgun due-hold keeps overdue SOON on the feed row",
+  holdDueUpcoming(
+    { name: "Late", id: "UCaaaaaaaaaaaaaaaaaaaaaa", href: "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa/live", live: null, upcoming: null },
+    { upcoming: [{ name: "Late", platform: "youtube", channel: "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa/live", href: "https://www.youtube.com/watch?v=lateshow123", start: iso(footNow - 10 * 60 * 1000) }] },
+    footNow
+  )?.upcoming?.href.endsWith("lateshow123") === true
 );
 check(
   "footgun bare isLive without details is offline",

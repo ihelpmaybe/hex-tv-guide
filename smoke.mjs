@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
-import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, recall, stickLive, liveMemory, youtubeIdFromHref, readPlayer, readDataApiItem, sameBoard, playerUseful, airStamp, airStampMeta, shownKind, pruneLastLiveMemory, reconcileDataApiLive, proveLiveOwned, mergeWebAndroid, channelHref, pickChannelIdFromHtml } from "./refresh.mjs";
+import { pastStream, videoPicks, stillLive, broadcastState, watchList, chooseBroadcasts, offlineCard, holdDueUpcoming, recall, stickLive, liveMemory, youtubeIdFromHref, readPlayer, readDataApiItem, sameBoard, playerUseful, airStamp, airStampMeta, shownKind, pruneLastLiveMemory, reconcileDataApiLive, dataApiNeedsPlayer, crossCheckDataApi, proveLiveOwned, mergeWebAndroid, channelHref, pickChannelIdFromHtml } from "./refresh.mjs";
 import { planAlerts, liveKey, formatLiveAlert, telegramChannelUrl, telegramReady, applyUpdates } from "./telegram-live.mjs";
 import { simulationFailed } from "./sim.mjs";
 
@@ -357,6 +357,72 @@ const reconciled = reconcileDataApiLive(staleDataLive, tubeEnded);
 check("reconcile drops stale Data API live when innertube ended", reconciled?.isLiveNow === false && reconciled.end === tubeEnded.end);
 check("reconcile keeps Data API live when innertube also live", reconcileDataApiLive(staleDataLive, { ...tubeEnded, isLiveNow: true, end: null })?.isLiveNow === true);
 check("reconcile damps Data API live when innertube missing", reconcileDataApiLive(staleDataLive, null)?.isLiveNow === false);
+const dataLagUpcoming = {
+  isLiveNow: false,
+  isLiveContent: true,
+  start: "2026-11-30T20:30:00Z",
+  end: null,
+  source: "dataApi",
+};
+check("lagging Data API upcoming still needs a player", dataApiNeedsPlayer(dataLagUpcoming, clock) === true);
+check(
+  "settled Data API VOD does not need a player",
+  dataApiNeedsPlayer({ isLiveNow: false, isLiveContent: true, start: "2026-11-30T10:00:00Z", end: "2026-11-30T12:00:00Z" }, clock) === false,
+);
+check(
+  "innertube live promotes a lagging Data API upcoming",
+  crossCheckDataApi(dataLagUpcoming, { isLiveNow: true, isLiveContent: true, start: "2026-11-30T20:30:00Z", end: null, channelId: "UCaaaaaaaaaaaaaaaaaaaaaa", views: "8" })?.isLiveNow === true,
+);
+check(
+  "missing innertube keeps lagging Data API not-live",
+  crossCheckDataApi(dataLagUpcoming, null)?.isLiveNow === false,
+);
+const dueHeldRow = holdDueUpcoming(
+  {
+    name: "Kryptonite Show",
+    id: "UCBrCnPgcxi6OaE0w8Wa8rZQ",
+    href: "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+    live: null,
+    upcoming: null,
+  },
+  {
+    upcoming: [
+      {
+        name: "Kryptonite Show",
+        platform: "youtube",
+        href: "https://www.youtube.com/watch?v=0QnMlX8KC4U",
+        channel: "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+        start: "2026-11-30T20:45:00Z",
+        title: "Crypto News",
+      },
+    ],
+  },
+  clock,
+);
+check("refresh keeps just-overdue SOON during due-hold", dueHeldRow.upcoming?.href.endsWith("0QnMlX8KC4U"));
+const dueExpired = holdDueUpcoming(
+  {
+    name: "Kryptonite Show",
+    id: "UCBrCnPgcxi6OaE0w8Wa8rZQ",
+    href: "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+    live: null,
+    upcoming: null,
+  },
+  {
+    upcoming: [
+      {
+        name: "Kryptonite Show",
+        platform: "youtube",
+        href: "https://www.youtube.com/watch?v=0QnMlX8KC4U",
+        channel: "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+        start: "2026-11-30T19:15:00Z",
+        title: "Crypto News",
+      },
+    ],
+  },
+  clock,
+);
+check("refresh drops overdue SOON after due-hold", dueExpired.upcoming == null);
 // splitBoard comes from js/board.js (one board law) — not sliced out of app.js.
 const open = splitBoard({
   live: [],
@@ -425,6 +491,8 @@ check("an eight day old stream is still checked", watched.some((video) => video.
 check("a twenty day old stream is not checked", !watched.some((video) => video.videoId === "stream20"));
 check("the fifth recent upload is not checked on its own", !watched.some((video) => video.videoId === "u4"));
 check("a stream already in the upload list is not duplicated", watched.filter((video) => video.videoId === "u0").length === 1);
+const watchedDue = watchList(uploads, [announced], clock, [{ videoId: "dueshow1234", published: new Date(clock - 40 * day).toISOString() }]);
+check("previous due upcoming stays on the watch list", watchedDue.some((video) => video.videoId === "dueshow1234"));
 const wolfDuring = chooseBroadcasts("SaintWolfVision", [
   { video: { videoId: "old", title: "Older", href: "https://www.youtube.com/watch?v=old", thumb: "" }, state: { isLiveContent: true, isLiveNow: false, start: "2026-11-26T04:38:43Z", end: "2026-11-26T06:00:00Z" } },
   { video: { videoId: "8u8jVJhyJz8", title: "Richard Heart's Extradition", href: "https://www.youtube.com/watch?v=8u8jVJhyJz8", thumb: "" }, state: { isLiveContent: true, isLiveNow: true, start: "2026-11-30T20:42:41Z", end: "2026-11-30T22:09:41Z", views: "12" } },
@@ -1006,6 +1074,18 @@ check(
 check(
   "Data API LIVE claims get innertube cross-check",
   refreshSrc.includes("reconcileDataApiLive") && refreshSrc.includes("LIVE claims get an Innertube cross-check"),
+);
+check(
+  "Data API not-live live-content still asks innertube",
+  refreshSrc.includes("dataApiNeedsPlayer") && refreshSrc.includes("lagging not-live / upcoming does too"),
+);
+check(
+  "twitch LIVE is reconfirmed after YouTube probes",
+  refreshSrc.includes("reconfirmTwitchLive") && refreshSrc.includes("stream that ended mid-refresh"),
+);
+check(
+  "due upcoming gets a second /live look",
+  refreshSrc.includes("due-upcoming recheck") && refreshSrc.includes("holdDueUpcoming"),
 );
 check(
   "bare video.isLive without details is inconclusive",

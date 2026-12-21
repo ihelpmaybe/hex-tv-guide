@@ -83,21 +83,95 @@
     };
   }
 
+  const crawlState = new WeakMap();
+
+  function crawlHost(track) {
+    return track && track.parentElement;
+  }
+
+  function reduceMotion() {
+    return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+
+  function stopCrawl(track) {
+    const state = track && crawlState.get(track);
+    if (state && state.raf) cancelAnimationFrame(state.raf);
+    if (track) crawlState.delete(track);
+    const host = crawlHost(track);
+    if (host) host.scrollLeft = 0;
+    if (track) {
+      track.style.transform = "";
+      track.style.animation = "";
+    }
+  }
+
+  function crawlPaused(track) {
+    if (!tabVisible()) return true;
+    const host = crawlHost(track);
+    if (!host) return true;
+    if (host.matches(":hover") || host.matches(":focus-within")) return true;
+    const bar = host.closest(".ticker, .price-ticker, .news-ticker, .status-ticker");
+    return !!(bar && (bar.matches(":hover") || bar.matches(":focus-within")));
+  }
+
+  function hideClone(node) {
+    const copy = node.cloneNode(true);
+    copy.setAttribute("aria-hidden", "true");
+    copy.tabIndex = -1;
+    return copy;
+  }
+
+  /** Repeat one sequence until the half fills the bar, then duplicate for a seamless loop. */
+  function mountLoop(track, sequenceFactory) {
+    const host = crawlHost(track);
+    const need = Math.max((host && host.clientWidth) || 0, 320) + 32;
+    const half = [];
+    let copies = 0;
+    do {
+      const hidden = copies > 0;
+      for (const node of sequenceFactory(hidden)) half.push(node);
+      track.replaceChildren(...half);
+      copies += 1;
+    } while (half.length && track.scrollWidth < need && copies < 16);
+    track.replaceChildren(...half, ...half.map(hideClone));
+  }
+
   function applyCrawlSpeed(track, pxPerSec) {
     if (!track) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      track.style.animationDuration = "0s";
+    stopCrawl(track);
+    if (reduceMotion()) {
+      track.style.animation = "none";
       return;
     }
     const speed = clampSpeed(pxPerSec, 40);
-    requestAnimationFrame(() => {
-      const width = track.scrollWidth / 2;
-      if (!width) return;
-      // Honor bars-config / editor px-per-sec. Do not cap duration — a short max
-      // makes long boards (full offline crawl) run much faster than the setting.
-      const seconds = Math.max(18, width / speed);
-      track.style.animationDuration = seconds + "s";
-    });
+    const host = crawlHost(track);
+    if (!host) return;
+    // JS scroll crawl — CSS transform on a 100k-px strip can freeze the bars.
+    track.style.animation = "none";
+    track.style.transform = "none";
+    const state = { speed, last: performance.now(), raf: 0, carry: 0 };
+    crawlState.set(track, state);
+    const step = (now) => {
+      const cur = crawlState.get(track);
+      if (!cur) return;
+      const dt = Math.min(0.064, (now - cur.last) / 1000);
+      cur.last = now;
+      if (!crawlPaused(track)) {
+        const half = track.scrollWidth / 2;
+        if (half > 1) {
+          // Some hosts round scrollLeft to whole pixels; keep the leftover.
+          cur.carry += cur.speed * dt;
+          const dx = Math.floor(cur.carry);
+          if (dx) {
+            cur.carry -= dx;
+            host.scrollLeft += dx;
+            if (host.scrollLeft >= half) host.scrollLeft -= half;
+          }
+        }
+      }
+      cur.raf = requestAnimationFrame(step);
+    };
+    state.raf = requestAnimationFrame(step);
   }
 
   function applyAllCrawlSpeeds() {
@@ -174,6 +248,7 @@
 
     if (!hexTvAllowed()) {
       bar.hidden = true;
+      stopCrawl(track);
       track.replaceChildren();
       delete track.dataset.sig;
       return;
@@ -255,6 +330,7 @@
 
     if (!items.length) {
       bar.hidden = true;
+      stopCrawl(track);
       track.replaceChildren();
       delete track.dataset.sig;
       return;
@@ -290,25 +366,13 @@
       const shown = priority.length
         ? priority.concat(offlineItems.slice(0, 8))
         : offlineItems;
+      stopCrawl(track);
       track.replaceChildren(...shown.map((item) => tickNode(item, false)));
       applyCrawlSpeed(track, barSpeeds.live);
       return;
     }
 
-    // Pad one half until it can fill an ultrawide bar, then duplicate for a seamless -50% loop.
-    const minHalfTicks = 12;
-    const copies = Math.max(2, Math.ceil(minHalfTicks / Math.max(items.length, 1)));
-    const half = [];
-    for (let c = 0; c < copies; c++) {
-      for (const item of items) half.push(tickNode(item, c > 0));
-    }
-    const rest = half.map((node) => {
-      const copy = node.cloneNode(true);
-      copy.setAttribute("aria-hidden", "true");
-      copy.tabIndex = -1;
-      return copy;
-    });
-    track.replaceChildren(...half, ...rest);
+    mountLoop(track, (hidden) => items.map((item) => tickNode(item, hidden)));
     applyCrawlSpeed(track, barSpeeds.live);
   }
 
@@ -332,6 +396,7 @@
     const track = priceTrack();
     if (!track) return;
     if (!rows.length) {
+      stopCrawl(track);
       track.replaceChildren(el("span", "tick muted", "Prices unavailable"));
       delete track.dataset.sig;
       return;
@@ -340,20 +405,13 @@
     if (track.dataset.sig === sig) return;
     track.dataset.sig = sig;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const half = [];
-    const copies = reduce ? 1 : 4;
-    for (let i = 0; i < copies; i++) {
-      for (const row of rows) half.push(quoteLink(row, i > 0));
+    if (reduce) {
+      stopCrawl(track);
+      track.replaceChildren(...rows.map((row) => quoteLink(row, false)));
+      applyCrawlSpeed(track, barSpeeds.prices);
+      return;
     }
-    const rest = reduce
-      ? []
-      : half.map((node) => {
-          const copy = node.cloneNode(true);
-          copy.setAttribute("aria-hidden", "true");
-          copy.tabIndex = -1;
-          return copy;
-        });
-    track.replaceChildren(...half, ...rest);
+    mountLoop(track, (hidden) => rows.map((row) => quoteLink(row, hidden)));
     applyCrawlSpeed(track, barSpeeds.prices);
   }
 
@@ -378,6 +436,7 @@
 
     if (!enabled) {
       bar.hidden = true;
+      stopCrawl(track);
       track.replaceChildren();
       delete track.dataset.sig;
       return;
@@ -399,6 +458,7 @@
       empty.rel = "noopener noreferrer";
       empty.append(el("b", "news", "NEWS"));
       empty.append(document.createTextNode(" No headlines yet — edit the list below or open Pulse Paperboy"));
+      stopCrawl(track);
       track.replaceChildren(empty);
       track.dataset.sig = "empty";
       return;
@@ -409,21 +469,19 @@
     track.dataset.sig = sig;
 
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const copies = reduce ? 1 : 3;
-    const half = [];
-    for (let i = 0; i < copies; i++) {
-      half.push(newsLink({ title: "Pulse Paperboy", href: desk }, i > 0));
-      for (const row of rows) half.push(newsLink(row, i > 0));
+    if (reduce) {
+      stopCrawl(track);
+      const shown = [newsLink({ title: "Pulse Paperboy", href: desk }, false)];
+      for (const row of rows) shown.push(newsLink(row, false));
+      track.replaceChildren(...shown);
+      applyCrawlSpeed(track, barSpeeds.news);
+      return;
     }
-    const rest = reduce
-      ? []
-      : half.map((node) => {
-          const copy = node.cloneNode(true);
-          copy.setAttribute("aria-hidden", "true");
-          copy.tabIndex = -1;
-          return copy;
-        });
-    track.replaceChildren(...half, ...rest);
+    mountLoop(track, (hidden) => {
+      const seq = [newsLink({ title: "Pulse Paperboy", href: desk }, hidden)];
+      for (const row of rows) seq.push(newsLink(row, hidden));
+      return seq;
+    });
     applyCrawlSpeed(track, barSpeeds.news);
   }
 
@@ -546,6 +604,7 @@
     if (!pricesAllowed()) {
       if (priceWrap) priceWrap.hidden = true;
       if (track) {
+        stopCrawl(track);
         track.replaceChildren();
         delete track.dataset.sig;
       }

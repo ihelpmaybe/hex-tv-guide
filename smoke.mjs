@@ -620,7 +620,7 @@ check("paintedBoardSig changes when live moves", paintedBoardSig(splitDue) !== p
 check("guide-bars SOON has no 12h cap", !kitJs.includes("row._start - now <= UPCOMING_WINDOW_MS") && kitJs.includes("Same law as Guide UPCOMING"));
 check(
   "guide loads local kit chrome",
-  html.includes('href="kit/guide-bars.css?v=13"') && html.includes('src="kit/guide-bars.js?v=15"'),
+  html.includes('href="kit/guide-bars.css?v=13"') && html.includes('src="kit/guide-bars.js?v=16"'),
 );
 check("pages-proof fails closed on inconclusive", fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("player inconclusive") && fs.readFileSync(path.join(root, "pages-proof.mjs"), "utf8").includes("cannot prove ownership"));
 check("actions freshness uses feed.updated", fs.readFileSync(path.join(root, ".github/workflows/refresh.yml"), "utf8").includes("feed.updated"));
@@ -828,6 +828,10 @@ check(
     app.includes("feedBoardSig") &&
     app.includes("paintedBoardSig") &&
     css.includes("padding-right: 2.5rem"),
+);
+check(
+  "bar crawl uses scroll so a long strip cannot freeze",
+  kitJs.includes("JS scroll crawl") && kitJs.includes("host.scrollLeft") && kitJs.includes("mountLoop"),
 );
 check(
   "solo live upcoming stretch",

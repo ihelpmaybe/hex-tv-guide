@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:49:07.111Z",
+  "updated": "2026-12-21T13:55:16.612Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "FORMER DEV BREAKS SILENCE — Richard Heart & PulseChain",
       "href": "https://www.youtube.com/watch?v=Itasa7zYnxE",
       "thumb": "https://i2.ytimg.com/vi/Itasa7zYnxE/hqdefault.jpg",
-      "viewers": "98",
+      "viewers": "114",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
@@ -648,11 +648,11 @@
       "title": "FORMER DEV BREAKS SILENCE — Richard Heart & PulseChain",
       "href": "https://www.youtube.com/watch?v=Itasa7zYnxE",
       "thumb": "https://i2.ytimg.com/vi/Itasa7zYnxE/hqdefault.jpg",
-      "viewers": "98",
+      "viewers": "114",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
-  "lastLiveAt": "2026-12-21T13:49:07.111Z"
+  "lastLiveAt": "2026-12-21T13:55:16.612Z"
 }

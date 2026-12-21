@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:36:52.730Z",
+  "updated": "2026-12-21T16:42:38.107Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,18 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "Crypto Seven",
-      "title": "HEX AND PULSECHAIN SPECIAL GUEST!!!!!! THE RERUN!!!!!!!",
-      "href": "https://www.youtube.com/watch?v=MoVOT-M3mN0",
-      "thumb": "https://i2.ytimg.com/vi/MoVOT-M3mN0/hqdefault.jpg",
-      "viewers": "77",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Kryptonite Show",
@@ -214,6 +203,15 @@
       "latest": "2026-12-21T14:42:28+00:00",
       "latestKind": "published",
       "title": "FORMER DEV BREAKS SILENCE — Richard Heart & PulseChain",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/MoVOT-M3mN0/hqdefault.jpg",
+      "latest": "2026-12-21T12:19:09+00:00",
+      "latestKind": "end",
+      "title": "HEX AND PULSECHAIN SPECIAL GUEST!!!!!! THE RERUN!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -370,7 +368,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -466,7 +464,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"

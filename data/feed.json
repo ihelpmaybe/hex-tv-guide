@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:35:11.548Z",
+  "updated": "2026-12-21T21:40:59.080Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,14 +67,6 @@
   ],
   "videos": [
     {
-      "name": "Degen Roundtable",
-      "title": "Licenses, jurisdiction, and where government power comes from",
-      "href": "https://www.youtube.com/watch?v=nGGu7iOdifE",
-      "thumb": "https://i3.ytimg.com/vi/nGGu7iOdifE/hqdefault.jpg",
-      "published": "2026-12-21T20:50:09+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "LightWonder",
       "title": "Yup, It's Cooked",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -88,6 +80,14 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/Itasa7zYnxE/hqdefault.jpg",
       "published": "2026-12-21T14:42:28+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
+      "published": "2026-12-21T01:18:09+00:00",
       "platform": "youtube"
     },
     {
@@ -181,6 +181,15 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i1.ytimg.com/vi/0QnMlX8KC4U/hqdefault.jpg",
+      "latest": "2026-12-21T19:28:59+00:00",
+      "latestKind": "end",
+      "title": "Crypto News! DATS & PCE Updates Ahead! Take A Look At PulseChain Bots!",
+      "platform": "youtube"
+    },
+    {
       "name": "LightWonder",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i4.ytimg.com/vi/7NdLhXxhdOc/hqdefault.jpg",
@@ -208,20 +217,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i1.ytimg.com/vi/0QnMlX8KC4U/hqdefault.jpg",
-      "latest": "2026-12-21T02:05:43+00:00",
-      "latestKind": "end",
-      "title": "Crypto News! DATS & PCE Updates Ahead! Take A Look At PulseChain Bots!",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
       "latest": "2026-12-21T01:18:09+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
       "platform": "youtube"
     },
@@ -352,7 +352,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -502,7 +502,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -574,7 +574,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

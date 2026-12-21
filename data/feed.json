@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:00:28.593Z",
+  "updated": "2026-12-21T01:06:17.311Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,18 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
+      "href": "https://www.youtube.com/watch?v=fCfWy1nRGVc",
+      "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
+      "viewers": "2",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "id": "UCvhDlmQCGRM7U0HXKHW__kg"
+    }
+  ],
   "upcoming": [],
   "videos": [
     {
@@ -130,10 +141,10 @@
     },
     {
       "name": "Degen Roundtable",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "published": "2026-12-17T14:01:20+00:00",
+      "title": "Fuck it. I'm going for it.",
+      "href": "https://www.youtube.com/watch?v=W-oK6TYRB9I",
+      "thumb": "https://i4.ytimg.com/vi/W-oK6TYRB9I/hqdefault.jpg",
+      "published": "2026-12-17T18:25:42+00:00",
       "platform": "youtube"
     },
     {
@@ -324,15 +335,6 @@
       "latest": "2026-12-17T14:01:31.643933Z",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "twitch"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/JjmCBpevSLU/hqdefault.jpg",
-      "latest": "2026-12-17T14:01:20+00:00",
-      "latestKind": "published",
-      "title": "DRT.460 – WHISKEY WEDNESDAY: BITCOIN'S WORST Q4?",
-      "platform": "youtube"
     },
     {
       "name": "DukeOfBooze",
@@ -645,6 +647,17 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-21T00:19:29.474Z"
+  "lastLive": [
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
+      "href": "https://www.youtube.com/watch?v=fCfWy1nRGVc",
+      "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
+      "viewers": "2",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "id": "UCvhDlmQCGRM7U0HXKHW__kg"
+    }
+  ],
+  "lastLiveAt": "2026-12-21T01:06:17.311Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:43:37.604Z",
+  "updated": "2026-12-22T17:49:42.850Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Deceitful Influencers",
       "href": "https://www.youtube.com/watch?v=C5GtkBHIEJE",
       "thumb": "https://i4.ytimg.com/vi/C5GtkBHIEJE/hqdefault.jpg",
-      "viewers": "9",
+      "viewers": "12",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
@@ -69,7 +69,7 @@
       "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "href": "https://www.youtube.com/watch?v=iDKfiPeD980",
       "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
-      "viewers": "6",
+      "viewers": "7",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
@@ -336,20 +336,20 @@
     },
     {
       "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
     },
     {
       "name": "RHMax",
@@ -425,7 +425,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -478,7 +478,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -606,7 +606,7 @@
       "title": "Deceitful Influencers",
       "href": "https://www.youtube.com/watch?v=C5GtkBHIEJE",
       "thumb": "https://i4.ytimg.com/vi/C5GtkBHIEJE/hqdefault.jpg",
-      "viewers": "9",
+      "viewers": "12",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
@@ -616,11 +616,11 @@
       "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "href": "https://www.youtube.com/watch?v=iDKfiPeD980",
       "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
-      "viewers": "6",
+      "viewers": "7",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
     }
   ],
-  "lastLiveAt": "2026-12-22T17:43:37.604Z"
+  "lastLiveAt": "2026-12-22T17:49:42.850Z"
 }

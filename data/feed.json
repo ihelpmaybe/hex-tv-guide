@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:44:11.208Z",
+  "updated": "2026-12-22T06:46:37.661Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,14 +57,6 @@
   "upcoming": [],
   "videos": [
     {
-      "name": "DukeOfBooze",
-      "title": "Good Judgement / How to make good Choices",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i2.ytimg.com/vi/9ICH6hclqVY/hqdefault.jpg",
-      "published": "2026-12-22T01:39:32+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "TruDefi One Year Anniversary Show! Interview With Founders Daniel & Neil! 🚀",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -121,6 +113,14 @@
       "platform": "youtube"
     },
     {
+      "name": "CryptoCoffee",
+      "title": "hackers hate when you protect your seed words",
+      "href": "https://www.youtube.com/watch?v=DkWpa-Rfm2U",
+      "thumb": "https://i1.ytimg.com/vi/DkWpa-Rfm2U/hqdefault.jpg",
+      "published": "2026-12-19T11:13:22+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "DiscourseSyndicate",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
@@ -158,14 +158,6 @@
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
       "published": "2026-12-18T01:00:23+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "published": "2026-12-17T14:01:29+00:00",
       "platform": "youtube"
     },
     {
@@ -207,7 +199,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i2.ytimg.com/vi/9ICH6hclqVY/hqdefault.jpg",
       "latest": "2026-12-22T01:39:32+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Good Judgement / How to make good Choices",
       "platform": "youtube"
     },
@@ -348,7 +340,7 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
       "latest": "2026-12-17T14:01:29+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "youtube"
     },
@@ -622,7 +614,7 @@
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
       "latest": "2022-05-07T21:15:08+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },

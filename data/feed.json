@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:07:21.638Z",
+  "updated": "2026-12-22T05:10:56.854Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -118,14 +118,6 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/SqwL_ZiC8Yc/hqdefault.jpg",
       "published": "2026-12-21T00:19:49+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "title": "HEXICANS FN Hangout - Monday's Mission",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "published": "2026-12-19T18:06:15+00:00",
       "platform": "youtube"
     },
     {
@@ -295,7 +287,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T18:06:15+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
     },

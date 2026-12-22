@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:41:37.069Z",
+  "updated": "2026-12-22T21:47:45.154Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
       "href": "https://www.youtube.com/watch?v=oAwyIELWuEY",
       "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "viewers": "345",
+      "viewers": "364",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -137,14 +137,6 @@
       "href": "https://www.youtube.com/watch?v=tgCIbBUJVlU",
       "thumb": "https://i1.ytimg.com/vi/tgCIbBUJVlU/hqdefault.jpg",
       "published": "2026-12-20T21:22:35+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "title": "HEXICANS FN Hangout - Monday's Mission",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "published": "2026-12-19T18:06:15+00:00",
       "platform": "youtube"
     },
     {
@@ -264,7 +256,7 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
-      "latest": "2026-12-21T01:18:09+00:00",
+      "latest": "2026-12-21T01:13:46+00:00",
       "latestKind": "end",
       "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
       "platform": "youtube"
@@ -274,7 +266,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T18:06:15+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
     },
@@ -621,7 +613,7 @@
       "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
       "href": "https://www.youtube.com/watch?v=oAwyIELWuEY",
       "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "viewers": "345",
+      "viewers": "364",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -635,5 +627,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-22T21:41:37.069Z"
+  "lastLiveAt": "2026-12-22T21:47:45.154Z"
 }

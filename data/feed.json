@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:37:58.049Z",
+  "updated": "2026-12-22T01:43:56.815Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,20 +53,17 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "DukeOfBooze",
-      "title": "Good Judgement / How to make good Choices",
-      "href": "https://www.youtube.com/watch?v=9ICH6hclqVY",
-      "thumb": "https://i2.ytimg.com/vi/9ICH6hclqVY/hqdefault.jpg",
-      "viewers": "9",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "id": "UCgqH8z79XD8dlaywz7r5Jlg"
-    }
-  ],
+  "live": [],
   "upcoming": [],
   "videos": [
+    {
+      "name": "Kryptonite Show",
+      "title": "Crypto News! DATS & PCE Updates Ahead! Take A Look At PulseChain Bots!",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i1.ytimg.com/vi/0QnMlX8KC4U/hqdefault.jpg",
+      "published": "2026-12-21T19:28:59+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "LightWonder",
       "title": "Yup, It's Cooked",
@@ -174,11 +171,20 @@
   ],
   "offline": [
     {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i2.ytimg.com/vi/9ICH6hclqVY/hqdefault.jpg",
+      "latest": "2026-12-21T22:28:43+00:00",
+      "latestKind": "end",
+      "title": "Good Judgement / How to make good Choices",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i1.ytimg.com/vi/0QnMlX8KC4U/hqdefault.jpg",
       "latest": "2026-12-21T19:28:59+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Crypto News! DATS & PCE Updates Ahead! Take A Look At PulseChain Bots!",
       "platform": "youtube"
     },
@@ -236,21 +242,21 @@
       "platform": "twitch"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-19T12:52:08+00:00",
-      "latestKind": "end",
-      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
-      "platform": "youtube"
-    },
-    {
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T02:25:13+00:00",
       "latestKind": "published",
       "title": "HEXICANS FN Hangout - Monday's Mission",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
+      "latest": "2026-12-19T00:21:42+00:00",
+      "latestKind": "end",
+      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
     },
     {
@@ -557,8 +563,8 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "published",
+      "latest": "2023-11-26T22:27:35+00:00",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -607,17 +613,6 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [
-    {
-      "name": "DukeOfBooze",
-      "title": "Good Judgement / How to make good Choices",
-      "href": "https://www.youtube.com/watch?v=9ICH6hclqVY",
-      "thumb": "https://i2.ytimg.com/vi/9ICH6hclqVY/hqdefault.jpg",
-      "viewers": "9",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "id": "UCgqH8z79XD8dlaywz7r5Jlg"
-    }
-  ],
+  "lastLive": [],
   "lastLiveAt": "2026-12-22T01:37:58.049Z"
 }

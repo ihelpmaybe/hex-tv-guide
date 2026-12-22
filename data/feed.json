@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:11:01.783Z",
+  "updated": "2026-12-22T13:16:39.353Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,20 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "PulseRayVision",
+      "title": "agproject Facelift - Live Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "href": "https://www.youtube.com/watch?v=eMD0OJ0akdQ",
+      "thumb": "https://i2.ytimg.com/vi/eMD0OJ0akdQ/hqdefault.jpg",
+      "viewers": "4",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "id": "UCfySj3nKqjM44iD58oB8Hyw"
+    }
+  ],
   "upcoming": [],
   "videos": [
-    {
-      "name": "LightWonder",
-      "title": "Yup, It's Cooked",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "https://i4.ytimg.com/vi/7NdLhXxhdOc/hqdefault.jpg",
-      "published": "2026-12-22T08:15:17+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "Dollar Cost Crypto",
       "title": "We have an edge in crypto 📈",
@@ -89,27 +92,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "title": "Crypto News! DATS & PCE Updates Ahead! Take A Look At PulseChain Bots!",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i1.ytimg.com/vi/0QnMlX8KC4U/hqdefault.jpg",
-      "published": "2026-12-21T19:28:59+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "SaintWolfVision",
       "title": "FORMER DEV BREAKS SILENCE — Richard Heart & PulseChain",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/Itasa7zYnxE/hqdefault.jpg",
       "published": "2026-12-21T14:42:28Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "title": "Live agproject Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i4.ytimg.com/vi/SqwL_ZiC8Yc/hqdefault.jpg",
-      "published": "2026-12-21T12:27:19+00:00",
       "platform": "youtube"
     },
     {
@@ -145,24 +132,15 @@
       "platform": "youtube"
     },
     {
-      "name": "Mati Allin",
-      "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
-      "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
-      "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
-      "published": "2026-12-14T21:48:44+00:00",
+      "name": "KG",
+      "title": "D/D/D High Level Gameplay Yu-Gi-Oh",
+      "href": "https://www.youtube.com/watch?v=ug9jdERp0Jg",
+      "thumb": "https://i2.ytimg.com/vi/ug9jdERp0Jg/hqdefault.jpg",
+      "published": "2026-12-11T08:01:09+00:00",
       "platform": "youtube"
     }
   ],
   "offline": [
-    {
-      "name": "LightWonder",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "https://i4.ytimg.com/vi/7NdLhXxhdOc/hqdefault.jpg",
-      "latest": "2026-12-22T08:15:17+00:00",
-      "latestKind": "published",
-      "title": "Yup, It's Cooked",
-      "platform": "youtube"
-    },
     {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
@@ -170,6 +148,15 @@
       "latest": "2026-12-22T01:39:32+00:00",
       "latestKind": "end",
       "title": "Good Judgement / How to make good Choices",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i1.ytimg.com/vi/TwWI0XKdgPc/hqdefault.jpg",
+      "latest": "2026-12-22T01:36:37+00:00",
+      "latestKind": "end",
+      "title": "TruDefi One Year Anniversary Show! Interview With Founders Daniel & Neil! 🚀",
       "platform": "youtube"
     },
     {
@@ -182,12 +169,12 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i1.ytimg.com/vi/0QnMlX8KC4U/hqdefault.jpg",
-      "latest": "2026-12-21T19:28:59+00:00",
-      "latestKind": "published",
-      "title": "Crypto News! DATS & PCE Updates Ahead! Take A Look At PulseChain Bots!",
+      "name": "LightWonder",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i4.ytimg.com/vi/7NdLhXxhdOc/hqdefault.jpg",
+      "latest": "2026-12-21T19:23:10+00:00",
+      "latestKind": "end",
+      "title": "Yup, It's Cooked",
       "platform": "youtube"
     },
     {
@@ -200,19 +187,10 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i4.ytimg.com/vi/SqwL_ZiC8Yc/hqdefault.jpg",
-      "latest": "2026-12-21T12:27:19+00:00",
-      "latestKind": "published",
-      "title": "Live agproject Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
-      "latest": "2026-12-21T01:18:09+00:00",
+      "latest": "2026-12-21T01:13:46+00:00",
       "latestKind": "end",
       "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
       "platform": "youtube"
@@ -264,18 +242,9 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
-      "latest": "2026-12-18T16:53:37+00:00",
+      "latest": "2026-12-18T02:04:36Z",
       "latestKind": "end",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
-      "latest": "2026-12-18T02:08:29+00:00",
-      "latestKind": "end",
-      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
       "platform": "youtube"
     },
     {
@@ -305,6 +274,15 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/UGEUTJ84wyM/hqdefault.jpg",
+      "latest": "2026-12-17T14:01:29+00:00",
+      "latestKind": "end",
+      "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
+      "platform": "youtube"
+    },
+    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
@@ -318,7 +296,7 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "latest": "2026-12-14T21:48:44+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "platform": "youtube"
     },
@@ -349,21 +327,21 @@
       "platform": "youtube"
     },
     {
-      "name": "RHMax",
-      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
-      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-08T08:39:26+00:00",
-      "latestKind": "published",
-      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:42:13+00:00",
       "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
+      "platform": "youtube"
+    },
+    {
+      "name": "RHMax",
+      "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
+      "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
+      "latest": "2026-12-07T20:37:41+00:00",
+      "latestKind": "end",
+      "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
     {
@@ -379,7 +357,7 @@
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T19:29:22+00:00",
+      "latest": "2026-12-05T07:09:59+00:00",
       "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
@@ -396,8 +374,8 @@
       "name": "Hexologist",
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
-      "latest": "2026-10-18T02:59:16+00:00",
-      "latestKind": "published",
+      "latest": "2026-10-18T02:50:09+00:00",
+      "latestKind": "end",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -405,8 +383,8 @@
       "name": "KG",
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
-      "latest": "2026-10-12T09:28:38+00:00",
-      "latestKind": "published",
+      "latest": "2026-10-12T09:34:43+00:00",
+      "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
     },
@@ -422,7 +400,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-26T11:51:30+00:00",
+      "latest": "2026-08-25T23:43:12+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -439,10 +417,10 @@
     {
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
-      "latest": "2026-06-04T14:36:00+00:00",
-      "latestKind": "published",
-      "title": "Degen Round Table - Brandon",
+      "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
+      "latest": "2026-06-04T01:40:50+00:00",
+      "latestKind": "end",
+      "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },
     {
@@ -484,8 +462,8 @@
       "name": "KvltDeDi",
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
-      "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "published",
+      "latest": "2025-08-16T10:46:27+00:00",
+      "latestKind": "end",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },
@@ -574,7 +552,7 @@
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
       "latest": "2022-05-07T21:15:08+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },
@@ -592,11 +570,22 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-22T01:37:58.049Z"
+  "lastLive": [
+    {
+      "name": "PulseRayVision",
+      "title": "agproject Facelift - Live Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "href": "https://www.youtube.com/watch?v=eMD0OJ0akdQ",
+      "thumb": "https://i2.ytimg.com/vi/eMD0OJ0akdQ/hqdefault.jpg",
+      "viewers": "4",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "id": "UCfySj3nKqjM44iD58oB8Hyw"
+    }
+  ],
+  "lastLiveAt": "2026-12-22T13:16:39.353Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:43:56.815Z",
+  "updated": "2026-12-22T01:49:47.153Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -56,6 +56,14 @@
   "live": [],
   "upcoming": [],
   "videos": [
+    {
+      "name": "DukeOfBooze",
+      "title": "Good Judgement / How to make good Choices",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i2.ytimg.com/vi/9ICH6hclqVY/hqdefault.jpg",
+      "published": "2026-12-21T22:28:43+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "title": "Crypto News! DATS & PCE Updates Ahead! Take A Look At PulseChain Bots!",
@@ -175,7 +183,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i2.ytimg.com/vi/9ICH6hclqVY/hqdefault.jpg",
       "latest": "2026-12-21T22:28:43+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Good Judgement / How to make good Choices",
       "platform": "youtube"
     },
@@ -198,21 +206,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/MoVOT-M3mN0/hqdefault.jpg",
+      "latest": "2026-12-21T16:42:06+00:00",
+      "latestKind": "end",
+      "title": "HEX AND PULSECHAIN SPECIAL GUEST!!!!!! THE RERUN!!!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/Itasa7zYnxE/hqdefault.jpg",
       "latest": "2026-12-21T14:42:28+00:00",
       "latestKind": "published",
       "title": "FORMER DEV BREAKS SILENCE — Richard Heart & PulseChain",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/MoVOT-M3mN0/hqdefault.jpg",
-      "latest": "2026-12-21T12:19:09+00:00",
-      "latestKind": "end",
-      "title": "HEX AND PULSECHAIN SPECIAL GUEST!!!!!! THE RERUN!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -242,21 +250,21 @@
       "platform": "twitch"
     },
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
+      "latest": "2026-12-19T12:52:08+00:00",
+      "latestKind": "end",
+      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
+      "platform": "youtube"
+    },
+    {
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T02:25:13+00:00",
       "latestKind": "published",
       "title": "HEXICANS FN Hangout - Monday's Mission",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-19T00:21:42+00:00",
-      "latestKind": "end",
-      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
     },
     {
@@ -492,7 +500,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -563,7 +571,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"

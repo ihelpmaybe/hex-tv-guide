@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:49:42.850Z",
+  "updated": "2026-12-22T17:55:50.709Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Deceitful Influencers",
       "href": "https://www.youtube.com/watch?v=C5GtkBHIEJE",
       "thumb": "https://i4.ytimg.com/vi/C5GtkBHIEJE/hqdefault.jpg",
-      "viewers": "12",
+      "viewers": "14",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
@@ -69,7 +69,7 @@
       "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "href": "https://www.youtube.com/watch?v=iDKfiPeD980",
       "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
-      "viewers": "7",
+      "viewers": "8",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
@@ -264,6 +264,15 @@
       "platform": "twitch"
     },
     {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
+      "latest": "2026-12-18T16:53:37+00:00",
+      "latestKind": "end",
+      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
+      "platform": "youtube"
+    },
+    {
       "name": "Vibra Finance",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
@@ -288,15 +297,6 @@
       "latest": "2026-12-18T02:08:29+00:00",
       "latestKind": "end",
       "title": "GPT-Astra 6.3 can read lips but it cant give you richard heart pulsechain updates",
-      "platform": "youtube"
-    },
-    {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
-      "latest": "2026-12-18T02:04:36+00:00",
-      "latestKind": "end",
-      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
     },
     {
@@ -479,7 +479,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -551,7 +551,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -606,7 +606,7 @@
       "title": "Deceitful Influencers",
       "href": "https://www.youtube.com/watch?v=C5GtkBHIEJE",
       "thumb": "https://i4.ytimg.com/vi/C5GtkBHIEJE/hqdefault.jpg",
-      "viewers": "12",
+      "viewers": "14",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
@@ -616,11 +616,11 @@
       "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "href": "https://www.youtube.com/watch?v=iDKfiPeD980",
       "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
-      "viewers": "7",
+      "viewers": "8",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
     }
   ],
-  "lastLiveAt": "2026-12-22T17:49:42.850Z"
+  "lastLiveAt": "2026-12-22T17:55:50.709Z"
 }

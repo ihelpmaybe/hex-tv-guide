@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:56:00.585Z",
+  "updated": "2026-12-22T19:02:13.067Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,18 +59,8 @@
       "title": "[Its a SOULTRAIN christmas] :: [merry HEXmas 2026 community special] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 70,
+      "viewers": 71,
       "platform": "twitch"
-    },
-    {
-      "name": "DukeOfBooze",
-      "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
-      "href": "https://www.youtube.com/watch?v=iDKfiPeD980",
-      "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
-      "viewers": "8",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "id": "UCgqH8z79XD8dlaywz7r5Jlg"
     }
   ],
   "upcoming": [],
@@ -197,6 +187,15 @@
       "latest": "2026-12-22T17:26:53+00:00",
       "latestKind": "published",
       "title": "TruDefi One Year Anniversary Show! Interview With Founders Daniel & Neil! 🚀",
+      "platform": "youtube"
+    },
+    {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
+      "latest": "2026-12-22T14:54:15+00:00",
+      "latestKind": "end",
+      "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "platform": "youtube"
     },
     {
@@ -459,7 +458,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -613,19 +612,9 @@
       "title": "[Its a SOULTRAIN christmas] :: [merry HEXmas 2026 community special] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 70,
+      "viewers": 71,
       "platform": "twitch"
-    },
-    {
-      "name": "DukeOfBooze",
-      "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
-      "href": "https://www.youtube.com/watch?v=iDKfiPeD980",
-      "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
-      "viewers": "8",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "id": "UCgqH8z79XD8dlaywz7r5Jlg"
     }
   ],
-  "lastLiveAt": "2026-12-22T18:56:00.585Z"
+  "lastLiveAt": "2026-12-22T19:02:13.067Z"
 }

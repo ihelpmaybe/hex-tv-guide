@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:24:30.818Z",
+  "updated": "2026-12-22T06:26:53.056Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -121,19 +121,19 @@
       "platform": "youtube"
     },
     {
+      "name": "Coexistence Steven",
+      "title": "Why Crypto Needs to Unite Across Blockchains and TradFi #shorts",
+      "href": "https://www.youtube.com/watch?v=tgCIbBUJVlU",
+      "thumb": "https://i1.ytimg.com/vi/tgCIbBUJVlU/hqdefault.jpg",
+      "published": "2026-12-20T21:22:35+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "DiscourseSyndicate",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "published": "2026-12-19T02:25:13+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "published": "2026-12-19T00:21:42+00:00",
       "platform": "youtube"
     },
     {
@@ -296,7 +296,7 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
       "latest": "2026-12-19T00:21:42+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
     },
@@ -445,7 +445,7 @@
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
       "latest": "2026-10-18T02:50:09+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -489,7 +489,7 @@
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
       "latest": "2026-06-04T01:40:50+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },

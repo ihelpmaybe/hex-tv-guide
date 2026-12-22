@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:53:50.690Z",
+  "updated": "2026-12-22T04:56:11.862Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -81,14 +81,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "There was no fucking bail",
-      "href": "https://www.youtube.com/watch?v=JtyiiVZoXHA",
-      "thumb": "https://i3.ytimg.com/vi/JtyiiVZoXHA/hqdefault.jpg",
-      "published": "2026-12-22T00:25:55+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "LightWonder",
       "title": "Yup, It's Cooked",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -113,11 +105,27 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
+      "published": "2026-12-21T01:18:09+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "title": "Live agproject Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/SqwL_ZiC8Yc/hqdefault.jpg",
       "published": "2026-12-21T00:19:49+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "title": "HEXICANS FN Hangout - Monday's Mission",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
+      "published": "2026-12-19T18:06:15+00:00",
       "platform": "youtube"
     },
     {
@@ -261,7 +269,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
       "latest": "2026-12-21T01:18:09+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
       "platform": "youtube"
     },
@@ -287,7 +295,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T18:06:15+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
     },

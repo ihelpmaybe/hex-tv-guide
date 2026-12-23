@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:44:34.367Z",
+  "updated": "2026-12-23T18:50:53.318Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,18 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "LightWonder",
-      "title": "Wake Up",
-      "href": "https://www.youtube.com/watch?v=lFxj6WTGWEw",
-      "thumb": "https://i1.ytimg.com/vi/lFxj6WTGWEw/hqdefault.jpg",
-      "viewers": "12",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "id": "UCSKO0E7neA5ys2A_1zE71ow"
-    }
-  ],
+  "live": [],
   "upcoming": [],
   "videos": [
     {
@@ -180,6 +169,15 @@
       "latest": "2026-12-23T18:28:19.967Z",
       "latestKind": "published",
       "title": "Members Stream",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i1.ytimg.com/vi/lFxj6WTGWEw/hqdefault.jpg",
+      "latest": "2026-12-23T18:11:31+00:00",
+      "latestKind": "end",
+      "title": "Wake Up",
       "platform": "youtube"
     },
     {
@@ -336,7 +334,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-12T23:47:18+00:00",
+      "latest": "2026-12-13T12:01:24+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -486,7 +484,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },

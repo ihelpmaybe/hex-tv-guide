@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:56:42.565Z",
+  "updated": "2026-12-23T19:02:24.672Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -65,11 +65,35 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "title": "Conviction vs. being able to survive",
+      "href": "https://www.youtube.com/watch?v=uror8IyXGeg",
+      "thumb": "https://i2.ytimg.com/vi/uror8IyXGeg/hqdefault.jpg",
+      "published": "2026-12-23T18:22:52+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "title": "Wake Up",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i1.ytimg.com/vi/lFxj6WTGWEw/hqdefault.jpg",
+      "published": "2026-12-23T18:11:31+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
       "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
       "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
       "published": "2026-12-23T12:26:36+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Thailand's Military is cooked",
+      "href": "https://www.youtube.com/watch?v=emcNWIIXNcE",
+      "thumb": "https://i2.ytimg.com/vi/emcNWIIXNcE/hqdefault.jpg",
+      "published": "2026-12-23T07:00:35+00:00",
       "platform": "youtube"
     },
     {
@@ -102,22 +126,6 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
       "published": "2026-12-22T01:35:42+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
-      "published": "2026-12-21T01:13:46+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "title": "HEXICANS FN Hangout - Monday's Mission",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "published": "2026-12-19T18:06:15+00:00",
       "platform": "youtube"
     },
     {
@@ -176,7 +184,7 @@
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i1.ytimg.com/vi/lFxj6WTGWEw/hqdefault.jpg",
       "latest": "2026-12-23T18:11:31+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Wake Up",
       "platform": "youtube"
     },
@@ -187,15 +195,6 @@
       "latest": "2026-12-23T17:26:16+00:00",
       "latestKind": "end",
       "title": "ZCASH, ETHEREUM AND HEX PLUS PULSECHAIN LOOK PRIMED FOR A STRONG 2027",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "latest": "2026-12-23T09:52:29+00:00",
-      "latestKind": "end",
-      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
       "platform": "youtube"
     },
     {
@@ -214,6 +213,15 @@
       "latest": "2026-12-22T21:50:09.010443Z",
       "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
       "platform": "twitch"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
+      "latest": "2026-12-22T21:50:05+00:00",
+      "latestKind": "end",
+      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
+      "platform": "youtube"
     },
     {
       "name": "DJcRYPTOMATic",
@@ -255,7 +263,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
       "latest": "2026-12-21T01:13:46+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
       "platform": "youtube"
     },
@@ -263,8 +271,8 @@
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "latest": "2026-12-19T18:06:15+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-19T02:25:13+00:00",
+      "latestKind": "end",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
     },
@@ -272,7 +280,7 @@
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-19T12:52:08+00:00",
+      "latest": "2026-12-19T00:21:42+00:00",
       "latestKind": "end",
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
@@ -334,7 +342,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -361,7 +369,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:42:13+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -484,7 +492,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },

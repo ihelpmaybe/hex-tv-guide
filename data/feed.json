@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:48:14.740Z",
+  "updated": "2026-12-23T23:54:07.119Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Inside Hex Bond With Founder Cash Money",
       "href": "https://www.youtube.com/watch?v=E20keb6GUac",
       "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
-      "viewers": "30",
+      "viewers": "37",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
@@ -504,7 +504,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -631,11 +631,11 @@
       "title": "Inside Hex Bond With Founder Cash Money",
       "href": "https://www.youtube.com/watch?v=E20keb6GUac",
       "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
-      "viewers": "30",
+      "viewers": "37",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
     }
   ],
-  "lastLiveAt": "2026-12-23T23:48:14.740Z"
+  "lastLiveAt": "2026-12-23T23:54:07.119Z"
 }

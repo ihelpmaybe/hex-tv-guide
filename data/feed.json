@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:19:05.880Z",
+  "updated": "2026-12-23T07:21:21.170Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -596,7 +596,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

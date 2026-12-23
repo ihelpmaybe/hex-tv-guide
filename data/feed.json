@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:04:09.935Z",
+  "updated": "2026-12-23T20:09:48.044Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -227,7 +227,7 @@
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
-      "latest": "2026-12-22T19:00:56+00:00",
+      "latest": "2026-12-22T20:21:38+00:00",
       "latestKind": "end",
       "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "platform": "youtube"
@@ -298,7 +298,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
-      "latest": "2026-12-18T02:04:36Z",
+      "latest": "2026-12-18T02:04:36+00:00",
       "latestKind": "end",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
@@ -334,7 +334,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -357,6 +357,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-08T08:10:33+00:00",
+      "latestKind": "end",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
@@ -372,15 +381,6 @@
       "latest": "2026-12-07T20:37:41+00:00",
       "latestKind": "published",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "end",
-      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -555,7 +555,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:37:35.437Z",
+  "updated": "2026-12-23T14:43:38.476Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "Quantum computing? It'll break when it breaks",
+      "href": "https://www.youtube.com/watch?v=4CEnSeDqL5g",
+      "thumb": "https://i1.ytimg.com/vi/4CEnSeDqL5g/hqdefault.jpg",
+      "published": "2026-12-23T14:28:10+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
       "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
@@ -65,19 +73,19 @@
       "platform": "youtube"
     },
     {
+      "name": "Dollar Cost Crypto",
+      "title": "Thailand's Military is cooked",
+      "href": "https://www.youtube.com/watch?v=emcNWIIXNcE",
+      "thumb": "https://i2.ytimg.com/vi/emcNWIIXNcE/hqdefault.jpg",
+      "published": "2026-12-23T07:00:35+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "title": "Crypto Pumps! Anthropic & Bitmine PQ Alliance! $Zec $Strk Surge! PulseChain Updates!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
       "published": "2026-12-23T02:31:11+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
-      "published": "2026-12-22T20:21:38+00:00",
       "platform": "youtube"
     },
     {
@@ -110,22 +118,6 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/Itasa7zYnxE/hqdefault.jpg",
       "published": "2026-12-21T14:42:28+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
-      "published": "2026-12-21T01:18:09+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "title": "HEXICANS FN Hangout - Monday's Mission",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "published": "2026-12-19T18:06:15+00:00",
       "platform": "youtube"
     },
     {
@@ -171,15 +163,6 @@
   ],
   "offline": [
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "latest": "2026-12-23T09:52:29+00:00",
-      "latestKind": "end",
-      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
@@ -197,6 +180,15 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
+      "latest": "2026-12-22T21:50:05Z",
+      "latestKind": "end",
+      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
+      "platform": "youtube"
+    },
+    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
@@ -209,7 +201,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
       "latest": "2026-12-22T20:21:38+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "platform": "youtube"
     },
@@ -250,21 +242,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
-      "latest": "2026-12-21T04:04:30+00:00",
-      "latestKind": "end",
-      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
       "latest": "2026-12-21T01:18:09+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
+      "latest": "2026-12-20T16:00:22Z",
+      "latestKind": "end",
+      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -272,7 +264,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T18:06:15+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
     },
@@ -280,7 +272,7 @@
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-19T12:52:08+00:00",
+      "latest": "2026-12-19T00:21:42Z",
       "latestKind": "end",
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
@@ -297,7 +289,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
-      "latest": "2026-12-18T16:53:37+00:00",
+      "latest": "2026-12-18T02:04:36Z",
       "latestKind": "end",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
@@ -342,18 +334,9 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18Z",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {
@@ -365,11 +348,20 @@
       "platform": "twitch"
     },
     {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58Z",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
       "name": "Fat Sammy",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-08T08:10:33+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -377,8 +369,8 @@
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:42:13+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-08T05:51:36+00:00",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -396,7 +388,7 @@
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T19:29:22+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -438,7 +430,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-26T11:51:30+00:00",
+      "latest": "2026-08-25T23:43:12Z",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -447,7 +439,7 @@
       "name": "Crypto Claz",
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
-      "latest": "2026-08-14T22:55:49+00:00",
+      "latest": "2026-08-14T22:55:49Z",
       "latestKind": "end",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
@@ -465,7 +457,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35Z",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -519,7 +511,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T17:31:51+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -536,7 +528,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09Z",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

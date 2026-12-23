@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:50:53.318Z",
+  "updated": "2026-12-23T18:56:42.565Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -484,7 +484,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -605,17 +605,6 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [
-    {
-      "name": "LightWonder",
-      "title": "Wake Up",
-      "href": "https://www.youtube.com/watch?v=lFxj6WTGWEw",
-      "thumb": "https://i1.ytimg.com/vi/lFxj6WTGWEw/hqdefault.jpg",
-      "viewers": "12",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "id": "UCSKO0E7neA5ys2A_1zE71ow"
-    }
-  ],
+  "lastLive": [],
   "lastLiveAt": "2026-12-23T18:44:34.367Z"
 }

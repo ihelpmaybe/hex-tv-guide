@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:00:56.790Z",
+  "updated": "2026-12-23T07:03:20.885Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,35 +57,11 @@
   "upcoming": [],
   "videos": [
     {
-      "name": "YourFriendSommi",
-      "title": "☠️ IT IS NOT BOTTOM",
-      "href": "https://www.youtube.com/watch?v=e3vtHYlCtHs",
-      "thumb": "https://i2.ytimg.com/vi/e3vtHYlCtHs/hqdefault.jpg",
-      "published": "2026-12-23T05:00:13+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "Crypto Pumps! Anthropic & Bitmine PQ Alliance! $Zec $Strk Surge! PulseChain Updates!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
       "published": "2026-12-23T02:31:11+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "published": "2026-12-22T21:50:05+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
-      "published": "2026-12-22T19:00:56+00:00",
       "platform": "youtube"
     },
     {
@@ -102,6 +78,14 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/eMD0OJ0akdQ/hqdefault.jpg",
       "published": "2026-12-22T14:07:23+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "🎄 Crypto Has Become A Graveyard",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
+      "published": "2026-12-22T01:35:42+00:00",
       "platform": "youtube"
     },
     {
@@ -126,6 +110,14 @@
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
       "published": "2026-12-20T16:00:22+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "hackers hate when you protect your seed words",
+      "href": "https://www.youtube.com/watch?v=DkWpa-Rfm2U",
+      "thumb": "https://i1.ytimg.com/vi/DkWpa-Rfm2U/hqdefault.jpg",
+      "published": "2026-12-19T11:13:22+00:00",
       "platform": "youtube"
     },
     {
@@ -224,7 +216,7 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
       "latest": "2026-12-22T21:50:05+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
       "platform": "youtube"
     },
@@ -241,7 +233,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
       "latest": "2026-12-22T19:00:56+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "platform": "youtube"
     },
@@ -268,7 +260,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
       "latest": "2026-12-22T01:35:42+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🎄 Crypto Has Become A Graveyard",
       "platform": "youtube"
     },

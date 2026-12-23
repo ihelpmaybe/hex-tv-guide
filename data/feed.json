@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:48:51.489Z",
+  "updated": "2026-12-23T06:51:24.830Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "☠️ IT IS NOT BOTTOM",
+      "href": "https://www.youtube.com/watch?v=e3vtHYlCtHs",
+      "thumb": "https://i2.ytimg.com/vi/e3vtHYlCtHs/hqdefault.jpg",
+      "published": "2026-12-23T05:00:13+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "title": "Crypto Pumps! Anthropic & Bitmine PQ Alliance! $Zec $Strk Surge! PulseChain Updates!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -94,14 +102,6 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/eMD0OJ0akdQ/hqdefault.jpg",
       "published": "2026-12-22T14:07:23+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "🎄 Crypto Has Become A Graveyard",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
-      "published": "2026-12-22T01:35:42+00:00",
       "platform": "youtube"
     },
     {
@@ -268,7 +268,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
       "latest": "2026-12-22T01:35:42+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "🎄 Crypto Has Become A Graveyard",
       "platform": "youtube"
     },

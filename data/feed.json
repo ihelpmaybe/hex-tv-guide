@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:19:05.160Z",
+  "updated": "2026-12-23T05:21:16.528Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -121,19 +121,27 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "Why Crypto Needs to Unite Across Blockchains and TradFi #shorts",
-      "href": "https://www.youtube.com/watch?v=tgCIbBUJVlU",
-      "thumb": "https://i1.ytimg.com/vi/tgCIbBUJVlU/hqdefault.jpg",
-      "published": "2026-12-20T21:22:35+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
       "published": "2026-12-20T16:00:22+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "title": "HEXICANS FN Hangout - Monday's Mission",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
+      "published": "2026-12-19T02:25:13+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
+      "published": "2026-12-19T00:21:42+00:00",
       "platform": "youtube"
     },
     {
@@ -296,7 +304,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T02:25:13+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
     },
@@ -305,7 +313,7 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
       "latest": "2026-12-19T00:21:42+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
     },

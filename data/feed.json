@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:31:21.021Z",
+  "updated": "2026-12-23T12:36:48.559Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "Coexistence Steven",
+      "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
+      "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
+      "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
+      "published": "2026-12-23T12:26:36+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "🎅 Santa Brought A Bottom Signal",
       "href": "https://www.youtube.com/watch?v=LM3pdkf7DoU",
@@ -86,14 +94,6 @@
       "href": "https://www.youtube.com/watch?v=VvIefNtuvyI",
       "thumb": "https://i3.ytimg.com/vi/VvIefNtuvyI/hqdefault.jpg",
       "published": "2026-12-23T00:22:02+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "Why Crypto Needs to Unite Across Blockchains and TradFi #shorts",
-      "href": "https://www.youtube.com/watch?v=tgCIbBUJVlU",
-      "thumb": "https://i1.ytimg.com/vi/tgCIbBUJVlU/hqdefault.jpg",
-      "published": "2026-12-20T21:22:35+00:00",
       "platform": "youtube"
     },
     {
@@ -179,7 +179,7 @@
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
-      "latest": "2026-12-22T01:35:42Z",
+      "latest": "2026-12-22T01:35:42+00:00",
       "latestKind": "end",
       "title": "🎄 Crypto Has Become A Graveyard",
       "platform": "youtube"
@@ -471,7 +471,7 @@
       "name": "Whitney Magic",
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
-      "latest": "2025-04-04T02:32:23Z",
+      "latest": "2025-04-04T02:32:23+00:00",
       "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"

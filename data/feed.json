@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:13:53.325Z",
+  "updated": "2026-12-23T05:16:35.206Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -65,14 +65,6 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "published": "2026-12-22T20:20:07+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
@@ -134,6 +126,14 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "published": "2026-12-19T18:06:15+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "hackers hate when you protect your seed words",
+      "href": "https://www.youtube.com/watch?v=DkWpa-Rfm2U",
+      "thumb": "https://i1.ytimg.com/vi/DkWpa-Rfm2U/hqdefault.jpg",
+      "published": "2026-12-19T11:13:22+00:00",
       "platform": "youtube"
     },
     {
@@ -220,21 +220,21 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
+      "latest": "2026-12-22T21:50:05+00:00",
+      "latestKind": "end",
+      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
+      "platform": "youtube"
+    },
+    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
       "latest": "2026-12-22T20:37:26.47622Z",
       "title": "[Its a SOULTRAIN christmas] :: [merry HEXmas 2026 community special] :: [ENG/GER/FR]",
       "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "latest": "2026-12-22T20:20:07+00:00",
-      "latestKind": "published",
-      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
-      "platform": "youtube"
     },
     {
       "name": "DukeOfBooze",
@@ -489,7 +489,7 @@
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
       "latest": "2026-06-04T01:40:50+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },
@@ -523,8 +523,8 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "published",
+      "latest": "2025-11-07T07:34:56+00:00",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },

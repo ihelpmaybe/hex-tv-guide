@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:26:01.863Z",
+  "updated": "2026-12-23T05:28:15.386Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -622,7 +622,7 @@
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
       "latest": "2022-05-07T21:15:08+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },

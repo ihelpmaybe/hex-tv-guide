@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:53:23.907Z",
+  "updated": "2026-12-23T20:59:41.877Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -198,6 +198,15 @@
       "platform": "youtube"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
+      "latest": "2026-12-23T09:52:29+00:00",
+      "latestKind": "end",
+      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
@@ -213,15 +222,6 @@
       "latest": "2026-12-22T21:50:09.010443Z",
       "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
       "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "latest": "2026-12-22T21:50:05+00:00",
-      "latestKind": "end",
-      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
-      "platform": "youtube"
     },
     {
       "name": "DJcRYPTOMATic",
@@ -492,7 +492,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -564,7 +564,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

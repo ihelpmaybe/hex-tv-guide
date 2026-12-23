@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:06:02.498Z",
+  "updated": "2026-12-23T00:12:29.769Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,14 +57,6 @@
   "upcoming": [],
   "videos": [
     {
-      "name": "Degen Roundtable",
-      "title": "Stuff that in your pipe and smoke it",
-      "href": "https://www.youtube.com/watch?v=nyaFjKPHi0A",
-      "thumb": "https://i3.ytimg.com/vi/nyaFjKPHi0A/hqdefault.jpg",
-      "published": "2026-12-22T22:44:27+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
@@ -86,14 +78,6 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/eMD0OJ0akdQ/hqdefault.jpg",
       "published": "2026-12-22T14:07:23+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "We have an edge in crypto 📈",
-      "href": "https://www.youtube.com/watch?v=EuWWS0VSzK4",
-      "thumb": "https://i2.ytimg.com/vi/EuWWS0VSzK4/hqdefault.jpg",
-      "published": "2026-12-22T04:52:50+00:00",
       "platform": "youtube"
     },
     {
@@ -121,11 +105,27 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
+      "published": "2026-12-21T01:18:09+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "title": "Why Crypto Needs to Unite Across Blockchains and TradFi #shorts",
       "href": "https://www.youtube.com/watch?v=tgCIbBUJVlU",
       "thumb": "https://i1.ytimg.com/vi/tgCIbBUJVlU/hqdefault.jpg",
       "published": "2026-12-20T21:22:35+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "title": "HEXICANS FN Hangout - Monday's Mission",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
+      "published": "2026-12-19T18:06:15+00:00",
       "platform": "youtube"
     },
     {
@@ -263,7 +263,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
       "latest": "2026-12-21T01:18:09+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.461 – SUNDAY CHECK-IN: JUST WILL",
       "platform": "youtube"
     },
@@ -272,7 +272,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
       "latest": "2026-12-19T18:06:15+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
     },
@@ -280,7 +280,7 @@
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-19T00:21:42+00:00",
+      "latest": "2026-12-19T12:52:08+00:00",
       "latestKind": "end",
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
       "platform": "youtube"
@@ -378,7 +378,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -465,7 +465,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -536,7 +536,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

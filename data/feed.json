@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:39:23.774Z",
+  "updated": "2026-12-23T21:45:11.748Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -180,21 +180,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/vBuoIMo9BlM/hqdefault.jpg",
+      "latest": "2026-12-23T18:41:50+00:00",
+      "latestKind": "end",
+      "title": "ZCASH, ETHEREUM AND HEX PLUS PULSECHAIN LOOK PRIMED FOR A STRONG 2027",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
       "latest": "2026-12-23T18:16:48+00:00",
       "latestKind": "published",
       "title": "Crypto Pumps! Anthropic & Bitmine PQ Alliance! $Zec $Strk Surge! PulseChain Updates!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/vBuoIMo9BlM/hqdefault.jpg",
-      "latest": "2026-12-23T17:26:16+00:00",
-      "latestKind": "end",
-      "title": "ZCASH, ETHEREUM AND HEX PLUS PULSECHAIN LOOK PRIMED FOR A STRONG 2027",
       "platform": "youtube"
     },
     {

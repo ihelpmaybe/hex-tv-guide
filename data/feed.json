@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:52:59.394Z",
+  "updated": "2026-12-23T03:56:57.630Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,22 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "Well, That Escalated Quickly",
+      "href": "https://www.youtube.com/watch?v=olyzf2lsBCU",
+      "thumb": "https://i4.ytimg.com/vi/olyzf2lsBCU/hqdefault.jpg",
+      "published": "2026-12-23T02:00:11+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "title": "Crypto Pumps! Anthropic & Bitmine PQ Alliance! $Zec $Strk Surge! PulseChain Updates!",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
+      "published": "2026-12-23T00:17:11+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "DukeOfBooze",
       "title": "Crypto Health Check Ethereum  / Bitcoin /  XRP /  BNB / Solana",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
@@ -89,11 +105,11 @@
       "platform": "youtube"
     },
     {
-      "name": "YourFriendSommi",
-      "title": "🎄 Crypto Has Become A Graveyard",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
-      "published": "2026-12-22T01:35:42+00:00",
+      "name": "SaintWolfVision",
+      "title": "FORMER DEV BREAKS SILENCE — Richard Heart & PulseChain",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/Itasa7zYnxE/hqdefault.jpg",
+      "published": "2026-12-22T02:48:44+00:00",
       "platform": "youtube"
     },
     {
@@ -145,6 +161,14 @@
       "platform": "youtube"
     },
     {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
+      "published": "2026-12-18T09:47:20+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Hex Asians",
       "title": "The Countdown to Christmas 2026",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
@@ -183,7 +207,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
       "latest": "2026-12-23T00:17:11+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Crypto Pumps! Anthropic & Bitmine PQ Alliance! $Zec $Strk Surge! PulseChain Updates!",
       "platform": "youtube"
     },
@@ -244,7 +268,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/Itasa7zYnxE/hqdefault.jpg",
       "latest": "2026-12-22T02:48:44+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "FORMER DEV BREAKS SILENCE — Richard Heart & PulseChain",
       "platform": "youtube"
     },
@@ -252,8 +276,8 @@
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
-      "latest": "2026-12-22T01:35:42+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-22T01:42:45+00:00",
+      "latestKind": "end",
       "title": "🎄 Crypto Has Become A Graveyard",
       "platform": "youtube"
     },
@@ -324,7 +348,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "latest": "2026-12-18T09:47:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
@@ -447,7 +471,7 @@
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
       "latest": "2026-08-26T11:51:30+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
     },

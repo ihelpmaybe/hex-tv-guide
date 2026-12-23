@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:19:05.946Z",
+  "updated": "2026-12-23T08:22:20.026Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -57,6 +57,14 @@
   "upcoming": [],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "You don't understand Peter Schiff",
+      "href": "https://www.youtube.com/watch?v=YS7HaLiVrOQ",
+      "thumb": "https://i2.ytimg.com/vi/YS7HaLiVrOQ/hqdefault.jpg",
+      "published": "2026-12-23T08:00:27+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "title": "Thailand's Military is cooked",
       "href": "https://www.youtube.com/watch?v=emcNWIIXNcE",
@@ -70,14 +78,6 @@
       "href": "https://www.youtube.com/watch?v=WnbwHRMzLV8",
       "thumb": "https://i4.ytimg.com/vi/WnbwHRMzLV8/hqdefault.jpg",
       "published": "2026-12-23T06:29:37+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "☠️ IT IS NOT BOTTOM",
-      "href": "https://www.youtube.com/watch?v=e3vtHYlCtHs",
-      "thumb": "https://i2.ytimg.com/vi/e3vtHYlCtHs/hqdefault.jpg",
-      "published": "2026-12-23T05:00:13+00:00",
       "platform": "youtube"
     },
     {

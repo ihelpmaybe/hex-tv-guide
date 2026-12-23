@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:34:22.835Z",
+  "updated": "2026-12-23T00:40:23.187Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -216,21 +216,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i1.ytimg.com/vi/TwWI0XKdgPc/hqdefault.jpg",
+      "latest": "2026-12-22T17:26:53+00:00",
+      "latestKind": "end",
+      "title": "TruDefi One Year Anniversary Show! Interview With Founders Daniel & Neil! 🚀",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/eMD0OJ0akdQ/hqdefault.jpg",
       "latest": "2026-12-22T14:07:23+00:00",
       "latestKind": "published",
       "title": "agproject Facelift - Live Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i1.ytimg.com/vi/TwWI0XKdgPc/hqdefault.jpg",
-      "latest": "2026-12-22T01:36:37Z",
-      "latestKind": "end",
-      "title": "TruDefi One Year Anniversary Show! Interview With Founders Daniel & Neil! 🚀",
       "platform": "youtube"
     },
     {
@@ -494,7 +494,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -566,7 +566,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

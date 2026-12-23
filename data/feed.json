@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:08:52.843Z",
+  "updated": "2026-12-23T17:14:27.830Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Santa Rally or a Lump of Coal? | Pulsechain NEWS | Bitcoin & Crypto",
       "href": "https://www.youtube.com/watch?v=yQcaYttlJS4",
       "thumb": "https://i2.ytimg.com/vi/yQcaYttlJS4/hqdefault.jpg",
-      "viewers": "76",
+      "viewers": "88",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
@@ -174,6 +174,15 @@
   ],
   "offline": [
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
+      "latest": "2026-12-23T09:52:29+00:00",
+      "latestKind": "end",
+      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
@@ -189,15 +198,6 @@
       "latest": "2026-12-22T21:50:09.010443Z",
       "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
       "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "latest": "2026-12-22T21:50:05+00:00",
-      "latestKind": "end",
-      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
-      "platform": "youtube"
     },
     {
       "name": "DJcRYPTOMATic",
@@ -244,15 +244,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
-      "latest": "2026-12-21T04:04:30+00:00",
-      "latestKind": "end",
-      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/fCfWy1nRGVc/hqdefault.jpg",
@@ -262,21 +253,30 @@
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "latest": "2026-12-19T02:25:13+00:00",
-      "latestKind": "published",
-      "title": "HEXICANS FN Hangout - Monday's Mission",
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/FgF1WL3oFrc/hqdefault.jpg",
+      "latest": "2026-12-20T16:00:22+00:00",
+      "latestKind": "end",
+      "title": "SPECIAL GUEST!!! POSITIVITY BUILDS IN HEX AND PULSECHAIN!!!!!!!",
       "platform": "youtube"
     },
     {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i3.ytimg.com/vi/Z2QP-LD9z7g/hqdefault.jpg",
-      "latest": "2026-12-19T00:21:42+00:00",
+      "latest": "2026-12-19T12:52:08+00:00",
       "latestKind": "end",
       "title": "The Economics of Token Ecosystems | pDAI, Atropa, Value, Liquidity",
+      "platform": "youtube"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
+      "latest": "2026-12-19T02:25:13+00:00",
+      "latestKind": "published",
+      "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
     },
     {
@@ -291,7 +291,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
-      "latest": "2026-12-18T16:53:37+00:00",
+      "latest": "2026-12-18T02:04:36Z",
       "latestKind": "end",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
@@ -343,20 +343,20 @@
     },
     {
       "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
     },
     {
       "name": "Dollar Cost Crypto",
@@ -459,7 +459,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -613,11 +613,11 @@
       "title": "Santa Rally or a Lump of Coal? | Pulsechain NEWS | Bitcoin & Crypto",
       "href": "https://www.youtube.com/watch?v=yQcaYttlJS4",
       "thumb": "https://i2.ytimg.com/vi/yQcaYttlJS4/hqdefault.jpg",
-      "viewers": "76",
+      "viewers": "88",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
-  "lastLiveAt": "2026-12-23T17:08:52.843Z"
+  "lastLiveAt": "2026-12-23T17:14:27.830Z"
 }

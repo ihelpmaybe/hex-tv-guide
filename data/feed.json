@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:34:31.683Z",
+  "updated": "2026-12-24T00:40:29.489Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Inside Hex Bond With Founder Cash Money",
       "href": "https://www.youtube.com/watch?v=E20keb6GUac",
       "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
-      "viewers": "76",
+      "viewers": "80",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
@@ -104,14 +104,6 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "title": "Here’s a truth that few understand  Most of those people that “made it” in crypto… they left",
-      "href": "https://www.youtube.com/watch?v=MaFC4E13F28",
-      "thumb": "https://i2.ytimg.com/vi/MaFC4E13F28/hqdefault.jpg",
-      "published": "2026-12-23T22:52:48+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "LightWonder",
       "title": "Wake Up",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -133,6 +125,14 @@
       "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
       "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
       "published": "2026-12-23T12:26:36+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
+      "published": "2026-12-23T09:52:29+00:00",
       "platform": "youtube"
     },
     {
@@ -203,6 +203,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
+      "latest": "2026-12-23T18:16:48+00:00",
+      "latestKind": "end",
+      "title": "Crypto Pumps! Anthropic & Bitmine PQ Alliance! $Zec $Strk Surge! PulseChain Updates!",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/vBuoIMo9BlM/hqdefault.jpg",
@@ -225,17 +234,8 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
       "latest": "2026-12-23T09:52:29+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
-      "latest": "2026-12-23T02:31:11Z",
-      "latestKind": "end",
-      "title": "Crypto Pumps! Anthropic & Bitmine PQ Alliance! $Zec $Strk Surge! PulseChain Updates!",
       "platform": "youtube"
     },
     {
@@ -550,7 +550,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -578,7 +578,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -633,11 +633,11 @@
       "title": "Inside Hex Bond With Founder Cash Money",
       "href": "https://www.youtube.com/watch?v=E20keb6GUac",
       "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
-      "viewers": "76",
+      "viewers": "80",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
     }
   ],
-  "lastLiveAt": "2026-12-24T00:34:31.683Z"
+  "lastLiveAt": "2026-12-24T00:40:29.489Z"
 }

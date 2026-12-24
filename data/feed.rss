@@ -5,13 +5,20 @@
     <link>https://ihelpmaybe.github.io/hex-tv-guide/</link>
     <description>Who is live and what is next on HEX and PulseChain streams. Not financial advice.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:13:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:16:44 GMT</lastBuildDate>
     <item>
       <title>[SOON] Mati Allin — 7th HexConference.com 2027</title>
       <link>https://www.youtube.com/watch?v=7zevrhx7cN0</link>
       <guid isPermaLink="false">soon:https://www.youtube.com/watch?v=7zevrhx7cN0|2027-01-07T00:00:00+00:00</guid>
       <pubDate>Thu, 07 Jan 2027 00:00:00 GMT</pubDate>
       <description>Starts 2027-01-07T00:00:00+00:00</description>
+    </item>
+    <item>
+      <title>Kryptonite Show</title>
+      <link>https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live</link>
+      <guid isPermaLink="false">video:https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live</guid>
+      <pubDate>Thu, 24 Dec 2026 02:16:44 GMT</pubDate>
+      <description>Recent upload</description>
     </item>
     <item>
       <title>Degen Roundtable — DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday</title>
@@ -116,13 +123,6 @@
       <link>https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live</link>
       <guid isPermaLink="false">video:https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live</guid>
       <pubDate>Sat, 12 Dec 2026 23:47:18 GMT</pubDate>
-      <description>Recent upload</description>
-    </item>
-    <item>
-      <title>Cabana Crypto — Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder</title>
-      <link>https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live</link>
-      <guid isPermaLink="false">video:https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live</guid>
-      <pubDate>Sat, 12 Dec 2026 12:33:18 GMT</pubDate>
       <description>Recent upload</description>
     </item>
   </channel>

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:43:59.447Z",
+  "updated": "2026-12-24T21:50:03.965Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -68,10 +68,10 @@
   "videos": [
     {
       "name": "Degen Roundtable",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "published": "2026-12-24T16:03:02+00:00",
+      "title": "The Trezor headline is misleading",
+      "href": "https://www.youtube.com/watch?v=tjx4TpfOa9g",
+      "thumb": "https://i1.ytimg.com/vi/tjx4TpfOa9g/hqdefault.jpg",
+      "published": "2026-12-24T20:21:30+00:00",
       "platform": "youtube"
     },
     {
@@ -199,15 +199,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "latest": "2026-12-24T16:03:02+00:00",
-      "latestKind": "published",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/vBuoIMo9BlM/hqdefault.jpg",
@@ -223,6 +214,15 @@
       "latest": "2026-12-24T02:13:09+00:00",
       "latestKind": "published",
       "title": "Crypto Steady As Higher Spending Offsets Hot Inflation! Bitcoin Bullish Wedge?!",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
+      "latest": "2026-12-24T01:48:45+00:00",
+      "latestKind": "end",
+      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
     {

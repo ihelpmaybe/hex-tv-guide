@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:46:37.326Z",
+  "updated": "2026-12-24T00:52:37.611Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,22 +59,23 @@
       "title": "Inside Hex Bond With Founder Cash Money",
       "href": "https://www.youtube.com/watch?v=E20keb6GUac",
       "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
-      "viewers": "82",
+      "viewers": "88",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
-    }
-  ],
-  "upcoming": [
+    },
     {
       "name": "Kryptonite Show",
       "title": "Crypto Steady As Higher Spending Offsets Hot Inflation! Bitcoin Bullish Wedge?!",
       "href": "https://www.youtube.com/watch?v=ghvPjkeZ8Ek",
       "thumb": "https://i4.ytimg.com/vi/ghvPjkeZ8Ek/hqdefault.jpg",
-      "start": "2026-12-24T00:45:00+00:00",
+      "viewers": "2",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
-    },
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
+    }
+  ],
+  "upcoming": [
     {
       "name": "Degen Roundtable",
       "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
@@ -200,15 +201,6 @@
       "latest": "2026-12-23T18:50:10+00:00",
       "latestKind": "published",
       "title": "Wake Up",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i3.ytimg.com/vi/vHIo5mGV7sc/hqdefault.jpg",
-      "latest": "2026-12-23T18:16:48+00:00",
-      "latestKind": "end",
-      "title": "Crypto Pumps! Anthropic & Bitmine PQ Alliance! $Zec $Strk Surge! PulseChain Updates!",
       "platform": "youtube"
     },
     {
@@ -356,7 +348,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -550,7 +542,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -633,11 +625,21 @@
       "title": "Inside Hex Bond With Founder Cash Money",
       "href": "https://www.youtube.com/watch?v=E20keb6GUac",
       "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
-      "viewers": "82",
+      "viewers": "88",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
+    },
+    {
+      "name": "Kryptonite Show",
+      "title": "Crypto Steady As Higher Spending Offsets Hot Inflation! Bitcoin Bullish Wedge?!",
+      "href": "https://www.youtube.com/watch?v=ghvPjkeZ8Ek",
+      "thumb": "https://i4.ytimg.com/vi/ghvPjkeZ8Ek/hqdefault.jpg",
+      "viewers": "2",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-24T00:46:37.326Z"
+  "lastLiveAt": "2026-12-24T00:52:37.611Z"
 }

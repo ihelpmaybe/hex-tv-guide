@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:40:57.727Z",
+  "updated": "2026-12-24T22:47:09.363Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -199,6 +199,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
+      "latest": "2026-12-24T16:03:02+00:00",
+      "latestKind": "end",
+      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/vBuoIMo9BlM/hqdefault.jpg",
@@ -214,15 +223,6 @@
       "latest": "2026-12-24T02:13:09+00:00",
       "latestKind": "published",
       "title": "Crypto Steady As Higher Spending Offsets Hot Inflation! Bitcoin Bullish Wedge?!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "latest": "2026-12-24T01:48:45+00:00",
-      "latestKind": "end",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
     {
@@ -299,7 +299,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
-      "latest": "2026-12-18T02:04:36+00:00",
+      "latest": "2026-12-18T16:53:37+00:00",
       "latestKind": "end",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
@@ -493,7 +493,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
+      "latest": "2025-11-07T07:34:56+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -538,7 +538,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

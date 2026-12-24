@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:44:39.958Z",
+  "updated": "2026-12-24T01:50:44.690Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,16 +55,6 @@
   "featured": [],
   "live": [
     {
-      "name": "Degen Roundtable",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "href": "https://www.youtube.com/watch?v=BD34o4nT_34",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "viewers": "12",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "id": "UCvhDlmQCGRM7U0HXKHW__kg"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "Crypto Steady As Higher Spending Offsets Hot Inflation! Bitcoin Bullish Wedge?!",
       "href": "https://www.youtube.com/watch?v=ghvPjkeZ8Ek",
@@ -96,6 +86,14 @@
       "platform": "youtube"
     },
     {
+      "name": "CryptoCoffee",
+      "title": "Here’s a truth that few understand  Most of those people that “made it” in crypto… they left",
+      "href": "https://www.youtube.com/watch?v=MaFC4E13F28",
+      "thumb": "https://i2.ytimg.com/vi/MaFC4E13F28/hqdefault.jpg",
+      "published": "2026-12-23T22:52:48+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "LightWonder",
       "title": "Wake Up",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -117,14 +115,6 @@
       "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
       "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
       "published": "2026-12-23T12:26:36+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "published": "2026-12-22T21:50:05+00:00",
       "platform": "youtube"
     },
     {
@@ -186,6 +176,15 @@
   ],
   "offline": [
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
+      "latest": "2026-12-23T23:37:59+00:00",
+      "latestKind": "end",
+      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
@@ -223,20 +222,20 @@
     },
     {
       "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
+      "latest": "2026-12-23T09:52:29+00:00",
+      "latestKind": "end",
+      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "latest": "2026-12-22T21:50:09.010443Z",
       "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
       "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/oAwyIELWuEY/hqdefault.jpg",
-      "latest": "2026-12-22T21:50:05+00:00",
-      "latestKind": "published",
-      "title": "PulseChain volume Up 85%, George News helps richard heart, LibertySwap auramaxing (Live crypto AMA)",
-      "platform": "youtube"
     },
     {
       "name": "DJcRYPTOMATic",
@@ -445,7 +444,7 @@
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-14T22:55:49+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
     },
@@ -560,8 +559,8 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "published",
+      "latest": "2023-11-27T10:29:25+00:00",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -612,16 +611,6 @@
   ],
   "lastLive": [
     {
-      "name": "Degen Roundtable",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "href": "https://www.youtube.com/watch?v=BD34o4nT_34",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "viewers": "12",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "id": "UCvhDlmQCGRM7U0HXKHW__kg"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "Crypto Steady As Higher Spending Offsets Hot Inflation! Bitcoin Bullish Wedge?!",
       "href": "https://www.youtube.com/watch?v=ghvPjkeZ8Ek",
@@ -632,5 +621,5 @@
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-24T01:44:39.958Z"
+  "lastLiveAt": "2026-12-24T01:50:44.690Z"
 }

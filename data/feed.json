@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:17:43.737Z",
+  "updated": "2026-12-24T08:20:55.471Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,14 +67,6 @@
   ],
   "videos": [
     {
-      "name": "YourFriendSommi",
-      "title": "Imagine Being Early Again",
-      "href": "https://www.youtube.com/watch?v=5aIYy2VpER8",
-      "thumb": "https://i2.ytimg.com/vi/5aIYy2VpER8/hqdefault.jpg",
-      "published": "2026-12-24T08:00:14+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "title": "YOU can learn to get rich with crypto in 2027",
       "href": "https://www.youtube.com/watch?v=i-YF4UPqTHc",
@@ -88,6 +80,14 @@
       "href": "https://www.youtube.com/watch?v=goG9-1WEtus",
       "thumb": "https://i4.ytimg.com/vi/goG9-1WEtus/hqdefault.jpg",
       "published": "2026-12-24T05:00:28+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "☠️ Should Everyone Just Quit Crypto?",
+      "href": "https://www.youtube.com/watch?v=y82nod3x46c",
+      "thumb": "https://i2.ytimg.com/vi/y82nod3x46c/hqdefault.jpg",
+      "published": "2026-12-24T05:00:09+00:00",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:46:45.649Z",
+  "updated": "2026-12-24T15:52:20.264Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,14 +67,6 @@
   ],
   "videos": [
     {
-      "name": "Degen Roundtable",
-      "title": "I put 500 on red and won",
-      "href": "https://www.youtube.com/watch?v=DGCQEyyx7Mw",
-      "thumb": "https://i1.ytimg.com/vi/DGCQEyyx7Mw/hqdefault.jpg",
-      "published": "2026-12-24T14:25:14+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "title": "What Would It Actually Take for PulseChain to Pump? (Crypto Bitcoin HEX Ethereum)",
       "href": "https://www.youtube.com/watch?v=goG9-1WEtus",
@@ -88,6 +80,14 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/ghvPjkeZ8Ek/hqdefault.jpg",
       "published": "2026-12-24T02:13:09+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
+      "published": "2026-12-23T23:37:59+00:00",
       "platform": "youtube"
     },
     {
@@ -195,7 +195,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
       "latest": "2026-12-23T23:37:59+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
@@ -344,7 +344,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -494,7 +494,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -538,7 +538,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09Z",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

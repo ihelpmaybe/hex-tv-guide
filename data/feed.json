@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:21:26.558Z",
+  "updated": "2026-12-24T05:24:11.417Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -75,14 +75,6 @@
       "platform": "youtube"
     },
     {
-      "name": "YourFriendSommi",
-      "title": "☠️ Should Everyone Just Quit Crypto?",
-      "href": "https://www.youtube.com/watch?v=y82nod3x46c",
-      "thumb": "https://i2.ytimg.com/vi/y82nod3x46c/hqdefault.jpg",
-      "published": "2026-12-24T05:00:09+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -96,6 +88,14 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
       "published": "2026-12-24T01:48:45+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "title": "Inside Hex Bond With Founder Cash Money",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
+      "published": "2026-12-24T01:01:00+00:00",
       "platform": "youtube"
     },
     {
@@ -123,11 +123,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
-      "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
-      "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
-      "published": "2026-12-23T12:26:36+00:00",
+      "name": "Dollar Cost Crypto",
+      "title": "Thailand's Military is cooked",
+      "href": "https://www.youtube.com/watch?v=emcNWIIXNcE",
+      "thumb": "https://i2.ytimg.com/vi/emcNWIIXNcE/hqdefault.jpg",
+      "published": "2026-12-23T07:00:35+00:00",
       "platform": "youtube"
     },
     {
@@ -147,6 +147,14 @@
       "platform": "youtube"
     },
     {
+      "name": "YourFriendSommi",
+      "title": "🎄 Crypto Has Become A Graveyard",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
+      "published": "2026-12-22T01:35:42+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "DiscourseSyndicate",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
@@ -155,11 +163,43 @@
       "platform": "youtube"
     },
     {
+      "name": "AwildSJ",
+      "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
+      "published": "2026-12-18T02:04:36+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Vibra Finance",
       "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
       "published": "2026-12-18T01:00:23+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
+      "published": "2026-12-17T21:38:20+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Hex Asians",
+      "title": "The Countdown to Christmas 2026",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
+      "published": "2026-12-16T15:07:37+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
+      "published": "2026-12-12T23:47:18+00:00",
       "platform": "youtube"
     }
   ],
@@ -187,7 +227,7 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
       "latest": "2026-12-24T01:01:00+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Inside Hex Bond With Founder Cash Money",
       "platform": "youtube"
     },
@@ -266,7 +306,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
       "latest": "2026-12-22T01:35:42+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🎄 Crypto Has Become A Graveyard",
       "platform": "youtube"
     },
@@ -292,7 +332,7 @@
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
       "latest": "2026-12-18T02:04:36+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
     },
@@ -310,7 +350,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "latest": "2026-12-17T21:38:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
@@ -319,7 +359,7 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "latest": "2026-12-16T15:07:37+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
@@ -337,7 +377,7 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
       "latest": "2026-12-12T23:47:18+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
     },
@@ -381,7 +421,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
       "latest": "2026-12-08T05:42:13+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -390,7 +430,7 @@
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T07:09:59+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -433,7 +473,7 @@
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
       "latest": "2026-08-25T23:43:12+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
     },
@@ -451,7 +491,7 @@
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
       "latest": "2026-06-04T01:40:50+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },
@@ -477,7 +517,7 @@
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
       "latest": "2026-01-31T20:32:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
     },
@@ -513,7 +553,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -531,7 +571,7 @@
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
       "latest": "2025-03-26T20:49:09+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
     },
@@ -558,7 +598,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -602,7 +642,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:06:13.217Z",
+  "updated": "2026-12-25T05:08:31.040Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,14 +67,6 @@
   ],
   "videos": [
     {
-      "name": "PulseRayVision",
-      "title": "The First Spark, Part 1 - Chapter 2: Naming the Unknown | Rings of Dust Audiobook",
-      "href": "https://www.youtube.com/watch?v=Z9OvdGH3fBo",
-      "thumb": "https://i3.ytimg.com/vi/Z9OvdGH3fBo/hqdefault.jpg",
-      "published": "2026-12-25T05:00:56+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "LightWonder",
       "title": "Let's Get It",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -136,6 +128,14 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i2.ytimg.com/vi/iDKfiPeD980/hqdefault.jpg",
       "published": "2026-12-22T20:21:38+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "agproject Facelift - Live Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i2.ytimg.com/vi/eMD0OJ0akdQ/hqdefault.jpg",
+      "published": "2026-12-22T14:07:23+00:00",
       "platform": "youtube"
     },
     {
@@ -297,7 +297,7 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/eMD0OJ0akdQ/hqdefault.jpg",
       "latest": "2026-12-22T14:07:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "agproject Facelift - Live Update! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "platform": "youtube"
     },

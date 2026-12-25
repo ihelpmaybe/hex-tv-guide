@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:19:41.205Z",
+  "updated": "2026-12-25T05:22:16.121Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -553,7 +553,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },

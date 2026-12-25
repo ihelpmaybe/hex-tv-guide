@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:45:58.986Z",
+  "updated": "2026-12-25T07:48:11.987Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -562,7 +562,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:40:10.275Z",
+  "updated": "2026-12-25T23:46:15.921Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "How Are You All Feeling?",
       "href": "https://www.youtube.com/watch?v=OqvNSNHLp5s",
       "thumb": "https://i4.ytimg.com/vi/OqvNSNHLp5s/hqdefault.jpg",
-      "viewers": "15",
+      "viewers": "16",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
@@ -69,7 +69,7 @@
       "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
       "href": "https://www.youtube.com/watch?v=KiYc0gDIt6w",
       "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "viewers": "8",
+      "viewers": "11",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
@@ -616,7 +616,7 @@
       "title": "How Are You All Feeling?",
       "href": "https://www.youtube.com/watch?v=OqvNSNHLp5s",
       "thumb": "https://i4.ytimg.com/vi/OqvNSNHLp5s/hqdefault.jpg",
-      "viewers": "15",
+      "viewers": "16",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
@@ -626,11 +626,11 @@
       "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
       "href": "https://www.youtube.com/watch?v=KiYc0gDIt6w",
       "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "viewers": "8",
+      "viewers": "11",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
     }
   ],
-  "lastLiveAt": "2026-12-25T23:40:10.275Z"
+  "lastLiveAt": "2026-12-25T23:46:15.921Z"
 }

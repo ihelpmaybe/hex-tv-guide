@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:08:24.562Z",
+  "updated": "2026-12-25T01:14:36.789Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,10 +76,18 @@
     },
     {
       "name": "CryptoCoffee",
-      "title": "What Would It Actually Take for PulseChain to Pump? (Crypto Bitcoin HEX Ethereum)",
-      "href": "https://www.youtube.com/watch?v=goG9-1WEtus",
-      "thumb": "https://i4.ytimg.com/vi/goG9-1WEtus/hqdefault.jpg",
-      "published": "2026-12-24T05:00:28+00:00",
+      "title": "Christmas Eve Crypto Live AMA - let's unwrap the news",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/1sGwTtpq59g/hqdefault.jpg",
+      "published": "2026-12-24T17:18:15+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "title": "ZCASH, ETHEREUM AND HEX PLUS PULSECHAIN LOOK PRIMED FOR A STRONG 2027",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/vBuoIMo9BlM/hqdefault.jpg",
+      "published": "2026-12-24T06:43:54+00:00",
       "platform": "youtube"
     },
     {
@@ -194,7 +202,7 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/1sGwTtpq59g/hqdefault.jpg",
       "latest": "2026-12-24T17:18:15+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Christmas Eve Crypto Live AMA - let's unwrap the news",
       "platform": "youtube"
     },
@@ -212,7 +220,7 @@
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/vBuoIMo9BlM/hqdefault.jpg",
       "latest": "2026-12-24T06:43:54+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "ZCASH, ETHEREUM AND HEX PLUS PULSECHAIN LOOK PRIMED FOR A STRONG 2027",
       "platform": "youtube"
     },
@@ -566,7 +574,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:57:22.936Z",
+  "updated": "2026-12-25T18:03:35.340Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,28 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "AwildSJ",
-      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
-      "href": "https://www.youtube.com/watch?v=JfbOoQbxPdc",
-      "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "viewers": "34",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "id": "UC6gFXxFbRVGdYb8Sf6_QFuA"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
-      "href": "https://www.youtube.com/watch?v=iMCnF0OM6wU",
-      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
-      "viewers": "22",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "id": "UCmogLEBMMWglIYou2XMMRUw"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Mati Allin",
@@ -87,6 +66,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "Degen Roundtable",
+      "title": "Sovereign citizen comes from Congress",
+      "href": "https://www.youtube.com/watch?v=8JK1ZXG-qX0",
+      "thumb": "https://i1.ytimg.com/vi/8JK1ZXG-qX0/hqdefault.jpg",
+      "published": "2026-12-25T16:28:56+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "LightWonder",
       "title": "Let's Get It",
@@ -109,14 +96,6 @@
       "href": "https://www.youtube.com/watch?v=goG9-1WEtus",
       "thumb": "https://i4.ytimg.com/vi/goG9-1WEtus/hqdefault.jpg",
       "published": "2026-12-24T05:00:28+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "published": "2026-12-24T01:48:45+00:00",
       "platform": "youtube"
     },
     {
@@ -186,12 +165,21 @@
   ],
   "offline": [
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/1sGwTtpq59g/hqdefault.jpg",
-      "latest": "2026-12-25T06:44:43+00:00",
+      "name": "DiscourseSyndicate",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
+      "latest": "2026-12-25T17:43:54+00:00",
       "latestKind": "end",
-      "title": "Christmas Eve Crypto Live AMA - let's unwrap the news",
+      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
+      "platform": "youtube"
+    },
+    {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
+      "latest": "2026-12-25T17:43:53+00:00",
+      "latestKind": "end",
+      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },
     {
@@ -201,6 +189,15 @@
       "latest": "2026-12-25T00:08:40+00:00",
       "latestKind": "published",
       "title": "Let's Get It",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/1sGwTtpq59g/hqdefault.jpg",
+      "latest": "2026-12-24T18:17:22+00:00",
+      "latestKind": "end",
+      "title": "Christmas Eve Crypto Live AMA - let's unwrap the news",
       "platform": "youtube"
     },
     {
@@ -221,12 +218,12 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
-      "latest": "2026-12-24T16:59:44+00:00",
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
+      "latest": "2026-12-24T16:03:02+00:00",
       "latestKind": "end",
-      "title": "Inside Hex Bond With Founder Cash Money",
+      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
     {
@@ -239,12 +236,12 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "latest": "2026-12-24T01:48:45+00:00",
-      "latestKind": "published",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
+      "latest": "2026-12-24T01:01:00+00:00",
+      "latestKind": "end",
+      "title": "Inside Hex Bond With Founder Cash Money",
       "platform": "youtube"
     },
     {
@@ -462,7 +459,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"

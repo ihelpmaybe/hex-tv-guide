@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:35:23.945Z",
+  "updated": "2026-12-25T19:41:48.191Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
       "href": "https://www.youtube.com/watch?v=R6hUOv3dg34",
       "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
-      "viewers": "91",
+      "viewers": "106",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "id": "UCk_xPFneQ39-G1VlVHOn9NA"
@@ -77,6 +77,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "Degen Roundtable",
+      "title": "Old Glory Bank's reverse ATM",
+      "href": "https://www.youtube.com/watch?v=gUF2KBpz7Rg",
+      "thumb": "https://i4.ytimg.com/vi/gUF2KBpz7Rg/hqdefault.jpg",
+      "published": "2026-12-25T18:20:59+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "DiscourseSyndicate",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
@@ -107,14 +115,6 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/ghvPjkeZ8Ek/hqdefault.jpg",
       "published": "2026-12-24T02:13:09+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "published": "2026-12-24T01:48:45+00:00",
       "platform": "youtube"
     },
     {
@@ -237,21 +237,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
+      "latest": "2026-12-24T16:03:02+00:00",
+      "latestKind": "end",
+      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/ghvPjkeZ8Ek/hqdefault.jpg",
       "latest": "2026-12-24T02:13:09+00:00",
       "latestKind": "published",
       "title": "Crypto Steady As Higher Spending Offsets Hot Inflation! Bitcoin Bullish Wedge?!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "latest": "2026-12-24T01:48:45+00:00",
-      "latestKind": "published",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
     {
@@ -623,11 +623,11 @@
       "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
       "href": "https://www.youtube.com/watch?v=R6hUOv3dg34",
       "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
-      "viewers": "91",
+      "viewers": "106",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "id": "UCk_xPFneQ39-G1VlVHOn9NA"
     }
   ],
-  "lastLiveAt": "2026-12-25T19:35:23.945Z"
+  "lastLiveAt": "2026-12-25T19:41:48.191Z"
 }

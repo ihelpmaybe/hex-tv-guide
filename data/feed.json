@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:31:55.091Z",
+  "updated": "2026-12-25T07:34:22.761Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -96,6 +96,14 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
       "published": "2026-12-24T16:59:44+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "YOU can learn to get rich with crypto in 2027",
+      "href": "https://www.youtube.com/watch?v=i-YF4UPqTHc",
+      "thumb": "https://i2.ytimg.com/vi/i-YF4UPqTHc/hqdefault.jpg",
+      "published": "2026-12-24T07:55:01+00:00",
       "platform": "youtube"
     },
     {
@@ -411,8 +419,8 @@
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-08T05:42:13+00:00",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:13:50.850Z",
+  "updated": "2026-12-25T02:17:09.494Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -179,14 +179,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Hex Asians",
-      "title": "The Countdown to Christmas 2026",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "published": "2026-12-17T03:19:08+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Chrispyman",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
@@ -359,7 +351,7 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "latest": "2026-12-17T03:19:08+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },

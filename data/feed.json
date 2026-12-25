@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:17:09.494Z",
+  "updated": "2026-12-25T02:19:39.483Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,14 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "The Nike murder rampage analogy",
+      "href": "https://www.youtube.com/watch?v=HYDX7iK2It0",
+      "thumb": "https://i1.ytimg.com/vi/HYDX7iK2It0/hqdefault.jpg",
+      "published": "2026-12-25T00:23:03+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "LightWonder",
       "title": "Let's Get It",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -88,14 +96,6 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
       "published": "2026-12-24T16:59:44+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "published": "2026-12-24T16:03:02+00:00",
       "platform": "youtube"
     },
     {
@@ -179,6 +179,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Hex Asians",
+      "title": "The Countdown to Christmas 2026",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
+      "published": "2026-12-17T03:19:08+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Chrispyman",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
@@ -232,15 +240,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "latest": "2026-12-24T16:03:02+00:00",
-      "latestKind": "published",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/vBuoIMo9BlM/hqdefault.jpg",
@@ -256,6 +255,15 @@
       "latest": "2026-12-24T02:13:09+00:00",
       "latestKind": "published",
       "title": "Crypto Steady As Higher Spending Offsets Hot Inflation! Bitcoin Bullish Wedge?!",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
+      "latest": "2026-12-24T01:48:45+00:00",
+      "latestKind": "end",
+      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
     {
@@ -351,7 +359,7 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "latest": "2026-12-17T03:19:08+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },

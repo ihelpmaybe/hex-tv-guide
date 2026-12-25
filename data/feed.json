@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:32:48.329Z",
+  "updated": "2026-12-25T00:38:56.107Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -183,20 +183,20 @@
     },
     {
       "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/1sGwTtpq59g/hqdefault.jpg",
-      "latest": "2026-12-24T18:17:22+00:00",
-      "latestKind": "end",
-      "title": "Christmas Eve Crypto Live AMA - let's unwrap the news",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "latest": "2026-12-24T18:17:19.727635Z",
       "title": "Christmas Eve Crypto Live AMA - let's unwrap the news",
       "platform": "twitch"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/1sGwTtpq59g/hqdefault.jpg",
+      "latest": "2026-12-24T17:18:15+00:00",
+      "latestKind": "end",
+      "title": "Christmas Eve Crypto Live AMA - let's unwrap the news",
+      "platform": "youtube"
     },
     {
       "name": "Coexistence Steven",
@@ -299,7 +299,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
-      "latest": "2026-12-18T02:04:36+00:00",
+      "latest": "2026-12-18T16:53:37+00:00",
       "latestKind": "end",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
@@ -344,7 +344,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -467,7 +467,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:23:21.337Z",
+  "updated": "2026-12-25T17:28:48.369Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -75,14 +75,6 @@
       "platform": "youtube"
     },
     {
-      "name": "YourFriendSommi",
-      "title": "🟠 Why Conviction & Belief Is The Key To Crypto",
-      "href": "https://www.youtube.com/watch?v=YchFAIE10uA",
-      "thumb": "https://i2.ytimg.com/vi/YchFAIE10uA/hqdefault.jpg",
-      "published": "2026-12-25T14:00:08+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "title": "The First Spark, Part 1 - Chapter 2: Naming the Unknown | Rings of Dust Audiobook",
       "href": "https://www.youtube.com/watch?v=Z9OvdGH3fBo",
@@ -112,6 +104,14 @@
       "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
       "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
       "published": "2026-12-23T12:26:36+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "🎄 Crypto Has Become A Graveyard",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
+      "published": "2026-12-22T01:35:42+00:00",
       "platform": "youtube"
     }
   ],
@@ -218,7 +218,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
       "latest": "2026-12-22T01:35:42+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🎄 Crypto Has Become A Graveyard",
       "platform": "youtube"
     },
@@ -358,7 +358,7 @@
       "name": "Hexologist",
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
-      "latest": "2026-10-18T02:50:09+00:00",
+      "latest": "2026-10-18T02:59:16+00:00",
       "latestKind": "end",
       "title": "We're F*cked",
       "platform": "youtube"
@@ -401,10 +401,10 @@
     {
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
-      "latest": "2026-06-04T01:40:50+00:00",
+      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
+      "latest": "2026-06-04T14:36:00+00:00",
       "latestKind": "end",
-      "title": "Degen Round Table - Brandon 📱",
+      "title": "Degen Round Table - Brandon",
       "platform": "youtube"
     },
     {
@@ -446,7 +446,7 @@
       "name": "KvltDeDi",
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
-      "latest": "2025-08-15T22:38:07+00:00",
+      "latest": "2025-08-16T10:46:27+00:00",
       "latestKind": "end",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
@@ -474,7 +474,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -526,7 +526,7 @@
       "name": "Richard Heart",
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
-      "latest": "2022-07-18T17:15:45+00:00",
+      "latest": "2022-07-18T17:21:00+00:00",
       "latestKind": "end",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
@@ -535,7 +535,7 @@
       "name": "HodlDog",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
-      "latest": "2022-05-07T21:15:08+00:00",
+      "latest": "2022-05-07T21:29:21+00:00",
       "latestKind": "end",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"

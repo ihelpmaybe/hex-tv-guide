@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:03:31.002Z",
+  "updated": "2026-12-25T15:09:34.637Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -80,6 +80,14 @@
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i2.ytimg.com/vi/MEhdv1_tCN4/hqdefault.jpg",
       "published": "2026-12-25T00:08:40+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "YOU can learn to get rich with crypto in 2027",
+      "href": "https://www.youtube.com/watch?v=i-YF4UPqTHc",
+      "thumb": "https://i2.ytimg.com/vi/i-YF4UPqTHc/hqdefault.jpg",
+      "published": "2026-12-24T07:55:01+00:00",
       "platform": "youtube"
     },
     {
@@ -165,21 +173,21 @@
   ],
   "offline": [
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i2.ytimg.com/vi/1sGwTtpq59g/hqdefault.jpg",
-      "latest": "2026-12-25T06:44:43+00:00",
-      "latestKind": "end",
-      "title": "Christmas Eve Crypto Live AMA - let's unwrap the news",
-      "platform": "youtube"
-    },
-    {
       "name": "LightWonder",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i2.ytimg.com/vi/MEhdv1_tCN4/hqdefault.jpg",
       "latest": "2026-12-25T00:08:40+00:00",
       "latestKind": "published",
       "title": "Let's Get It",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i2.ytimg.com/vi/1sGwTtpq59g/hqdefault.jpg",
+      "latest": "2026-12-24T18:17:22+00:00",
+      "latestKind": "end",
+      "title": "Christmas Eve Crypto Live AMA - let's unwrap the news",
       "platform": "youtube"
     },
     {
@@ -274,7 +282,7 @@
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i3.ytimg.com/vi/Nsk-8H3UG9A/hqdefault.jpg",
-      "latest": "2026-12-19T18:06:15+00:00",
+      "latest": "2026-12-19T02:25:13+00:00",
       "latestKind": "end",
       "title": "HEXICANS FN Hangout - Monday's Mission",
       "platform": "youtube"
@@ -291,7 +299,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i1.ytimg.com/vi/t_vyNNs7VwY/hqdefault.jpg",
-      "latest": "2026-12-18T02:04:36Z",
+      "latest": "2026-12-18T02:04:36+00:00",
       "latestKind": "end",
       "title": "Bring Richard Home - His Little Girl Misses Her Daddy: Richard Heart Update",
       "platform": "youtube"
@@ -362,8 +370,8 @@
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:51:36+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-08T05:42:13+00:00",
+      "latestKind": "end",
       "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
@@ -459,7 +467,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -530,7 +538,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09Z",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

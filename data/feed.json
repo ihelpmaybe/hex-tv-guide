@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T20:50:40.089Z",
+  "updated": "2026-12-25T20:56:59.583Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,14 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "North Korea keeps dropping passports",
+      "href": "https://www.youtube.com/watch?v=hy2H1ZYZhRg",
+      "thumb": "https://i1.ytimg.com/vi/hy2H1ZYZhRg/hqdefault.jpg",
+      "published": "2026-12-25T20:22:39+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "DiscourseSyndicate",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
@@ -96,14 +104,6 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/ghvPjkeZ8Ek/hqdefault.jpg",
       "published": "2026-12-24T02:13:09+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "published": "2026-12-24T01:48:45+00:00",
       "platform": "youtube"
     },
     {
@@ -226,12 +226,12 @@
       "platform": "twitch"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
-      "latest": "2026-12-24T16:59:44+00:00",
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
+      "latest": "2026-12-24T16:03:02+00:00",
       "latestKind": "end",
-      "title": "Inside Hex Bond With Founder Cash Money",
+      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
     {
@@ -244,12 +244,12 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "latest": "2026-12-24T01:48:45+00:00",
-      "latestKind": "published",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i2.ytimg.com/vi/E20keb6GUac/hqdefault.jpg",
+      "latest": "2026-12-24T01:01:00+00:00",
+      "latestKind": "end",
+      "title": "Inside Hex Bond With Founder Cash Money",
       "platform": "youtube"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:35:06.020Z",
+  "updated": "2026-12-26T10:39:16.750Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -116,6 +116,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
+      "latest": "2026-12-26T10:35:25+00:00",
+      "latestKind": "end",
+      "title": "Dollar Cost Crypto Live Stream",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -308,15 +317,6 @@
       "latest": "2026-12-12T00:09:58Z",
       "latestKind": "end",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:42:13Z",
-      "latestKind": "end",
-      "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
     {

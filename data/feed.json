@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:48:18.617Z",
+  "updated": "2026-12-26T21:53:48.933Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "href": "https://www.youtube.com/watch?v=WrRHgqD14vY",
       "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
-      "viewers": "106",
+      "viewers": "140",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -245,21 +245,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
+      "latest": "2026-12-26T07:54:40+00:00",
+      "latestKind": "end",
+      "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/OT-7tn5aNpY/hqdefault.jpg",
       "latest": "2026-12-26T01:39:00+00:00",
       "latestKind": "published",
       "title": "Christmas Crypto Rally Show! $50,000 $BTC!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
-      "latest": "2026-12-25T19:43:31+00:00",
-      "latestKind": "end",
-      "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
       "platform": "youtube"
     },
     {
@@ -631,7 +631,7 @@
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "href": "https://www.youtube.com/watch?v=WrRHgqD14vY",
       "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
-      "viewers": "106",
+      "viewers": "140",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -645,5 +645,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-26T21:48:18.617Z"
+  "lastLiveAt": "2026-12-26T21:53:48.933Z"
 }

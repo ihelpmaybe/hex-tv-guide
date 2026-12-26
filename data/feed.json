@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:45:10.026Z",
+  "updated": "2026-12-26T02:48:20.796Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -185,6 +185,14 @@
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "published": "2026-12-16T15:07:37+00:00",
       "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
+      "published": "2026-12-12T23:47:18+00:00",
+      "platform": "youtube"
     }
   ],
   "offline": [
@@ -361,7 +369,7 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
       "latest": "2026-12-12T23:47:18+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
     },
@@ -518,8 +526,8 @@
       "name": "KvltDeDi",
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
-      "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "published",
+      "latest": "2025-08-16T10:46:27+00:00",
+      "latestKind": "end",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T14:57:22.845Z",
+  "updated": "2026-12-26T15:03:23.930Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Richard Heart Sends a Message | Next for PulseChain?",
       "href": "https://www.youtube.com/watch?v=AoPmkATl0IQ",
       "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
-      "viewers": "58",
+      "viewers": "71",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
@@ -77,6 +77,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "Degen Roundtable",
+      "title": "Court is a debate team",
+      "href": "https://www.youtube.com/watch?v=vXl-kgG9ffc",
+      "thumb": "https://i3.ytimg.com/vi/vXl-kgG9ffc/hqdefault.jpg",
+      "published": "2026-12-26T14:19:37+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "Dollar Cost Crypto",
       "title": "Dollar Cost Crypto Live Stream",
@@ -107,14 +115,6 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "published": "2026-12-25T18:01:12+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "published": "2026-12-24T16:03:02+00:00",
       "platform": "youtube"
     },
     {
@@ -250,7 +250,7 @@
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i2.ytimg.com/vi/1sGwTtpq59g/hqdefault.jpg",
-      "latest": "2026-12-25T06:44:43+00:00",
+      "latest": "2026-12-24T18:17:22+00:00",
       "latestKind": "end",
       "title": "Christmas Eve Crypto Live AMA - let's unwrap the news",
       "platform": "youtube"
@@ -267,8 +267,8 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "latest": "2026-12-24T16:03:02+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-24T01:48:45+00:00",
+      "latestKind": "end",
       "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
@@ -495,8 +495,8 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "published",
+      "latest": "2025-11-07T07:34:56+00:00",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -567,8 +567,8 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "published",
+      "latest": "2023-11-26T22:27:35+00:00",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -623,11 +623,11 @@
       "title": "Richard Heart Sends a Message | Next for PulseChain?",
       "href": "https://www.youtube.com/watch?v=AoPmkATl0IQ",
       "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
-      "viewers": "58",
+      "viewers": "71",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
-  "lastLiveAt": "2026-12-26T14:57:22.845Z"
+  "lastLiveAt": "2026-12-26T15:03:23.930Z"
 }

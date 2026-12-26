@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:25:30.807Z",
+  "updated": "2026-12-26T21:31:36.564Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -84,14 +84,6 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "title": "Football Games  Today- 9 HRS Left to Mint! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/92NiiuWX0sQ/hqdefault.jpg",
-      "published": "2026-12-26T17:10:57+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "SaintWolfVision",
       "title": "Richard Heart Sends a Message | Next for PulseChain?",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
@@ -108,19 +100,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "title": "Christmas Crypto Rally Show! $50,000 $BTC!",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/OT-7tn5aNpY/hqdefault.jpg",
-      "published": "2026-12-26T01:39:00+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "title": "How Are You All Feeling?",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "https://i4.ytimg.com/vi/OqvNSNHLp5s/hqdefault.jpg",
-      "published": "2026-12-25T23:47:11+00:00",
+      "name": "PulseRayVision",
+      "title": "The First Spark, Part 1 - Chapter 2: Naming the Unknown | Rings of Dust Audiobook",
+      "href": "https://www.youtube.com/watch?v=Z9OvdGH3fBo",
+      "thumb": "https://i3.ytimg.com/vi/Z9OvdGH3fBo/hqdefault.jpg",
+      "published": "2026-12-25T05:00:56+00:00",
       "platform": "youtube"
     },
     {
@@ -170,7 +154,7 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/92NiiuWX0sQ/hqdefault.jpg",
       "latest": "2026-12-26T17:10:57+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Football Games  Today- 9 HRS Left to Mint! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "platform": "youtube"
     },
@@ -181,6 +165,15 @@
       "latest": "2026-12-26T15:30:11+00:00",
       "latestKind": "published",
       "title": "Richard Heart Sends a Message | Next for PulseChain?",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i4.ytimg.com/vi/OqvNSNHLp5s/hqdefault.jpg",
+      "latest": "2026-12-26T12:27:14+00:00",
+      "latestKind": "end",
+      "title": "How Are You All Feeling?",
       "platform": "youtube"
     },
     {
@@ -197,7 +190,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/OT-7tn5aNpY/hqdefault.jpg",
       "latest": "2026-12-26T01:39:00+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Christmas Crypto Rally Show! $50,000 $BTC!",
       "platform": "youtube"
     },
@@ -208,15 +201,6 @@
       "latest": "2026-12-26T00:35:47+00:00",
       "latestKind": "end",
       "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "https://i4.ytimg.com/vi/OqvNSNHLp5s/hqdefault.jpg",
-      "latest": "2026-12-25T23:47:11+00:00",
-      "latestKind": "published",
-      "title": "How Are You All Feeling?",
       "platform": "youtube"
     },
     {
@@ -353,15 +337,6 @@
     },
     {
       "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
@@ -369,12 +344,12 @@
       "platform": "twitch"
     },
     {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-08T08:10:33+00:00",
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58+00:00",
       "latestKind": "end",
-      "title": "My Top Crypto Picks for 2027",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {
@@ -384,6 +359,15 @@
       "latest": "2026-12-07T20:37:41+00:00",
       "latestKind": "published",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
+      "platform": "youtube"
+    },
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-07T20:01:57+00:00",
+      "latestKind": "end",
+      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -407,8 +391,8 @@
       "name": "Hexologist",
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
-      "latest": "2026-10-18T02:50:09+00:00",
-      "latestKind": "published",
+      "latest": "2026-10-18T02:59:16+00:00",
+      "latestKind": "end",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -416,8 +400,8 @@
       "name": "KG",
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
-      "latest": "2026-10-12T09:28:38+00:00",
-      "latestKind": "published",
+      "latest": "2026-10-12T09:34:43+00:00",
+      "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
     },
@@ -495,8 +479,8 @@
       "name": "KvltDeDi",
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
-      "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "published",
+      "latest": "2025-08-16T10:46:27+00:00",
+      "latestKind": "end",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },
@@ -513,7 +497,7 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T05:12:05+00:00",
+      "latest": "2025-07-11T17:31:51+00:00",
       "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
@@ -531,7 +515,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -558,7 +542,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -584,8 +568,8 @@
       "name": "HodlDog",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
-      "latest": "2022-05-07T21:15:08+00:00",
-      "latestKind": "published",
+      "latest": "2022-05-07T21:29:21+00:00",
+      "latestKind": "end",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },
@@ -603,7 +587,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }

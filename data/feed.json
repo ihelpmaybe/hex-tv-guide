@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:06:05.329Z",
+  "updated": "2026-12-26T11:09:58.555Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,19 +67,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "Here Comes The Breaking Point",
+      "href": "https://www.youtube.com/watch?v=RK8uF-2s-zg",
+      "thumb": "https://i3.ytimg.com/vi/RK8uF-2s-zg/hqdefault.jpg",
+      "published": "2026-12-26T11:00:00+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "title": "How most men go broke",
       "href": "https://www.youtube.com/watch?v=jjvnQG-Cq64",
       "thumb": "https://i3.ytimg.com/vi/jjvnQG-Cq64/hqdefault.jpg",
       "published": "2026-12-26T10:42:11+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "☠️ Another Crypto Bear Market",
-      "href": "https://www.youtube.com/watch?v=QlWkfGQ3aNo",
-      "thumb": "https://i2.ytimg.com/vi/QlWkfGQ3aNo/hqdefault.jpg",
-      "published": "2026-12-26T08:00:32+00:00",
       "platform": "youtube"
     },
     {

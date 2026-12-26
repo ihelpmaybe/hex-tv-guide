@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:48:20.796Z",
+  "updated": "2026-12-26T02:52:44.935Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -83,14 +83,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "published": "2026-12-25T23:23:40+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
@@ -136,6 +128,14 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/yQcaYttlJS4/hqdefault.jpg",
       "published": "2026-12-23T17:17:21+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
+      "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
+      "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
+      "published": "2026-12-23T12:26:36+00:00",
       "platform": "youtube"
     },
     {
@@ -219,7 +219,7 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
       "latest": "2026-12-25T23:23:40+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
       "platform": "youtube"
     },
@@ -421,8 +421,8 @@
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T07:09:59+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-05T19:29:22+00:00",
+      "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -439,7 +439,7 @@
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
       "latest": "2026-10-18T02:50:09+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -474,7 +474,7 @@
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-14T22:55:49+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
     },
@@ -527,7 +527,7 @@
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
       "latest": "2025-08-16T10:46:27+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },
@@ -590,7 +590,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:11:36.131Z",
+  "updated": "2026-12-26T22:17:06.807Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "href": "https://www.youtube.com/watch?v=WrRHgqD14vY",
       "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
-      "viewers": "221",
+      "viewers": "243",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -504,7 +504,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -631,7 +631,7 @@
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "href": "https://www.youtube.com/watch?v=WrRHgqD14vY",
       "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
-      "viewers": "221",
+      "viewers": "243",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -645,5 +645,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-26T22:11:36.131Z"
+  "lastLiveAt": "2026-12-26T22:17:06.807Z"
 }

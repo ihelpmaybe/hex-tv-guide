@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:37:32.438Z",
+  "updated": "2026-12-26T05:41:01.840Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -83,14 +83,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "Sometimes the bad guys are the government",
-      "href": "https://www.youtube.com/watch?v=uiFGb0ggGq8",
-      "thumb": "https://i2.ytimg.com/vi/uiFGb0ggGq8/hqdefault.jpg",
-      "published": "2026-12-26T00:21:17+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "LightWonder",
       "title": "How Are You All Feeling?",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -131,11 +123,11 @@
       "platform": "youtube"
     },
     {
-      "name": "SaintWolfVision",
-      "title": "Santa Rally or a Lump of Coal? | Pulsechain NEWS | Bitcoin & Crypto",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/yQcaYttlJS4/hqdefault.jpg",
-      "published": "2026-12-23T17:17:21+00:00",
+      "name": "Degen Roundtable",
+      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
+      "published": "2026-12-24T16:03:02+00:00",
       "platform": "youtube"
     },
     {
@@ -272,7 +264,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
       "latest": "2026-12-24T16:03:02+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
@@ -280,8 +272,8 @@
       "name": "SaintWolfVision",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/yQcaYttlJS4/hqdefault.jpg",
-      "latest": "2026-12-23T17:17:21+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-24T05:25:42+00:00",
+      "latestKind": "end",
       "title": "Santa Rally or a Lump of Coal? | Pulsechain NEWS | Bitcoin & Crypto",
       "platform": "youtube"
     },
@@ -360,7 +352,7 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "latest": "2026-12-14T21:48:44+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "platform": "youtube"
     },

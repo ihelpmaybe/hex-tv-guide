@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:43:32.863Z",
+  "updated": "2026-12-26T10:48:05.690Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,14 @@
   ],
   "videos": [
     {
+      "name": "Dollar Cost Crypto",
+      "title": "How most men go broke",
+      "href": "https://www.youtube.com/watch?v=jjvnQG-Cq64",
+      "thumb": "https://i3.ytimg.com/vi/jjvnQG-Cq64/hqdefault.jpg",
+      "published": "2026-12-26T10:42:11+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "☠️ Another Crypto Bear Market",
       "href": "https://www.youtube.com/watch?v=QlWkfGQ3aNo",
@@ -80,14 +88,6 @@
       "href": "https://www.youtube.com/watch?v=uiFGb0ggGq8",
       "thumb": "https://i2.ytimg.com/vi/uiFGb0ggGq8/hqdefault.jpg",
       "published": "2026-12-26T00:21:17+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Gambling is the fastest way to go broke in 2027",
-      "href": "https://www.youtube.com/watch?v=gwvKAEYh6Gk",
-      "thumb": "https://i4.ytimg.com/vi/gwvKAEYh6Gk/hqdefault.jpg",
-      "published": "2026-12-25T19:30:03+00:00",
       "platform": "youtube"
     },
     {
@@ -116,6 +116,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "Dollar Cost Crypto",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
+      "latest": "2026-12-26T10:35:25+00:00",
+      "latestKind": "end",
+      "title": "Dollar Cost Crypto Live Stream",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -308,15 +317,6 @@
       "latest": "2026-12-12T00:09:58Z",
       "latestKind": "end",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6Hcb6MzP2E/hqdefault.jpg",
-      "latest": "2026-12-08T05:42:13Z",
-      "latestKind": "end",
-      "title": "TIME TO DEPLOY DRY POWDER",
       "platform": "youtube"
     },
     {

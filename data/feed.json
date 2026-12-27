@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:34:12.467Z",
+  "updated": "2026-12-27T03:36:42.915Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -91,6 +91,14 @@
       "platform": "youtube"
     },
     {
+      "name": "PulseRayVision",
+      "title": "Football Games  Today- 9 HRS Left to Mint! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i2.ytimg.com/vi/92NiiuWX0sQ/hqdefault.jpg",
+      "published": "2026-12-26T17:10:57+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "SaintWolfVision",
       "title": "Richard Heart Sends a Message | Next for PulseChain?",
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
@@ -147,14 +155,6 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "title": "The First Spark, Part 1 - Chapter 2: Naming the Unknown | Rings of Dust Audiobook",
-      "href": "https://www.youtube.com/watch?v=Z9OvdGH3fBo",
-      "thumb": "https://i3.ytimg.com/vi/Z9OvdGH3fBo/hqdefault.jpg",
-      "published": "2026-12-25T05:00:56+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
@@ -184,6 +184,14 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "published": "2026-12-17T21:38:20+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Hex Asians",
+      "title": "The Countdown to Christmas 2026",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
+      "published": "2026-12-16T15:07:37+00:00",
       "platform": "youtube"
     }
   ],
@@ -228,7 +236,7 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/92NiiuWX0sQ/hqdefault.jpg",
       "latest": "2026-12-26T17:10:57+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Football Games  Today- 9 HRS Left to Mint! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "platform": "youtube"
     },
@@ -352,7 +360,7 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "latest": "2026-12-16T15:07:37+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
@@ -484,7 +492,7 @@
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
       "latest": "2026-05-27T23:37:35+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
     },
@@ -608,7 +616,7 @@
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
       "latest": "2022-05-07T21:15:08+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },

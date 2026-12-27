@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:04:50.758Z",
+  "updated": "2026-12-27T12:09:47.723Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,19 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "Crypto Seven",
       "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
       "href": "https://www.youtube.com/watch?v=yqbFwpqZTME",
       "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
-      "start": "2026-12-27T12:00:00+00:00",
+      "viewers": "2",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "upcoming": [
     {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",
@@ -203,15 +205,6 @@
       "latest": "2026-12-25T23:47:11Z",
       "latestKind": "end",
       "title": "How Are You All Feeling?",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
-      "latest": "2026-12-25T19:43:31Z",
-      "latestKind": "end",
-      "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
       "platform": "youtube"
     },
     {
@@ -568,6 +561,17 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-27T02:05:29.275Z"
+  "lastLive": [
+    {
+      "name": "Crypto Seven",
+      "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
+      "href": "https://www.youtube.com/watch?v=yqbFwpqZTME",
+      "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
+      "viewers": "2",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "lastLiveAt": "2026-12-27T12:09:47.723Z"
 }

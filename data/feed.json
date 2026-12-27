@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:33:54.789Z",
+  "updated": "2026-12-27T01:40:23.365Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -69,7 +69,7 @@
       "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
       "href": "https://www.youtube.com/watch?v=E_k5xaqX_CM",
       "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
-      "viewers": "5",
+      "viewers": "6",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
@@ -87,14 +87,6 @@
     }
   ],
   "videos": [
-    {
-      "name": "CryptoCoffee",
-      "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
-      "published": "2026-12-26T21:18:35+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "PulseRayVision",
       "title": "Football Games  Today- 9 HRS Left to Mint! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
@@ -133,6 +125,14 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "published": "2026-12-25T18:28:04+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "What Would It Actually Take for PulseChain to Pump? (Crypto Bitcoin HEX Ethereum)",
+      "href": "https://www.youtube.com/watch?v=goG9-1WEtus",
+      "thumb": "https://i4.ytimg.com/vi/goG9-1WEtus/hqdefault.jpg",
+      "published": "2026-12-24T05:00:28+00:00",
       "platform": "youtube"
     },
     {
@@ -198,7 +198,7 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
       "latest": "2026-12-26T21:18:35+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "youtube"
     },
@@ -239,21 +239,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
+      "latest": "2026-12-26T07:54:40+00:00",
+      "latestKind": "end",
+      "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "LightWonder",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i4.ytimg.com/vi/OqvNSNHLp5s/hqdefault.jpg",
       "latest": "2026-12-25T23:47:11+00:00",
       "latestKind": "published",
       "title": "How Are You All Feeling?",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
-      "latest": "2026-12-25T19:43:31+00:00",
-      "latestKind": "end",
-      "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
       "platform": "youtube"
     },
     {
@@ -533,7 +533,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -626,11 +626,11 @@
       "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
       "href": "https://www.youtube.com/watch?v=E_k5xaqX_CM",
       "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
-      "viewers": "5",
+      "viewers": "6",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-27T01:33:54.789Z"
+  "lastLiveAt": "2026-12-27T01:40:23.365Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:43:17.787Z",
+  "updated": "2026-12-27T21:49:38.552Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,20 +59,21 @@
       "title": "[HEX-N-LOUNGE] :: [Jazzy HipHop vibes] :: [boombap,rare grooves & obscure b-sides] :: [holiday wind down] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 74,
+      "viewers": 71,
       "platform": "twitch"
-    }
-  ],
-  "upcoming": [
+    },
     {
       "name": "Chrispyman",
       "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
       "href": "https://www.youtube.com/watch?v=a6SP793fwvc",
       "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
-      "start": "2026-12-27T21:45:00+00:00",
+      "viewers": "12",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live"
-    },
+      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "id": "UCu1_bDtIlBAYXoJzdcgudrA"
+    }
+  ],
+  "upcoming": [
     {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",
@@ -86,10 +87,18 @@
   "videos": [
     {
       "name": "PulseRayVision",
-      "title": "The First Spark, Part 3 - Chapter 21: A Thousand Thrills | Rings of Dust Audiobook",
-      "href": "https://www.youtube.com/watch?v=gxuv-hFOvdc",
-      "thumb": "https://i4.ytimg.com/vi/gxuv-hFOvdc/hqdefault.jpg",
-      "published": "2026-12-27T21:13:33+00:00",
+      "title": "Book Cover Contest! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i4.ytimg.com/vi/7g1KX94PeFE/hqdefault.jpg",
+      "published": "2026-12-27T21:00:53+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "What are North Koreans gonna do with tainted money?",
+      "href": "https://www.youtube.com/watch?v=4D1SpdAKmgY",
+      "thumb": "https://i1.ytimg.com/vi/4D1SpdAKmgY/hqdefault.jpg",
+      "published": "2026-12-27T20:24:14+00:00",
       "platform": "youtube"
     },
     {
@@ -149,14 +158,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "published": "2026-12-24T01:48:45+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Coexistence Steven",
       "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
       "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
@@ -203,7 +204,7 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/7g1KX94PeFE/hqdefault.jpg",
       "latest": "2026-12-27T21:00:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Book Cover Contest! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "platform": "youtube"
     },
@@ -309,8 +310,8 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "latest": "2026-12-24T01:48:45+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-24T16:03:02+00:00",
+      "latestKind": "end",
       "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
@@ -365,15 +366,6 @@
       "latest": "2026-12-14T21:48:44+00:00",
       "latestKind": "end",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
-      "latestKind": "end",
-      "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
     },
     {
@@ -511,7 +503,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
+      "latest": "2025-11-07T07:34:56+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -639,9 +631,19 @@
       "title": "[HEX-N-LOUNGE] :: [Jazzy HipHop vibes] :: [boombap,rare grooves & obscure b-sides] :: [holiday wind down] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 74,
+      "viewers": 71,
       "platform": "twitch"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
+      "href": "https://www.youtube.com/watch?v=a6SP793fwvc",
+      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
+      "viewers": "12",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "id": "UCu1_bDtIlBAYXoJzdcgudrA"
     }
   ],
-  "lastLiveAt": "2026-12-27T21:43:17.787Z"
+  "lastLiveAt": "2026-12-27T21:49:38.552Z"
 }

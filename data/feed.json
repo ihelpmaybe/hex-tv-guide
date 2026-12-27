@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:46:46.820Z",
+  "updated": "2026-12-27T01:53:11.802Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Boxing Day at the BAR",
       "href": "https://www.youtube.com/watch?v=lj_iLx1rLgY",
       "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
-      "viewers": "9",
+      "viewers": "10",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
@@ -69,7 +69,7 @@
       "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
       "href": "https://www.youtube.com/watch?v=E_k5xaqX_CM",
       "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
-      "viewers": "6",
+      "viewers": "9",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
@@ -616,7 +616,7 @@
       "title": "Boxing Day at the BAR",
       "href": "https://www.youtube.com/watch?v=lj_iLx1rLgY",
       "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
-      "viewers": "9",
+      "viewers": "10",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
@@ -626,11 +626,11 @@
       "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
       "href": "https://www.youtube.com/watch?v=E_k5xaqX_CM",
       "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
-      "viewers": "6",
+      "viewers": "9",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-27T01:46:46.820Z"
+  "lastLiveAt": "2026-12-27T01:53:11.802Z"
 }

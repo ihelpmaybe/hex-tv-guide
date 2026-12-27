@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:01:27.947Z",
+  "updated": "2026-12-27T03:04:09.715Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -120,14 +120,6 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "published": "2026-12-26T10:35:25+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
-      "published": "2026-12-26T07:54:40+00:00",
       "platform": "youtube"
     },
     {
@@ -280,7 +272,7 @@
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
       "latest": "2026-12-26T07:54:40+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
       "platform": "youtube"
     },
@@ -526,7 +518,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },

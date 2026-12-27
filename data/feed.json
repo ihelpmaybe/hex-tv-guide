@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:16:37.896Z",
+  "updated": "2026-12-27T02:22:12.387Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,14 +66,6 @@
     }
   ],
   "videos": [
-    {
-      "name": "Kryptonite Show",
-      "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
-      "published": "2026-12-27T02:02:18+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "Degen Roundtable",
       "title": "You're not going to change anything until you experience it yourself",
@@ -157,21 +149,21 @@
   ],
   "offline": [
     {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
+      "latest": "2026-12-27T02:06:40+00:00",
+      "latestKind": "end",
+      "title": "Boxing Day at the BAR",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
       "latest": "2026-12-27T02:02:18+00:00",
-      "latestKind": "published",
-      "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
-      "latest": "2026-12-26T23:50:29+00:00",
       "latestKind": "end",
-      "title": "Boxing Day at the BAR",
+      "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
       "platform": "youtube"
     },
     {
@@ -319,7 +311,7 @@
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "latest": "2026-12-17T03:19:08+00:00",
+      "latest": "2026-12-16T15:07:37+00:00",
       "latestKind": "end",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
@@ -360,15 +352,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-08T08:10:33+00:00",
-      "latestKind": "end",
-      "title": "My Top Crypto Picks for 2027",
-      "platform": "youtube"
-    },
-    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
@@ -378,10 +361,19 @@
       "platform": "youtube"
     },
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-07T20:01:57+00:00",
+      "latestKind": "end",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
+    {
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T19:29:22+00:00",
+      "latest": "2026-12-05T07:09:59+00:00",
       "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
@@ -398,7 +390,7 @@
       "name": "Hexologist",
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
-      "latest": "2026-10-18T02:59:16+00:00",
+      "latest": "2026-10-18T02:50:09+00:00",
       "latestKind": "end",
       "title": "We're F*cked",
       "platform": "youtube"
@@ -407,7 +399,7 @@
       "name": "KG",
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
-      "latest": "2026-10-12T09:34:43+00:00",
+      "latest": "2026-10-12T09:28:38+00:00",
       "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
@@ -504,7 +496,7 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T17:31:51+00:00",
+      "latest": "2025-07-11T05:12:05+00:00",
       "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"

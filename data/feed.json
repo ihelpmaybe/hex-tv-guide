@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:33:07.084Z",
+  "updated": "2026-12-27T20:39:00.647Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "[HEX-N-LOUNGE] :: [Jazzy HipHop vibes] :: [boombap,rare grooves & obscure b-sides] :: [holiday wind down] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 71,
+      "viewers": 69,
       "platform": "twitch"
     }
   ],
@@ -75,14 +75,6 @@
     }
   ],
   "videos": [
-    {
-      "name": "Degen Roundtable",
-      "title": "What are North Koreans gonna do with tainted money?",
-      "href": "https://www.youtube.com/watch?v=4D1SpdAKmgY",
-      "thumb": "https://i1.ytimg.com/vi/4D1SpdAKmgY/hqdefault.jpg",
-      "published": "2026-12-27T20:24:14+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "PulseRayVision",
       "title": "A Very Merry Christmas Hangover! Round 17 is OVER! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
@@ -137,6 +129,14 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "published": "2026-12-25T18:01:12+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
+      "published": "2026-12-24T16:03:02+00:00",
       "platform": "youtube"
     },
     {
@@ -252,21 +252,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
+      "latest": "2026-12-26T12:50:42+00:00",
+      "latestKind": "end",
+      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
       "latestKind": "published",
       "title": "Dollar Cost Crypto Live Stream",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "latest": "2026-12-26T00:35:47+00:00",
-      "latestKind": "end",
-      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
       "platform": "youtube"
     },
     {
@@ -301,7 +301,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
       "latest": "2026-12-24T16:03:02+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
     },
@@ -630,9 +630,9 @@
       "title": "[HEX-N-LOUNGE] :: [Jazzy HipHop vibes] :: [boombap,rare grooves & obscure b-sides] :: [holiday wind down] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 71,
+      "viewers": 69,
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-27T20:33:07.084Z"
+  "lastLiveAt": "2026-12-27T20:39:00.647Z"
 }

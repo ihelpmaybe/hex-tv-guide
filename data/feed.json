@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T08:14:04.824Z",
+  "updated": "2026-12-27T08:17:58.135Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,19 +67,19 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "I've Been Waiting To See This",
+      "href": "https://www.youtube.com/watch?v=wYl6QsJXDhQ",
+      "thumb": "https://i4.ytimg.com/vi/wYl6QsJXDhQ/hqdefault.jpg",
+      "published": "2026-12-27T08:00:09+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "title": "The First Spark, Part 1 - Chapter 2: Naming the Unknown | Rings of Dust Audiobook",
       "href": "https://www.youtube.com/watch?v=aCMILsatAK4",
       "thumb": "https://i2.ytimg.com/vi/aCMILsatAK4/hqdefault.jpg",
       "published": "2026-12-27T05:52:21+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "☠️ What If We're Asking The Wrong Question?",
-      "href": "https://www.youtube.com/watch?v=7EDlDQjODM8",
-      "thumb": "https://i4.ytimg.com/vi/7EDlDQjODM8/hqdefault.jpg",
-      "published": "2026-12-27T05:00:11+00:00",
       "platform": "youtube"
     },
     {

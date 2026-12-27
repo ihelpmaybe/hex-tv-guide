@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:42:24.210Z",
+  "updated": "2026-12-27T11:46:43.964Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Crypto Seven",
+      "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
+      "href": "https://www.youtube.com/watch?v=yqbFwpqZTME",
+      "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
+      "start": "2026-12-27T12:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
     {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",

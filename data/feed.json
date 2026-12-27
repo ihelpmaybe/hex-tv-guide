@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:06:55.521Z",
+  "updated": "2026-12-27T03:10:13.331Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -75,11 +75,11 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
-      "published": "2026-12-26T21:18:35+00:00",
+      "name": "Kryptonite Show",
+      "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
+      "published": "2026-12-27T02:02:18+00:00",
       "platform": "youtube"
     },
     {
@@ -155,6 +155,14 @@
       "platform": "youtube"
     },
     {
+      "name": "CryptoCoffee",
+      "title": "What Would It Actually Take for PulseChain to Pump? (Crypto Bitcoin HEX Ethereum)",
+      "href": "https://www.youtube.com/watch?v=goG9-1WEtus",
+      "thumb": "https://i4.ytimg.com/vi/goG9-1WEtus/hqdefault.jpg",
+      "published": "2026-12-24T05:00:28+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "🎄 Crypto Has Become A Graveyard",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
@@ -210,7 +218,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
       "latest": "2026-12-27T02:02:18+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
       "platform": "youtube"
     },
@@ -226,8 +234,8 @@
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
-      "latest": "2026-12-26T21:18:35+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-26T22:19:30+00:00",
+      "latestKind": "end",
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "youtube"
     },
@@ -404,7 +412,7 @@
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "latest": "2026-12-07T20:37:41+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
@@ -474,7 +482,7 @@
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-14T22:55:49+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
     },
@@ -491,8 +499,8 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
-      "latestKind": "published",
+      "latest": "2026-05-27T23:37:35+00:00",
+      "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
     },
@@ -589,8 +597,8 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "published",
+      "latest": "2023-11-26T22:27:35+00:00",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

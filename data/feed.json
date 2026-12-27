@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:04:09.715Z",
+  "updated": "2026-12-27T03:06:55.521Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -75,14 +75,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
-      "published": "2026-12-27T02:02:18+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
@@ -120,6 +112,14 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "published": "2026-12-26T10:35:25+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
+      "published": "2026-12-26T07:54:40+00:00",
       "platform": "youtube"
     },
     {
@@ -210,7 +210,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
       "latest": "2026-12-27T02:02:18+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
       "platform": "youtube"
     },
@@ -272,7 +272,7 @@
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/R6hUOv3dg34/hqdefault.jpg",
       "latest": "2026-12-26T07:54:40+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "RICHARD HEART SAYS I WILL RETURN TO LIVESTREAMING!!!!!!",
       "platform": "youtube"
     },
@@ -404,7 +404,7 @@
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "latest": "2026-12-07T20:37:41+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },

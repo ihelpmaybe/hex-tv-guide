@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:07:27.694Z",
+  "updated": "2026-12-27T22:13:52.382Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,19 +55,11 @@
   "featured": [],
   "live": [
     {
-      "name": "DJcRYPTOMATic",
-      "title": "[HEX-N-LOUNGE] :: [Jazzy HipHop vibes] :: [boombap,rare grooves & obscure b-sides] :: [holiday wind down] :: [ENG/GER/FR]",
-      "href": "https://twitch.tv/dj_cryptomatic",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 74,
-      "platform": "twitch"
-    },
-    {
       "name": "Chrispyman",
       "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
       "href": "https://www.youtube.com/watch?v=a6SP793fwvc",
       "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
-      "viewers": "60",
+      "viewers": "77",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "id": "UCu1_bDtIlBAYXoJzdcgudrA"
@@ -199,6 +191,14 @@
     }
   ],
   "offline": [
+    {
+      "name": "DJcRYPTOMATic",
+      "href": "https://twitch.tv/dj_cryptomatic",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "latest": "2026-12-27T22:11:27.210035Z",
+      "title": "[HEX-N-LOUNGE] :: [Jazzy HipHop vibes] :: [boombap,rare grooves & obscure b-sides] :: [holiday wind down] :: [ENG/GER/FR]",
+      "platform": "twitch"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -575,7 +575,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -627,23 +627,15 @@
   ],
   "lastLive": [
     {
-      "name": "DJcRYPTOMATic",
-      "title": "[HEX-N-LOUNGE] :: [Jazzy HipHop vibes] :: [boombap,rare grooves & obscure b-sides] :: [holiday wind down] :: [ENG/GER/FR]",
-      "href": "https://twitch.tv/dj_cryptomatic",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 74,
-      "platform": "twitch"
-    },
-    {
       "name": "Chrispyman",
       "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
       "href": "https://www.youtube.com/watch?v=a6SP793fwvc",
       "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
-      "viewers": "60",
+      "viewers": "77",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "id": "UCu1_bDtIlBAYXoJzdcgudrA"
     }
   ],
-  "lastLiveAt": "2026-12-27T22:07:27.694Z"
+  "lastLiveAt": "2026-12-27T22:13:52.382Z"
 }

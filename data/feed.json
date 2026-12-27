@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:12:08.238Z",
+  "updated": "2026-12-27T19:17:59.428Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,16 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "DJcRYPTOMATic",
+      "title": "[HEX-N-LOUNGE] :: [Jazzy HipHop vibes] :: [boombap,rare grooves & obscure b-sides] :: [holiday wind down] :: [ENG/GER/FR]",
+      "href": "https://twitch.tv/dj_cryptomatic",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "viewers": 6,
+      "platform": "twitch"
+    }
+  ],
   "upcoming": [
     {
       "name": "Mati Allin",
@@ -88,6 +97,14 @@
       "href": "https://www.youtube.com/watch?v=aCMILsatAK4",
       "thumb": "https://i2.ytimg.com/vi/aCMILsatAK4/hqdefault.jpg",
       "published": "2026-12-27T05:52:21+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "Richard Heart Sends a Message | Next for PulseChain?",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
+      "published": "2026-12-26T15:30:11+00:00",
       "platform": "youtube"
     },
     {
@@ -133,6 +150,15 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
+      "latest": "2026-12-27T17:16:51+00:00",
+      "latestKind": "end",
+      "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
@@ -160,15 +186,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
-      "latest": "2026-12-27T02:02:18+00:00",
-      "latestKind": "end",
-      "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
@@ -190,7 +207,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
       "latest": "2026-12-26T15:30:11+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Richard Heart Sends a Message | Next for PulseChain?",
       "platform": "youtube"
     },
@@ -249,14 +266,6 @@
       "platform": "youtube"
     },
     {
-      "name": "DJcRYPTOMATic",
-      "href": "https://twitch.tv/dj_cryptomatic",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "latest": "2026-12-22T20:37:26.47622Z",
-      "title": "[HEX-N-LOUNGE] :: [Jazzy HipHop vibes] :: [boombap,rare grooves & obscure b-sides] :: [holiday wind down] :: [ENG/GER/FR]",
-      "platform": "twitch"
-    },
-    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
@@ -313,18 +322,9 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
-      "latest": "2026-12-13T12:01:24+00:00",
+      "latest": "2026-12-12T23:47:18+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
     {
@@ -336,10 +336,19 @@
       "platform": "twitch"
     },
     {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-07T20:37:41+00:00",
+      "latest": "2026-12-08T08:39:26+00:00",
       "latestKind": "end",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
@@ -383,7 +392,7 @@
       "name": "KG",
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
-      "latest": "2026-10-12T09:28:38+00:00",
+      "latest": "2026-10-12T09:34:43+00:00",
       "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
@@ -417,10 +426,10 @@
     {
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
-      "latest": "2026-06-04T01:40:50+00:00",
+      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
+      "latest": "2026-06-04T14:36:00+00:00",
       "latestKind": "end",
-      "title": "Degen Round Table - Brandon 📱",
+      "title": "Degen Round Table - Brandon",
       "platform": "youtube"
     },
     {
@@ -462,7 +471,7 @@
       "name": "KvltDeDi",
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
-      "latest": "2025-08-15T22:38:07+00:00",
+      "latest": "2025-08-16T10:46:27+00:00",
       "latestKind": "end",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
@@ -543,7 +552,7 @@
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
       "latest": "2022-07-18T17:15:45+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
     },
@@ -575,6 +584,15 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-27T12:44:46.993Z"
+  "lastLive": [
+    {
+      "name": "DJcRYPTOMATic",
+      "title": "[HEX-N-LOUNGE] :: [Jazzy HipHop vibes] :: [boombap,rare grooves & obscure b-sides] :: [holiday wind down] :: [ENG/GER/FR]",
+      "href": "https://twitch.tv/dj_cryptomatic",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "viewers": 6,
+      "platform": "twitch"
+    }
+  ],
+  "lastLiveAt": "2026-12-27T19:17:59.428Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:19:34.536Z",
+  "updated": "2026-12-27T03:21:58.746Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -96,6 +96,14 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/92NiiuWX0sQ/hqdefault.jpg",
       "published": "2026-12-26T17:10:57+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "Richard Heart Sends a Message | Next for PulseChain?",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
+      "published": "2026-12-26T15:30:11+00:00",
       "platform": "youtube"
     },
     {
@@ -237,7 +245,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
       "latest": "2026-12-26T15:30:11+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Richard Heart Sends a Message | Next for PulseChain?",
       "platform": "youtube"
     },
@@ -370,7 +378,7 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i3.ytimg.com/vi/JzCLi6RBynE/hqdefault.jpg",
       "latest": "2026-12-12T23:47:18+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEX BOND DESK | THE POWER OF TIME | ACTUATOR FINANCE",
       "platform": "youtube"
     },
@@ -405,7 +413,7 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -466,7 +474,7 @@
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-14T22:55:49+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
     },

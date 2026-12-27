@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T03:24:21.597Z",
+  "updated": "2026-12-27T03:26:38.203Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -413,7 +413,7 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -545,7 +545,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },

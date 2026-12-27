@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:36:48.021Z",
+  "updated": "2026-12-27T22:42:42.530Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
       "href": "https://www.youtube.com/watch?v=a6SP793fwvc",
       "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
-      "viewers": "116",
+      "viewers": "128",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "id": "UCu1_bDtIlBAYXoJzdcgudrA"
@@ -88,10 +88,10 @@
   "videos": [
     {
       "name": "Degen Roundtable",
-      "title": "The DBA trade name and the private fee schedule I would hand an officer",
-      "href": "https://www.youtube.com/watch?v=cQfrUKKBrew",
-      "thumb": "https://i4.ytimg.com/vi/cQfrUKKBrew/hqdefault.jpg",
-      "published": "2026-12-27T21:46:16+00:00",
+      "title": "Why I got into crypto (Robinhood)",
+      "href": "https://www.youtube.com/watch?v=6_VysREsoXo",
+      "thumb": "https://i3.ytimg.com/vi/6_VysREsoXo/hqdefault.jpg",
+      "published": "2026-12-27T22:26:01+00:00",
       "platform": "youtube"
     },
     {
@@ -271,21 +271,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
+      "latest": "2026-12-26T12:50:42+00:00",
+      "latestKind": "end",
+      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
       "latestKind": "published",
       "title": "Dollar Cost Crypto Live Stream",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "latest": "2026-12-26T00:35:47+00:00",
-      "latestKind": "end",
-      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
       "platform": "youtube"
     },
     {
@@ -640,11 +640,11 @@
       "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
       "href": "https://www.youtube.com/watch?v=a6SP793fwvc",
       "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
-      "viewers": "116",
+      "viewers": "128",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "id": "UCu1_bDtIlBAYXoJzdcgudrA"
     }
   ],
-  "lastLiveAt": "2026-12-27T22:36:48.021Z"
+  "lastLiveAt": "2026-12-27T22:42:42.530Z"
 }

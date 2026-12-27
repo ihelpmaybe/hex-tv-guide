@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:44:46.993Z",
+  "updated": "2026-12-27T12:49:28.005Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,18 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "Crypto Seven",
-      "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
-      "href": "https://www.youtube.com/watch?v=yqbFwpqZTME",
-      "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
-      "viewers": "23",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Mati Allin",
@@ -127,6 +116,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
+      "latest": "2026-12-27T12:45:39Z",
+      "latestKind": "end",
+      "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -561,17 +559,6 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [
-    {
-      "name": "Crypto Seven",
-      "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
-      "href": "https://www.youtube.com/watch?v=yqbFwpqZTME",
-      "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
-      "viewers": "23",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
-    }
-  ],
+  "lastLive": [],
   "lastLiveAt": "2026-12-27T12:44:46.993Z"
 }

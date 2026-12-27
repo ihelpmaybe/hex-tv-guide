@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:55:48.661Z",
+  "updated": "2026-12-27T02:58:09.312Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -83,14 +83,6 @@
       "platform": "youtube"
     },
     {
-      "name": "YourFriendSommi",
-      "title": "Be weary of 2027",
-      "href": "https://www.youtube.com/watch?v=rs4S2rtmcpI",
-      "thumb": "https://i3.ytimg.com/vi/rs4S2rtmcpI/hqdefault.jpg",
-      "published": "2026-12-27T02:00:12+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
@@ -168,6 +160,14 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
       "published": "2026-12-24T16:03:02+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "🎄 Crypto Has Become A Graveyard",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
+      "published": "2026-12-22T01:42:45+00:00",
       "platform": "youtube"
     },
     {
@@ -333,7 +333,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i3.ytimg.com/vi/N-0mH6TGfGA/hqdefault.jpg",
       "latest": "2026-12-22T01:42:45+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🎄 Crypto Has Become A Graveyard",
       "platform": "youtube"
     },
@@ -517,7 +517,7 @@
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
       "latest": "2026-02-01T08:38:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
     },
@@ -571,7 +571,7 @@
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
       "latest": "2025-03-27T08:56:43+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
     },

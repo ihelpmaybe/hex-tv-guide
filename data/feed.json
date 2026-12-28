@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:36:41.729Z",
+  "updated": "2026-12-28T14:42:29.064Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,22 +59,13 @@
       "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
       "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
       "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
-      "viewers": "0",
+      "viewers": "1",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
     }
   ],
   "upcoming": [
-    {
-      "name": "Hex Asians",
-      "title": "Bye Bye 2026, Let bygones be bygones.",
-      "href": "https://www.youtube.com/watch?v=UsZykmFD4Eo",
-      "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
-      "start": "2026-12-28T14:10:00+00:00",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live"
-    },
     {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",
@@ -211,6 +202,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Hex Asians",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
+      "latest": "2026-12-28T06:15:39+00:00",
+      "latestKind": "end",
+      "title": "Bye Bye 2026, Let bygones be bygones.",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
@@ -308,20 +308,20 @@
       "platform": "youtube"
     },
     {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
+      "latest": "2026-12-25T18:32:07+00:00",
+      "latestKind": "end",
+      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
+      "platform": "youtube"
+    },
+    {
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "latest": "2026-12-25T18:28:04+00:00",
       "latestKind": "published",
-      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
-      "platform": "youtube"
-    },
-    {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:13+00:00",
-      "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },
@@ -349,15 +349,6 @@
       "latest": "2026-12-17T21:38:20+00:00",
       "latestKind": "published",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hex Asians",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "latest": "2026-12-17T03:19:08+00:00",
-      "latestKind": "end",
-      "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
     {
@@ -632,11 +623,11 @@
       "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
       "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
       "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
-      "viewers": "0",
+      "viewers": "1",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
     }
   ],
-  "lastLiveAt": "2026-12-28T14:36:41.729Z"
+  "lastLiveAt": "2026-12-28T14:42:29.064Z"
 }

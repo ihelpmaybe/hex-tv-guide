@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:30:49.218Z",
+  "updated": "2026-12-28T21:36:43.920Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
       "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
       "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
-      "viewers": "31",
+      "viewers": "32",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
@@ -319,7 +319,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:13+00:00",
+      "latest": "2026-12-25T18:32:07+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -504,7 +504,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -548,7 +548,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -576,7 +576,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -631,11 +631,11 @@
       "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
       "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
       "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
-      "viewers": "31",
+      "viewers": "32",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
     }
   ],
-  "lastLiveAt": "2026-12-28T21:30:49.218Z"
+  "lastLiveAt": "2026-12-28T21:36:43.920Z"
 }

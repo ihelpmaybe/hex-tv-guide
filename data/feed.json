@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:44:08.840Z",
+  "updated": "2026-12-28T00:49:47.098Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,19 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "Kryptonite Show",
       "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
       "href": "https://www.youtube.com/watch?v=7j8UwXWMx4I",
       "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
-      "start": "2026-12-28T00:45:00+00:00",
+      "viewers": "1",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live"
-    },
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
+    }
+  ],
+  "upcoming": [
     {
       "name": "Degen Roundtable",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
@@ -223,15 +225,6 @@
       "latest": "2026-12-27T21:07:30+00:00",
       "latestKind": "end",
       "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
-      "latest": "2026-12-27T17:16:51+00:00",
-      "latestKind": "end",
-      "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
       "platform": "youtube"
     },
     {
@@ -633,6 +626,17 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-28T00:09:25.819Z"
+  "lastLive": [
+    {
+      "name": "Kryptonite Show",
+      "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
+      "href": "https://www.youtube.com/watch?v=7j8UwXWMx4I",
+      "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
+      "viewers": "1",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
+    }
+  ],
+  "lastLiveAt": "2026-12-28T00:49:47.098Z"
 }

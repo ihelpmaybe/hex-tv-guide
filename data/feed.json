@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:35:35.238Z",
+  "updated": "2026-12-28T05:37:59.123Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,14 +66,6 @@
     }
   ],
   "videos": [
-    {
-      "name": "Kryptonite Show",
-      "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
-      "published": "2026-12-28T02:07:45+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "Crypto Seven",
       "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
@@ -209,7 +201,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
       "latest": "2026-12-28T02:07:45+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
       "platform": "youtube"
     },
@@ -421,7 +413,7 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },

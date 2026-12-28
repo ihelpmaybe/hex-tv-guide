@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:53:50.546Z",
+  "updated": "2026-12-28T07:56:28.162Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -91,6 +91,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Chrispyman",
+      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
+      "published": "2026-12-27T22:45:03+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
@@ -179,6 +187,14 @@
       "platform": "youtube"
     },
     {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
+      "published": "2026-12-17T21:38:20+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Hex Asians",
       "title": "The Countdown to Christmas 2026",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
@@ -220,7 +236,7 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
       "latest": "2026-12-27T22:45:03+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
       "platform": "youtube"
     },
@@ -352,7 +368,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "latest": "2026-12-17T21:38:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
@@ -555,7 +571,7 @@
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
       "latest": "2025-03-26T20:49:09+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
     },

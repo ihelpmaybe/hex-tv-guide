@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T03:42:02.488Z",
+  "updated": "2026-12-28T03:44:43.305Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -115,19 +115,19 @@
       "platform": "youtube"
     },
     {
+      "name": "Dollar Cost Crypto",
+      "title": "AI Catfishing is out of control",
+      "href": "https://www.youtube.com/watch?v=qV5dS_2cBNI",
+      "thumb": "https://i2.ytimg.com/vi/qV5dS_2cBNI/hqdefault.jpg",
+      "published": "2026-12-27T16:15:35+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
       "published": "2026-12-27T10:20:31+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "title": "Boxing Day at the BAR",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
-      "published": "2026-12-27T02:06:40+00:00",
       "platform": "youtube"
     },
     {
@@ -144,22 +144,6 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
       "published": "2026-12-26T12:50:42+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Dollar Cost Crypto Live Stream",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
-      "published": "2026-12-26T10:35:25+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "title": "How Are You All Feeling?",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "https://i4.ytimg.com/vi/OqvNSNHLp5s/hqdefault.jpg",
-      "published": "2026-12-25T23:47:11+00:00",
       "platform": "youtube"
     },
     {
@@ -280,7 +264,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
       "latest": "2026-12-27T02:06:40+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Boxing Day at the BAR",
       "platform": "youtube"
     },
@@ -315,7 +299,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Dollar Cost Crypto Live Stream",
       "platform": "youtube"
     },
@@ -324,7 +308,7 @@
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i4.ytimg.com/vi/OqvNSNHLp5s/hqdefault.jpg",
       "latest": "2026-12-25T23:47:11+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "How Are You All Feeling?",
       "platform": "youtube"
     },
@@ -642,7 +626,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }

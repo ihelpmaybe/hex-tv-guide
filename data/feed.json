@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:31:46.039Z",
+  "updated": "2026-12-28T17:37:41.047Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
       "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
       "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
-      "viewers": "7",
+      "viewers": "8",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
@@ -201,6 +201,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
+      "latest": "2026-12-28T11:05:41+00:00",
+      "latestKind": "end",
+      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
+      "platform": "youtube"
+    },
+    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
@@ -234,15 +243,6 @@
       "latest": "2026-12-28T00:14:03+00:00",
       "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
-      "latest": "2026-12-27T22:45:03+00:00",
-      "latestKind": "end",
-      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
       "platform": "youtube"
     },
     {
@@ -575,8 +575,8 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "published",
+      "latest": "2023-11-27T10:29:25+00:00",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -631,11 +631,11 @@
       "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
       "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
       "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
-      "viewers": "7",
+      "viewers": "8",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
     }
   ],
-  "lastLiveAt": "2026-12-28T17:31:46.039Z"
+  "lastLiveAt": "2026-12-28T17:37:41.047Z"
 }

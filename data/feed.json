@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:55:26.307Z",
+  "updated": "2026-12-28T01:01:17.992Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -320,7 +320,7 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "latest": "2026-12-24T01:48:45Z",
+      "latest": "2026-12-24T16:03:02+00:00",
       "latestKind": "end",
       "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
@@ -638,5 +638,5 @@
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-28T00:55:26.307Z"
+  "lastLiveAt": "2026-12-28T01:01:17.992Z"
 }

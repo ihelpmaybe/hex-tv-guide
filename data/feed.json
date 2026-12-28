@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:40:30.522Z",
+  "updated": "2026-12-28T02:44:35.870Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,19 +67,11 @@
   ],
   "videos": [
     {
-      "name": "Kryptonite Show",
-      "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
-      "published": "2026-12-28T02:07:45+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "My Telegram notary was on the same deployment",
-      "href": "https://www.youtube.com/watch?v=mZKOEGBxQ8c",
-      "thumb": "https://i2.ytimg.com/vi/mZKOEGBxQ8c/hqdefault.jpg",
-      "published": "2026-12-28T00:21:32+00:00",
+      "name": "Crypto Seven",
+      "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
+      "published": "2026-12-28T00:51:41+00:00",
       "platform": "youtube"
     },
     {
@@ -91,11 +83,35 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
+      "published": "2026-12-27T22:28:12+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "title": "Book Cover Contest! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/7g1KX94PeFE/hqdefault.jpg",
       "published": "2026-12-27T21:40:49+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
+      "published": "2026-12-27T21:07:30+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
+      "published": "2026-12-27T10:20:31+00:00",
       "platform": "youtube"
     },
     {
@@ -139,11 +155,19 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "title": "What Would It Actually Take for PulseChain to Pump? (Crypto Bitcoin HEX Ethereum)",
-      "href": "https://www.youtube.com/watch?v=goG9-1WEtus",
-      "thumb": "https://i4.ytimg.com/vi/goG9-1WEtus/hqdefault.jpg",
-      "published": "2026-12-24T05:00:28+00:00",
+      "name": "AwildSJ",
+      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
+      "published": "2026-12-25T18:32:07+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
+      "published": "2026-12-25T18:28:04+00:00",
       "platform": "youtube"
     },
     {
@@ -173,21 +197,21 @@
   ],
   "offline": [
     {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
-      "latest": "2026-12-28T02:07:45+00:00",
-      "latestKind": "published",
-      "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
       "latest": "2026-12-28T00:51:41+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
+      "platform": "youtube"
+    },
+    {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
+      "latest": "2026-12-28T00:20:08+00:00",
+      "latestKind": "end",
+      "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
       "platform": "youtube"
     },
     {
@@ -204,7 +228,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
       "latest": "2026-12-27T22:28:12+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
@@ -230,7 +254,7 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
       "latest": "2026-12-27T21:07:30+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
       "platform": "youtube"
     },
@@ -239,7 +263,7 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
       "latest": "2026-12-27T10:20:31+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "youtube"
     },
@@ -301,7 +325,7 @@
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
       "latest": "2026-12-25T18:32:07+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },
@@ -310,7 +334,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "latest": "2026-12-25T18:28:04+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },
@@ -354,7 +378,7 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "latest": "2026-12-14T21:48:44+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "platform": "youtube"
     },
@@ -363,7 +387,7 @@
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
       "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "youtube"
     },
@@ -376,21 +400,21 @@
       "platform": "twitch"
     },
     {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-08T08:10:33+00:00",
-      "latestKind": "published",
-      "title": "My Top Crypto Picks for 2027",
-      "platform": "youtube"
-    },
-    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "latest": "2026-12-07T20:37:41+00:00",
       "latestKind": "published",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
+      "platform": "youtube"
+    },
+    {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-07T20:01:57+00:00",
+      "latestKind": "end",
+      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -450,7 +474,7 @@
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-14T22:55:49+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
     },
@@ -539,7 +563,7 @@
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
       "latest": "2025-03-27T08:56:43+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
     },
@@ -566,7 +590,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

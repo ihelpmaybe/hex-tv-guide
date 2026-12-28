@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:26:36.630Z",
+  "updated": "2026-12-28T13:32:37.218Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -100,6 +100,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Kryptonite Show",
+      "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
+      "published": "2026-12-28T02:07:45+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
@@ -121,6 +129,14 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
       "published": "2026-12-26T15:30:11+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "title": "How Are You All Feeling?",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i4.ytimg.com/vi/OqvNSNHLp5s/hqdefault.jpg",
+      "published": "2026-12-25T23:47:11+00:00",
       "platform": "youtube"
     },
     {
@@ -150,12 +166,30 @@
   ],
   "offline": [
     {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
+      "latest": "2026-12-28T11:05:41+00:00",
+      "latestKind": "end",
+      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
       "latest": "2026-12-28T02:07:45+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
+      "latest": "2026-12-28T01:42:39+00:00",
+      "latestKind": "end",
+      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
     {
@@ -165,24 +199,6 @@
       "latest": "2026-12-28T00:14:03+00:00",
       "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
-      "latest": "2026-12-27T22:45:03Z",
-      "latestKind": "end",
-      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-27T22:28:12+00:00",
-      "latestKind": "end",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
     {
@@ -269,7 +285,7 @@
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i4.ytimg.com/vi/OqvNSNHLp5s/hqdefault.jpg",
       "latest": "2026-12-25T23:47:11+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "How Are You All Feeling?",
       "platform": "youtube"
     },
@@ -337,20 +353,20 @@
     },
     {
       "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
     },
     {
       "name": "Fat Sammy",
@@ -374,7 +390,7 @@
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T07:09:59+00:00",
+      "latest": "2026-12-05T19:29:22+00:00",
       "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
@@ -392,7 +408,7 @@
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
       "latest": "2026-10-18T02:59:16+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -401,7 +417,7 @@
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
       "latest": "2026-10-12T09:28:38+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
     },
@@ -470,7 +486,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -480,7 +496,7 @@
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
       "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },
@@ -542,7 +558,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -569,7 +585,7 @@
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
       "latest": "2022-05-07T21:29:21+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },
@@ -587,7 +603,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }

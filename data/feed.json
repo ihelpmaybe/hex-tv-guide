@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:51:32.943Z",
+  "updated": "2026-12-28T02:55:13.964Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -83,14 +83,6 @@
       "platform": "youtube"
     },
     {
-      "name": "YourFriendSommi",
-      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
-      "published": "2026-12-28T00:14:03+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
@@ -104,6 +96,14 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i4.ytimg.com/vi/7g1KX94PeFE/hqdefault.jpg",
       "published": "2026-12-27T21:40:49+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "🧃 What Opportunity Hides In Plain Sight",
+      "href": "https://www.youtube.com/watch?v=defnrD62XsQ",
+      "thumb": "https://i1.ytimg.com/vi/defnrD62XsQ/hqdefault.jpg",
+      "published": "2026-12-27T21:19:28+00:00",
       "platform": "youtube"
     },
     {
@@ -214,21 +214,21 @@
       "platform": "youtube"
     },
     {
+      "name": "YourFriendSommi",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
+      "latest": "2026-12-28T00:22:24+00:00",
+      "latestKind": "end",
+      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
       "latest": "2026-12-28T00:20:08+00:00",
       "latestKind": "published",
       "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
-      "latest": "2026-12-28T00:14:03+00:00",
-      "latestKind": "published",
-      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },
     {
@@ -386,7 +386,7 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "latest": "2026-12-14T21:48:44+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "platform": "youtube"
     },
@@ -473,7 +473,7 @@
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
       "latest": "2026-08-26T11:51:30+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
     },
@@ -615,7 +615,7 @@
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
       "latest": "2022-07-18T17:21:00+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
     },

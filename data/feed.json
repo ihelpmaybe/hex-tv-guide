@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:32:22.250Z",
+  "updated": "2026-12-28T00:38:15.897Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -109,6 +109,14 @@
       "platform": "youtube"
     },
     {
+      "name": "CryptoCoffee",
+      "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
+      "published": "2026-12-27T10:20:31+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "DukeOfBooze",
       "title": "Boxing Day at the BAR",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
@@ -146,14 +154,6 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "published": "2026-12-25T18:01:12+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "title": "What Would It Actually Take for PulseChain to Pump? (Crypto Bitcoin HEX Ethereum)",
-      "href": "https://www.youtube.com/watch?v=goG9-1WEtus",
-      "thumb": "https://i4.ytimg.com/vi/goG9-1WEtus/hqdefault.jpg",
-      "published": "2026-12-24T05:00:28+00:00",
       "platform": "youtube"
     },
     {
@@ -226,6 +226,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
+      "latest": "2026-12-27T17:16:51+00:00",
+      "latestKind": "end",
+      "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
@@ -239,7 +248,7 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
       "latest": "2026-12-27T10:20:31+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "youtube"
     },
@@ -250,15 +259,6 @@
       "latest": "2026-12-27T02:06:40+00:00",
       "latestKind": "published",
       "title": "Boxing Day at the BAR",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
-      "latest": "2026-12-27T02:02:18+00:00",
-      "latestKind": "end",
-      "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
       "platform": "youtube"
     },
     {
@@ -327,7 +327,7 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i3.ytimg.com/vi/BD34o4nT_34/hqdefault.jpg",
-      "latest": "2026-12-24T01:48:45+00:00",
+      "latest": "2026-12-24T16:03:02+00:00",
       "latestKind": "end",
       "title": "DRT.462 | MERRY DEGEN CHRISTMAS! 🎄🥃 | Whiskey Wednesday",
       "platform": "youtube"
@@ -584,7 +584,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

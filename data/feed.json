@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T03:52:16.147Z",
+  "updated": "2026-12-28T03:54:42.064Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -83,14 +83,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Kryptonite Show",
-      "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
-      "published": "2026-12-28T00:20:08+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Degen Roundtable",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
@@ -128,6 +120,14 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
       "published": "2026-12-27T02:06:40+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "Richard Heart Sends a Message | Next for PulseChain?",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
+      "published": "2026-12-26T15:30:11+00:00",
       "platform": "youtube"
     },
     {
@@ -197,6 +197,15 @@
   ],
   "offline": [
     {
+      "name": "Kryptonite Show",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
+      "latest": "2026-12-28T02:07:45+00:00",
+      "latestKind": "end",
+      "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
@@ -212,15 +221,6 @@
       "latest": "2026-12-28T00:22:24+00:00",
       "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/7j8UwXWMx4I/hqdefault.jpg",
-      "latest": "2026-12-28T00:20:08+00:00",
-      "latestKind": "published",
-      "title": "Why Bitcoin and Ethereum are undervalued? $BTC $ETH",
       "platform": "youtube"
     },
     {
@@ -289,7 +289,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
       "latest": "2026-12-26T15:30:11+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Richard Heart Sends a Message | Next for PulseChain?",
       "platform": "youtube"
     },
@@ -404,7 +404,7 @@
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "latest": "2026-12-07T20:37:41+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
@@ -474,7 +474,7 @@
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-14T22:55:49+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
     },
@@ -509,7 +509,7 @@
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
       "latest": "2026-01-31T20:32:33+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
     },

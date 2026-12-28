@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T04:04:38.338Z",
+  "updated": "2026-12-28T04:06:51.474Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -491,7 +491,7 @@
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
       "latest": "2026-06-04T01:40:50+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },

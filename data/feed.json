@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:19:17.395Z",
+  "updated": "2026-12-28T14:24:54.990Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,7 +53,18 @@
     }
   ],
   "featured": [],
-  "live": [],
+  "live": [
+    {
+      "name": "PulseRayVision",
+      "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
+      "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
+      "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
+      "viewers": "0",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "id": "UCfySj3nKqjM44iD58oB8Hyw"
+    }
+  ],
   "upcoming": [
     {
       "name": "Hex Asians",
@@ -170,15 +181,6 @@
       "platform": "twitch"
     },
     {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i4.ytimg.com/vi/7g1KX94PeFE/hqdefault.jpg",
-      "latest": "2026-12-27T21:40:49+00:00",
-      "latestKind": "end",
-      "title": "Book Cover Contest! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
@@ -253,7 +255,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:13Z",
+      "latest": "2026-12-25T18:01:13+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -279,7 +281,7 @@
       "name": "Vibra Finance",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
-      "latest": "2026-12-18T01:00:23+00:00",
+      "latest": "2026-12-18T13:53:50+00:00",
       "latestKind": "end",
       "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
       "platform": "youtube"
@@ -437,7 +439,7 @@
       "name": "WhalesOnly",
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
-      "latest": "2026-01-31T20:32:33+00:00",
+      "latest": "2026-02-01T08:38:23+00:00",
       "latestKind": "end",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
@@ -491,7 +493,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09Z",
+      "latest": "2025-03-26T20:49:09+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -544,7 +546,7 @@
       "name": "HodlDog",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
-      "latest": "2022-05-07T21:29:21+00:00",
+      "latest": "2022-05-07T21:15:08+00:00",
       "latestKind": "end",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
@@ -568,6 +570,17 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-28T02:06:10.815Z"
+  "lastLive": [
+    {
+      "name": "PulseRayVision",
+      "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
+      "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
+      "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
+      "viewers": "0",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "id": "UCfySj3nKqjM44iD58oB8Hyw"
+    }
+  ],
+  "lastLiveAt": "2026-12-28T14:24:54.990Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:57:39.610Z",
+  "updated": "2026-12-28T00:03:19.420Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "href": "https://www.youtube.com/watch?v=xjQ4oj9jxHg",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
-      "viewers": "429",
+      "viewers": "458",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "id": "UCeXcbXPVKdc1Gs4E7z-j7sA"
@@ -111,11 +111,11 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
-      "published": "2026-12-27T10:20:31+00:00",
+      "name": "Dollar Cost Crypto",
+      "title": "AI Catfishing is out of control",
+      "href": "https://www.youtube.com/watch?v=qV5dS_2cBNI",
+      "thumb": "https://i2.ytimg.com/vi/qV5dS_2cBNI/hqdefault.jpg",
+      "published": "2026-12-27T16:15:35+00:00",
       "platform": "youtube"
     },
     {
@@ -127,27 +127,11 @@
       "platform": "youtube"
     },
     {
-      "name": "DukeOfBooze",
-      "title": "Boxing Day at the BAR",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
-      "published": "2026-12-27T02:06:40+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "Crypto Weekly Update! Bitcoin, Ethereum, Solana & PulseChain!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i2.ytimg.com/vi/E_k5xaqX_CM/hqdefault.jpg",
       "published": "2026-12-27T02:02:18+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Dollar Cost Crypto Live Stream",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
-      "published": "2026-12-26T10:35:25+00:00",
       "platform": "youtube"
     },
     {
@@ -159,11 +143,11 @@
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
-      "published": "2026-12-25T18:01:12+00:00",
+      "name": "CryptoCoffee",
+      "title": "What Would It Actually Take for PulseChain to Pump? (Crypto Bitcoin HEX Ethereum)",
+      "href": "https://www.youtube.com/watch?v=goG9-1WEtus",
+      "thumb": "https://i4.ytimg.com/vi/goG9-1WEtus/hqdefault.jpg",
+      "published": "2026-12-24T05:00:28+00:00",
       "platform": "youtube"
     },
     {
@@ -189,17 +173,18 @@
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "published": "2026-12-17T21:38:20+00:00",
       "platform": "youtube"
-    },
-    {
-      "name": "Hex Asians",
-      "title": "The Countdown to Christmas 2026",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
-      "published": "2026-12-16T15:07:37+00:00",
-      "platform": "youtube"
     }
   ],
   "offline": [
+    {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
+      "latest": "2026-12-27T22:45:03+00:00",
+      "latestKind": "end",
+      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
+      "platform": "youtube"
+    },
     {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
@@ -218,30 +203,12 @@
       "platform": "youtube"
     },
     {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
-      "latest": "2026-12-27T21:07:30+00:00",
-      "latestKind": "end",
-      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
-      "latest": "2026-12-27T11:40:38+00:00",
+      "latest": "2026-12-27T12:45:39+00:00",
       "latestKind": "end",
       "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
-      "latest": "2026-12-27T10:20:31+00:00",
-      "latestKind": "published",
-      "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "youtube"
     },
     {
@@ -258,7 +225,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
       "latest": "2026-12-27T02:06:40+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Boxing Day at the BAR",
       "platform": "youtube"
     },
@@ -280,12 +247,12 @@
       "platform": "twitch"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "latest": "2026-12-26T12:50:42+00:00",
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
+      "latest": "2026-12-26T22:19:30+00:00",
       "latestKind": "end",
-      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
+      "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "youtube"
     },
     {
@@ -293,8 +260,17 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Dollar Cost Crypto Live Stream",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
+      "latest": "2026-12-26T00:35:47+00:00",
+      "latestKind": "end",
+      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
       "platform": "youtube"
     },
     {
@@ -320,7 +296,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "latest": "2026-12-25T18:01:12+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },
@@ -364,7 +340,7 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i1.ytimg.com/vi/0tE_CYo5v0c/hqdefault.jpg",
       "latest": "2026-12-16T15:07:37+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Countdown to Christmas 2026",
       "platform": "youtube"
     },
@@ -408,7 +384,7 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -417,7 +393,7 @@
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T07:09:59+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -459,7 +435,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-26T11:51:30+00:00",
+      "latest": "2026-08-25T23:43:12+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -486,7 +462,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -512,8 +488,8 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "published",
+      "latest": "2025-11-07T07:34:56+00:00",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -540,7 +516,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -584,8 +560,8 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "published",
+      "latest": "2023-11-26T22:27:35+00:00",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -640,11 +616,11 @@
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "href": "https://www.youtube.com/watch?v=xjQ4oj9jxHg",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
-      "viewers": "429",
+      "viewers": "458",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "id": "UCeXcbXPVKdc1Gs4E7z-j7sA"
     }
   ],
-  "lastLiveAt": "2026-12-27T23:57:39.610Z"
+  "lastLiveAt": "2026-12-28T00:03:19.420Z"
 }

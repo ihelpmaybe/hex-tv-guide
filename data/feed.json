@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:44:46.046Z",
+  "updated": "2026-12-28T20:50:46.207Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -254,6 +254,15 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
+      "latest": "2026-12-27T10:20:31+00:00",
+      "latestKind": "end",
+      "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
+      "platform": "youtube"
+    },
+    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
@@ -269,15 +278,6 @@
       "latest": "2026-12-26T22:19:37.085008Z",
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
       "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i4.ytimg.com/vi/WrRHgqD14vY/hqdefault.jpg",
-      "latest": "2026-12-26T22:19:30+00:00",
-      "latestKind": "end",
-      "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
-      "platform": "youtube"
     },
     {
       "name": "SaintWolfVision",
@@ -637,5 +637,5 @@
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
     }
   ],
-  "lastLiveAt": "2026-12-28T20:44:46.046Z"
+  "lastLiveAt": "2026-12-28T20:50:46.207Z"
 }

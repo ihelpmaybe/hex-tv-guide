@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T03:47:18.731Z",
+  "updated": "2026-12-28T03:49:52.602Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -128,14 +128,6 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
       "published": "2026-12-27T02:06:40+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "title": "Richard Heart Sends a Message | Next for PulseChain?",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
-      "published": "2026-12-26T15:30:11+00:00",
       "platform": "youtube"
     },
     {
@@ -297,7 +289,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
       "latest": "2026-12-26T15:30:11+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Richard Heart Sends a Message | Next for PulseChain?",
       "platform": "youtube"
     },
@@ -386,7 +378,7 @@
       "href": "https://www.youtube.com/channel/UCbCmk4kXKimyhEj18yZ82JA/live",
       "thumb": "https://i4.ytimg.com/vi/sSZcV7T2WXo/hqdefault.jpg",
       "latest": "2026-12-14T21:48:44+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "5th PulseChainConference.com 2027 Day 1 @PulseChainConf | Sponsor: tba",
       "platform": "youtube"
     },
@@ -456,7 +448,7 @@
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
       "latest": "2026-10-12T09:28:38+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
     },
@@ -491,7 +483,7 @@
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
       "latest": "2026-06-04T01:40:50+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },

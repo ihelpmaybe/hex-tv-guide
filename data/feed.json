@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T04:17:02.555Z",
+  "updated": "2026-12-28T04:22:27.252Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -179,15 +179,6 @@
       "platform": "youtube"
     },
     {
-      "name": "SaintWolfVision",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
-      "latest": "2026-12-27T03:33:06+00:00",
-      "latestKind": "end",
-      "title": "Richard Heart Sends a Message | Next for PulseChain?",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/lj_iLx1rLgY/hqdefault.jpg",
@@ -211,6 +202,15 @@
       "latest": "2026-12-26T22:19:30+00:00",
       "latestKind": "end",
       "title": "You're not crazy, crypto is. Richard Heart Prison letter, AMA Bitcoin PulseChain HEX Ethereum",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
+      "latest": "2026-12-26T15:30:11+00:00",
+      "latestKind": "end",
+      "title": "Richard Heart Sends a Message | Next for PulseChain?",
       "platform": "youtube"
     },
     {
@@ -323,7 +323,7 @@
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-08T08:39:26+00:00",
+      "latest": "2026-12-07T20:37:41+00:00",
       "latestKind": "end",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"

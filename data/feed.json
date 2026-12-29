@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:40:40.128Z",
+  "updated": "2026-12-29T01:46:32.245Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
       "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
       "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
-      "viewers": "56",
+      "viewers": "57",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
@@ -624,7 +624,7 @@
       "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
       "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
       "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
-      "viewers": "56",
+      "viewers": "57",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
@@ -640,5 +640,5 @@
       "id": "UCBrCnPgcxi6OaE0w8Wa8rZQ"
     }
   ],
-  "lastLiveAt": "2026-12-29T01:40:40.128Z"
+  "lastLiveAt": "2026-12-29T01:46:32.245Z"
 }

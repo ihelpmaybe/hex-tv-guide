@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T21:55:10.434Z",
+  "updated": "2026-12-29T22:01:11.733Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "[HEX-N-SOUL] :: [Rollerskating Jam] :: [80s Soul,Funk,Disco Classics] :: [RnB, HipHop & NewJack Swing] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 75,
+      "viewers": 80,
       "platform": "twitch"
     }
   ],
@@ -193,9 +193,18 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/zSr-3ZUinDw/hqdefault.jpg",
-      "latest": "2026-12-29T17:23:00+00:00",
+      "latest": "2026-12-29T16:19:06+00:00",
       "latestKind": "end",
       "title": "SOMMI WAS NAUGHTY - PLUS LATEST ON HEX , PULSECHAIN, ZCASH AND VENICE TOKEN !!!!!!!!",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i3.ytimg.com/vi/j5vGnfMGgx4/hqdefault.jpg",
+      "latest": "2026-12-29T11:07:28+00:00",
+      "latestKind": "end",
+      "title": "pulsechain focuses on survival while richard heart MIA - Live Crypto AMA Bitcoin Ethereum HEX",
       "platform": "youtube"
     },
     {
@@ -225,21 +234,12 @@
       "platform": "twitch"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/j5vGnfMGgx4/hqdefault.jpg",
-      "latest": "2026-12-28T22:59:22+00:00",
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
+      "latest": "2026-12-28T13:57:33+00:00",
       "latestKind": "end",
-      "title": "pulsechain focuses on survival while richard heart MIA - Live Crypto AMA Bitcoin Ethereum HEX",
-      "platform": "youtube"
-    },
-    {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
-      "latest": "2026-12-28T11:05:41+00:00",
-      "latestKind": "end",
-      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
+      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
     {
@@ -252,21 +252,21 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-28T01:42:39+00:00",
-      "latestKind": "end",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
-      "platform": "youtube"
-    },
-    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "latest": "2026-12-28T00:14:03+00:00",
       "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
+      "latest": "2026-12-27T22:45:03+00:00",
+      "latestKind": "end",
+      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
       "platform": "youtube"
     },
     {
@@ -315,20 +315,20 @@
       "platform": "youtube"
     },
     {
-      "name": "AwildSJ",
-      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
-      "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:32:07+00:00",
-      "latestKind": "end",
-      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
-      "platform": "youtube"
-    },
-    {
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "latest": "2026-12-25T18:28:04+00:00",
       "latestKind": "published",
+      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
+      "platform": "youtube"
+    },
+    {
+      "name": "AwildSJ",
+      "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
+      "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
+      "latest": "2026-12-25T18:01:13+00:00",
+      "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },
@@ -630,9 +630,9 @@
       "title": "[HEX-N-SOUL] :: [Rollerskating Jam] :: [80s Soul,Funk,Disco Classics] :: [RnB, HipHop & NewJack Swing] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 75,
+      "viewers": 80,
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-29T21:55:10.434Z"
+  "lastLiveAt": "2026-12-29T22:01:11.733Z"
 }

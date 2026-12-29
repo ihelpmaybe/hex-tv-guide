@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:09:08.605Z",
+  "updated": "2026-12-29T16:15:16.528Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,14 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "Satoshi white paper PDFs cracked bit for bit, and the door to his real name is closed",
+      "href": "https://www.youtube.com/watch?v=izSdvcrruGM",
+      "thumb": "https://i2.ytimg.com/vi/izSdvcrruGM/hqdefault.jpg",
+      "published": "2026-12-29T14:48:32+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "title": "Strategy, Strive, Bitmine, Sharplink Weekly Updates!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -96,14 +104,6 @@
       "href": "https://www.youtube.com/watch?v=GjyMiGyCqVI",
       "thumb": "https://i4.ytimg.com/vi/GjyMiGyCqVI/hqdefault.jpg",
       "published": "2026-12-28T02:38:38+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "published": "2026-12-28T01:42:39+00:00",
       "platform": "youtube"
     },
     {
@@ -181,15 +181,6 @@
   ],
   "offline": [
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/j5vGnfMGgx4/hqdefault.jpg",
-      "latest": "2026-12-29T11:07:28+00:00",
-      "latestKind": "end",
-      "title": "pulsechain focuses on survival while richard heart MIA - Live Crypto AMA Bitcoin Ethereum HEX",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i2.ytimg.com/vi/qAIZSspHC5w/hqdefault.jpg",
@@ -216,6 +207,24 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i3.ytimg.com/vi/j5vGnfMGgx4/hqdefault.jpg",
+      "latest": "2026-12-28T22:59:22+00:00",
+      "latestKind": "end",
+      "title": "pulsechain focuses on survival while richard heart MIA - Live Crypto AMA Bitcoin Ethereum HEX",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
+      "latest": "2026-12-28T13:57:33+00:00",
+      "latestKind": "end",
+      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
+      "platform": "youtube"
+    },
+    {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
@@ -231,15 +240,6 @@
       "latest": "2026-12-28T06:15:39+00:00",
       "latestKind": "published",
       "title": "Bye Bye 2026, Let bygones be bygones.",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-28T01:42:39+00:00",
-      "latestKind": "published",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
     {
@@ -317,7 +317,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:32:07+00:00",
+      "latest": "2026-12-25T18:01:13Z",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -501,8 +501,8 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "published",
+      "latest": "2025-11-07T07:34:56+00:00",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },

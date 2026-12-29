@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:37:09.398Z",
+  "updated": "2026-12-29T16:42:49.737Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -252,6 +252,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
+      "latest": "2026-12-28T00:51:41+00:00",
+      "latestKind": "end",
+      "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
@@ -275,15 +284,6 @@
       "latest": "2026-12-27T21:40:49+00:00",
       "latestKind": "published",
       "title": "Book Cover Contest! $DRKR $HEX $PLSX $CURB $WICK $NUTS",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
-      "latest": "2026-12-27T12:45:39+00:00",
-      "latestKind": "end",
-      "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -555,7 +555,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:00:23.538Z",
+  "updated": "2026-12-29T13:05:44.941Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
       "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
       "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
-      "viewers": "",
+      "viewers": "78",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
@@ -184,7 +184,7 @@
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
-      "latest": "2026-12-28T00:14:03Z",
+      "latest": "2026-12-28T00:14:03+00:00",
       "latestKind": "end",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
@@ -290,7 +290,7 @@
       "name": "WhatTheHEX",
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
-      "latest": "2026-12-17T21:38:20Z",
+      "latest": "2026-12-17T21:38:20+00:00",
       "latestKind": "end",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
@@ -430,7 +430,7 @@
       "name": "WhalesOnly",
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
-      "latest": "2026-01-31T20:32:33Z",
+      "latest": "2026-01-31T20:32:33+00:00",
       "latestKind": "end",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
@@ -457,7 +457,7 @@
       "name": "Topgun Hexadian",
       "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
       "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
-      "latest": "2025-07-31T23:10:48Z",
+      "latest": "2025-07-31T23:10:48+00:00",
       "latestKind": "end",
       "title": "RH MA stream",
       "platform": "youtube"
@@ -475,7 +475,7 @@
       "name": "Whitney Magic",
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
-      "latest": "2025-04-04T02:32:23Z",
+      "latest": "2025-04-04T14:38:03+00:00",
       "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
@@ -567,11 +567,11 @@
       "title": "Rings of Dust -The First Spark - Art Contest! Submit your Cover Art",
       "href": "https://www.youtube.com/watch?v=XMhlgc8srqU",
       "thumb": "https://i1.ytimg.com/vi/XMhlgc8srqU/hqdefault.jpg",
-      "viewers": "",
+      "viewers": "78",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
     }
   ],
-  "lastLiveAt": "2026-12-29T13:00:23.538Z"
+  "lastLiveAt": "2026-12-29T13:05:44.941Z"
 }

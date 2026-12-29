@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:42:49.737Z",
+  "updated": "2026-12-29T16:49:21.392Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,19 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "Crypto Seven",
       "title": "CAMERA TEST!!!!!",
       "href": "https://www.youtube.com/watch?v=zSr-3ZUinDw",
       "thumb": "https://i3.ytimg.com/vi/zSr-3ZUinDw/hqdefault.jpg",
-      "start": "2026-12-29T16:40:00+00:00",
+      "viewers": "17",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "upcoming": [
     {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",
@@ -75,6 +77,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "Degen Roundtable",
+      "title": "A human being only lives about 720,000 hours",
+      "href": "https://www.youtube.com/watch?v=gjizXU9sUws",
+      "thumb": "https://i4.ytimg.com/vi/gjizXU9sUws/hqdefault.jpg",
+      "published": "2026-12-29T16:32:28+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "title": "Strategy, Strive, Bitmine, Sharplink Weekly Updates!",
@@ -105,14 +115,6 @@
       "href": "https://www.youtube.com/watch?v=GjyMiGyCqVI",
       "thumb": "https://i4.ytimg.com/vi/GjyMiGyCqVI/hqdefault.jpg",
       "published": "2026-12-28T02:38:38+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "published": "2026-12-28T01:42:39+00:00",
       "platform": "youtube"
     },
     {
@@ -225,6 +227,15 @@
       "platform": "twitch"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
+      "latest": "2026-12-28T13:57:33+00:00",
+      "latestKind": "end",
+      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
+      "platform": "youtube"
+    },
+    {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
@@ -240,24 +251,6 @@
       "latest": "2026-12-28T06:15:39+00:00",
       "latestKind": "published",
       "title": "Bye Bye 2026, Let bygones be bygones.",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-28T01:42:39+00:00",
-      "latestKind": "published",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/yqbFwpqZTME/hqdefault.jpg",
-      "latest": "2026-12-28T00:51:41+00:00",
-      "latestKind": "end",
-      "title": "EVEN THE HATERS THINK PULSECHAIN WILL PUMP!!!!!!!!!!!",
       "platform": "youtube"
     },
     {
@@ -511,7 +504,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -632,6 +625,17 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-29T14:21:35.838Z"
+  "lastLive": [
+    {
+      "name": "Crypto Seven",
+      "title": "CAMERA TEST!!!!!",
+      "href": "https://www.youtube.com/watch?v=zSr-3ZUinDw",
+      "thumb": "https://i3.ytimg.com/vi/zSr-3ZUinDw/hqdefault.jpg",
+      "viewers": "17",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "lastLiveAt": "2026-12-29T16:49:21.392Z"
 }

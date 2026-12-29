@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:27:27.220Z",
+  "updated": "2026-12-29T05:32:21.786Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -78,14 +78,6 @@
   ],
   "videos": [
     {
-      "name": "YourFriendSommi",
-      "title": "☠️ The Hard Conversation About Crypto",
-      "href": "https://www.youtube.com/watch?v=2Hq1hGkw6RU",
-      "thumb": "https://i3.ytimg.com/vi/2Hq1hGkw6RU/hqdefault.jpg",
-      "published": "2026-12-29T05:00:10+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "LightWonder",
       "title": "Istanbul Letter ...",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -142,11 +134,11 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "title": "The First Spark, Part 3 - Chapter 21: A Thousand Thrills | Rings of Dust Audiobook",
-      "href": "https://www.youtube.com/watch?v=gxuv-hFOvdc",
-      "thumb": "https://i4.ytimg.com/vi/gxuv-hFOvdc/hqdefault.jpg",
-      "published": "2026-12-27T21:13:33+00:00",
+      "name": "YourFriendSommi",
+      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
+      "published": "2026-12-28T00:14:03+00:00",
       "platform": "youtube"
     },
     {
@@ -291,7 +283,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "latest": "2026-12-28T00:14:03+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },
@@ -644,7 +636,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }
@@ -661,5 +653,5 @@
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
     }
   ],
-  "lastLiveAt": "2026-12-29T05:27:27.220Z"
+  "lastLiveAt": "2026-12-29T05:32:21.786Z"
 }

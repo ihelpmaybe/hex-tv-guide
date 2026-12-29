@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:03:25.042Z",
+  "updated": "2026-12-29T11:07:21.037Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -78,6 +78,14 @@
   ],
   "videos": [
     {
+      "name": "Dollar Cost Crypto",
+      "title": "Getting into crypto today is FREE MONEY",
+      "href": "https://www.youtube.com/watch?v=h66PIQW07Lc",
+      "thumb": "https://i1.ytimg.com/vi/h66PIQW07Lc/hqdefault.jpg",
+      "published": "2026-12-29T11:00:21+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "How To Survive Crypto",
       "href": "https://www.youtube.com/watch?v=XVtkDz9UhY8",
@@ -91,14 +99,6 @@
       "href": "https://www.youtube.com/watch?v=0wpNiMcdD-U",
       "thumb": "https://i1.ytimg.com/vi/0wpNiMcdD-U/hqdefault.jpg",
       "published": "2026-12-29T00:51:42+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "We can clone humans today",
-      "href": "https://www.youtube.com/watch?v=jO61NfU8yBI",
-      "thumb": "https://i3.ytimg.com/vi/jO61NfU8yBI/hqdefault.jpg",
-      "published": "2026-12-28T13:00:10+00:00",
       "platform": "youtube"
     },
     {
@@ -573,5 +573,5 @@
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
     }
   ],
-  "lastLiveAt": "2026-12-29T11:03:25.042Z"
+  "lastLiveAt": "2026-12-29T11:07:21.037Z"
 }

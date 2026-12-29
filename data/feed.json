@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T08:14:53.570Z",
+  "updated": "2026-12-29T08:18:45.972Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -79,10 +79,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "☠️ The Hard Conversation About Crypto",
-      "href": "https://www.youtube.com/watch?v=2Hq1hGkw6RU",
-      "thumb": "https://i3.ytimg.com/vi/2Hq1hGkw6RU/hqdefault.jpg",
-      "published": "2026-12-29T05:00:10+00:00",
+      "title": "How To Survive Crypto",
+      "href": "https://www.youtube.com/watch?v=XVtkDz9UhY8",
+      "thumb": "https://i1.ytimg.com/vi/XVtkDz9UhY8/hqdefault.jpg",
+      "published": "2026-12-29T08:00:35+00:00",
       "platform": "youtube"
     },
     {
@@ -573,5 +573,5 @@
       "id": "UCfySj3nKqjM44iD58oB8Hyw"
     }
   ],
-  "lastLiveAt": "2026-12-29T08:14:53.570Z"
+  "lastLiveAt": "2026-12-29T08:18:45.972Z"
 }

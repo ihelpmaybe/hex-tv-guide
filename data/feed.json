@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:20:15.656Z",
+  "updated": "2026-12-29T16:25:58.719Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -56,6 +56,15 @@
   "live": [],
   "upcoming": [
     {
+      "name": "Crypto Seven",
+      "title": "CAMERA TEST!!!!!",
+      "href": "https://www.youtube.com/watch?v=zSr-3ZUinDw",
+      "thumb": "https://i3.ytimg.com/vi/zSr-3ZUinDw/hqdefault.jpg",
+      "start": "2026-12-29T16:40:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
+    {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",
       "href": "https://www.youtube.com/watch?v=7zevrhx7cN0",
@@ -75,14 +84,6 @@
       "platform": "youtube"
     },
     {
-      "name": "YourFriendSommi",
-      "title": "Everyone Swears Its Over",
-      "href": "https://www.youtube.com/watch?v=oYSiL1jUENo",
-      "thumb": "https://i4.ytimg.com/vi/oYSiL1jUENo/hqdefault.jpg",
-      "published": "2026-12-29T14:00:36+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "title": "Getting into crypto today is FREE MONEY",
       "href": "https://www.youtube.com/watch?v=h66PIQW07Lc",
@@ -99,6 +100,14 @@
       "platform": "youtube"
     },
     {
+      "name": "YourFriendSommi",
+      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
+      "published": "2026-12-28T00:14:03+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "PulseRayVision",
       "title": "The First Spark, Part 3 - Chapter 21: A Thousand Thrills | Rings of Dust Audiobook",
       "href": "https://www.youtube.com/watch?v=gxuv-hFOvdc",
@@ -112,6 +121,14 @@
       "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
       "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
       "published": "2026-12-23T12:26:36+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "WhatTheHEX",
+      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
+      "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
+      "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
+      "published": "2026-12-17T21:38:20+00:00",
       "platform": "youtube"
     }
   ],
@@ -174,7 +191,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "latest": "2026-12-28T00:14:03+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },
@@ -253,7 +270,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:32:07+00:00",
+      "latest": "2026-12-25T18:01:13+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -289,7 +306,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "latest": "2026-12-17T21:38:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
@@ -401,10 +418,10 @@
     {
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
-      "latest": "2026-06-04T01:40:50+00:00",
+      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
+      "latest": "2026-06-04T14:36:00+00:00",
       "latestKind": "end",
-      "title": "Degen Round Table - Brandon 📱",
+      "title": "Degen Round Table - Brandon",
       "platform": "youtube"
     },
     {
@@ -474,7 +491,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -509,7 +526,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"

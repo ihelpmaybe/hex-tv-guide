@@ -1,31 +1,19 @@
 {
-  "updated": "2026-12-28T07:05:25Z",
+  "updated": "2026-12-29T07:05:34Z",
   "source": "pulsepaperboy.com",
   "home": "https://pulsepaperboy.com/",
   "scraped": true,
   "items": [
     {
-      "t": "peplord — Giant PulseChain HEX Stake Tied to PulseX Sacrifice Address Set to Unlock in March 2027",
-      "u": "https://pulsepaperboy.com/news/peplord-flags-34-9-billion-phex-unlocking-on-8-march-2027-tracing-back-t"
+      "t": "zkxwallet — Wallet maker zkxwallet: 2026 crypto losses came from signatures, look-alike addresses and phones",
+      "u": "https://pulsepaperboy.com/news/zkxwallet-published-a-2026-in-five-wallet-lessons-recap-saying-many-drai"
     },
     {
-      "t": "zkxwallet — ZKX Wallet Explains Its Two-Balance Design: Public 0x Addresses and Private 0zk Addresses",
-      "u": "https://pulsepaperboy.com/news/zkxwallet-s-wallet-101-8-explains-zkx-s-two-modes-public-mode-is-the-reg"
+      "t": "pulsepaperboy — Caution for Liquidity Providers:\nSwerve’s swUSD pool was just exploited for ~37.7 ETH through a StableSwap invariant manipulation.\nSince the exact same attack",
+      "u": "https://pulsepaperboy.com/news/pulsepaperboy-original-2137561087297954004"
     },
     {
-      "t": "pulseheartwin — PulseChain Explorer Server v1.2.0 Commit History Posted Publicly",
-      "u": "https://pulsepaperboy.com/news/pulseheartwin-proof-tracked-live-on-pulsechain-watch"
-    },
-    {
-      "t": "libertyswapfi — LibertySwap Scales Backend as PulseChain Activity Rises",
-      "u": "https://pulsepaperboy.com/news/libertyswapfi-we-re-back-at-work-scaling-our-bac"
-    },
-    {
-      "t": "libertyswapfi — Tacit Adds Private Swaps in V2; LibertySwap Backs Privacy Push for Ethereum and PulseChain",
-      "u": "https://pulsepaperboy.com/news/libertyswapfi-an-entire-economic-freedom-zone-po"
-    },
-    {
-      "t": "PulseChain Explorer v1.2.0 Appears on GitLab, First Update in Nearly 15 Months",
+      "t": "Liberty Swap Sets Lofty Valuation Targets for Its Token Lineup, From Phantom to Solana",
       "u": "https://pulsepaperboy.com/news/pulsechain-developments-1"
     },
     {
@@ -33,19 +21,19 @@
       "u": "https://pulsepaperboy.com/news/pulsechain-developments"
     },
     {
-      "t": "Day 75 since @RichardHeartWin's Oct 14 Istanbul detention.",
+      "t": "Day 76 since @RichardHeartWin's Oct 14 Istanbul detention.",
       "u": "https://pulsepaperboy.com/news/the-richard-heart-case"
     },
     {
-      "t": "The Pulse Crowd",
+      "t": "COMMUNITY · @Peplord — Says something tells him we will see generational green candles on PulseChain in 2027.",
       "u": "https://pulsepaperboy.com/news/the-pulse-crowd"
     },
     {
-      "t": "@Peplord's pHEX stake unlock date of 8 March 2027 is one to watch for PulseChain holders.",
+      "t": "@lookonchain notes AguilaTrades returned after a series of liquidations with a 40x $BTC long worth about $4.85M, a reminder of how leveraged the tape is.",
       "u": "https://pulsepaperboy.com/news/paperboy-radar"
     },
     {
-      "t": "Liberty Swap Reworks Liberty Lend Revenue Split, Directing Token Rewards to $LEND Holders",
+      "t": "Markets Watch Whether Monday's Risk-Off Tape Spreads to Crypto Into Year-End",
       "u": "https://pulsepaperboy.com/news/the-last-drop"
     }
   ]

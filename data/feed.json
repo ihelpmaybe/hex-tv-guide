@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:12:45.291Z",
+  "updated": "2026-12-29T15:18:11.930Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,22 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "Satoshi white paper PDFs cracked bit for bit, and the door to his real name is closed",
+      "href": "https://www.youtube.com/watch?v=izSdvcrruGM",
+      "thumb": "https://i2.ytimg.com/vi/izSdvcrruGM/hqdefault.jpg",
+      "published": "2026-12-29T14:48:32+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Getting into crypto today is FREE MONEY",
+      "href": "https://www.youtube.com/watch?v=h66PIQW07Lc",
+      "thumb": "https://i1.ytimg.com/vi/h66PIQW07Lc/hqdefault.jpg",
+      "published": "2026-12-29T11:00:21+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "title": "Strategy, Strive, Bitmine, Sharplink Weekly Updates!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -96,14 +112,6 @@
       "href": "https://www.youtube.com/watch?v=GjyMiGyCqVI",
       "thumb": "https://i4.ytimg.com/vi/GjyMiGyCqVI/hqdefault.jpg",
       "published": "2026-12-28T02:38:38+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "published": "2026-12-28T01:42:39+00:00",
       "platform": "youtube"
     },
     {
@@ -139,22 +147,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "Dollar Cost Crypto Live Stream",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
-      "published": "2026-12-26T10:35:25+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
-      "published": "2026-12-25T18:01:12+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Coexistence Steven",
       "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
       "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
@@ -180,15 +172,6 @@
     }
   ],
   "offline": [
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/j5vGnfMGgx4/hqdefault.jpg",
-      "latest": "2026-12-29T11:07:28+00:00",
-      "latestKind": "end",
-      "title": "pulsechain focuses on survival while richard heart MIA - Live Crypto AMA Bitcoin Ethereum HEX",
-      "platform": "youtube"
-    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -216,6 +199,15 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i3.ytimg.com/vi/j5vGnfMGgx4/hqdefault.jpg",
+      "latest": "2026-12-28T22:59:22+00:00",
+      "latestKind": "end",
+      "title": "pulsechain focuses on survival while richard heart MIA - Live Crypto AMA Bitcoin Ethereum HEX",
+      "platform": "youtube"
+    },
+    {
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
@@ -238,7 +230,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
       "latest": "2026-12-28T01:42:39+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
@@ -309,7 +301,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Dollar Cost Crypto Live Stream",
       "platform": "youtube"
     },
@@ -327,7 +319,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "latest": "2026-12-25T18:01:12+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },
@@ -448,7 +440,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -502,7 +494,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:34:56+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -573,7 +565,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"

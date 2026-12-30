@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:33:16.910Z",
+  "updated": "2026-12-30T18:39:12.231Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
       "href": "https://www.youtube.com/watch?v=TU0PDCDU2Lc",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "viewers": "112",
+      "viewers": "117",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "id": "UCu1_bDtIlBAYXoJzdcgudrA"
@@ -68,7 +68,7 @@
       "name": "SaintWolfVision",
       "title": "Members TA stream",
       "href": "https://www.youtube.com/watch?v=2LdoZWYg18I",
-      "thumb": "https://i3.ytimg.com/vi/2LdoZWYg18I/hqdefault.jpg",
+      "thumb": "https://i.ytimg.com/vi/2LdoZWYg18I/hqdefault.jpg",
       "viewers": "",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
@@ -87,14 +87,6 @@
     }
   ],
   "videos": [
-    {
-      "name": "Degen Roundtable",
-      "title": "When a law uses the word person",
-      "href": "https://www.youtube.com/watch?v=dJKHui4Wzbs",
-      "thumb": "https://i1.ytimg.com/vi/dJKHui4Wzbs/hqdefault.jpg",
-      "published": "2026-12-30T18:23:26+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "LightWonder",
       "title": "Same Old Tricks, Wake Up",
@@ -117,6 +109,14 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i2.ytimg.com/vi/9ywfuchizew/hqdefault.jpg",
       "published": "2026-12-30T01:50:54+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
+      "published": "2026-12-28T13:57:33+00:00",
       "platform": "youtube"
     },
     {
@@ -250,7 +250,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
       "latest": "2026-12-28T13:57:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
@@ -291,6 +291,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
+      "latest": "2026-12-26T12:50:42+00:00",
+      "latestKind": "end",
+      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
@@ -300,19 +309,10 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "latest": "2026-12-26T00:35:47+00:00",
-      "latestKind": "end",
-      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
-      "platform": "youtube"
-    },
-    {
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:13+00:00",
+      "latest": "2026-12-25T18:32:07+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -443,7 +443,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -497,7 +497,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -624,7 +624,7 @@
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
       "href": "https://www.youtube.com/watch?v=TU0PDCDU2Lc",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "viewers": "112",
+      "viewers": "117",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "id": "UCu1_bDtIlBAYXoJzdcgudrA"
@@ -633,12 +633,12 @@
       "name": "SaintWolfVision",
       "title": "Members TA stream",
       "href": "https://www.youtube.com/watch?v=2LdoZWYg18I",
-      "thumb": "https://i3.ytimg.com/vi/2LdoZWYg18I/hqdefault.jpg",
+      "thumb": "https://i.ytimg.com/vi/2LdoZWYg18I/hqdefault.jpg",
       "viewers": "",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
-  "lastLiveAt": "2026-12-30T18:33:16.910Z"
+  "lastLiveAt": "2026-12-30T18:39:12.231Z"
 }

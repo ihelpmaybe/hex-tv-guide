@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T04:28:10.694Z",
+  "updated": "2026-12-30T04:30:22.221Z",
   "videoDays": 14,
-  "missed": 1,
+  "missed": 0,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -66,6 +66,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "LightWonder",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "",
+      "published": "2026-12-30T04:30:22.217Z",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "title": "Bitcoin, Ethereum, Solana & PulseChain. Where to from here?",
@@ -196,6 +204,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "LightWonder",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "",
+      "latest": "2026-12-30T04:30:22.217Z",
+      "latestKind": "published",
+      "title": "",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -554,7 +571,7 @@
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
       "latest": "2025-03-26T20:49:09+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
     },
@@ -627,13 +644,6 @@
       "latest": "2021-11-18T19:17:48+00:00",
       "latestKind": "published",
       "title": "The Hexy Bastard Show",
-      "platform": "youtube"
-    },
-    {
-      "name": "LightWonder",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "",
-      "latest": null,
       "platform": "youtube"
     }
   ],

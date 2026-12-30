@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:45:40.319Z",
+  "updated": "2026-12-30T17:51:27.679Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,21 +55,11 @@
   "featured": [],
   "live": [
     {
-      "name": "SaintWolfVision",
-      "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
-      "href": "https://www.youtube.com/watch?v=aFq_bsfPnPQ",
-      "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
-      "viewers": "165",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
-    },
-    {
       "name": "Chrispyman",
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
       "href": "https://www.youtube.com/watch?v=TU0PDCDU2Lc",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "viewers": "44",
+      "viewers": "56",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "id": "UCu1_bDtIlBAYXoJzdcgudrA"
@@ -193,6 +183,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "SaintWolfVision",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
+      "latest": "2026-12-30T14:48:27+00:00",
+      "latestKind": "end",
+      "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
+      "platform": "youtube"
+    },
     {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
@@ -443,7 +442,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-26T11:51:30+00:00",
+      "latest": "2026-08-25T23:43:12+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -470,7 +469,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -497,7 +496,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -620,25 +619,15 @@
   ],
   "lastLive": [
     {
-      "name": "SaintWolfVision",
-      "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
-      "href": "https://www.youtube.com/watch?v=aFq_bsfPnPQ",
-      "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
-      "viewers": "165",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
-    },
-    {
       "name": "Chrispyman",
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
       "href": "https://www.youtube.com/watch?v=TU0PDCDU2Lc",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "viewers": "44",
+      "viewers": "56",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "id": "UCu1_bDtIlBAYXoJzdcgudrA"
     }
   ],
-  "lastLiveAt": "2026-12-30T17:45:40.319Z"
+  "lastLiveAt": "2026-12-30T17:51:27.679Z"
 }

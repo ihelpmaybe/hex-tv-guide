@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:42:41.316Z",
+  "updated": "2026-12-30T22:48:25.890Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "href": "https://www.youtube.com/watch?v=rYMFYj-nXYI",
       "thumb": "https://i3.ytimg.com/vi/rYMFYj-nXYI/hqdefault.jpg",
-      "viewers": "28",
+      "viewers": "59",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -69,7 +69,7 @@
       "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "viewers": 0,
+      "viewers": 1,
       "platform": "twitch"
     }
   ],
@@ -96,10 +96,10 @@
   "videos": [
     {
       "name": "Degen Roundtable",
-      "title": "How Satoshi covered his tracks, and jokes about leaving false clues",
-      "href": "https://www.youtube.com/watch?v=XNSOKQWsSnU",
-      "thumb": "https://i1.ytimg.com/vi/XNSOKQWsSnU/hqdefault.jpg",
-      "published": "2026-12-30T20:43:11+00:00",
+      "title": "Until I start doing things myself",
+      "href": "https://www.youtube.com/watch?v=86y86RcZlHs",
+      "thumb": "https://i1.ytimg.com/vi/86y86RcZlHs/hqdefault.jpg",
+      "published": "2026-12-30T22:21:18+00:00",
       "platform": "youtube"
     },
     {
@@ -640,7 +640,7 @@
       "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "href": "https://www.youtube.com/watch?v=rYMFYj-nXYI",
       "thumb": "https://i3.ytimg.com/vi/rYMFYj-nXYI/hqdefault.jpg",
-      "viewers": "28",
+      "viewers": "59",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -650,9 +650,9 @@
       "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
-      "viewers": 0,
+      "viewers": 1,
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-30T22:42:41.316Z"
+  "lastLiveAt": "2026-12-30T22:48:25.890Z"
 }

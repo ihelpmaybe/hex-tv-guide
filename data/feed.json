@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:04:00.809Z",
+  "updated": "2026-12-30T03:08:43.021Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,19 +67,27 @@
   ],
   "videos": [
     {
-      "name": "YourFriendSommi",
-      "title": "🍭 What On Earth Just Happened?",
-      "href": "https://www.youtube.com/watch?v=PvVB8nNp90U",
-      "thumb": "https://i1.ytimg.com/vi/PvVB8nNp90U/hqdefault.jpg",
-      "published": "2026-12-30T02:00:01+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "Bitcoin, Ethereum, Solana & PulseChain. Where to from here?",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i2.ytimg.com/vi/9ywfuchizew/hqdefault.jpg",
       "published": "2026-12-30T01:50:54+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "title": "SOMMI WAS NAUGHTY - PLUS LATEST ON HEX , PULSECHAIN, ZCASH AND VENICE TOKEN !!!!!!!!",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/zSr-3ZUinDw/hqdefault.jpg",
+      "published": "2026-12-29T17:23:00+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "title": "Istanbul Letter ...",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i4.ytimg.com/vi/_7VtXW6ZpNM/hqdefault.jpg",
+      "published": "2026-12-29T13:58:03+00:00",
       "platform": "youtube"
     },
     {
@@ -104,6 +112,14 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
       "published": "2026-12-28T01:42:39+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
+      "published": "2026-12-28T00:22:24+00:00",
       "platform": "youtube"
     },
     {
@@ -147,14 +163,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "published": "2026-12-26T00:35:47+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "AwildSJ",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
@@ -168,6 +176,14 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "published": "2026-12-25T18:01:12+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
+      "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
+      "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
+      "published": "2026-12-23T12:26:36+00:00",
       "platform": "youtube"
     },
     {
@@ -210,7 +226,7 @@
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/zSr-3ZUinDw/hqdefault.jpg",
       "latest": "2026-12-29T17:23:00+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "SOMMI WAS NAUGHTY - PLUS LATEST ON HEX , PULSECHAIN, ZCASH AND VENICE TOKEN !!!!!!!!",
       "platform": "youtube"
     },
@@ -219,7 +235,7 @@
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i4.ytimg.com/vi/_7VtXW6ZpNM/hqdefault.jpg",
       "latest": "2026-12-29T13:58:03+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Istanbul Letter ...",
       "platform": "youtube"
     },
@@ -263,7 +279,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "latest": "2026-12-28T00:22:24+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },
@@ -304,21 +320,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
+      "latest": "2026-12-26T12:50:42+00:00",
+      "latestKind": "end",
+      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
       "latestKind": "published",
       "title": "Dollar Cost Crypto Live Stream",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "latest": "2026-12-26T00:35:47+00:00",
-      "latestKind": "published",
-      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
       "platform": "youtube"
     },
     {
@@ -414,7 +430,7 @@
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T07:09:59+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -473,10 +489,10 @@
     {
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
-      "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
-      "latest": "2026-06-04T01:40:50+00:00",
-      "latestKind": "published",
-      "title": "Degen Round Table - Brandon 📱",
+      "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
+      "latest": "2026-06-04T14:36:00+00:00",
+      "latestKind": "end",
+      "title": "Degen Round Table - Brandon",
       "platform": "youtube"
     },
     {
@@ -510,7 +526,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:34:56+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -519,7 +535,7 @@
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
       "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },
@@ -545,8 +561,8 @@
       "name": "Whitney Magic",
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
-      "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "published",
+      "latest": "2025-04-04T14:38:03+00:00",
+      "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -554,8 +570,8 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
-      "latestKind": "published",
+      "latest": "2025-03-27T08:56:43+00:00",
+      "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
     },

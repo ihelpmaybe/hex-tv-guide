@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:54:01.234Z",
+  "updated": "2026-12-30T22:59:45.723Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "href": "https://www.youtube.com/watch?v=rYMFYj-nXYI",
       "thumb": "https://i3.ytimg.com/vi/rYMFYj-nXYI/hqdefault.jpg",
-      "viewers": "83",
+      "viewers": "107",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -640,7 +640,7 @@
       "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "href": "https://www.youtube.com/watch?v=rYMFYj-nXYI",
       "thumb": "https://i3.ytimg.com/vi/rYMFYj-nXYI/hqdefault.jpg",
-      "viewers": "83",
+      "viewers": "107",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "id": "UCnoOPS7_9XUrVGs1fFkAZNA"
@@ -654,5 +654,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-30T22:54:01.234Z"
+  "lastLiveAt": "2026-12-30T22:59:45.723Z"
 }

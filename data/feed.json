@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:21:47.539Z",
+  "updated": "2026-12-30T17:27:31.395Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
       "href": "https://www.youtube.com/watch?v=aFq_bsfPnPQ",
       "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
-      "viewers": "128",
+      "viewers": "140",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
@@ -315,6 +315,15 @@
     },
     {
       "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
@@ -322,12 +331,12 @@
       "platform": "twitch"
     },
     {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58+00:00",
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-08T08:10:33+00:00",
       "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -337,15 +346,6 @@
       "latest": "2026-12-07T20:37:41+00:00",
       "latestKind": "end",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "end",
-      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -413,7 +413,7 @@
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
-      "latest": "2026-06-04T01:40:50+00:00",
+      "latest": "2026-06-04T14:25:34+00:00",
       "latestKind": "end",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
@@ -576,11 +576,11 @@
       "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
       "href": "https://www.youtube.com/watch?v=aFq_bsfPnPQ",
       "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
-      "viewers": "128",
+      "viewers": "140",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
-  "lastLiveAt": "2026-12-30T17:21:47.539Z"
+  "lastLiveAt": "2026-12-30T17:27:31.395Z"
 }

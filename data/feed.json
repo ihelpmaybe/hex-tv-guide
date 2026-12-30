@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:30:01.671Z",
+  "updated": "2026-12-30T20:36:04.267Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -219,29 +219,20 @@
     },
     {
       "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i3.ytimg.com/vi/j5vGnfMGgx4/hqdefault.jpg",
+      "latest": "2026-12-29T11:07:28+00:00",
+      "latestKind": "end",
+      "title": "pulsechain focuses on survival while richard heart MIA - Live Crypto AMA Bitcoin Ethereum HEX",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "latest": "2026-12-28T22:59:25.785461Z",
       "title": "pulsechain focuses on survival while richard heart MIA - Live Crypto AMA Bitcoin Ethereum HEX",
       "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/j5vGnfMGgx4/hqdefault.jpg",
-      "latest": "2026-12-28T22:59:22+00:00",
-      "latestKind": "end",
-      "title": "pulsechain focuses on survival while richard heart MIA - Live Crypto AMA Bitcoin Ethereum HEX",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-28T13:57:33+00:00",
-      "latestKind": "end",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
-      "platform": "youtube"
     },
     {
       "name": "Hex Asians",
@@ -250,6 +241,15 @@
       "latest": "2026-12-28T06:15:39+00:00",
       "latestKind": "published",
       "title": "Bye Bye 2026, Let bygones be bygones.",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
+      "latest": "2026-12-28T01:42:39+00:00",
+      "latestKind": "end",
+      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
     {
@@ -280,15 +280,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "latest": "2026-12-26T12:50:42+00:00",
-      "latestKind": "end",
-      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
-      "platform": "youtube"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
@@ -298,19 +289,28 @@
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
-      "latest": "2026-12-25T18:28:04+00:00",
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
+      "latest": "2026-12-26T00:35:47+00:00",
       "latestKind": "end",
-      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
+      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
       "platform": "youtube"
     },
     {
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:13Z",
+      "latest": "2026-12-25T18:32:07+00:00",
+      "latestKind": "end",
+      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
+      "platform": "youtube"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
+      "latest": "2026-12-25T18:01:12+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -432,7 +432,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -459,7 +459,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -557,7 +557,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"

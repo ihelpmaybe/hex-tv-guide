@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:32:25.945Z",
+  "updated": "2026-12-30T19:38:12.215Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -54,16 +54,6 @@
   ],
   "featured": [],
   "live": [
-    {
-      "name": "Chrispyman",
-      "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
-      "href": "https://www.youtube.com/watch?v=TU0PDCDU2Lc",
-      "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "viewers": "172",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "id": "UCu1_bDtIlBAYXoJzdcgudrA"
-    },
     {
       "name": "SaintWolfVision",
       "title": "Members TA stream",
@@ -193,6 +183,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
+      "latest": "2026-12-30T16:51:32+00:00",
+      "latestKind": "end",
+      "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
+      "platform": "youtube"
+    },
     {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
@@ -620,16 +619,6 @@
   ],
   "lastLive": [
     {
-      "name": "Chrispyman",
-      "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
-      "href": "https://www.youtube.com/watch?v=TU0PDCDU2Lc",
-      "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "viewers": "172",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "id": "UCu1_bDtIlBAYXoJzdcgudrA"
-    },
-    {
       "name": "SaintWolfVision",
       "title": "Members TA stream",
       "href": "https://www.youtube.com/watch?v=2LdoZWYg18I",
@@ -640,5 +629,5 @@
       "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
     }
   ],
-  "lastLiveAt": "2026-12-30T19:32:25.945Z"
+  "lastLiveAt": "2026-12-30T19:38:12.215Z"
 }

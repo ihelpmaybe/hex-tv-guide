@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:15:15.041Z",
+  "updated": "2026-12-30T03:17:43.051Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,14 +67,6 @@
   ],
   "videos": [
     {
-      "name": "YourFriendSommi",
-      "title": "🍭 What On Earth Just Happened?",
-      "href": "https://www.youtube.com/watch?v=PvVB8nNp90U",
-      "thumb": "https://i1.ytimg.com/vi/PvVB8nNp90U/hqdefault.jpg",
-      "published": "2026-12-30T02:00:01+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "Bitcoin, Ethereum, Solana & PulseChain. Where to from here?",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -120,6 +112,14 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
       "published": "2026-12-28T01:42:39+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
+      "published": "2026-12-28T00:14:03+00:00",
       "platform": "youtube"
     },
     {
@@ -279,7 +279,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "latest": "2026-12-28T00:14:03+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },

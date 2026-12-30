@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:02:25.467Z",
+  "updated": "2026-12-30T00:08:17.464Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -83,14 +83,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "Getting into crypto today is FREE MONEY",
-      "href": "https://www.youtube.com/watch?v=h66PIQW07Lc",
-      "thumb": "https://i1.ytimg.com/vi/h66PIQW07Lc/hqdefault.jpg",
-      "published": "2026-12-29T11:00:21+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Kryptonite Show",
       "title": "Strategy, Strive, Bitmine, Sharplink Weekly Updates!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -147,6 +139,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Dollar Cost Crypto",
+      "title": "Dollar Cost Crypto Live Stream",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
+      "published": "2026-12-26T10:35:25+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
       "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
@@ -184,7 +184,7 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/zSr-3ZUinDw/hqdefault.jpg",
-      "latest": "2026-12-29T17:23:00+00:00",
+      "latest": "2026-12-29T16:19:06+00:00",
       "latestKind": "end",
       "title": "SOMMI WAS NAUGHTY - PLUS LATEST ON HEX , PULSECHAIN, ZCASH AND VENICE TOKEN !!!!!!!!",
       "platform": "youtube"
@@ -225,21 +225,21 @@
       "platform": "twitch"
     },
     {
+      "name": "Degen Roundtable",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
+      "latest": "2026-12-28T13:57:33+00:00",
+      "latestKind": "end",
+      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
+      "platform": "youtube"
+    },
+    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
       "latest": "2026-12-28T06:15:39+00:00",
       "latestKind": "published",
       "title": "Bye Bye 2026, Let bygones be bygones.",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-28T01:42:39+00:00",
-      "latestKind": "end",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
     {
@@ -292,7 +292,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Dollar Cost Crypto Live Stream",
       "platform": "youtube"
     },
@@ -360,20 +360,20 @@
     },
     {
       "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T12:33:18+00:00",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
-    },
-    {
-      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T00:09:58+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
     },
     {
       "name": "RHMax",
@@ -467,7 +467,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -493,7 +493,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -538,7 +538,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:21:57.310Z",
+  "updated": "2026-12-30T14:27:22.553Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,14 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "A $200,000 sword",
+      "href": "https://www.youtube.com/watch?v=jx4XUDrjyaY",
+      "thumb": "https://i3.ytimg.com/vi/jx4XUDrjyaY/hqdefault.jpg",
+      "published": "2026-12-30T14:18:02+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "YourFriendSommi",
       "title": "🚨 Richard Heart Situation Just FLIPPED",
       "href": "https://www.youtube.com/watch?v=UkWhUgzH-pY",
@@ -88,14 +96,6 @@
       "href": "https://www.youtube.com/watch?v=x1B0yGDZ6wM",
       "thumb": "https://i1.ytimg.com/vi/x1B0yGDZ6wM/hqdefault.jpg",
       "published": "2026-12-30T03:19:28+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "No change from the top down, but change from the bottom up with cash, barter, and HEX",
-      "href": "https://www.youtube.com/watch?v=tALH0ZDPgG0",
-      "thumb": "https://i1.ytimg.com/vi/tALH0ZDPgG0/hqdefault.jpg",
-      "published": "2026-12-30T01:15:52+00:00",
       "platform": "youtube"
     },
     {
@@ -190,7 +190,7 @@
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
-      "latest": "2026-12-28T00:14:03+00:00",
+      "latest": "2026-12-28T00:22:24+00:00",
       "latestKind": "end",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
@@ -253,7 +253,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:13Z",
+      "latest": "2026-12-25T18:01:13+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -473,7 +473,7 @@
       "name": "Whitney Magic",
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
-      "latest": "2025-04-04T02:32:23+00:00",
+      "latest": "2025-04-04T14:38:03+00:00",
       "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:21:25.914Z",
+  "updated": "2026-12-30T18:26:42.163Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
       "href": "https://www.youtube.com/watch?v=TU0PDCDU2Lc",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "viewers": "99",
+      "viewers": "104",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "id": "UCu1_bDtIlBAYXoJzdcgudrA"
@@ -88,10 +88,10 @@
   "videos": [
     {
       "name": "Degen Roundtable",
-      "title": "Blow off as many of your fingers with fireworks as possible",
-      "href": "https://www.youtube.com/watch?v=Rw1gNO9NbbE",
-      "thumb": "https://i3.ytimg.com/vi/Rw1gNO9NbbE/hqdefault.jpg",
-      "published": "2026-12-30T16:22:35+00:00",
+      "title": "When a law uses the word person",
+      "href": "https://www.youtube.com/watch?v=dJKHui4Wzbs",
+      "thumb": "https://i1.ytimg.com/vi/dJKHui4Wzbs/hqdefault.jpg",
+      "published": "2026-12-30T18:23:26+00:00",
       "platform": "youtube"
     },
     {
@@ -457,7 +457,7 @@
       "name": "KvltDeDi",
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
-      "latest": "2025-08-15T22:38:07+00:00",
+      "latest": "2025-08-16T10:46:27+00:00",
       "latestKind": "end",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
@@ -484,7 +484,7 @@
       "name": "Whitney Magic",
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
-      "latest": "2025-04-04T02:32:23+00:00",
+      "latest": "2025-04-04T14:38:03+00:00",
       "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
@@ -576,11 +576,11 @@
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
       "href": "https://www.youtube.com/watch?v=TU0PDCDU2Lc",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "viewers": "99",
+      "viewers": "104",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "id": "UCu1_bDtIlBAYXoJzdcgudrA"
     }
   ],
-  "lastLiveAt": "2026-12-30T18:21:25.914Z"
+  "lastLiveAt": "2026-12-30T18:26:42.163Z"
 }

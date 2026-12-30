@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:35:12.189Z",
+  "updated": "2026-12-30T16:40:53.591Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,19 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "SaintWolfVision",
       "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
       "href": "https://www.youtube.com/watch?v=aFq_bsfPnPQ",
       "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
-      "start": "2026-12-30T16:33:00+00:00",
+      "viewers": "37",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live"
-    },
+      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
+    }
+  ],
+  "upcoming": [
     {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",
@@ -243,15 +245,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Chrispyman",
-      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
-      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
-      "latest": "2026-12-28T11:05:41+00:00",
-      "latestKind": "end",
-      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
-      "platform": "youtube"
-    },
-    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
@@ -267,6 +260,15 @@
       "latest": "2026-12-28T00:14:03+00:00",
       "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i2.ytimg.com/vi/a6SP793fwvc/hqdefault.jpg",
+      "latest": "2026-12-27T22:45:03+00:00",
+      "latestKind": "end",
+      "title": "HEX T-SHARE REPORT | The Great T-Share Contraction | December 27, 2026 | HEX Day 2582",
       "platform": "youtube"
     },
     {
@@ -288,30 +290,21 @@
       "platform": "youtube"
     },
     {
-      "name": "SaintWolfVision",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/AoPmkATl0IQ/hqdefault.jpg",
-      "latest": "2026-12-27T03:33:06+00:00",
-      "latestKind": "end",
-      "title": "Richard Heart Sends a Message | Next for PulseChain?",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
-      "latest": "2026-12-26T12:50:42+00:00",
-      "latestKind": "end",
-      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
-      "platform": "youtube"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
       "latestKind": "published",
       "title": "Dollar Cost Crypto Live Stream",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
+      "latest": "2026-12-26T00:35:47+00:00",
+      "latestKind": "end",
+      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
       "platform": "youtube"
     },
     {
@@ -449,7 +442,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-26T11:51:30+00:00",
+      "latest": "2026-08-25T23:43:12+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -574,8 +567,8 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "published",
+      "latest": "2023-11-27T10:29:25+00:00",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -624,6 +617,17 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-30T15:31:09.185Z"
+  "lastLive": [
+    {
+      "name": "SaintWolfVision",
+      "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
+      "href": "https://www.youtube.com/watch?v=aFq_bsfPnPQ",
+      "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
+      "viewers": "37",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "id": "UCCA9EFJfL4oKPy5Lr9Vw10A"
+    }
+  ],
+  "lastLiveAt": "2026-12-30T16:40:53.591Z"
 }

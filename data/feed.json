@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T03:06:47.323Z",
+  "updated": "2026-12-31T03:15:32.509Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "REading The TIMES (news of the day)",
       "href": "https://www.youtube.com/watch?v=0hRijNQOIgA",
       "thumb": "https://i1.ytimg.com/vi/0hRijNQOIgA/hqdefault.jpg",
-      "viewers": "8",
+      "viewers": "9",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
@@ -83,14 +83,6 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/s0R6kxFqlpk/hqdefault.jpg",
       "published": "2026-12-31T01:55:26+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Makeup and filters are demonic",
-      "href": "https://www.youtube.com/watch?v=VqCdvBEMAfE",
-      "thumb": "https://i3.ytimg.com/vi/VqCdvBEMAfE/hqdefault.jpg",
-      "published": "2026-12-31T01:00:38+00:00",
       "platform": "youtube"
     },
     {
@@ -166,6 +158,22 @@
       "platform": "youtube"
     },
     {
+      "name": "Dollar Cost Crypto",
+      "title": "Dollar Cost Crypto Live Stream",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
+      "published": "2026-12-26T10:35:25+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
+      "published": "2026-12-26T00:35:47+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "AwildSJ",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
@@ -179,14 +187,6 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "published": "2026-12-25T18:28:04+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
-      "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
-      "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
-      "published": "2026-12-23T12:26:36+00:00",
       "platform": "youtube"
     },
     {
@@ -318,7 +318,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Dollar Cost Crypto Live Stream",
       "platform": "youtube"
     },
@@ -327,7 +327,7 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i4.ytimg.com/vi/KiYc0gDIt6w/hqdefault.jpg",
       "latest": "2026-12-26T00:35:47+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Building an Abundant Economy |  #abundance,#defi,#liquidity",
       "platform": "youtube"
     },
@@ -556,7 +556,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -592,7 +592,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -609,7 +609,7 @@
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
       "latest": "2022-07-18T17:15:45+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
     },
@@ -618,7 +618,7 @@
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
       "latest": "2022-05-07T21:15:08+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },
@@ -647,11 +647,11 @@
       "title": "REading The TIMES (news of the day)",
       "href": "https://www.youtube.com/watch?v=0hRijNQOIgA",
       "thumb": "https://i1.ytimg.com/vi/0hRijNQOIgA/hqdefault.jpg",
-      "viewers": "8",
+      "viewers": "9",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
     }
   ],
-  "lastLiveAt": "2026-12-31T03:06:47.323Z"
+  "lastLiveAt": "2026-12-31T03:15:32.509Z"
 }

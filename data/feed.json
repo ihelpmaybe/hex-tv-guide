@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:57:23.901Z",
+  "updated": "2026-12-31T00:03:00.225Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -191,20 +191,20 @@
   "offline": [
     {
       "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i3.ytimg.com/vi/rYMFYj-nXYI/hqdefault.jpg",
+      "latest": "2026-12-30T23:26:30+00:00",
+      "latestKind": "end",
+      "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "latest": "2026-12-30T23:26:26.241421Z",
       "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/rYMFYj-nXYI/hqdefault.jpg",
-      "latest": "2026-12-30T22:27:29+00:00",
-      "latestKind": "end",
-      "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
-      "platform": "youtube"
     },
     {
       "name": "Chrispyman",
@@ -228,7 +228,7 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i2.ytimg.com/vi/m4ZuivJQuW0/hqdefault.jpg",
-      "latest": "2026-12-30T14:36:43+00:00",
+      "latest": "2026-12-30T15:36:47+00:00",
       "latestKind": "end",
       "title": "STARKNET, VENICE TOKEN AND ZCASH HINT AT INCOMING PULSECHAIN AND HEX GAINS IN 2027!!!!!!",
       "platform": "youtube"
@@ -326,7 +326,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:32:07+00:00",
+      "latest": "2026-12-25T18:01:13+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"

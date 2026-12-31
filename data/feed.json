@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:37:04.008Z",
+  "updated": "2026-12-31T00:42:42.568Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -85,19 +85,19 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "The people have all the power",
+      "href": "https://www.youtube.com/watch?v=la8ZBNMaisU",
+      "thumb": "https://i1.ytimg.com/vi/la8ZBNMaisU/hqdefault.jpg",
+      "published": "2026-12-31T00:21:59+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i3.ytimg.com/vi/rYMFYj-nXYI/hqdefault.jpg",
       "published": "2026-12-30T23:26:30+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "Until I start doing things myself",
-      "href": "https://www.youtube.com/watch?v=86y86RcZlHs",
-      "thumb": "https://i1.ytimg.com/vi/86y86RcZlHs/hqdefault.jpg",
-      "published": "2026-12-30T22:21:18+00:00",
       "platform": "youtube"
     },
     {

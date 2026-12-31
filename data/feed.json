@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:42:17.142Z",
+  "updated": "2026-12-31T10:47:21.366Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Crypto Seven",
+      "title": "CRYPTO PUMPS AS ZCASH , NEAR PROTOCOL , HYPERLIQUID , HEX AND PULSECHAIN SEEN AS SAFEST PLACE TO BE",
+      "href": "https://www.youtube.com/watch?v=6qZw-8y7QEQ",
+      "thumb": "https://i3.ytimg.com/vi/6qZw-8y7QEQ/hqdefault.jpg",
+      "start": "2026-12-31T11:10:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
     {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",

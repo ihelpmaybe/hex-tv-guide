@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:12:23.726Z",
+  "updated": "2026-12-31T11:17:12.943Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,19 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "Crypto Seven",
       "title": "CRYPTO PUMPS AS ZCASH , NEAR PROTOCOL , HYPERLIQUID , HEX AND PULSECHAIN SEEN AS SAFEST PLACE TO BE",
       "href": "https://www.youtube.com/watch?v=6qZw-8y7QEQ",
       "thumb": "https://i3.ytimg.com/vi/6qZw-8y7QEQ/hqdefault.jpg",
-      "start": "2026-12-31T11:10:00+00:00",
+      "viewers": "9",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "upcoming": [
     {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",
@@ -194,15 +196,6 @@
       "latest": "2026-12-30T17:47:17Z",
       "latestKind": "end",
       "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/m4ZuivJQuW0/hqdefault.jpg",
-      "latest": "2026-12-30T15:36:47Z",
-      "latestKind": "end",
-      "title": "STARKNET, VENICE TOKEN AND ZCASH HINT AT INCOMING PULSECHAIN AND HEX GAINS IN 2027!!!!!!",
       "platform": "youtube"
     },
     {
@@ -568,6 +561,17 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2026-12-31T03:55:11.783Z"
+  "lastLive": [
+    {
+      "name": "Crypto Seven",
+      "title": "CRYPTO PUMPS AS ZCASH , NEAR PROTOCOL , HYPERLIQUID , HEX AND PULSECHAIN SEEN AS SAFEST PLACE TO BE",
+      "href": "https://www.youtube.com/watch?v=6qZw-8y7QEQ",
+      "thumb": "https://i3.ytimg.com/vi/6qZw-8y7QEQ/hqdefault.jpg",
+      "viewers": "9",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "lastLiveAt": "2026-12-31T11:17:12.943Z"
 }

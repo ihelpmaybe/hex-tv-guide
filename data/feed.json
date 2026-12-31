@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:34:08.124Z",
+  "updated": "2026-12-31T15:40:01.801Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -75,14 +75,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "The court asked for bail, so I sent them a $2,000 invoice",
-      "href": "https://www.youtube.com/watch?v=KLB1C3rCj_c",
-      "thumb": "https://i4.ytimg.com/vi/KLB1C3rCj_c/hqdefault.jpg",
-      "published": "2026-12-31T14:42:18+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "title": "THREE DATES IN JANUARY THAT MIGHT SEND ZCASH PULSECHAIN STARKNET AND VENICE TOKEN TO THE MOON!!!!!",
       "href": "https://www.youtube.com/watch?v=_aoQaBQyOII",
@@ -136,6 +128,14 @@
       "href": "https://www.youtube.com/watch?v=x1B0yGDZ6wM",
       "thumb": "https://i1.ytimg.com/vi/x1B0yGDZ6wM/hqdefault.jpg",
       "published": "2026-12-30T03:19:28+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Degen Roundtable",
+      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
+      "published": "2026-12-28T13:57:33+00:00",
       "platform": "youtube"
     },
     {
@@ -272,7 +272,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "latest": "2026-12-30T19:36:25+00:00",
+      "latest": "2026-12-30T20:28:34+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -299,7 +299,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
       "latest": "2026-12-28T13:57:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
@@ -325,7 +325,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:13Z",
+      "latest": "2026-12-25T18:32:07+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -554,7 +554,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

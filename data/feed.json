@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:02:00.252Z",
+  "updated": "2026-12-31T17:08:11.500Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,6 +76,14 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "Corporations are citizens",
+      "href": "https://www.youtube.com/watch?v=baJLVLoqIvU",
+      "thumb": "https://i3.ytimg.com/vi/baJLVLoqIvU/hqdefault.jpg",
+      "published": "2026-12-31T16:19:44+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Hex Asians",
       "title": "Bye Bye 2026, Let bygones be bygones.",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
@@ -137,14 +145,6 @@
       "href": "https://www.youtube.com/watch?v=x1B0yGDZ6wM",
       "thumb": "https://i1.ytimg.com/vi/x1B0yGDZ6wM/hqdefault.jpg",
       "published": "2026-12-30T03:19:28+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "published": "2026-12-28T01:42:39+00:00",
       "platform": "youtube"
     },
     {
@@ -210,7 +210,7 @@
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/X0tJY-4FsPQ/hqdefault.jpg",
-      "latest": "2026-12-31T13:00:46+00:00",
+      "latest": "2026-12-31T14:11:54+00:00",
       "latestKind": "end",
       "title": "\"fire sale is completed for now.\" What Happened to Atropa?",
       "platform": "youtube"
@@ -307,8 +307,8 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-28T01:42:39+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-28T13:57:33+00:00",
+      "latestKind": "end",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
@@ -590,7 +590,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-27T10:29:25+00:00",
+      "latest": "2023-11-26T22:27:35+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"

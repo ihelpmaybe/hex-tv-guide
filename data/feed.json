@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:30:39.553Z",
+  "updated": "2026-12-31T13:36:34.640Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "\"fire sale is completed for now.\" What Happened to Atropa?",
       "href": "https://www.youtube.com/watch?v=X0tJY-4FsPQ",
       "thumb": "https://i1.ytimg.com/vi/X0tJY-4FsPQ/hqdefault.jpg",
-      "viewers": "36",
+      "viewers": "44",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
@@ -162,10 +162,19 @@
       "platform": "youtube"
     },
     {
+      "name": "PulseRayVision",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
+      "latest": "2026-12-31T04:49:13+00:00",
+      "latestKind": "end",
+      "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
+      "platform": "youtube"
+    },
+    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/0hRijNQOIgA/hqdefault.jpg",
-      "latest": "2026-12-31T03:57:36Z",
+      "latest": "2026-12-31T03:57:36+00:00",
       "latestKind": "end",
       "title": "REading The TIMES (news of the day)",
       "platform": "youtube"
@@ -177,15 +186,6 @@
       "latest": "2026-12-31T03:49:50+00:00",
       "latestKind": "end",
       "title": "Just Thoughts",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
-      "latest": "2026-12-31T03:47:54+00:00",
-      "latestKind": "end",
-      "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
       "platform": "youtube"
     },
     {
@@ -235,8 +235,8 @@
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
-      "latest": "2026-12-28T14:10:00Z",
-      "latestKind": "start",
+      "latest": "2026-12-28T06:15:39+00:00",
+      "latestKind": "end",
       "title": "Bye Bye 2026, Let bygones be bygones.",
       "platform": "youtube"
     },
@@ -322,20 +322,20 @@
     },
     {
       "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
+      "latest": "2026-12-12T12:33:18+00:00",
+      "latestKind": "end",
+      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
       "latest": "2026-12-12T00:10:04.202903Z",
       "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
       "platform": "twitch"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i4.ytimg.com/vi/_fnuVJgg7JA/hqdefault.jpg",
-      "latest": "2026-12-12T00:09:58Z",
-      "latestKind": "end",
-      "title": "Happy Hour with The Fed... D-Fed... THE FEDERATOR... David Feder",
-      "platform": "youtube"
     },
     {
       "name": "RHMax",
@@ -350,7 +350,7 @@
       "name": "Fat Sammy",
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T20:01:57Z",
+      "latest": "2026-12-07T20:01:57+00:00",
       "latestKind": "end",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
@@ -359,7 +359,7 @@
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T07:09:59Z",
+      "latest": "2026-12-05T07:09:59+00:00",
       "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
@@ -482,7 +482,7 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T05:12:05Z",
+      "latest": "2025-07-11T05:12:05+00:00",
       "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
@@ -583,11 +583,11 @@
       "title": "\"fire sale is completed for now.\" What Happened to Atropa?",
       "href": "https://www.youtube.com/watch?v=X0tJY-4FsPQ",
       "thumb": "https://i1.ytimg.com/vi/X0tJY-4FsPQ/hqdefault.jpg",
-      "viewers": "36",
+      "viewers": "44",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
     }
   ],
-  "lastLiveAt": "2026-12-31T13:30:39.553Z"
+  "lastLiveAt": "2026-12-31T13:36:34.640Z"
 }

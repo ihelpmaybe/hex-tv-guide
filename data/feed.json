@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:30:12.276Z",
+  "updated": "2026-12-31T18:36:28.174Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "Cabana's Market Call - Bring on 2027!",
       "href": "https://www.youtube.com/watch?v=H_PgS3rOa2M",
       "thumb": "https://i1.ytimg.com/vi/H_PgS3rOa2M/hqdefault.jpg",
-      "viewers": "10",
+      "viewers": "12",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "id": "UCKL7h03mmp7Rjwl-Uvv-iwQ"
@@ -110,14 +110,6 @@
       "platform": "youtube"
     },
     {
-      "name": "DukeOfBooze",
-      "title": "The Beauty in an Ordinary Day",
-      "href": "https://www.youtube.com/watch?v=PhwRY2C7dzs",
-      "thumb": "https://i1.ytimg.com/vi/PhwRY2C7dzs/hqdefault.jpg",
-      "published": "2026-12-31T13:29:02+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -134,19 +126,19 @@
       "platform": "youtube"
     },
     {
+      "name": "DukeOfBooze",
+      "title": "REading The TIMES (news of the day)",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/0hRijNQOIgA/hqdefault.jpg",
+      "published": "2026-12-31T03:57:36+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "title": "Bitcoin Hits $50000! Outlook for 2027?!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/s0R6kxFqlpk/hqdefault.jpg",
       "published": "2026-12-31T01:55:26+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Makeup and filters are demonic",
-      "href": "https://www.youtube.com/watch?v=VqCdvBEMAfE",
-      "thumb": "https://i3.ytimg.com/vi/VqCdvBEMAfE/hqdefault.jpg",
-      "published": "2026-12-31T01:00:38+00:00",
       "platform": "youtube"
     },
     {
@@ -171,6 +163,14 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "published": "2026-12-28T00:14:03+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Dollar Cost Crypto Live Stream",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
+      "published": "2026-12-26T10:35:25+00:00",
       "platform": "youtube"
     },
     {
@@ -203,7 +203,7 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
-      "latest": "2026-12-31T17:55:36+00:00",
+      "latest": "2026-12-31T16:53:13+00:00",
       "latestKind": "end",
       "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
       "platform": "youtube"
@@ -224,6 +224,15 @@
       "latest": "2026-12-31T14:11:54+00:00",
       "latestKind": "end",
       "title": "\"fire sale is completed for now.\" What Happened to Atropa?",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i3.ytimg.com/vi/rYMFYj-nXYI/hqdefault.jpg",
+      "latest": "2026-12-31T11:27:37+00:00",
+      "latestKind": "end",
+      "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "platform": "youtube"
     },
     {
@@ -249,7 +258,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/0hRijNQOIgA/hqdefault.jpg",
       "latest": "2026-12-31T03:57:36+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "REading The TIMES (news of the day)",
       "platform": "youtube"
     },
@@ -260,15 +269,6 @@
       "latest": "2026-12-31T01:55:26+00:00",
       "latestKind": "published",
       "title": "Bitcoin Hits $50000! Outlook for 2027?!",
-      "platform": "youtube"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/rYMFYj-nXYI/hqdefault.jpg",
-      "latest": "2026-12-30T23:26:30+00:00",
-      "latestKind": "end",
-      "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "platform": "youtube"
     },
     {
@@ -309,7 +309,7 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-28T01:42:39+00:00",
+      "latest": "2026-12-28T13:57:33+00:00",
       "latestKind": "end",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
@@ -328,7 +328,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Dollar Cost Crypto Live Stream",
       "platform": "youtube"
     },
@@ -336,7 +336,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:13+00:00",
+      "latest": "2026-12-25T18:32:07+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -345,7 +345,7 @@
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:12+00:00",
+      "latest": "2026-12-25T18:28:04+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -390,7 +390,7 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-08T08:10:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -450,7 +450,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -477,7 +477,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-28T11:58:01+00:00",
+      "latest": "2026-05-27T23:37:35+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -531,7 +531,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T17:31:51+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -548,7 +548,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -631,7 +631,7 @@
       "title": "Cabana's Market Call - Bring on 2027!",
       "href": "https://www.youtube.com/watch?v=H_PgS3rOa2M",
       "thumb": "https://i1.ytimg.com/vi/H_PgS3rOa2M/hqdefault.jpg",
-      "viewers": "10",
+      "viewers": "12",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "id": "UCKL7h03mmp7Rjwl-Uvv-iwQ"
@@ -645,5 +645,5 @@
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2026-12-31T18:30:12.276Z"
+  "lastLiveAt": "2026-12-31T18:36:28.174Z"
 }

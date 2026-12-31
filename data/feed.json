@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:15:33.512Z",
+  "updated": "2026-12-31T05:17:52.563Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -72,14 +72,6 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "",
       "published": "2026-12-31T04:00:42.331Z",
-      "platform": "youtube"
-    },
-    {
-      "name": "Kryptonite Show",
-      "title": "Bitcoin Hits $50000! Outlook for 2027?!",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/s0R6kxFqlpk/hqdefault.jpg",
-      "published": "2026-12-31T01:55:26+00:00",
       "platform": "youtube"
     },
     {
@@ -210,7 +202,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/s0R6kxFqlpk/hqdefault.jpg",
       "latest": "2026-12-31T01:55:26+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Bitcoin Hits $50000! Outlook for 2027?!",
       "platform": "youtube"
     },
@@ -634,7 +626,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }

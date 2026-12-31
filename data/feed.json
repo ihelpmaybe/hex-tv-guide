@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:25:09.895Z",
+  "updated": "2026-12-31T05:27:28.644Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,14 +66,6 @@
     }
   ],
   "videos": [
-    {
-      "name": "DukeOfBooze",
-      "title": "",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "",
-      "published": "2026-12-31T04:00:42.331Z",
-      "platform": "youtube"
-    },
     {
       "name": "Kryptonite Show",
       "title": "Bitcoin Hits $50000! Outlook for 2027?!",
@@ -179,6 +171,14 @@
       "platform": "youtube"
     },
     {
+      "name": "DiscourseSyndicate",
+      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
+      "published": "2026-12-25T18:01:12+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Vibra Finance",
       "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
@@ -199,10 +199,10 @@
     {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "",
-      "latest": "2026-12-31T04:00:42.331Z",
-      "latestKind": "published",
-      "title": "",
+      "thumb": "https://i1.ytimg.com/vi/0hRijNQOIgA/hqdefault.jpg",
+      "latest": "2026-12-31T03:57:36+00:00",
+      "latestKind": "end",
+      "title": "REading The TIMES (news of the day)",
       "platform": "youtube"
     },
     {
@@ -343,7 +343,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "latest": "2026-12-25T18:01:12+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:57:33.785Z",
+  "updated": "2026-12-31T12:01:59.693Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,18 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "Crypto Seven",
-      "title": "CRYPTO PUMPS AS ZCASH , NEAR PROTOCOL , HYPERLIQUID , HEX AND PULSECHAIN SEEN AS SAFEST PLACE TO BE",
-      "href": "https://www.youtube.com/watch?v=6qZw-8y7QEQ",
-      "thumb": "https://i3.ytimg.com/vi/6qZw-8y7QEQ/hqdefault.jpg",
-      "viewers": "35",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Mati Allin",
@@ -127,6 +116,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i3.ytimg.com/vi/6qZw-8y7QEQ/hqdefault.jpg",
+      "latest": "2026-12-31T10:41:48+00:00",
+      "latestKind": "end",
+      "title": "CRYPTO PUMPS AS ZCASH , NEAR PROTOCOL , HYPERLIQUID , HEX AND PULSECHAIN SEEN AS SAFEST PLACE TO BE",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",

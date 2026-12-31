@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:35:17.424Z",
+  "updated": "2026-12-31T14:41:24.495Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,6 +66,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "Crypto Seven",
+      "title": "THREE DATES IN JANUARY THAT MIGHT SEND ZCASH PULSECHAIN STARKNET AND VENICE TOKEN TO THE MOON!!!!!",
+      "href": "https://www.youtube.com/watch?v=_aoQaBQyOII",
+      "thumb": "https://i4.ytimg.com/vi/_aoQaBQyOII/hqdefault.jpg",
+      "published": "2026-12-31T14:26:37+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "PulseRayVision",
       "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
@@ -226,6 +234,15 @@
       "platform": "youtube"
     },
     {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i2.ytimg.com/vi/m4ZuivJQuW0/hqdefault.jpg",
+      "latest": "2026-12-31T03:42:29+00:00",
+      "latestKind": "end",
+      "title": "STARKNET, VENICE TOKEN AND ZCASH HINT AT INCOMING PULSECHAIN AND HEX GAINS IN 2027!!!!!!",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/s0R6kxFqlpk/hqdefault.jpg",
@@ -258,15 +275,6 @@
       "latest": "2026-12-30T17:47:17+00:00",
       "latestKind": "published",
       "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i2.ytimg.com/vi/m4ZuivJQuW0/hqdefault.jpg",
-      "latest": "2026-12-30T15:36:47+00:00",
-      "latestKind": "end",
-      "title": "STARKNET, VENICE TOKEN AND ZCASH HINT AT INCOMING PULSECHAIN AND HEX GAINS IN 2027!!!!!!",
       "platform": "youtube"
     },
     {

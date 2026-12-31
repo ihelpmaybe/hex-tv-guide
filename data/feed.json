@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:50:01.595Z",
+  "updated": "2026-12-31T16:55:52.887Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,15 @@
   "featured": [],
   "live": [],
   "upcoming": [
+    {
+      "name": "Crypto Seven",
+      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
+      "href": "https://www.youtube.com/watch?v=Lgv1XZRDKAU",
+      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
+      "start": "2026-12-31T17:20:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
+    },
     {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",
@@ -510,7 +519,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },

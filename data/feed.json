@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T03:57:58.192Z",
+  "updated": "2026-12-31T04:00:42.338Z",
   "videoDays": 14,
-  "missed": 1,
+  "missed": 0,
   "youtube": 42,
   "twitch": 8,
   "telegram": [
@@ -66,6 +66,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "DukeOfBooze",
+      "title": "",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "",
+      "published": "2026-12-31T04:00:42.331Z",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "title": "Bitcoin Hits $50000! Outlook for 2027?!",
@@ -196,6 +204,15 @@
     }
   ],
   "offline": [
+    {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "",
+      "latest": "2026-12-31T04:00:42.331Z",
+      "latestKind": "published",
+      "title": "",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -474,7 +491,7 @@
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
       "latest": "2026-06-04T01:40:50+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
     },
@@ -627,13 +644,6 @@
       "latest": "2021-11-18T19:17:48+00:00",
       "latestKind": "published",
       "title": "The Hexy Bastard Show",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "",
-      "latest": null,
       "platform": "youtube"
     }
   ],

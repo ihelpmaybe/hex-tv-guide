@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:12:37.096Z",
+  "updated": "2026-12-31T14:18:08.862Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -147,14 +147,6 @@
       "platform": "youtube"
     },
     {
-      "name": "DiscourseSyndicate",
-      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
-      "published": "2026-12-25T18:01:12+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Coexistence Steven",
       "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
       "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
@@ -193,7 +185,7 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i3.ytimg.com/vi/6qZw-8y7QEQ/hqdefault.jpg",
-      "latest": "2026-12-31T10:41:48+00:00",
+      "latest": "2026-12-31T12:00:13+00:00",
       "latestKind": "end",
       "title": "CRYPTO PUMPS AS ZCASH , NEAR PROTOCOL , HYPERLIQUID , HEX AND PULSECHAIN SEEN AS SAFEST PLACE TO BE",
       "platform": "youtube"
@@ -327,7 +319,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "latest": "2026-12-25T18:01:12+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },
@@ -475,7 +467,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -501,7 +493,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:46:53+00:00",
+      "latest": "2025-11-07T07:34:56+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -623,17 +615,6 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [
-    {
-      "name": "Coexistence Steven",
-      "title": "\"fire sale is completed for now.\" What Happened to Atropa?",
-      "href": "https://www.youtube.com/watch?v=X0tJY-4FsPQ",
-      "thumb": "https://i1.ytimg.com/vi/X0tJY-4FsPQ/hqdefault.jpg",
-      "viewers": "81",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "id": "UCFO_al51LpPRg5kxVfFYB1w"
-    }
-  ],
+  "lastLive": [],
   "lastLiveAt": "2026-12-31T14:06:36.610Z"
 }

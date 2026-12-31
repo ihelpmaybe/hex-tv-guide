@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:17:52.563Z",
+  "updated": "2026-12-31T05:20:12.000Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -75,11 +75,27 @@
       "platform": "youtube"
     },
     {
+      "name": "Kryptonite Show",
+      "title": "Bitcoin Hits $50000! Outlook for 2027?!",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/s0R6kxFqlpk/hqdefault.jpg",
+      "published": "2026-12-31T01:55:26+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "pulsechain is playing to win - Live Crypto AMA Bitcoin HEX Ethereum",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i3.ytimg.com/vi/rYMFYj-nXYI/hqdefault.jpg",
       "published": "2026-12-30T22:27:29+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Chrispyman",
+      "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
+      "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
+      "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
+      "published": "2026-12-30T19:36:25+00:00",
       "platform": "youtube"
     },
     {
@@ -202,7 +218,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/s0R6kxFqlpk/hqdefault.jpg",
       "latest": "2026-12-31T01:55:26+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Bitcoin Hits $50000! Outlook for 2027?!",
       "platform": "youtube"
     },
@@ -228,7 +244,7 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
       "latest": "2026-12-30T19:36:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
       "platform": "youtube"
     },
@@ -626,7 +642,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }

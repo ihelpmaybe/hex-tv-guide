@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:27:28.644Z",
+  "updated": "2026-12-31T05:30:02.702Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -66,6 +66,14 @@
     }
   ],
   "videos": [
+    {
+      "name": "DukeOfBooze",
+      "title": "REading The TIMES (news of the day)",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/0hRijNQOIgA/hqdefault.jpg",
+      "published": "2026-12-31T03:57:36+00:00",
+      "platform": "youtube"
+    },
     {
       "name": "Kryptonite Show",
       "title": "Bitcoin Hits $50000! Outlook for 2027?!",
@@ -201,7 +209,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/0hRijNQOIgA/hqdefault.jpg",
       "latest": "2026-12-31T03:57:36+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "REading The TIMES (news of the day)",
       "platform": "youtube"
     },

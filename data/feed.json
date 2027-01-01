@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:16:04.732Z",
+  "updated": "2027-01-01T23:21:33.194Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -78,6 +78,14 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "🧃 2027 Started With A Dump",
+      "href": "https://www.youtube.com/watch?v=Cp6HMYvngQE",
+      "thumb": "https://i4.ytimg.com/vi/Cp6HMYvngQE/hqdefault.jpg",
+      "published": "2027-01-01T22:15:37+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "title": "Real inflation and heating oil",
       "href": "https://www.youtube.com/watch?v=jS3MQ4e1Ro4",
@@ -115,14 +123,6 @@
       "href": "https://www.youtube.com/watch?v=x1B0yGDZ6wM",
       "thumb": "https://i1.ytimg.com/vi/x1B0yGDZ6wM/hqdefault.jpg",
       "published": "2026-12-30T03:19:28+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
-      "published": "2026-12-28T00:14:03+00:00",
       "platform": "youtube"
     },
     {
@@ -271,7 +271,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "latest": "2026-12-28T00:14:03+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },
@@ -324,7 +324,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "latest": "2026-12-17T21:38:20+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
@@ -402,7 +402,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-26T11:51:30+00:00",
+      "latest": "2026-08-25T23:43:12+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -482,7 +482,7 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T17:31:51+00:00",
+      "latest": "2025-07-11T05:12:05+00:00",
       "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
@@ -492,7 +492,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -553,7 +553,7 @@
       "name": "HodlDog",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
-      "latest": "2022-05-07T21:29:21+00:00",
+      "latest": "2022-05-07T21:15:08+00:00",
       "latestKind": "end",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
@@ -589,5 +589,5 @@
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
     }
   ],
-  "lastLiveAt": "2027-01-01T23:16:04.732Z"
+  "lastLiveAt": "2027-01-01T23:21:33.194Z"
 }

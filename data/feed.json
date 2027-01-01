@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:14:14.553Z",
+  "updated": "2027-01-01T05:16:59.355Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -116,14 +116,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "\"fire sale is completed for now.\" What Happened to Atropa?",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i1.ytimg.com/vi/X0tJY-4FsPQ/hqdefault.jpg",
-      "published": "2026-12-31T14:11:54+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
@@ -194,6 +186,14 @@
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "published": "2026-12-25T18:01:12+00:00",
       "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
+      "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
+      "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
+      "published": "2026-12-23T12:26:36+00:00",
+      "platform": "youtube"
     }
   ],
   "offline": [
@@ -263,7 +263,7 @@
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/X0tJY-4FsPQ/hqdefault.jpg",
       "latest": "2026-12-31T14:11:54+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "\"fire sale is completed for now.\" What Happened to Atropa?",
       "platform": "youtube"
     },
@@ -475,7 +475,7 @@
       "href": "https://www.youtube.com/channel/UC37DrVjhgdSssYr_EaHjG-g/live",
       "thumb": "https://i4.ytimg.com/vi/O-I3RBasFAI/hqdefault.jpg",
       "latest": "2026-08-14T22:55:49+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Is Crypto Really Dead?",
       "platform": "youtube"
     },

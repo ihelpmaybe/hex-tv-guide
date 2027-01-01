@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:49:01.828Z",
+  "updated": "2027-01-01T14:54:44.148Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -261,15 +261,6 @@
       "platform": "youtube"
     },
     {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/0hRijNQOIgA/hqdefault.jpg",
-      "latest": "2026-12-31T05:20:13+00:00",
-      "latestKind": "end",
-      "title": "REading The TIMES (news of the day)",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
@@ -285,6 +276,15 @@
       "latest": "2026-12-31T04:26:00+00:00",
       "latestKind": "published",
       "title": "Just Thoughts",
+      "platform": "youtube"
+    },
+    {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/0hRijNQOIgA/hqdefault.jpg",
+      "latest": "2026-12-31T03:57:36Z",
+      "latestKind": "end",
+      "title": "REading The TIMES (news of the day)",
       "platform": "youtube"
     },
     {

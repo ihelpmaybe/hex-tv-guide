@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:14:33.252Z",
+  "updated": "2027-01-01T03:17:56.502Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -75,14 +75,6 @@
     }
   ],
   "videos": [
-    {
-      "name": "YourFriendSommi",
-      "title": "Could 2027 Be Crypto's Second Chance?",
-      "href": "https://www.youtube.com/watch?v=1pW0A5zlmrw",
-      "thumb": "https://i2.ytimg.com/vi/1pW0A5zlmrw/hqdefault.jpg",
-      "published": "2027-01-01T02:00:36+00:00",
-      "platform": "youtube"
-    },
     {
       "name": "CryptoCoffee",
       "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
@@ -164,6 +156,14 @@
       "platform": "youtube"
     },
     {
+      "name": "YourFriendSommi",
+      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
+      "published": "2026-12-28T00:22:24+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Dollar Cost Crypto",
       "title": "Dollar Cost Crypto Live Stream",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
@@ -193,7 +193,7 @@
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/wlfHSlrF5k8/hqdefault.jpg",
-      "latest": "2027-01-01T02:35:45+00:00",
+      "latest": "2027-01-01T01:23:50+00:00",
       "latestKind": "end",
       "title": "Bitcoin Hits $50000! Outlook for 2027?!",
       "platform": "youtube"
@@ -326,7 +326,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "latest": "2026-12-28T00:22:24+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },
@@ -441,7 +441,7 @@
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
       "latest": "2026-10-12T09:34:43+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
     },
@@ -457,8 +457,8 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
-      "latestKind": "published",
+      "latest": "2026-08-26T11:51:30+00:00",
+      "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
     },

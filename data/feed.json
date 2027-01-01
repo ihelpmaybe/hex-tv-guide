@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:11:03.734Z",
+  "updated": "2027-01-01T22:16:54.001Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,19 +55,11 @@
   "featured": [],
   "live": [
     {
-      "name": "DJcRYPTOMATic",
-      "title": "[HEX-N-LOUNGE] :: [live by request - open format stream] :: [you decide the playlist] :: [ENG/GER/FR]",
-      "href": "https://twitch.tv/dj_cryptomatic",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 73,
-      "platform": "twitch"
-    },
-    {
       "name": "DukeOfBooze",
       "title": "HuDa TRIVIA",
       "href": "https://www.youtube.com/watch?v=hUHN7QOPtok",
       "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "viewers": "3",
+      "viewers": "4",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
@@ -86,27 +78,19 @@
   ],
   "videos": [
     {
-      "name": "Degen Roundtable",
-      "title": "Real inflation and heating oil",
-      "href": "https://www.youtube.com/watch?v=jS3MQ4e1Ro4",
-      "thumb": "https://i3.ytimg.com/vi/jS3MQ4e1Ro4/hqdefault.jpg",
-      "published": "2027-01-01T20:18:50+00:00",
+      "name": "Kryptonite Show",
+      "title": "Bitcoin Hits $50000! Outlook for 2027?!",
+      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
+      "thumb": "https://i4.ytimg.com/vi/wlfHSlrF5k8/hqdefault.jpg",
+      "published": "2027-01-01T02:35:45+00:00",
       "platform": "youtube"
     },
     {
-      "name": "YourFriendSommi",
-      "title": "Bitcoin Miners Are Lying To You",
-      "href": "https://www.youtube.com/watch?v=5u6zrdev_5E",
-      "thumb": "https://i2.ytimg.com/vi/5u6zrdev_5E/hqdefault.jpg",
-      "published": "2027-01-01T14:00:01+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Be careful who YOU TRUST in crypto",
-      "href": "https://www.youtube.com/watch?v=rq-tDtZi2ak",
-      "thumb": "https://i3.ytimg.com/vi/rq-tDtZi2ak/hqdefault.jpg",
-      "published": "2027-01-01T04:15:28+00:00",
+      "name": "Hex Asians",
+      "title": "Bye Bye 2026, Let bygones be bygones.",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
+      "published": "2026-12-31T14:58:15+00:00",
       "platform": "youtube"
     },
     {
@@ -126,6 +110,30 @@
       "platform": "youtube"
     },
     {
+      "name": "PulseRayVision",
+      "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
+      "published": "2026-12-31T04:49:13+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "title": "Just Thoughts",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i4.ytimg.com/vi/kpcvV_6yGaM/hqdefault.jpg",
+      "published": "2026-12-31T04:26:00+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
+      "published": "2026-12-30T17:47:17+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "CryptoCoffee",
       "title": "could crypto really be that simple? nah...",
       "href": "https://www.youtube.com/watch?v=x1B0yGDZ6wM",
@@ -134,11 +142,35 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "title": "The First Spark, Part 3 - Chapter 21: A Thousand Thrills | Rings of Dust Audiobook",
-      "href": "https://www.youtube.com/watch?v=gxuv-hFOvdc",
-      "thumb": "https://i4.ytimg.com/vi/gxuv-hFOvdc/hqdefault.jpg",
-      "published": "2026-12-27T21:13:33+00:00",
+      "name": "Degen Roundtable",
+      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
+      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
+      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
+      "published": "2026-12-28T01:42:39+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
+      "published": "2026-12-28T00:14:03+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Dollar Cost Crypto Live Stream",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
+      "published": "2026-12-26T10:35:25+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DiscourseSyndicate",
+      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
+      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
+      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
+      "published": "2026-12-25T18:01:12+00:00",
       "platform": "youtube"
     },
     {
@@ -152,12 +184,47 @@
   ],
   "offline": [
     {
+      "name": "DJcRYPTOMATic",
+      "href": "https://twitch.tv/dj_cryptomatic",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
+      "latest": "2027-01-01T22:12:34.858524Z",
+      "title": "[HEX-N-LOUNGE] :: [live by request - open format stream] :: [you decide the playlist] :: [ENG/GER/FR]",
+      "platform": "twitch"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
+      "latest": "2027-01-01T11:11:19+00:00",
+      "latestKind": "end",
+      "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i2.ytimg.com/vi/1zmc0nzaKBU/hqdefault.jpg",
-      "latest": "2027-01-01T14:22:01+00:00",
+      "latest": "2027-01-01T10:29:07+00:00",
       "latestKind": "end",
       "title": "New Year with Dr Pegger | Vulnerabilities, Goals, Fears, Optimism #2027, #goalsetting",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i1.ytimg.com/vi/H_PgS3rOa2M/hqdefault.jpg",
+      "latest": "2027-01-01T06:54:37+00:00",
+      "latestKind": "end",
+      "title": "Cabana's Market Call - Bring on 2027!",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
+      "latest": "2027-01-01T06:06:15+00:00",
+      "latestKind": "end",
+      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
       "platform": "youtube"
     },
     {
@@ -165,7 +232,7 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/wlfHSlrF5k8/hqdefault.jpg",
       "latest": "2027-01-01T02:35:45+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Bitcoin Hits $50000! Outlook for 2027?!",
       "platform": "youtube"
     },
@@ -178,15 +245,6 @@
       "platform": "twitch"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
-      "latest": "2026-12-31T23:07:37+00:00",
-      "latestKind": "end",
-      "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
-      "platform": "youtube"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -195,29 +253,11 @@
       "platform": "twitch"
     },
     {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i1.ytimg.com/vi/H_PgS3rOa2M/hqdefault.jpg",
-      "latest": "2026-12-31T18:41:48+00:00",
-      "latestKind": "end",
-      "title": "Cabana's Market Call - Bring on 2027!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
-      "latest": "2026-12-31T17:55:36+00:00",
-      "latestKind": "end",
-      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
       "latest": "2026-12-31T14:58:15+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Bye Bye 2026, Let bygones be bygones.",
       "platform": "youtube"
     },
@@ -226,7 +266,7 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
       "latest": "2026-12-31T04:49:13+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
       "platform": "youtube"
     },
@@ -235,7 +275,7 @@
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "thumb": "https://i4.ytimg.com/vi/kpcvV_6yGaM/hqdefault.jpg",
       "latest": "2026-12-31T04:26:00+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Just Thoughts",
       "platform": "youtube"
     },
@@ -253,7 +293,7 @@
       "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
       "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
       "latest": "2026-12-30T17:47:17+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
       "platform": "youtube"
     },
@@ -262,7 +302,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
       "latest": "2026-12-28T01:42:39+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
@@ -271,7 +311,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "latest": "2026-12-28T00:14:03+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },
@@ -280,7 +320,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Dollar Cost Crypto Live Stream",
       "platform": "youtube"
     },
@@ -288,7 +328,7 @@
       "name": "AwildSJ",
       "href": "https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live",
       "thumb": "https://i3.ytimg.com/vi/JfbOoQbxPdc/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:13+00:00",
+      "latest": "2026-12-25T18:32:07+00:00",
       "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
@@ -298,7 +338,7 @@
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
       "latest": "2026-12-25T18:01:12+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },
@@ -315,7 +355,7 @@
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
       "latest": "2026-12-18T01:00:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
       "platform": "youtube"
     },
@@ -324,7 +364,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "latest": "2026-12-17T21:38:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
@@ -342,7 +382,7 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-08T08:10:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -351,7 +391,7 @@
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "latest": "2026-12-07T20:37:41+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
     },
@@ -360,7 +400,7 @@
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T07:09:59+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -377,7 +417,7 @@
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
       "latest": "2026-10-18T02:50:09+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -386,7 +426,7 @@
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
       "latest": "2026-10-12T09:28:38+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
     },
@@ -402,7 +442,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -421,7 +461,7 @@
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i1.ytimg.com/vi/87n6mbwcU6E/hqdefault.jpg",
       "latest": "2026-06-04T14:36:00+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Degen Round Table - Brandon",
       "platform": "youtube"
     },
@@ -429,7 +469,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -447,7 +487,7 @@
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
       "latest": "2026-01-31T20:32:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
     },
@@ -456,7 +496,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:34:56+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -465,7 +505,7 @@
       "href": "https://www.youtube.com/channel/UCSf6VGXYhT2drIGGsCrYypA/live",
       "thumb": "https://i1.ytimg.com/vi/4WY6e2x_KXQ/hqdefault.jpg",
       "latest": "2025-08-15T22:38:07+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Master Yield Farming! Founder Series #pulsechain #defi #crypto @PulseBeatsMiner",
       "platform": "youtube"
     },
@@ -474,7 +514,7 @@
       "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
       "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
       "latest": "2025-07-31T23:10:48+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "RH MA stream",
       "platform": "youtube"
     },
@@ -483,7 +523,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -492,7 +532,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -527,7 +567,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -545,7 +585,7 @@
       "href": "https://www.youtube.com/channel/UCta3TYFhzfpPvOtKBDifYJA/live",
       "thumb": "https://i2.ytimg.com/vi/U9l0R_0dotM/hqdefault.jpg",
       "latest": "2022-07-18T17:15:45+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "BITCOIN $11k & PRAY. ETHEREUM BOUNCED. HEX LOOKING GREAT. XRP INTERVIEW CELSIUS BANKRUPT & MASHINSKY",
       "platform": "youtube"
     },
@@ -554,7 +594,7 @@
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
       "latest": "2022-05-07T21:15:08+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },
@@ -572,30 +612,22 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }
   ],
   "lastLive": [
     {
-      "name": "DJcRYPTOMATic",
-      "title": "[HEX-N-LOUNGE] :: [live by request - open format stream] :: [you decide the playlist] :: [ENG/GER/FR]",
-      "href": "https://twitch.tv/dj_cryptomatic",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 73,
-      "platform": "twitch"
-    },
-    {
       "name": "DukeOfBooze",
       "title": "HuDa TRIVIA",
       "href": "https://www.youtube.com/watch?v=hUHN7QOPtok",
       "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "viewers": "3",
+      "viewers": "4",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
     }
   ],
-  "lastLiveAt": "2027-01-01T22:11:03.734Z"
+  "lastLiveAt": "2027-01-01T22:16:54.001Z"
 }

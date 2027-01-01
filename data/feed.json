@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:39:32.426Z",
+  "updated": "2027-01-01T19:45:31.680Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "[HEX-N-LOUNGE] :: [live by request - open format stream] :: [you decide the playlist] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 40,
+      "viewers": 58,
       "platform": "twitch"
     }
   ],
@@ -631,9 +631,9 @@
       "title": "[HEX-N-LOUNGE] :: [live by request - open format stream] :: [you decide the playlist] :: [ENG/GER/FR]",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
-      "viewers": 40,
+      "viewers": 58,
       "platform": "twitch"
     }
   ],
-  "lastLiveAt": "2027-01-01T19:39:32.426Z"
+  "lastLiveAt": "2027-01-01T19:45:31.680Z"
 }

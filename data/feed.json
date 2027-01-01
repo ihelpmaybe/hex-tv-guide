@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:04:24.080Z",
+  "updated": "2027-01-01T11:09:20.321Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "New Year with Dr Pegger | Vulnerabilities, Goals, Fears, Optimism #2027, #goalsetting",
       "href": "https://www.youtube.com/watch?v=1zmc0nzaKBU",
       "thumb": "https://i2.ytimg.com/vi/1zmc0nzaKBU/hqdefault.jpg",
-      "viewers": "22",
+      "viewers": "23",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
@@ -88,10 +88,10 @@
   "videos": [
     {
       "name": "YourFriendSommi",
-      "title": "Where Is Crypto Going In 2027?",
-      "href": "https://www.youtube.com/watch?v=7TiknOg7mxs",
-      "thumb": "https://i4.ytimg.com/vi/7TiknOg7mxs/hqdefault.jpg",
-      "published": "2027-01-01T08:00:29+00:00",
+      "title": "The Biggest Lie In Crypto",
+      "href": "https://www.youtube.com/watch?v=0a7qYMLRttM",
+      "thumb": "https://i1.ytimg.com/vi/0a7qYMLRttM/hqdefault.jpg",
+      "published": "2027-01-01T11:00:31+00:00",
       "platform": "youtube"
     },
     {
@@ -592,11 +592,11 @@
       "title": "New Year with Dr Pegger | Vulnerabilities, Goals, Fears, Optimism #2027, #goalsetting",
       "href": "https://www.youtube.com/watch?v=1zmc0nzaKBU",
       "thumb": "https://i2.ytimg.com/vi/1zmc0nzaKBU/hqdefault.jpg",
-      "viewers": "22",
+      "viewers": "23",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
     }
   ],
-  "lastLiveAt": "2027-01-01T11:04:24.080Z"
+  "lastLiveAt": "2027-01-01T11:09:20.321Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:57:53.262Z",
+  "updated": "2027-01-01T08:00:32.905Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,11 +76,11 @@
   ],
   "videos": [
     {
-      "name": "Kryptonite Show",
-      "title": "Bitcoin Hits $50000! Outlook for 2027?!",
-      "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
-      "thumb": "https://i4.ytimg.com/vi/wlfHSlrF5k8/hqdefault.jpg",
-      "published": "2027-01-01T01:23:50+00:00",
+      "name": "YourFriendSommi",
+      "title": "☠️ Why He's Getting a Tattoo of pDAI",
+      "href": "https://www.youtube.com/watch?v=gL9DVsF1vQs",
+      "thumb": "https://i4.ytimg.com/vi/gL9DVsF1vQs/hqdefault.jpg",
+      "published": "2027-01-01T05:00:28+00:00",
       "platform": "youtube"
     },
     {
@@ -164,14 +164,6 @@
       "platform": "youtube"
     },
     {
-      "name": "YourFriendSommi",
-      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
-      "published": "2026-12-28T00:22:24+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Dollar Cost Crypto",
       "title": "Dollar Cost Crypto Live Stream",
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
@@ -201,8 +193,8 @@
       "name": "Kryptonite Show",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/wlfHSlrF5k8/hqdefault.jpg",
-      "latest": "2027-01-01T01:23:50+00:00",
-      "latestKind": "published",
+      "latest": "2027-01-01T02:35:45Z",
+      "latestKind": "end",
       "title": "Bitcoin Hits $50000! Outlook for 2027?!",
       "platform": "youtube"
     },
@@ -333,8 +325,8 @@
       "name": "YourFriendSommi",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
-      "latest": "2026-12-28T00:22:24+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-28T00:14:03Z",
+      "latestKind": "end",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },
@@ -377,8 +369,8 @@
       "name": "Vibra Finance",
       "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
       "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
-      "latest": "2026-12-18T01:00:23+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-18T01:00:23Z",
+      "latestKind": "end",
       "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
       "platform": "youtube"
     },
@@ -386,8 +378,8 @@
       "name": "WhatTheHEX",
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
-      "latest": "2026-12-17T21:38:20+00:00",
-      "latestKind": "published",
+      "latest": "2026-12-17T21:38:20Z",
+      "latestKind": "end",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
@@ -509,8 +501,8 @@
       "name": "WhalesOnly",
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
-      "latest": "2026-01-31T20:32:33+00:00",
-      "latestKind": "published",
+      "latest": "2026-01-31T20:32:33Z",
+      "latestKind": "end",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
     },
@@ -536,8 +528,8 @@
       "name": "Topgun Hexadian",
       "href": "https://www.youtube.com/channel/UCe4XfjYNp5r0GLQQ6IMRuFg/live",
       "thumb": "https://i3.ytimg.com/vi/reXlU4j8K0Q/hqdefault.jpg",
-      "latest": "2025-07-31T23:10:48+00:00",
-      "latestKind": "published",
+      "latest": "2025-07-31T23:10:48Z",
+      "latestKind": "end",
       "title": "RH MA stream",
       "platform": "youtube"
     },
@@ -554,8 +546,8 @@
       "name": "Whitney Magic",
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
-      "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "published",
+      "latest": "2025-04-04T02:32:23Z",
+      "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -590,8 +582,8 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "published",
+      "latest": "2023-11-26T22:27:35Z",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },

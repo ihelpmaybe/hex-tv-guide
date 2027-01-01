@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:46:34.210Z",
+  "updated": "2027-01-01T22:52:40.151Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -567,8 +567,8 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "published",
+      "latest": "2023-11-27T10:29:25+00:00",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -629,5 +629,5 @@
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
     }
   ],
-  "lastLiveAt": "2027-01-01T22:46:34.210Z"
+  "lastLiveAt": "2027-01-01T22:52:40.151Z"
 }

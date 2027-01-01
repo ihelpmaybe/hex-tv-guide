@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:25:02.831Z",
+  "updated": "2027-01-01T03:27:32.957Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -124,14 +124,6 @@
       "platform": "youtube"
     },
     {
-      "name": "PulseRayVision",
-      "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
-      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
-      "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
-      "published": "2026-12-31T04:49:13+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "LightWonder",
       "title": "Just Thoughts",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -169,6 +161,14 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "published": "2026-12-28T00:22:24+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "PulseRayVision",
+      "title": "The First Spark, Part 3 - Chapter 21: A Thousand Thrills | Rings of Dust Audiobook",
+      "href": "https://www.youtube.com/watch?v=gxuv-hFOvdc",
+      "thumb": "https://i4.ytimg.com/vi/gxuv-hFOvdc/hqdefault.jpg",
+      "published": "2026-12-27T21:13:33+00:00",
       "platform": "youtube"
     },
     {
@@ -281,7 +281,7 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
       "latest": "2026-12-31T04:49:13+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
       "platform": "youtube"
     },

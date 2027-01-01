@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:52:40.151Z",
+  "updated": "2027-01-01T22:58:47.893Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,7 +59,7 @@
       "title": "HuDa TRIVIA",
       "href": "https://www.youtube.com/watch?v=hUHN7QOPtok",
       "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "viewers": "6",
+      "viewers": "8",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
@@ -623,11 +623,11 @@
       "title": "HuDa TRIVIA",
       "href": "https://www.youtube.com/watch?v=hUHN7QOPtok",
       "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "viewers": "6",
+      "viewers": "8",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "id": "UCgqH8z79XD8dlaywz7r5Jlg"
     }
   ],
-  "lastLiveAt": "2027-01-01T22:52:40.151Z"
+  "lastLiveAt": "2027-01-01T22:58:47.893Z"
 }

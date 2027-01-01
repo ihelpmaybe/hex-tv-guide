@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:25:57.812Z",
+  "updated": "2027-01-01T01:31:48.504Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -185,7 +185,7 @@
       "name": "CryptoCoffee",
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
-      "latest": "2026-12-31T22:16:05+00:00",
+      "latest": "2026-12-31T23:07:37+00:00",
       "latestKind": "end",
       "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
@@ -211,7 +211,7 @@
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
-      "latest": "2026-12-31T16:53:13+00:00",
+      "latest": "2026-12-31T17:55:36+00:00",
       "latestKind": "end",
       "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
       "platform": "youtube"
@@ -300,7 +300,7 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-28T13:57:33+00:00",
+      "latest": "2026-12-28T01:42:39+00:00",
       "latestKind": "end",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
@@ -377,21 +377,21 @@
       "platform": "youtube"
     },
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-08T08:10:33+00:00",
+      "latestKind": "end",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
+    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
       "latest": "2026-12-07T20:37:41+00:00",
       "latestKind": "published",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
-      "platform": "youtube"
-    },
-    {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "end",
-      "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
     {
@@ -468,7 +468,7 @@
       "name": "Creed of Crypto",
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
-      "latest": "2026-05-27T23:37:35+00:00",
+      "latest": "2026-05-28T11:58:01+00:00",
       "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
@@ -494,7 +494,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -522,7 +522,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -566,7 +566,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"

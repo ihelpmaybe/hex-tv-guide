@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:50:46.447Z",
+  "updated": "2027-01-02T02:53:53.901Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -116,6 +116,14 @@
       "platform": "youtube"
     },
     {
+      "name": "PulseRayVision",
+      "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
+      "published": "2026-12-31T18:37:06+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Hex Asians",
       "title": "Bye Bye 2026, Let bygones be bygones.",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
@@ -161,14 +169,6 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "published": "2026-12-28T00:22:24+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "title": "The First Spark, Part 3 - Chapter 21: A Thousand Thrills | Rings of Dust Audiobook",
-      "href": "https://www.youtube.com/watch?v=gxuv-hFOvdc",
-      "thumb": "https://i4.ytimg.com/vi/gxuv-hFOvdc/hqdefault.jpg",
-      "published": "2026-12-27T21:13:33+00:00",
       "platform": "youtube"
     },
     {
@@ -280,7 +280,7 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
       "latest": "2026-12-31T18:37:06+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
       "platform": "youtube"
     },

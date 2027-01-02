@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T16:38:24.981Z",
+  "updated": "2027-01-02T16:44:10.821Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,26 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "Cabana Crypto",
-      "title": "Cabana's Market Call  1/2/27- Iran War, BTC Down, Oil Prices Up, TSLA Delivery Numbers & More",
-      "href": "https://www.youtube.com/watch?v=iTwyaEP90y4",
-      "thumb": "https://i2.ytimg.com/vi/iTwyaEP90y4/hqdefault.jpg",
-      "viewers": "30",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "id": "UCKL7h03mmp7Rjwl-Uvv-iwQ"
-    },
-    {
-      "name": "Cabana Crypto",
-      "title": "Cabana's Market Call - Iran War, BTC Down, Oil Prices Up, TSLA Delivery Numbers & More",
-      "href": "https://twitch.tv/cabanacrypto",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
-      "viewers": 1,
-      "platform": "twitch"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "DukeOfBooze",
@@ -201,12 +182,38 @@
   ],
   "offline": [
     {
+      "name": "Cabana Crypto",
+      "href": "https://twitch.tv/cabanacrypto",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
+      "latest": "2027-01-02T16:38:40.438359Z",
+      "title": "Cabana's Market Call - Iran War, BTC Down, Oil Prices Up, TSLA Delivery Numbers & More",
+      "platform": "twitch"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i2.ytimg.com/vi/iTwyaEP90y4/hqdefault.jpg",
+      "latest": "2027-01-02T14:46:13+00:00",
+      "latestKind": "end",
+      "title": "Cabana's Market Call  1/2/27- Iran War, BTC Down, Oil Prices Up, TSLA Delivery Numbers & More",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i1.ytimg.com/vi/hX9zIDLZLXo/hqdefault.jpg",
       "latest": "2027-01-02T13:44:37+00:00",
       "latestKind": "end",
       "title": "\"Humans Are So Stupid\": Why Wang is Wrong.",
+      "platform": "youtube"
+    },
+    {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
+      "latest": "2027-01-02T12:08:57+00:00",
+      "latestKind": "end",
+      "title": "Dialogue with Prairie Banana",
       "platform": "youtube"
     },
     {
@@ -234,15 +241,6 @@
       "latest": "2027-01-02T01:48:23+00:00",
       "latestKind": "published",
       "title": "US Hits Iran! Bitcoin & Ethereum Drop! What Happens Next?!",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "latest": "2027-01-02T00:00:02Z",
-      "latestKind": "end",
-      "title": "Dialogue with Prairie Banana",
       "platform": "youtube"
     },
     {
@@ -505,7 +503,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -626,25 +624,6 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [
-    {
-      "name": "Cabana Crypto",
-      "title": "Cabana's Market Call  1/2/27- Iran War, BTC Down, Oil Prices Up, TSLA Delivery Numbers & More",
-      "href": "https://www.youtube.com/watch?v=iTwyaEP90y4",
-      "thumb": "https://i2.ytimg.com/vi/iTwyaEP90y4/hqdefault.jpg",
-      "viewers": "30",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "id": "UCKL7h03mmp7Rjwl-Uvv-iwQ"
-    },
-    {
-      "name": "Cabana Crypto",
-      "title": "Cabana's Market Call - Iran War, BTC Down, Oil Prices Up, TSLA Delivery Numbers & More",
-      "href": "https://twitch.tv/cabanacrypto",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
-      "viewers": 1,
-      "platform": "twitch"
-    }
-  ],
+  "lastLive": [],
   "lastLiveAt": "2027-01-02T16:38:24.981Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:34:49.653Z",
+  "updated": "2027-01-02T04:40:27.077Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -116,19 +116,27 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
-      "published": "2026-12-31T17:55:36+00:00",
+      "name": "PulseRayVision",
+      "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
+      "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
+      "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
+      "published": "2026-12-31T18:37:06+00:00",
       "platform": "youtube"
     },
     {
-      "name": "Hex Asians",
-      "title": "Bye Bye 2026, Let bygones be bygones.",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
-      "published": "2026-12-31T14:58:15+00:00",
+      "name": "Crypto Seven",
+      "title": "THREE DATES IN JANUARY THAT MIGHT SEND ZCASH PULSECHAIN STARKNET AND VENICE TOKEN TO THE MOON!!!!!",
+      "href": "https://www.youtube.com/watch?v=_aoQaBQyOII",
+      "thumb": "https://i4.ytimg.com/vi/_aoQaBQyOII/hqdefault.jpg",
+      "published": "2026-12-31T14:26:37+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DukeOfBooze",
+      "title": "The Beauty in an Ordinary Day",
+      "href": "https://www.youtube.com/watch?v=PhwRY2C7dzs",
+      "thumb": "https://i1.ytimg.com/vi/PhwRY2C7dzs/hqdefault.jpg",
+      "published": "2026-12-31T13:29:02+00:00",
       "platform": "youtube"
     },
     {
@@ -137,14 +145,6 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
       "published": "2026-12-30T19:36:25+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
-      "published": "2026-12-30T17:47:17+00:00",
       "platform": "youtube"
     },
     {
@@ -161,14 +161,6 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "published": "2026-12-28T00:14:03+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "PulseRayVision",
-      "title": "The First Spark, Part 3 - Chapter 21: A Thousand Thrills | Rings of Dust Audiobook",
-      "href": "https://www.youtube.com/watch?v=gxuv-hFOvdc",
-      "thumb": "https://i4.ytimg.com/vi/gxuv-hFOvdc/hqdefault.jpg",
-      "published": "2026-12-27T21:13:33+00:00",
       "platform": "youtube"
     },
     {
@@ -203,7 +195,7 @@
       "thumb": "https://i1.ytimg.com/vi/LOdvniJy4Fw/hqdefault.jpg",
       "latest": "2027-01-02T04:34:47.669Z",
       "latestKind": "published",
-      "title": "",
+      "title": "You Don't Know What You Have Til it's Gone",
       "platform": "youtube"
     },
     {
@@ -229,7 +221,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
       "latest": "2027-01-02T00:00:02+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Dialogue with Prairie Banana",
       "platform": "youtube"
     },
@@ -240,6 +232,15 @@
       "latest": "2027-01-01T22:12:34.858524Z",
       "title": "[HEX-N-LOUNGE] :: [live by request - open format stream] :: [you decide the playlist] :: [ENG/GER/FR]",
       "platform": "twitch"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
+      "latest": "2027-01-01T06:06:15+00:00",
+      "latestKind": "end",
+      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
+      "platform": "youtube"
     },
     {
       "name": "CryptoCoffee",
@@ -280,17 +281,8 @@
       "href": "https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live",
       "thumb": "https://i2.ytimg.com/vi/Qyp_mHBwuMw/hqdefault.jpg",
       "latest": "2026-12-31T18:37:06+00:00",
-      "latestKind": "end",
-      "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
-      "latest": "2026-12-31T17:55:36+00:00",
       "latestKind": "published",
-      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
+      "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?!",
       "platform": "youtube"
     },
     {
@@ -298,8 +290,17 @@
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
       "latest": "2026-12-31T14:58:15+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Bye Bye 2026, Let bygones be bygones.",
+      "platform": "youtube"
+    },
+    {
+      "name": "SaintWolfVision",
+      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
+      "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
+      "latest": "2026-12-31T06:08:12+00:00",
+      "latestKind": "end",
+      "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
       "platform": "youtube"
     },
     {
@@ -309,15 +310,6 @@
       "latest": "2026-12-30T19:36:25+00:00",
       "latestKind": "published",
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
-      "platform": "youtube"
-    },
-    {
-      "name": "SaintWolfVision",
-      "href": "https://www.youtube.com/channel/UCCA9EFJfL4oKPy5Lr9Vw10A/live",
-      "thumb": "https://i2.ytimg.com/vi/aFq_bsfPnPQ/hqdefault.jpg",
-      "latest": "2026-12-30T17:47:17+00:00",
-      "latestKind": "published",
-      "title": "Vitalik MOGS | Ethereum's Time Has Come? Richard Heart & PulseChain Update",
       "platform": "youtube"
     },
     {
@@ -374,21 +366,21 @@
       "platform": "twitch"
     },
     {
+      "name": "Vibra Finance",
+      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
+      "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
+      "latest": "2026-12-18T13:53:50+00:00",
+      "latestKind": "end",
+      "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
+      "platform": "youtube"
+    },
+    {
       "name": "WhatTheHEX",
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "latest": "2026-12-18T09:47:20+00:00",
-      "latestKind": "end",
-      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
-      "platform": "youtube"
-    },
-    {
-      "name": "Vibra Finance",
-      "href": "https://www.youtube.com/channel/UCDQqqESBd5L62l-z2DjqvJQ/live",
-      "thumb": "https://i2.ytimg.com/vi/mia10zcQXBM/hqdefault.jpg",
-      "latest": "2026-12-18T01:00:23+00:00",
       "latestKind": "published",
-      "title": "$HBAR Alpha. $XRP $XLM & $SHX Alpha while Crypto is CRASHING…",
+      "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
     {
@@ -448,8 +440,8 @@
       "name": "KG",
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
-      "latest": "2026-10-12T09:28:38+00:00",
-      "latestKind": "published",
+      "latest": "2026-10-12T09:34:43+00:00",
+      "latestKind": "end",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
     },
@@ -555,7 +547,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T14:38:03+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -616,8 +608,8 @@
       "name": "HodlDog",
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
-      "latest": "2022-05-07T21:15:08+00:00",
-      "latestKind": "published",
+      "latest": "2022-05-07T21:29:21+00:00",
+      "latestKind": "end",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },

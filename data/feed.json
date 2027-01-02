@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T18:38:19.964Z",
+  "updated": "2027-01-02T18:44:09.257Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -199,15 +199,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i1.ytimg.com/vi/hX9zIDLZLXo/hqdefault.jpg",
-      "latest": "2027-01-02T13:44:37+00:00",
-      "latestKind": "end",
-      "title": "\"Humans Are So Stupid\": Why Wang is Wrong.",
-      "platform": "youtube"
-    },
-    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
@@ -232,6 +223,15 @@
       "latest": "2027-01-02T04:30:26+00:00",
       "latestKind": "published",
       "title": "You Don't Know What You Have Til it's Gone",
+      "platform": "youtube"
+    },
+    {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i2.ytimg.com/vi/1zmc0nzaKBU/hqdefault.jpg",
+      "latest": "2027-01-02T02:52:38+00:00",
+      "latestKind": "end",
+      "title": "New Year with Dr Pegger | Vulnerabilities, Goals, Fears, Optimism #2027, #goalsetting",
       "platform": "youtube"
     },
     {

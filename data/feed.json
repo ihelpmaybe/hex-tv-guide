@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T14:14:28.112Z",
+  "updated": "2027-01-02T14:20:04.801Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,6 +76,14 @@
   ],
   "videos": [
     {
+      "name": "YourFriendSommi",
+      "title": "🔴 6 Years of DeFi Wisdom",
+      "href": "https://www.youtube.com/watch?v=T7BHATka-Ik",
+      "thumb": "https://i1.ytimg.com/vi/T7BHATka-Ik/hqdefault.jpg",
+      "published": "2027-01-02T14:00:10+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "title": "Nasdaq tokenized stocks, bank stablecoins, HEX price move, and Richard Heart",
       "href": "https://www.youtube.com/watch?v=EC5Eb8jUYHo",
@@ -124,14 +132,6 @@
       "platform": "youtube"
     },
     {
-      "name": "YourFriendSommi",
-      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
-      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
-      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
-      "published": "2026-12-28T00:14:03+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "PulseRayVision",
       "title": "The First Spark, Part 3 - Chapter 21: A Thousand Thrills | Rings of Dust Audiobook",
       "href": "https://www.youtube.com/watch?v=gxuv-hFOvdc",
@@ -142,12 +142,12 @@
   ],
   "offline": [
     {
-      "name": "LightWonder",
-      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
-      "thumb": "https://i2.ytimg.com/vi/q14XZ6CsOoY/hqdefault.jpg",
-      "latest": "2027-01-02T13:56:37+00:00",
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
+      "latest": "2027-01-02T12:08:57+00:00",
       "latestKind": "end",
-      "title": "Let's See what 2027 Brings",
+      "title": "Dialogue with Prairie Banana",
       "platform": "youtube"
     },
     {
@@ -157,6 +157,15 @@
       "latest": "2027-01-02T11:31:15+00:00",
       "latestKind": "end",
       "title": "WHY I AM BUYING HEX AND PULSECHAIN NOW - TRUMP CREATES FNAL FLUSH BEFORE RAGNG BULL!!!!!!!",
+      "platform": "youtube"
+    },
+    {
+      "name": "LightWonder",
+      "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
+      "thumb": "https://i1.ytimg.com/vi/LOdvniJy4Fw/hqdefault.jpg",
+      "latest": "2027-01-02T04:30:26+00:00",
+      "latestKind": "end",
+      "title": "You Don't Know What You Have Til it's Gone",
       "platform": "youtube"
     },
     {
@@ -175,15 +184,6 @@
       "latest": "2027-01-02T01:33:18+00:00",
       "latestKind": "end",
       "title": "\"Humans Are So Stupid\": Why Wang is Wrong.",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "latest": "2027-01-02T00:00:02Z",
-      "latestKind": "end",
-      "title": "Dialogue with Prairie Banana",
       "platform": "youtube"
     },
     {
@@ -268,7 +268,7 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-28T13:57:33+00:00",
+      "latest": "2026-12-28T01:42:39+00:00",
       "latestKind": "end",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
@@ -278,7 +278,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "latest": "2026-12-28T00:14:03+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },
@@ -331,7 +331,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "latest": "2026-12-17T21:38:20+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
@@ -366,7 +366,7 @@
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T19:29:22+00:00",
+      "latest": "2026-12-05T07:09:59+00:00",
       "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
@@ -383,7 +383,7 @@
       "name": "Hexologist",
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
-      "latest": "2026-10-18T02:59:16+00:00",
+      "latest": "2026-10-18T02:50:09+00:00",
       "latestKind": "end",
       "title": "We're F*cked",
       "platform": "youtube"
@@ -498,8 +498,8 @@
       "name": "Whitney Magic",
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
-      "latest": "2025-04-04T14:38:03+00:00",
-      "latestKind": "published",
+      "latest": "2025-04-04T02:32:23+00:00",
+      "latestKind": "end",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },
@@ -507,7 +507,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T17:41:14.466Z",
+  "updated": "2027-01-02T17:47:01.855Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -208,6 +208,15 @@
       "platform": "youtube"
     },
     {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
+      "latest": "2027-01-02T12:08:57+00:00",
+      "latestKind": "end",
+      "title": "Dialogue with Prairie Banana",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i1.ytimg.com/vi/P5JTLBmWJ5w/hqdefault.jpg",
@@ -232,15 +241,6 @@
       "latest": "2027-01-02T01:48:23+00:00",
       "latestKind": "published",
       "title": "US Hits Iran! Bitcoin & Ethereum Drop! What Happens Next?!",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "latest": "2027-01-02T00:00:02Z",
-      "latestKind": "end",
-      "title": "Dialogue with Prairie Banana",
       "platform": "youtube"
     },
     {

@@ -5,14 +5,7 @@
     <link>https://ihelpmaybe.github.io/hex-tv-guide/</link>
     <description>Who is live and what is next on HEX and PulseChain streams. Not financial advice.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:29:14 GMT</lastBuildDate>
-    <item>
-      <title>[LIVE] LightWonder — You Don&apos;t Know What You Have Til it&apos;s Gone</title>
-      <link>https://www.youtube.com/watch?v=LOdvniJy4Fw</link>
-      <guid isPermaLink="false">live:UCSKO0E7neA5ys2A_1zE71ow</guid>
-      <pubDate>Sat, 02 Jan 2027 04:29:14 GMT</pubDate>
-      <description>Live on YouTube</description>
-    </item>
+    <lastBuildDate>Sat, 02 Jan 2027 04:34:49 GMT</lastBuildDate>
     <item>
       <title>[SOON] DukeOfBooze — Trivia Night</title>
       <link>https://www.youtube.com/watch?v=ih8QD0Lt6VU</link>
@@ -26,6 +19,13 @@
       <guid isPermaLink="false">soon:https://www.youtube.com/watch?v=7zevrhx7cN0|2027-01-07T00:00:00+00:00</guid>
       <pubDate>Thu, 07 Jan 2027 00:00:00 GMT</pubDate>
       <description>Starts 2027-01-07T00:00:00+00:00</description>
+    </item>
+    <item>
+      <title>LightWonder — You Don&apos;t Know What You Have Til it&apos;s Gone</title>
+      <link>https://www.youtube.com/watch?v=LOdvniJy4Fw</link>
+      <guid isPermaLink="false">video:https://www.youtube.com/watch?v=LOdvniJy4Fw</guid>
+      <pubDate>Sat, 02 Jan 2027 04:34:47 GMT</pubDate>
+      <description>Recent upload</description>
     </item>
     <item>
       <title>Kryptonite Show — US Hits Iran! Bitcoin &amp; Ethereum Drop! What Happens Next?!</title>
@@ -42,17 +42,17 @@
       <description>Recent upload</description>
     </item>
     <item>
-      <title>Degen Roundtable — Nasdaq tokenized stocks, bank stablecoins, HEX price move, and Richard Heart</title>
-      <link>https://www.youtube.com/watch?v=EC5Eb8jUYHo</link>
-      <guid isPermaLink="false">video:https://www.youtube.com/watch?v=EC5Eb8jUYHo</guid>
-      <pubDate>Sat, 02 Jan 2027 01:22:52 GMT</pubDate>
+      <title>CryptoCoffee — We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)</title>
+      <link>https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live</link>
+      <guid isPermaLink="false">video:https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live</guid>
+      <pubDate>Thu, 31 Dec 2026 23:07:37 GMT</pubDate>
       <description>Recent upload</description>
     </item>
     <item>
-      <title>Dollar Cost Crypto — Be careful who YOU TRUST in crypto</title>
-      <link>https://www.youtube.com/watch?v=rq-tDtZi2ak</link>
-      <guid isPermaLink="false">video:https://www.youtube.com/watch?v=rq-tDtZi2ak</guid>
-      <pubDate>Fri, 01 Jan 2027 04:15:28 GMT</pubDate>
+      <title>Cabana Crypto — Cabana&apos;s Market Call - Bring on 2027!</title>
+      <link>https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live</link>
+      <guid isPermaLink="false">video:https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live</guid>
+      <pubDate>Thu, 31 Dec 2026 18:41:48 GMT</pubDate>
       <description>Recent upload</description>
     </item>
     <item>
@@ -70,10 +70,10 @@
       <description>Recent upload</description>
     </item>
     <item>
-      <title>PulseRayVision — $CURB Claim is Live! Whatcha Gonna Do With Yours?!</title>
-      <link>https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live</link>
-      <guid isPermaLink="false">video:https://www.youtube.com/channel/UCfySj3nKqjM44iD58oB8Hyw/live</guid>
-      <pubDate>Thu, 31 Dec 2026 04:49:13 GMT</pubDate>
+      <title>Chrispyman — HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE</title>
+      <link>https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live</link>
+      <guid isPermaLink="false">video:https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live</guid>
+      <pubDate>Wed, 30 Dec 2026 19:36:25 GMT</pubDate>
       <description>Recent upload</description>
     </item>
     <item>
@@ -84,10 +84,10 @@
       <description>Recent upload</description>
     </item>
     <item>
-      <title>CryptoCoffee — could crypto really be that simple? nah...</title>
-      <link>https://www.youtube.com/watch?v=x1B0yGDZ6wM</link>
-      <guid isPermaLink="false">video:https://www.youtube.com/watch?v=x1B0yGDZ6wM</guid>
-      <pubDate>Wed, 30 Dec 2026 03:19:28 GMT</pubDate>
+      <title>Degen Roundtable — DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout</title>
+      <link>https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live</link>
+      <guid isPermaLink="false">video:https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live</guid>
+      <pubDate>Mon, 28 Dec 2026 13:57:33 GMT</pubDate>
       <description>Recent upload</description>
     </item>
     <item>
@@ -98,10 +98,31 @@
       <description>Recent upload</description>
     </item>
     <item>
+      <title>PulseRayVision — The First Spark, Part 3 - Chapter 21: A Thousand Thrills | Rings of Dust Audiobook</title>
+      <link>https://www.youtube.com/watch?v=gxuv-hFOvdc</link>
+      <guid isPermaLink="false">video:https://www.youtube.com/watch?v=gxuv-hFOvdc</guid>
+      <pubDate>Sun, 27 Dec 2026 21:13:33 GMT</pubDate>
+      <description>Recent upload</description>
+    </item>
+    <item>
+      <title>Dollar Cost Crypto — Dollar Cost Crypto Live Stream</title>
+      <link>https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live</link>
+      <guid isPermaLink="false">video:https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live</guid>
+      <pubDate>Sat, 26 Dec 2026 10:35:25 GMT</pubDate>
+      <description>Recent upload</description>
+    </item>
+    <item>
       <title>AwildSJ — A Christmas Letter From Richard Heart - Read by AWildSJ</title>
       <link>https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live</link>
       <guid isPermaLink="false">video:https://www.youtube.com/channel/UC6gFXxFbRVGdYb8Sf6_QFuA/live</guid>
       <pubDate>Fri, 25 Dec 2026 18:01:13 GMT</pubDate>
+      <description>Recent upload</description>
+    </item>
+    <item>
+      <title>DiscourseSyndicate — A Christmas Letter From Richard Heart - Read by AWildSJ</title>
+      <link>https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live</link>
+      <guid isPermaLink="false">video:https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live</guid>
+      <pubDate>Fri, 25 Dec 2026 18:01:12 GMT</pubDate>
       <description>Recent upload</description>
     </item>
   </channel>

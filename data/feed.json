@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:44:46.386Z",
+  "updated": "2027-01-02T00:50:54.145Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -55,6 +55,16 @@
   "featured": [],
   "live": [
     {
+      "name": "Coexistence Steven",
+      "title": "\"Humans Are So Stupid\": Why Wong is Wrong.",
+      "href": "https://www.youtube.com/watch?v=hX9zIDLZLXo",
+      "thumb": "https://i1.ytimg.com/vi/hX9zIDLZLXo/hqdefault.jpg",
+      "viewers": "16",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "id": "UCFO_al51LpPRg5kxVfFYB1w"
+    },
+    {
       "name": "LightWonder",
       "title": "Let's See what 2027 Brings",
       "href": "https://www.youtube.com/watch?v=q14XZ6CsOoY",
@@ -63,16 +73,6 @@
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "\"Humans Are So Stupid\": Why Wong is Wrong.",
-      "href": "https://www.youtube.com/watch?v=hX9zIDLZLXo",
-      "thumb": "https://i1.ytimg.com/vi/hX9zIDLZLXo/hqdefault.jpg",
-      "viewers": "11",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "id": "UCFO_al51LpPRg5kxVfFYB1w"
     }
   ],
   "upcoming": [
@@ -570,7 +570,7 @@
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
       "latest": "2023-11-27T10:29:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -621,6 +621,16 @@
   ],
   "lastLive": [
     {
+      "name": "Coexistence Steven",
+      "title": "\"Humans Are So Stupid\": Why Wong is Wrong.",
+      "href": "https://www.youtube.com/watch?v=hX9zIDLZLXo",
+      "thumb": "https://i1.ytimg.com/vi/hX9zIDLZLXo/hqdefault.jpg",
+      "viewers": "16",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "id": "UCFO_al51LpPRg5kxVfFYB1w"
+    },
+    {
       "name": "LightWonder",
       "title": "Let's See what 2027 Brings",
       "href": "https://www.youtube.com/watch?v=q14XZ6CsOoY",
@@ -629,17 +639,7 @@
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
-    },
-    {
-      "name": "Coexistence Steven",
-      "title": "\"Humans Are So Stupid\": Why Wong is Wrong.",
-      "href": "https://www.youtube.com/watch?v=hX9zIDLZLXo",
-      "thumb": "https://i1.ytimg.com/vi/hX9zIDLZLXo/hqdefault.jpg",
-      "viewers": "11",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "id": "UCFO_al51LpPRg5kxVfFYB1w"
     }
   ],
-  "lastLiveAt": "2027-01-02T00:44:46.386Z"
+  "lastLiveAt": "2027-01-02T00:50:54.145Z"
 }

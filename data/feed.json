@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T13:46:17.400Z",
+  "updated": "2027-01-02T13:52:06.387Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -84,6 +84,14 @@
       "platform": "youtube"
     },
     {
+      "name": "Degen Roundtable",
+      "title": "Nasdaq tokenized stocks, bank stablecoins, HEX price move, and Richard Heart",
+      "href": "https://www.youtube.com/watch?v=EC5Eb8jUYHo",
+      "thumb": "https://i2.ytimg.com/vi/EC5Eb8jUYHo/hqdefault.jpg",
+      "published": "2027-01-02T01:22:52+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Kryptonite Show",
       "title": "US Hits Iran! Bitcoin & Ethereum Drop! What Happens Next?!",
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
@@ -97,6 +105,14 @@
       "href": "https://www.youtube.com/watch?v=uAyUxOzBHEI",
       "thumb": "https://i2.ytimg.com/vi/uAyUxOzBHEI/hqdefault.jpg",
       "published": "2027-01-02T00:05:37+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "Dollar Cost Crypto",
+      "title": "Be careful who YOU TRUST in crypto",
+      "href": "https://www.youtube.com/watch?v=rq-tDtZi2ak",
+      "thumb": "https://i3.ytimg.com/vi/rq-tDtZi2ak/hqdefault.jpg",
+      "published": "2027-01-01T04:15:28+00:00",
       "platform": "youtube"
     },
     {
@@ -148,35 +164,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "published": "2026-12-28T01:42:39Z",
-      "platform": "youtube"
-    },
-    {
       "name": "YourFriendSommi",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "published": "2026-12-28T00:14:03+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Dollar Cost Crypto",
-      "title": "Dollar Cost Crypto Live Stream",
-      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
-      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
-      "published": "2026-12-26T10:35:25+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DiscourseSyndicate",
-      "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
-      "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
-      "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
-      "published": "2026-12-25T18:01:12Z",
       "platform": "youtube"
     }
   ],
@@ -235,15 +227,6 @@
       "platform": "twitch"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
-      "latest": "2027-01-01T11:11:19+00:00",
-      "latestKind": "end",
-      "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
-      "platform": "youtube"
-    },
-    {
       "name": "Cabana Crypto",
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
       "thumb": "https://i1.ytimg.com/vi/H_PgS3rOa2M/hqdefault.jpg",
@@ -259,6 +242,15 @@
       "latest": "2026-12-31T23:07:37.021594Z",
       "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
       "platform": "twitch"
+    },
+    {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
+      "latest": "2026-12-31T23:07:37+00:00",
+      "latestKind": "end",
+      "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
+      "platform": "youtube"
     },
     {
       "name": "Cabana Crypto",
@@ -308,8 +300,8 @@
       "name": "Degen Roundtable",
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "latest": "2026-12-28T01:42:39Z",
-      "latestKind": "published",
+      "latest": "2026-12-28T13:57:33+00:00",
+      "latestKind": "end",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },
@@ -327,7 +319,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Dollar Cost Crypto Live Stream",
       "platform": "youtube"
     },
@@ -344,8 +336,8 @@
       "name": "DiscourseSyndicate",
       "href": "https://www.youtube.com/channel/UCmogLEBMMWglIYou2XMMRUw/live",
       "thumb": "https://i2.ytimg.com/vi/iMCnF0OM6wU/hqdefault.jpg",
-      "latest": "2026-12-25T18:01:12Z",
-      "latestKind": "published",
+      "latest": "2026-12-25T18:01:12+00:00",
+      "latestKind": "end",
       "title": "A Christmas Letter From Richard Heart - Read by AWildSJ",
       "platform": "youtube"
     },

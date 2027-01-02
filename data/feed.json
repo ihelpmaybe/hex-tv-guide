@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:57:16.230Z",
+  "updated": "2027-01-02T00:03:21.679Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,18 +53,7 @@
     }
   ],
   "featured": [],
-  "live": [
-    {
-      "name": "DukeOfBooze",
-      "title": "HuDa TRIVIA",
-      "href": "https://www.youtube.com/watch?v=hUHN7QOPtok",
-      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "viewers": "8",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "id": "UCgqH8z79XD8dlaywz7r5Jlg"
-    }
-  ],
+  "live": [],
   "upcoming": [
     {
       "name": "Mati Allin",
@@ -190,6 +179,15 @@
       "latest": "2027-01-01T22:12:34.858524Z",
       "title": "[HEX-N-LOUNGE] :: [live by request - open format stream] :: [you decide the playlist] :: [ENG/GER/FR]",
       "platform": "twitch"
+    },
+    {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
+      "latest": "2027-01-01T17:53:14+00:00",
+      "latestKind": "end",
+      "title": "HuDa TRIVIA",
+      "platform": "youtube"
     },
     {
       "name": "Kryptonite Show",
@@ -617,17 +615,6 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [
-    {
-      "name": "DukeOfBooze",
-      "title": "HuDa TRIVIA",
-      "href": "https://www.youtube.com/watch?v=hUHN7QOPtok",
-      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "viewers": "8",
-      "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "id": "UCgqH8z79XD8dlaywz7r5Jlg"
-    }
-  ],
+  "lastLive": [],
   "lastLiveAt": "2027-01-01T23:57:16.230Z"
 }

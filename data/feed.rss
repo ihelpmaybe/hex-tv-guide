@@ -5,13 +5,20 @@
     <link>https://ihelpmaybe.github.io/hex-tv-guide/</link>
     <description>Who is live and what is next on HEX and PulseChain streams. Not financial advice.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:26:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:32:12 GMT</lastBuildDate>
     <item>
       <title>[LIVE] LightWonder — Let&apos;s See what 2027 Brings</title>
       <link>https://www.youtube.com/watch?v=q14XZ6CsOoY</link>
       <guid isPermaLink="false">live:UCSKO0E7neA5ys2A_1zE71ow</guid>
-      <pubDate>Sat, 02 Jan 2027 00:26:24 GMT</pubDate>
+      <pubDate>Sat, 02 Jan 2027 00:32:12 GMT</pubDate>
       <description>Live on YouTube</description>
+    </item>
+    <item>
+      <title>[SOON] DukeOfBooze — Trivia Night</title>
+      <link>https://www.youtube.com/watch?v=ih8QD0Lt6VU</link>
+      <guid isPermaLink="false">soon:https://www.youtube.com/watch?v=ih8QD0Lt6VU|2027-01-02T22:00:00+00:00</guid>
+      <pubDate>Sat, 02 Jan 2027 22:00:00 GMT</pubDate>
+      <description>Starts 2027-01-02T22:00:00+00:00</description>
     </item>
     <item>
       <title>[SOON] Mati Allin — 7th HexConference.com 2027</title>
@@ -21,17 +28,17 @@
       <description>Starts 2027-01-07T00:00:00+00:00</description>
     </item>
     <item>
+      <title>Degen Roundtable — The all-seeing eye and your muskets</title>
+      <link>https://www.youtube.com/watch?v=muJJjzSjRi4</link>
+      <guid isPermaLink="false">video:https://www.youtube.com/watch?v=muJJjzSjRi4</guid>
+      <pubDate>Sat, 02 Jan 2027 00:16:48 GMT</pubDate>
+      <description>Recent upload</description>
+    </item>
+    <item>
       <title>Coexistence Steven — Can Quantum Computing HACK Bitcoin? Crypto Is Already Preparing #shorts</title>
       <link>https://www.youtube.com/watch?v=uAyUxOzBHEI</link>
       <guid isPermaLink="false">video:https://www.youtube.com/watch?v=uAyUxOzBHEI</guid>
       <pubDate>Sat, 02 Jan 2027 00:05:37 GMT</pubDate>
-      <description>Recent upload</description>
-    </item>
-    <item>
-      <title>Degen Roundtable — Real inflation and heating oil</title>
-      <link>https://www.youtube.com/watch?v=jS3MQ4e1Ro4</link>
-      <guid isPermaLink="false">video:https://www.youtube.com/watch?v=jS3MQ4e1Ro4</guid>
-      <pubDate>Fri, 01 Jan 2027 20:18:50 GMT</pubDate>
       <description>Recent upload</description>
     </item>
     <item>
@@ -46,13 +53,6 @@
       <link>https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live</link>
       <guid isPermaLink="false">video:https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live</guid>
       <pubDate>Fri, 01 Jan 2027 02:35:45 GMT</pubDate>
-      <description>Recent upload</description>
-    </item>
-    <item>
-      <title>Hex Asians — Bye Bye 2026, Let bygones be bygones.</title>
-      <link>https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live</link>
-      <guid isPermaLink="false">video:https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live</guid>
-      <pubDate>Thu, 31 Dec 2026 14:58:15 GMT</pubDate>
       <description>Recent upload</description>
     </item>
     <item>

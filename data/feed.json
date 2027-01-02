@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:26:24.392Z",
+  "updated": "2027-01-02T00:32:12.176Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -59,13 +59,22 @@
       "title": "Let's See what 2027 Brings",
       "href": "https://www.youtube.com/watch?v=q14XZ6CsOoY",
       "thumb": "https://i2.ytimg.com/vi/q14XZ6CsOoY/hqdefault.jpg",
-      "viewers": "12",
+      "viewers": "14",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
     }
   ],
   "upcoming": [
+    {
+      "name": "DukeOfBooze",
+      "title": "Trivia Night",
+      "href": "https://www.youtube.com/watch?v=ih8QD0Lt6VU",
+      "thumb": "https://i2.ytimg.com/vi/ih8QD0Lt6VU/hqdefault.jpg",
+      "start": "2027-01-02T22:00:00+00:00",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live"
+    },
     {
       "name": "Mati Allin",
       "title": "7th HexConference.com 2027",
@@ -78,19 +87,19 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "The all-seeing eye and your muskets",
+      "href": "https://www.youtube.com/watch?v=muJJjzSjRi4",
+      "thumb": "https://i2.ytimg.com/vi/muJJjzSjRi4/hqdefault.jpg",
+      "published": "2027-01-02T00:16:48+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Coexistence Steven",
       "title": "Can Quantum Computing HACK Bitcoin? Crypto Is Already Preparing #shorts",
       "href": "https://www.youtube.com/watch?v=uAyUxOzBHEI",
       "thumb": "https://i2.ytimg.com/vi/uAyUxOzBHEI/hqdefault.jpg",
       "published": "2027-01-02T00:05:37+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Degen Roundtable",
-      "title": "Real inflation and heating oil",
-      "href": "https://www.youtube.com/watch?v=jS3MQ4e1Ro4",
-      "thumb": "https://i3.ytimg.com/vi/jS3MQ4e1Ro4/hqdefault.jpg",
-      "published": "2027-01-01T20:18:50+00:00",
       "platform": "youtube"
     },
     {
@@ -107,14 +116,6 @@
       "href": "https://www.youtube.com/channel/UCBrCnPgcxi6OaE0w8Wa8rZQ/live",
       "thumb": "https://i4.ytimg.com/vi/wlfHSlrF5k8/hqdefault.jpg",
       "published": "2027-01-01T02:35:45+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "Hex Asians",
-      "title": "Bye Bye 2026, Let bygones be bygones.",
-      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
-      "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
-      "published": "2026-12-31T14:58:15+00:00",
       "platform": "youtube"
     },
     {
@@ -194,12 +195,12 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
-      "latest": "2027-01-01T11:11:19+00:00",
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
+      "latest": "2027-01-01T06:06:15+00:00",
       "latestKind": "end",
-      "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
+      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
       "platform": "youtube"
     },
     {
@@ -220,6 +221,15 @@
       "platform": "twitch"
     },
     {
+      "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
+      "latest": "2026-12-31T23:07:37+00:00",
+      "latestKind": "end",
+      "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
+      "platform": "youtube"
+    },
+    {
       "name": "Cabana Crypto",
       "href": "https://twitch.tv/cabanacrypto",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
@@ -237,20 +247,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
-      "latest": "2026-12-31T17:55:36+00:00",
-      "latestKind": "end",
-      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
       "latest": "2026-12-31T14:58:15+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Bye Bye 2026, Let bygones be bygones.",
       "platform": "youtube"
     },
@@ -362,15 +363,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Fat Sammy",
-      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
-      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
-      "latest": "2026-12-08T08:10:33+00:00",
-      "latestKind": "end",
-      "title": "My Top Crypto Picks for 2027",
-      "platform": "youtube"
-    },
-    {
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
@@ -380,11 +372,20 @@
       "platform": "youtube"
     },
     {
+      "name": "Fat Sammy",
+      "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
+      "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
+      "latest": "2026-12-07T20:01:57+00:00",
+      "latestKind": "end",
+      "title": "My Top Crypto Picks for 2027",
+      "platform": "youtube"
+    },
+    {
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T07:09:59+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -426,7 +427,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-26T11:51:30+00:00",
+      "latest": "2026-08-25T23:43:12+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -506,8 +507,8 @@
       "name": "Gerardo",
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
-      "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "published",
+      "latest": "2025-07-11T17:31:51+00:00",
+      "latestKind": "end",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -524,7 +525,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-27T08:56:43+00:00",
+      "latest": "2025-03-26T20:49:09+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -607,11 +608,11 @@
       "title": "Let's See what 2027 Brings",
       "href": "https://www.youtube.com/watch?v=q14XZ6CsOoY",
       "thumb": "https://i2.ytimg.com/vi/q14XZ6CsOoY/hqdefault.jpg",
-      "viewers": "12",
+      "viewers": "14",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
       "id": "UCSKO0E7neA5ys2A_1zE71ow"
     }
   ],
-  "lastLiveAt": "2027-01-02T00:26:24.392Z"
+  "lastLiveAt": "2027-01-02T00:32:12.176Z"
 }

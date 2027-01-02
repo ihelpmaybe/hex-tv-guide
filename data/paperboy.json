@@ -1,31 +1,47 @@
 {
-  "updated": "2027-01-01T07:05:22Z",
+  "updated": "2027-01-02T07:05:29Z",
   "source": "pulsepaperboy.com",
   "home": "https://pulsepaperboy.com/",
   "scraped": true,
   "items": [
     {
-      "t": "pulsepaperboy — Keeps raising the bar. Having clean, accessible info cards for LibertySwap coins—with core coins and pDAI on the way—is huge for ecosystem clarity. Great update",
-      "u": "https://pulsepaperboy.com/news/pulsepaperboy-original-2138668037414830491"
+      "t": "peplord — Richard Heart Reported to Have Lost About 16 kg in 79 Days of Detention",
+      "u": "https://pulsepaperboy.com/news/peplord-breaking-richard-heart-has-lost-around-16kg-in-prison-that-s-35l"
+    },
+    {
+      "t": "libertyswapfi — Libertyswap Account Asks If Chain 369 Has 16,000x Upside in Seven Months, Riffing on Post About Richard Losing 16kg in Prison",
+      "u": "https://pulsepaperboy.com/news/libertyswapfi-does-that-imply-x16k-upside-potential-for-chain-369-in-jus"
+    },
+    {
+      "t": "happy — PulseChain Community Member Posts New Year Greeting Ahead of 2027",
+      "u": "https://pulsepaperboy.com/news/happy-new-year-pulsechain-family-as-we-say-goodb"
+    },
+    {
+      "t": "pulsepaperboy — Flashback to Maria’s old Telegram message: \"When direct Bitcoin to PLS bridging is live, it will boom.\"\nWith @LibertySwapFi bringing PLS into the BTC-ETH privac",
+      "u": "https://pulsepaperboy.com/news/pulsepaperboy-original-2139028671427932420"
     },
     {
       "t": "PulseChain Developments",
       "u": "https://pulsepaperboy.com/news/pulsechain-developments"
     },
     {
-      "t": "Day 79 since @RichardHeartWin's Oct 14 Istanbul detention.",
+      "t": "Day 80 since @RichardHeartWin's Oct 14 Istanbul detention.",
       "u": "https://pulsepaperboy.com/news/the-richard-heart-case"
     },
     {
-      "t": "COMMUNITY · @Inquisitio — Claims Maria, the Atropa dev, is dumping again, leaving PulseChain \"no room to breathe\" (unconfirmed on-chain).",
+      "t": "Bridge activity turned negative over the past 24 hours, with $48.3K in inflows against $122.3K in outflows, resulting in a net outflow of -$74.0K.",
+      "u": "https://pulsepaperboy.com/news/on-chain-capital-flows"
+    },
+    {
+      "t": "The Pulse Crowd",
       "u": "https://pulsepaperboy.com/news/the-pulse-crowd"
     },
     {
-      "t": "@Reuters reports Italian banking IT provider CSE will suspend online services, another case for holding your own keys.",
+      "t": "Paperboy Radar",
       "u": "https://pulsepaperboy.com/news/paperboy-radar"
     },
     {
-      "t": "Bitcoin's New Year's Eve Closes: From $0.30 in 2010 to $93,429 in 2024",
+      "t": "2026 ends with a Binance Wallet relay suspension and a 16 kg claim from Richard's cell, both unconfirmed.",
       "u": "https://pulsepaperboy.com/news/the-last-drop"
     }
   ]

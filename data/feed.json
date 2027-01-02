@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:16:21.283Z",
+  "updated": "2027-01-02T03:18:56.300Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -100,14 +100,6 @@
       "platform": "youtube"
     },
     {
-      "name": "CryptoCoffee",
-      "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
-      "published": "2026-12-31T23:07:37+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "Cabana Crypto",
       "title": "Cabana's Market Call - Bring on 2027!",
       "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
@@ -153,6 +145,14 @@
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
       "published": "2026-12-30T19:36:25+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
+      "title": "could crypto really be that simple? nah...",
+      "href": "https://www.youtube.com/watch?v=x1B0yGDZ6wM",
+      "thumb": "https://i1.ytimg.com/vi/x1B0yGDZ6wM/hqdefault.jpg",
+      "published": "2026-12-30T03:19:28+00:00",
       "platform": "youtube"
     },
     {
@@ -254,7 +254,7 @@
       "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
       "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
       "latest": "2026-12-31T23:07:37+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
       "platform": "youtube"
     },
@@ -493,7 +493,7 @@
       "href": "https://www.youtube.com/channel/UCLsLcF6nG_AHGs4uMvdtwdA/live",
       "thumb": "https://i4.ytimg.com/vi/_5PTawZ6E7c/hqdefault.jpg",
       "latest": "2026-05-27T23:37:35+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Has Ethereum Seen its Last Bull Market?Creed of Crypto Ep 199",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:38:32.227Z",
+  "updated": "2027-01-02T00:44:46.386Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -69,7 +69,7 @@
       "title": "\"Humans Are So Stupid\": Why Wong is Wrong.",
       "href": "https://www.youtube.com/watch?v=hX9zIDLZLXo",
       "thumb": "https://i1.ytimg.com/vi/hX9zIDLZLXo/hqdefault.jpg",
-      "viewers": "6",
+      "viewers": "11",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
@@ -569,8 +569,8 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
-      "latestKind": "published",
+      "latest": "2023-11-27T10:29:25+00:00",
+      "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
     },
@@ -635,11 +635,11 @@
       "title": "\"Humans Are So Stupid\": Why Wong is Wrong.",
       "href": "https://www.youtube.com/watch?v=hX9zIDLZLXo",
       "thumb": "https://i1.ytimg.com/vi/hX9zIDLZLXo/hqdefault.jpg",
-      "viewers": "6",
+      "viewers": "11",
       "platform": "youtube",
       "channel": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "id": "UCFO_al51LpPRg5kxVfFYB1w"
     }
   ],
-  "lastLiveAt": "2027-01-02T00:38:32.227Z"
+  "lastLiveAt": "2027-01-02T00:44:46.386Z"
 }

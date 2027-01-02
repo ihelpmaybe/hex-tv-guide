@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:58:30.600Z",
+  "updated": "2027-01-02T11:03:32.050Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,19 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "Crypto Seven",
       "title": "WHY I AM BUYING HEX AND PULSECHAIN NOW - TRUMP CREATES FNAL FLUSH BEFORE RAGNG BULL!!!!!!!",
       "href": "https://www.youtube.com/watch?v=P5JTLBmWJ5w",
       "thumb": "https://i1.ytimg.com/vi/P5JTLBmWJ5w/hqdefault.jpg",
-      "start": "2027-01-02T10:50:00+00:00",
+      "viewers": "12",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live"
-    },
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "upcoming": [
     {
       "name": "DukeOfBooze",
       "title": "Trivia Night",
@@ -226,15 +228,6 @@
       "latest": "2026-12-31T18:41:48Z",
       "latestKind": "end",
       "title": "Cabana's Market Call - Bring on 2027!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
-      "latest": "2026-12-31T17:55:36Z",
-      "latestKind": "end",
-      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
       "platform": "youtube"
     },
     {
@@ -593,6 +586,17 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2027-01-02T04:29:14.565Z"
+  "lastLive": [
+    {
+      "name": "Crypto Seven",
+      "title": "WHY I AM BUYING HEX AND PULSECHAIN NOW - TRUMP CREATES FNAL FLUSH BEFORE RAGNG BULL!!!!!!!",
+      "href": "https://www.youtube.com/watch?v=P5JTLBmWJ5w",
+      "thumb": "https://i1.ytimg.com/vi/P5JTLBmWJ5w/hqdefault.jpg",
+      "viewers": "12",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "id": "UCk_xPFneQ39-G1VlVHOn9NA"
+    }
+  ],
+  "lastLiveAt": "2027-01-02T11:03:32.050Z"
 }

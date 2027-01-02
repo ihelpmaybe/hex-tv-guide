@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:09:21.210Z",
+  "updated": "2027-01-02T00:15:04.262Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -67,6 +67,22 @@
   ],
   "videos": [
     {
+      "name": "Coexistence Steven",
+      "title": "Can Quantum Computing HACK Bitcoin? Crypto Is Already Preparing #shorts",
+      "href": "https://www.youtube.com/watch?v=uAyUxOzBHEI",
+      "thumb": "https://i2.ytimg.com/vi/uAyUxOzBHEI/hqdefault.jpg",
+      "published": "2027-01-02T00:05:37+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "DukeOfBooze",
+      "title": "HuDa TRIVIA",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
+      "published": "2027-01-02T00:00:02+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "Degen Roundtable",
       "title": "Real inflation and heating oil",
       "href": "https://www.youtube.com/watch?v=jS3MQ4e1Ro4",
@@ -83,11 +99,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Dollar Cost Crypto",
-      "title": "Be careful who YOU TRUST in crypto",
-      "href": "https://www.youtube.com/watch?v=rq-tDtZi2ak",
-      "thumb": "https://i3.ytimg.com/vi/rq-tDtZi2ak/hqdefault.jpg",
-      "published": "2027-01-01T04:15:28+00:00",
+      "name": "Hex Asians",
+      "title": "Bye Bye 2026, Let bygones be bygones.",
+      "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
+      "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
+      "published": "2026-12-31T14:58:15+00:00",
       "platform": "youtube"
     },
     {
@@ -96,14 +112,6 @@
       "href": "https://www.youtube.com/watch?v=_aoQaBQyOII",
       "thumb": "https://i4.ytimg.com/vi/_aoQaBQyOII/hqdefault.jpg",
       "published": "2026-12-31T14:26:37+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "DukeOfBooze",
-      "title": "The Beauty in an Ordinary Day",
-      "href": "https://www.youtube.com/watch?v=PhwRY2C7dzs",
-      "thumb": "https://i1.ytimg.com/vi/PhwRY2C7dzs/hqdefault.jpg",
-      "published": "2026-12-31T13:29:02+00:00",
       "platform": "youtube"
     },
     {
@@ -147,11 +155,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "title": "Inside Hex Bond | Can the Ecosystem Find the Holy Grail of Infinite Yield?",
-      "href": "https://www.youtube.com/watch?v=NMqQDcnEISQ",
-      "thumb": "https://i3.ytimg.com/vi/NMqQDcnEISQ/hqdefault.jpg",
-      "published": "2026-12-23T12:26:36+00:00",
+      "name": "Dollar Cost Crypto",
+      "title": "Dollar Cost Crypto Live Stream",
+      "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
+      "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
+      "published": "2026-12-26T10:35:25+00:00",
       "platform": "youtube"
     }
   ],
@@ -161,7 +169,7 @@
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
       "latest": "2027-01-02T00:00:02+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "HuDa TRIVIA",
       "platform": "youtube"
     },
@@ -186,9 +194,27 @@
       "name": "Coexistence Steven",
       "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
       "thumb": "https://i2.ytimg.com/vi/1zmc0nzaKBU/hqdefault.jpg",
-      "latest": "2027-01-01T14:22:01+00:00",
+      "latest": "2027-01-01T10:29:07+00:00",
       "latestKind": "end",
       "title": "New Year with Dr Pegger | Vulnerabilities, Goals, Fears, Optimism #2027, #goalsetting",
+      "platform": "youtube"
+    },
+    {
+      "name": "Cabana Crypto",
+      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "thumb": "https://i1.ytimg.com/vi/H_PgS3rOa2M/hqdefault.jpg",
+      "latest": "2027-01-01T06:54:37+00:00",
+      "latestKind": "end",
+      "title": "Cabana's Market Call - Bring on 2027!",
+      "platform": "youtube"
+    },
+    {
+      "name": "Crypto Seven",
+      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
+      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
+      "latest": "2027-01-01T06:06:15+00:00",
+      "latestKind": "end",
+      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
       "platform": "youtube"
     },
     {
@@ -217,29 +243,11 @@
       "platform": "twitch"
     },
     {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i1.ytimg.com/vi/H_PgS3rOa2M/hqdefault.jpg",
-      "latest": "2026-12-31T18:41:48+00:00",
-      "latestKind": "end",
-      "title": "Cabana's Market Call - Bring on 2027!",
-      "platform": "youtube"
-    },
-    {
-      "name": "Crypto Seven",
-      "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
-      "thumb": "https://i1.ytimg.com/vi/Lgv1XZRDKAU/hqdefault.jpg",
-      "latest": "2026-12-31T17:55:36+00:00",
-      "latestKind": "end",
-      "title": "HEX AND PULSECHAIN UPDATE - SECOND STREAM TODAY!!!!!! - SMASH THE LIKES AND SUB!!!!",
-      "platform": "youtube"
-    },
-    {
       "name": "Hex Asians",
       "href": "https://www.youtube.com/channel/UCG2YaECrce2XXK1bFQNlZvw/live",
       "thumb": "https://i2.ytimg.com/vi/UsZykmFD4Eo/hqdefault.jpg",
       "latest": "2026-12-31T14:58:15+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Bye Bye 2026, Let bygones be bygones.",
       "platform": "youtube"
     },
@@ -265,7 +273,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "latest": "2026-12-30T19:36:25+00:00",
+      "latest": "2026-12-30T20:28:34+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -302,7 +310,7 @@
       "href": "https://www.youtube.com/channel/UCevYAWbTTlITi1mvFp_i-fA/live",
       "thumb": "https://i3.ytimg.com/vi/ves9guOsaU0/hqdefault.jpg",
       "latest": "2026-12-26T10:35:25+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Dollar Cost Crypto Live Stream",
       "platform": "youtube"
     },
@@ -373,7 +381,7 @@
       "href": "https://www.youtube.com/channel/UCecG0PTdKWNriINeHPVvPXg/live",
       "thumb": "https://i3.ytimg.com/vi/21WN4buJ0yQ/hqdefault.jpg",
       "latest": "2026-12-07T20:01:57+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "My Top Crypto Picks for 2027",
       "platform": "youtube"
     },
@@ -382,7 +390,7 @@
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
       "latest": "2026-12-05T07:09:59+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
     },
@@ -399,7 +407,7 @@
       "href": "https://www.youtube.com/channel/UCF_SbwP9m4ewm1q9ml0IxKw/live",
       "thumb": "https://i1.ytimg.com/vi/4jLhhI76vGY/hqdefault.jpg",
       "latest": "2026-10-18T02:59:16+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "We're F*cked",
       "platform": "youtube"
     },
@@ -408,7 +416,7 @@
       "href": "https://www.youtube.com/channel/UCl7vwFP3sBPq8wr6pf0wnrQ/live",
       "thumb": "https://i2.ytimg.com/vi/aXP_ikSttIM/hqdefault.jpg",
       "latest": "2026-10-12T09:34:43+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "D/D/D Meta - Yu-Gi-Oh Master Duel",
       "platform": "youtube"
     },
@@ -477,7 +485,7 @@
       "name": "Defi Downunder",
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
-      "latest": "2025-11-07T07:34:56+00:00",
+      "latest": "2025-11-07T07:46:53+00:00",
       "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
@@ -505,7 +513,7 @@
       "href": "https://www.youtube.com/channel/UCeQB7jqEC0eUq47X4BZg8LQ/live",
       "thumb": "https://i1.ytimg.com/vi/DLvQft6YI78/hqdefault.jpg",
       "latest": "2025-07-11T05:12:05+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "code-fi | chillstep beats for coding, focus, & clarity",
       "platform": "youtube"
     },
@@ -522,7 +530,7 @@
       "name": "ATX Crypto",
       "href": "https://www.youtube.com/channel/UCJfT8--x_I9zvOHlY2p_AGQ/live",
       "thumb": "https://i3.ytimg.com/vi/fht_uvdMVIQ/hqdefault.jpg",
-      "latest": "2025-03-26T20:49:09+00:00",
+      "latest": "2025-03-27T08:56:43+00:00",
       "latestKind": "end",
       "title": "Just When You Thought It Was Safe...",
       "platform": "youtube"
@@ -549,7 +557,7 @@
       "name": "DasBaum",
       "href": "https://www.youtube.com/channel/UC74GFUZKFrhQV8ZQXI9FIUQ/live",
       "thumb": "https://i2.ytimg.com/vi/qkBbmBI6Yos/hqdefault.jpg",
-      "latest": "2023-11-26T22:27:35+00:00",
+      "latest": "2023-11-27T10:29:25+00:00",
       "latestKind": "end",
       "title": "Security Sunday #010 Crypto Laptop Windows Reinstall",
       "platform": "youtube"
@@ -576,7 +584,7 @@
       "href": "https://www.youtube.com/channel/UCMg5TZr-VSgu7tYMSfHatVw/live",
       "thumb": "https://i4.ytimg.com/vi/GfFZqj-qMQQ/hqdefault.jpg",
       "latest": "2022-05-07T21:15:08+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "🔴 LIVE: HEX WATCH GIVEAWAY | Pre-Mainnet #HEX, #PLS and #PLSX Talk",
       "platform": "youtube"
     },
@@ -594,7 +602,7 @@
       "href": "https://www.youtube.com/channel/UCiQUfywIhNxwpVBGhC4vKEQ/live",
       "thumb": "https://i1.ytimg.com/vi/HDKIZytppuE/hqdefault.jpg",
       "latest": "2021-11-18T19:17:48+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "The Hexy Bastard Show",
       "platform": "youtube"
     }

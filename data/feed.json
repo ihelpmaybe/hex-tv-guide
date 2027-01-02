@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T18:04:18.090Z",
+  "updated": "2027-01-02T18:10:27.573Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -76,6 +76,14 @@
   ],
   "videos": [
     {
+      "name": "Degen Roundtable",
+      "title": "CFTC writing crypto rules without Congress",
+      "href": "https://www.youtube.com/watch?v=Yg-RTHox3eU",
+      "thumb": "https://i2.ytimg.com/vi/Yg-RTHox3eU/hqdefault.jpg",
+      "published": "2027-01-02T16:22:30+00:00",
+      "platform": "youtube"
+    },
+    {
       "name": "LightWonder",
       "title": "You Don't Know What You Have Til it's Gone",
       "href": "https://www.youtube.com/channel/UCSKO0E7neA5ys2A_1zE71ow/live",
@@ -148,14 +156,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Degen Roundtable",
-      "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
-      "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
-      "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
-      "published": "2026-12-28T13:57:33+00:00",
-      "platform": "youtube"
-    },
-    {
       "name": "YourFriendSommi",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
@@ -199,15 +199,6 @@
       "platform": "youtube"
     },
     {
-      "name": "Coexistence Steven",
-      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
-      "thumb": "https://i1.ytimg.com/vi/hX9zIDLZLXo/hqdefault.jpg",
-      "latest": "2027-01-02T13:44:37+00:00",
-      "latestKind": "end",
-      "title": "\"Humans Are So Stupid\": Why Wang is Wrong.",
-      "platform": "youtube"
-    },
-    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i1.ytimg.com/vi/P5JTLBmWJ5w/hqdefault.jpg",
@@ -235,10 +226,19 @@
       "platform": "youtube"
     },
     {
+      "name": "Coexistence Steven",
+      "href": "https://www.youtube.com/channel/UCFO_al51LpPRg5kxVfFYB1w/live",
+      "thumb": "https://i1.ytimg.com/vi/hX9zIDLZLXo/hqdefault.jpg",
+      "latest": "2027-01-02T01:33:18+00:00",
+      "latestKind": "end",
+      "title": "\"Humans Are So Stupid\": Why Wang is Wrong.",
+      "platform": "youtube"
+    },
+    {
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "latest": "2027-01-02T00:00:02Z",
+      "latest": "2027-01-02T00:00:02+00:00",
       "latestKind": "end",
       "title": "Dialogue with Prairie Banana",
       "platform": "youtube"
@@ -253,20 +253,20 @@
     },
     {
       "name": "CryptoCoffee",
+      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
+      "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
+      "latest": "2027-01-01T11:11:19+00:00",
+      "latestKind": "end",
+      "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
+      "platform": "youtube"
+    },
+    {
+      "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "latest": "2026-12-31T23:07:37.021594Z",
       "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
       "platform": "twitch"
-    },
-    {
-      "name": "CryptoCoffee",
-      "href": "https://www.youtube.com/channel/UCnoOPS7_9XUrVGs1fFkAZNA/live",
-      "thumb": "https://i3.ytimg.com/vi/bOgHAAfEDu0/hqdefault.jpg",
-      "latest": "2026-12-31T23:07:37+00:00",
-      "latestKind": "end",
-      "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
-      "platform": "youtube"
     },
     {
       "name": "Hex Asians",
@@ -290,7 +290,7 @@
       "name": "Chrispyman",
       "href": "https://www.youtube.com/channel/UCu1_bDtIlBAYXoJzdcgudrA/live",
       "thumb": "https://i1.ytimg.com/vi/TU0PDCDU2Lc/hqdefault.jpg",
-      "latest": "2026-12-30T20:28:34+00:00",
+      "latest": "2026-12-30T19:36:25+00:00",
       "latestKind": "end",
       "title": "HEX BOND DESK | JOHNNY CHAOS AMA | STATE OF THE SYSTEM | ACTUATOR FINANCE",
       "platform": "youtube"
@@ -309,7 +309,7 @@
       "href": "https://www.youtube.com/channel/UCvhDlmQCGRM7U0HXKHW__kg/live",
       "thumb": "https://i2.ytimg.com/vi/98C37U_W-qw/hqdefault.jpg",
       "latest": "2026-12-28T13:57:33+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "DRT.463 | JUST ANOTHER DEGEN SUNDAY | Sunday Hangout",
       "platform": "youtube"
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T18:20:55.491Z",
+  "updated": "2027-01-02T18:26:29.818Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -77,10 +77,10 @@
   "videos": [
     {
       "name": "Degen Roundtable",
-      "title": "CFTC writing crypto rules without Congress",
-      "href": "https://www.youtube.com/watch?v=Yg-RTHox3eU",
-      "thumb": "https://i2.ytimg.com/vi/Yg-RTHox3eU/hqdefault.jpg",
-      "published": "2027-01-02T16:22:30+00:00",
+      "title": "Institutions are domesticating crypto",
+      "href": "https://www.youtube.com/watch?v=hQeKqeyvQt8",
+      "thumb": "https://i1.ytimg.com/vi/hQeKqeyvQt8/hqdefault.jpg",
+      "published": "2027-01-02T18:15:02+00:00",
       "platform": "youtube"
     },
     {
@@ -89,14 +89,6 @@
       "href": "https://www.youtube.com/watch?v=XtZjE1bWQZQ",
       "thumb": "https://i1.ytimg.com/vi/XtZjE1bWQZQ/hqdefault.jpg",
       "published": "2027-01-02T16:09:51+00:00",
-      "platform": "youtube"
-    },
-    {
-      "name": "YourFriendSommi",
-      "title": "🔴 6 Years of DeFi Wisdom",
-      "href": "https://www.youtube.com/watch?v=T7BHATka-Ik",
-      "thumb": "https://i1.ytimg.com/vi/T7BHATka-Ik/hqdefault.jpg",
-      "published": "2027-01-02T14:00:10+00:00",
       "platform": "youtube"
     },
     {
@@ -129,6 +121,14 @@
       "href": "https://www.youtube.com/watch?v=x1B0yGDZ6wM",
       "thumb": "https://i1.ytimg.com/vi/x1B0yGDZ6wM/hqdefault.jpg",
       "published": "2026-12-30T03:19:28+00:00",
+      "platform": "youtube"
+    },
+    {
+      "name": "YourFriendSommi",
+      "title": "📝 We Must Talk About Richard Heart's Prison Letter",
+      "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
+      "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
+      "published": "2026-12-28T00:14:03+00:00",
       "platform": "youtube"
     },
     {
@@ -198,7 +198,7 @@
       "name": "DukeOfBooze",
       "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
       "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "latest": "2027-01-02T00:00:02+00:00",
+      "latest": "2027-01-02T00:00:02Z",
       "latestKind": "end",
       "title": "Dialogue with Prairie Banana",
       "platform": "youtube"
@@ -278,7 +278,7 @@
       "href": "https://www.youtube.com/channel/UCeXcbXPVKdc1Gs4E7z-j7sA/live",
       "thumb": "https://i1.ytimg.com/vi/xjQ4oj9jxHg/hqdefault.jpg",
       "latest": "2026-12-28T00:14:03+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "📝 We Must Talk About Richard Heart's Prison Letter",
       "platform": "youtube"
     },
@@ -331,7 +331,7 @@
       "href": "https://www.youtube.com/channel/UCrBoreM2Dk6fgtvWSw21wdA/live",
       "thumb": "https://i2.ytimg.com/vi/mstIbGd8mwU/hqdefault.jpg",
       "latest": "2026-12-17T21:38:20+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "What the HEX ?!? - Episode 197 the ultimate episode of 2026",
       "platform": "youtube"
     },
@@ -348,7 +348,7 @@
       "name": "RHMax",
       "href": "https://www.youtube.com/channel/UCr0gzahZCqgenTvVjr2Kmmg/live",
       "thumb": "https://i3.ytimg.com/vi/jMAQHQquLMY/hqdefault.jpg",
-      "latest": "2026-12-07T20:37:41+00:00",
+      "latest": "2026-12-08T08:39:26+00:00",
       "latestKind": "end",
       "title": "Spoiler Alert 🚨 Richard Heart will win + PulseChain updates",
       "platform": "youtube"
@@ -366,7 +366,7 @@
       "name": "Hans Crypto",
       "href": "https://www.youtube.com/channel/UCJoE1uQ2vAI3eDJxWcFSwLQ/live",
       "thumb": "https://i4.ytimg.com/vi/GKMk_HcgdR0/hqdefault.jpg",
-      "latest": "2026-12-05T07:09:59+00:00",
+      "latest": "2026-12-05T19:29:22+00:00",
       "latestKind": "end",
       "title": "$4B Losses + BTC to $42K | Extreme Capitulation",
       "platform": "youtube"
@@ -427,7 +427,7 @@
       "name": "Rags2Riches",
       "href": "https://www.youtube.com/channel/UC-X9WMYrj9nKMcxDszrkQIw/live",
       "thumb": "https://i4.ytimg.com/vi/GbnZNG7-AvQ/hqdefault.jpg",
-      "latest": "2026-06-04T01:40:50+00:00",
+      "latest": "2026-06-04T14:25:34+00:00",
       "latestKind": "end",
       "title": "Degen Round Table - Brandon 📱",
       "platform": "youtube"
@@ -454,7 +454,7 @@
       "href": "https://www.youtube.com/channel/UCY80wj26twHjLvPQNV_2cag/live",
       "thumb": "https://i4.ytimg.com/vi/GsL34zOgLHE/hqdefault.jpg",
       "latest": "2026-01-31T20:32:33+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "An Introduction: The New Financial System That You Elected",
       "platform": "youtube"
     },
@@ -499,7 +499,7 @@
       "href": "https://www.youtube.com/channel/UCdSp-t5DCUC0_mPhGWOok6A/live",
       "thumb": "https://i1.ytimg.com/vi/Pgj2T4KAUao/hqdefault.jpg",
       "latest": "2025-04-04T02:32:23+00:00",
-      "latestKind": "end",
+      "latestKind": "published",
       "title": "Market Updates, Geopolitical Games + Crypto",
       "platform": "youtube"
     },

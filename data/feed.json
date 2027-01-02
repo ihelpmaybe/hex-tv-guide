@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T16:03:35.128Z",
+  "updated": "2027-01-02T16:09:46.274Z",
   "videoDays": 14,
   "missed": 0,
   "youtube": 42,
@@ -53,17 +53,27 @@
     }
   ],
   "featured": [],
-  "live": [],
-  "upcoming": [
+  "live": [
     {
       "name": "Cabana Crypto",
       "title": "Cabana's Market Call  1/2/27- Iran War, BTC Down, Oil Prices Up, TSLA Delivery Numbers & More",
       "href": "https://www.youtube.com/watch?v=iTwyaEP90y4",
       "thumb": "https://i2.ytimg.com/vi/iTwyaEP90y4/hqdefault.jpg",
-      "start": "2027-01-02T16:00:00+00:00",
+      "viewers": "5",
       "platform": "youtube",
-      "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live"
+      "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "id": "UCKL7h03mmp7Rjwl-Uvv-iwQ"
     },
+    {
+      "name": "Cabana Crypto",
+      "title": "Cabana's Market Call - Iran War, BTC Down, Oil Prices Up, TSLA Delivery Numbers & More",
+      "href": "https://twitch.tv/cabanacrypto",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
+      "viewers": 0,
+      "platform": "twitch"
+    }
+  ],
+  "upcoming": [
     {
       "name": "DukeOfBooze",
       "title": "Trivia Night",
@@ -200,6 +210,15 @@
       "platform": "youtube"
     },
     {
+      "name": "DukeOfBooze",
+      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
+      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
+      "latest": "2027-01-02T12:08:57+00:00",
+      "latestKind": "end",
+      "title": "Dialogue with Prairie Banana",
+      "platform": "youtube"
+    },
+    {
       "name": "Crypto Seven",
       "href": "https://www.youtube.com/channel/UCk_xPFneQ39-G1VlVHOn9NA/live",
       "thumb": "https://i1.ytimg.com/vi/P5JTLBmWJ5w/hqdefault.jpg",
@@ -227,15 +246,6 @@
       "platform": "youtube"
     },
     {
-      "name": "DukeOfBooze",
-      "href": "https://www.youtube.com/channel/UCgqH8z79XD8dlaywz7r5Jlg/live",
-      "thumb": "https://i1.ytimg.com/vi/hUHN7QOPtok/hqdefault.jpg",
-      "latest": "2027-01-02T00:00:02Z",
-      "latestKind": "end",
-      "title": "Dialogue with Prairie Banana",
-      "platform": "youtube"
-    },
-    {
       "name": "DJcRYPTOMATic",
       "href": "https://twitch.tv/dj_cryptomatic",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/f2153425-41ab-48c1-996a-7c07ced0b6b3-profile_image-150x150.png",
@@ -253,28 +263,11 @@
       "platform": "youtube"
     },
     {
-      "name": "Cabana Crypto",
-      "href": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
-      "thumb": "https://i1.ytimg.com/vi/H_PgS3rOa2M/hqdefault.jpg",
-      "latest": "2027-01-01T06:54:37+00:00",
-      "latestKind": "end",
-      "title": "Cabana's Market Call - Bring on 2027!",
-      "platform": "youtube"
-    },
-    {
       "name": "CryptoCoffee",
       "href": "https://twitch.tv/cryptocoffee369",
       "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/cdf54513-e024-4579-9d83-eab4d49c7d8e-profile_image-150x150.png",
       "latest": "2026-12-31T23:07:37.021594Z",
       "title": "We Survived 2026 in Crypto, Live AMA (PulseChain Bitcoin HEX Ethereum)",
-      "platform": "twitch"
-    },
-    {
-      "name": "Cabana Crypto",
-      "href": "https://twitch.tv/cabanacrypto",
-      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
-      "latest": "2026-12-31T18:41:53.672368Z",
-      "title": "Cabana's Market Call - Bring on 2027!",
       "platform": "twitch"
     },
     {
@@ -458,7 +451,7 @@
       "name": "Crypto Cairo",
       "href": "https://www.youtube.com/channel/UC1QoesiW5l-PnwIASWrZZEg/live",
       "thumb": "https://i2.ytimg.com/vi/5WstXzW3WUw/hqdefault.jpg",
-      "latest": "2026-08-25T23:43:12+00:00",
+      "latest": "2026-08-26T11:51:30+00:00",
       "latestKind": "end",
       "title": "Raquel Fuentes Returns! Is the Bull Market Back On? #HEX #PLS #Macro",
       "platform": "youtube"
@@ -512,7 +505,7 @@
       "href": "https://www.youtube.com/channel/UC8Yx_qcgwmKMJzXcmsRmGbw/live",
       "thumb": "https://i4.ytimg.com/vi/gLrnpxSR4CE/hqdefault.jpg",
       "latest": "2025-11-07T07:46:53+00:00",
-      "latestKind": "published",
+      "latestKind": "end",
       "title": "Start of the Bear Market or PulseSeason incoming?! - Crypto Happy Hour Ep. 103",
       "platform": "youtube"
     },
@@ -633,6 +626,25 @@
       "platform": "youtube"
     }
   ],
-  "lastLive": [],
-  "lastLiveAt": "2027-01-02T11:30:12.283Z"
+  "lastLive": [
+    {
+      "name": "Cabana Crypto",
+      "title": "Cabana's Market Call  1/2/27- Iran War, BTC Down, Oil Prices Up, TSLA Delivery Numbers & More",
+      "href": "https://www.youtube.com/watch?v=iTwyaEP90y4",
+      "thumb": "https://i2.ytimg.com/vi/iTwyaEP90y4/hqdefault.jpg",
+      "viewers": "5",
+      "platform": "youtube",
+      "channel": "https://www.youtube.com/channel/UCKL7h03mmp7Rjwl-Uvv-iwQ/live",
+      "id": "UCKL7h03mmp7Rjwl-Uvv-iwQ"
+    },
+    {
+      "name": "Cabana Crypto",
+      "title": "Cabana's Market Call - Iran War, BTC Down, Oil Prices Up, TSLA Delivery Numbers & More",
+      "href": "https://twitch.tv/cabanacrypto",
+      "thumb": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccfa4148-0656-4bd2-abe2-14f758a5d47b-profile_image-150x150.png",
+      "viewers": 0,
+      "platform": "twitch"
+    }
+  ],
+  "lastLiveAt": "2027-01-02T16:09:46.274Z"
 }
